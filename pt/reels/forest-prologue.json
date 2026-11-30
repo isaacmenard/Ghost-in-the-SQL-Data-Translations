@@ -1,0 +1,170 @@
+[
+  {
+    "id": "",
+    "field": "chapter",
+    "source": "Standalone",
+    "text": "Caso avulso",
+    "note": "reel forest-prologue · the chapter head, top left · chapter: Standalone",
+    "rev": "c697bed3453e"
+  },
+  {
+    "id": "",
+    "field": "subject",
+    "source": "FONTAINEBLEAU",
+    "text": "FONTAINEBLEAU",
+    "note": "reel forest-prologue · the line beside the chapter head · chapter: Standalone",
+    "rev": "e89f9f6e6709"
+  },
+  {
+    "id": "table",
+    "field": "meta",
+    "source": "151 ROWS · 10 COLUMNS",
+    "text": "151 LINHAS · 10 COLUNAS",
+    "note": "reel forest-prologue · the words around the figures of the forest_fires set piece · chapter: Standalone",
+    "rev": "f8cc193e4d39"
+  },
+  {
+    "id": "table",
+    "field": "more",
+    "source": "… 149 more rows, and 4 more columns",
+    "text": "… mais 149 linhas e 4 colunas",
+    "note": "reel forest-prologue · what the forest_fires sample leaves out · chapter: Standalone",
+    "rev": "8de48b26846c"
+  },
+  {
+    "id": "second",
+    "field": "meta",
+    "source": "40,948 ROWS · 7 COLUMNS",
+    "text": "40.948 LINHAS · 7 COLUNAS",
+    "note": "reel forest-prologue · the second set piece (plate_reads) · chapter: Standalone",
+    "rev": "58f513d42d2f"
+  },
+  {
+    "id": "second",
+    "field": "more",
+    "source": "… 40,946 more rows, and 2 more columns",
+    "text": "… mais 40.946 linhas e 2 colunas",
+    "note": "reel forest-prologue · what the second sample leaves out · chapter: Standalone",
+    "rev": "16a0f7494981"
+  },
+  {
+    "id": "F1-burn",
+    "field": "name",
+    "source": "Detective Reyes",
+    "text": "Detetive Reyes",
+    "note": "reel forest-prologue, beat 1/5 · the byline · speaker Detective Reyes",
+    "rev": "43c2841a616c"
+  },
+  {
+    "id": "F1-burn",
+    "field": "text",
+    "source": "Last night, a fire burnt 5 km of a private forest of Christmas trees. It was insured by Okonjo Insurance again.",
+    "text": "Ontem à noite, um incêndio queimou 5 km de uma floresta particular de árvores de Natal. Tinha seguro da Okonjo Insurance de novo.",
+    "note": "reel forest-prologue, beat 1/5 · the line itself · speaker Detective Reyes",
+    "rev": "29826bbc93a8"
+  },
+  {
+    "id": "F1-burn",
+    "field": "subject",
+    "source": "FONTAINEBLEAU",
+    "text": "FONTAINEBLEAU",
+    "note": "reel forest-prologue, beat 1/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "e89f9f6e6709"
+  },
+  {
+    "id": "F1-series",
+    "field": "name",
+    "source": "Detective Reyes",
+    "text": "Detetive Reyes",
+    "note": "reel forest-prologue, beat 2/5 · the byline · speaker Detective Reyes",
+    "rev": "43c2841a616c"
+  },
+  {
+    "id": "F1-series",
+    "field": "text",
+    "source": "But it's not the first one. Since May, the forest office has found fire after fire. A lot of them are criminal.",
+    "text": "Mas não é o primeiro. Desde maio, o serviço florestal tem encontrado um incêndio atrás do outro. Muitos deles são criminosos.",
+    "note": "reel forest-prologue, beat 2/5 · the line itself · speaker Detective Reyes",
+    "rev": "2821d2d814a1"
+  },
+  {
+    "id": "F1-series",
+    "field": "subject",
+    "source": "FONTAINEBLEAU",
+    "text": "FONTAINEBLEAU",
+    "note": "reel forest-prologue, beat 2/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "e89f9f6e6709"
+  },
+  {
+    "id": "F1-cells",
+    "field": "name",
+    "source": "Detective Reyes",
+    "text": "Detetive Reyes",
+    "note": "reel forest-prologue, beat 3/5 · the byline · speaker Detective Reyes",
+    "rev": "43c2841a616c"
+  },
+  {
+    "id": "F1-cells",
+    "field": "text",
+    "source": "On this map, you can see which squares of the forest burnt.",
+    "text": "Neste mapa, você vê quais quadrados da floresta queimaram.",
+    "note": "reel forest-prologue, beat 3/5 · the line itself · speaker Detective Reyes",
+    "rev": "32f26f3c3067"
+  },
+  {
+    "id": "F1-cells",
+    "field": "subject",
+    "source": "FONTAINEBLEAU",
+    "text": "FONTAINEBLEAU",
+    "note": "reel forest-prologue, beat 3/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "e89f9f6e6709"
+  },
+  {
+    "id": "F1-plates",
+    "field": "name",
+    "source": "Detective Reyes",
+    "text": "Detetive Reyes",
+    "note": "reel forest-prologue, beat 4/5 · the byline · speaker Detective Reyes",
+    "rev": "43c2841a616c"
+  },
+  {
+    "id": "F1-plates",
+    "field": "text",
+    "source": "We have cameras that read every plate. They are at the car parks and on the main roads.",
+    "text": "Temos câmeras que leem cada placa. Ficam nos estacionamentos e nas vias principais.",
+    "note": "reel forest-prologue, beat 4/5 · the line itself · speaker Detective Reyes",
+    "rev": "d9bba47f392a"
+  },
+  {
+    "id": "F1-plates",
+    "field": "subject",
+    "source": "THE CAR PARKS",
+    "text": "OS ESTACIONAMENTOS",
+    "note": "reel forest-prologue, beat 4/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "971af6aa8a3b"
+  },
+  {
+    "id": "F1-end",
+    "field": "name",
+    "source": "Detective Reyes",
+    "text": "Detetive Reyes",
+    "note": "reel forest-prologue, beat 5/5 · the byline · speaker Detective Reyes",
+    "rev": "43c2841a616c"
+  },
+  {
+    "id": "F1-end",
+    "field": "text",
+    "source": "Find who could have set these criminal fires.",
+    "text": "Descobre quem pode ter provocado esses incêndios criminosos.",
+    "note": "reel forest-prologue, beat 5/5 · the line itself · speaker Detective Reyes",
+    "rev": "0d152268d589"
+  },
+  {
+    "id": "F1-end",
+    "field": "subject",
+    "source": "THE CAR PARKS",
+    "text": "OS ESTACIONAMENTOS",
+    "note": "reel forest-prologue, beat 5/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "971af6aa8a3b"
+  }
+]

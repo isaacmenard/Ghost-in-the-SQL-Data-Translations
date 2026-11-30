@@ -36,47 +36,23 @@
     "field": "name",
     "source": "Detective Reyes",
     "text": "레이에스 형사",
-    "note": "reel final-okonjo-prologue, beat 1/8 · the byline · speaker Detective Reyes",
+    "note": "reel final-okonjo-prologue, beat 1/6 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "O1-two",
     "field": "text",
-    "source": "2 days before each robbery, K sent the crew 2 messages.",
-    "text": "강도 사건 2일 전마다 K가 일당에게 메시지 2건을 보냈다.",
-    "note": "reel final-okonjo-prologue, beat 1/8 · the line itself · speaker Detective Reyes",
-    "rev": "9f832b1bfe1f"
+    "source": "The evening before each robbery, K sent the crew exactly 2 messages: one about the kit and the other about the meeting.",
+    "text": "강도 사건 전날 저녁마다 K가 일당에게 정확히 메시지 2건을 보냈다. 하나는 장비, 다른 하나는 접선에 관한 거다.",
+    "note": "reel final-okonjo-prologue, beat 1/6 · the line itself · speaker Detective Reyes",
+    "rev": "8234a3c31a81"
   },
   {
     "id": "O1-two",
     "field": "subject",
     "source": "THE KIT",
     "text": "장비",
-    "note": "reel final-okonjo-prologue, beat 1/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "1e9f23d68b25"
-  },
-  {
-    "id": "O1-kit",
-    "field": "name",
-    "source": "Detective Reyes",
-    "text": "레이에스 형사",
-    "note": "reel final-okonjo-prologue, beat 2/8 · the byline · speaker Detective Reyes",
-    "rev": "43c2841a616c"
-  },
-  {
-    "id": "O1-kit",
-    "field": "text",
-    "source": "First the kit. Then the meeting.",
-    "text": "처음엔 장비. 그다음엔 접선.",
-    "note": "reel final-okonjo-prologue, beat 2/8 · the line itself · speaker Detective Reyes",
-    "rev": "48415cf33fe0"
-  },
-  {
-    "id": "O1-kit",
-    "field": "subject",
-    "source": "THE KIT",
-    "text": "장비",
-    "note": "reel final-okonjo-prologue, beat 2/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "note": "reel final-okonjo-prologue, beat 1/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "1e9f23d68b25"
   },
   {
@@ -84,7 +60,7 @@
     "field": "name",
     "source": "Detective Reyes",
     "text": "레이에스 형사",
-    "note": "reel final-okonjo-prologue, beat 3/8 · the byline · speaker Detective Reyes",
+    "note": "reel final-okonjo-prologue, beat 2/6 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
@@ -92,7 +68,7 @@
     "field": "text",
     "source": "There's one pin in the kit's square on their map. A Brikoko shop, at Ledru-Rollin metro.",
     "text": "놈들의 지도에서 장비 구역에 핀이 하나 꽂혀 있다. Ledru-Rollin 지하철역 Brikoko 매장이다.",
-    "note": "reel final-okonjo-prologue, beat 3/8 · the line itself · speaker Detective Reyes",
+    "note": "reel final-okonjo-prologue, beat 2/6 · the line itself · speaker Detective Reyes",
     "rev": "2b69fe399497"
   },
   {
@@ -100,7 +76,7 @@
     "field": "subject",
     "source": "THE SHOP",
     "text": "가게",
-    "note": "reel final-okonjo-prologue, beat 3/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "note": "reel final-okonjo-prologue, beat 2/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "2dfbc3eef4a6"
   },
   {
@@ -108,23 +84,23 @@
     "field": "name",
     "source": "Detective Reyes",
     "text": "레이에스 형사",
-    "note": "reel final-okonjo-prologue, beat 4/8 · the byline · speaker Detective Reyes",
+    "note": "reel final-okonjo-prologue, beat 3/6 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "O1-sales",
     "field": "text",
-    "source": "So I asked Brikoko for its sales, with the loyalty cards. And the metro for its exits.",
-    "text": "그래서 Brikoko에는 멤버십 카드 내역이 포함된 매출 자료를 요구했다. 지하철에는 출구 기록을 요구했고.",
-    "note": "reel final-okonjo-prologue, beat 4/8 · the line itself · speaker Detective Reyes",
-    "rev": "35e0bc36d706"
+    "source": "So I asked Brikoko again for its sales, with the loyalty cards. I also asked for the metro database.",
+    "text": "그래서 나는 포인트 카드와 함께, Brikoko에 매출을 다시 요청했다. 나는 지하철 데이터베이스도 요청했다.",
+    "note": "reel final-okonjo-prologue, beat 3/6 · the line itself · speaker Detective Reyes",
+    "rev": "ca642bb03ab1"
   },
   {
     "id": "O1-sales",
     "field": "subject",
     "source": "THE SHOP",
     "text": "가게",
-    "note": "reel final-okonjo-prologue, beat 4/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "note": "reel final-okonjo-prologue, beat 3/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "2dfbc3eef4a6"
   },
   {
@@ -132,23 +108,23 @@
     "field": "name",
     "source": "Detective Reyes",
     "text": "레이에스 형사",
-    "note": "reel final-okonjo-prologue, beat 5/8 · the byline · speaker Detective Reyes",
+    "note": "reel final-okonjo-prologue, beat 4/6 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "O1-okonjo",
     "field": "text",
-    "source": "After each meeting K set, a company Okonjo Insurance protected was robbed or burned.",
-    "text": "K가 접선 일정을 잡은 뒤에는 매번 Okonjo Insurance이 보장하던 곳이 털리거나 불탔다.",
-    "note": "reel final-okonjo-prologue, beat 5/8 · the line itself · speaker Detective Reyes",
-    "rev": "d75857bfc2e7"
+    "source": "Each of K's plans was to rob or destroy a company that Okonjo Insurance protected.",
+    "text": "K의 계획은 매번 Okonjo Insurance가 보장하던 회사를 털거나 파괴하는 거였다.",
+    "note": "reel final-okonjo-prologue, beat 4/6 · the line itself · speaker Detective Reyes",
+    "rev": "c0702ba209a1"
   },
   {
     "id": "O1-okonjo",
     "field": "subject",
     "source": "OKONJO",
     "text": "OKONJO",
-    "note": "reel final-okonjo-prologue, beat 5/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "note": "reel final-okonjo-prologue, beat 4/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "9a5ad87cad0c"
   },
   {
@@ -156,47 +132,23 @@
     "field": "name",
     "source": "Detective Reyes",
     "text": "레이에스 형사",
-    "note": "reel final-okonjo-prologue, beat 6/8 · the byline · speaker Detective Reyes",
+    "note": "reel final-okonjo-prologue, beat 5/6 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "O1-claims",
     "field": "text",
-    "source": "Their claims. On your board. Every bank, the school, the greenhouses: Okonjo Insurance paid the claim on each one.",
-    "text": "그 보험금 청구서들이다. 네 보드에 붙여 뒀다. 은행 전부와 학교, 온실까지 Okonjo Insurance이 빠짐없이 보험금을 지급했다.",
-    "note": "reel final-okonjo-prologue, beat 6/8 · the line itself · speaker Detective Reyes",
-    "rev": "06c739677304"
+    "source": "Here are some of them: the banks, the school, the greenhouses. Okonjo Insurance had to pay the claim on each one.",
+    "text": "그것들 중 일부가 여기 있다: 은행들, 학교, 온실들. Okonjo Insurance는 각각에 대해 보험금을 지급해야 했다.",
+    "note": "reel final-okonjo-prologue, beat 5/6 · the line itself · speaker Detective Reyes",
+    "rev": "1ddb38490411"
   },
   {
     "id": "O1-claims",
     "field": "subject",
     "source": "OKONJO",
     "text": "OKONJO",
-    "note": "reel final-okonjo-prologue, beat 6/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "9a5ad87cad0c"
-  },
-  {
-    "id": "O1-brothers",
-    "field": "name",
-    "source": "Detective Reyes",
-    "text": "레이에스 형사",
-    "note": "reel final-okonjo-prologue, beat 7/8 · the byline · speaker Detective Reyes",
-    "rev": "43c2841a616c"
-  },
-  {
-    "id": "O1-brothers",
-    "field": "text",
-    "source": "The paper printed this photo on 1 July. Samuel Okonjo runs Okonjo Insurance. Dele Okonjo is his brother.",
-    "text": "신문이 7월 1일에 이 사진을 실었다. Samuel Okonjo가 Okonjo Insurance을 운영한다. Dele Okonjo는 그의 동생이다.",
-    "note": "reel final-okonjo-prologue, beat 7/8 · the line itself · speaker Detective Reyes",
-    "rev": "a20e70433a54"
-  },
-  {
-    "id": "O1-brothers",
-    "field": "subject",
-    "source": "OKONJO",
-    "text": "OKONJO",
-    "note": "reel final-okonjo-prologue, beat 7/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "note": "reel final-okonjo-prologue, beat 5/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "9a5ad87cad0c"
   },
   {
@@ -204,23 +156,23 @@
     "field": "name",
     "source": "Detective Reyes",
     "text": "레이에스 형사",
-    "note": "reel final-okonjo-prologue, beat 8/8 · the byline · speaker Detective Reyes",
+    "note": "reel final-okonjo-prologue, beat 6/6 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "O1-order",
     "field": "text",
-    "source": "Somebody carried that kit. Find him.",
-    "text": "누군가 그 장비를 날랐다. 놈을 찾아내라.",
-    "note": "reel final-okonjo-prologue, beat 8/8 · the line itself · speaker Detective Reyes",
-    "rev": "cfd268822107"
+    "source": "Somebody carried that kit and planned those attacks. Find out who.",
+    "text": "누군가 그 장비를 나르고 이런 공격들을 계획했다. 누군지 찾아내라.",
+    "note": "reel final-okonjo-prologue, beat 6/6 · the line itself · speaker Detective Reyes",
+    "rev": "0a2115a8bff3"
   },
   {
     "id": "O1-order",
     "field": "subject",
     "source": "THE KIT",
     "text": "장비",
-    "note": "reel final-okonjo-prologue, beat 8/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "note": "reel final-okonjo-prologue, beat 6/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "1e9f23d68b25"
   }
 ]

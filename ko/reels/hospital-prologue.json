@@ -42,10 +42,10 @@
   {
     "id": "H1-three",
     "field": "text",
-    "source": "Hopital Lamarck. 3 of the staff were attacked this week.",
-    "text": "Hopital Lamarck. 이번 주에 직원 3명이 습격당했다.",
+    "source": "This week at Hopital Lamarck, 3 staff members have been attacked during their work.",
+    "text": "Hopital Lamarck에서 이번 주에 직원 3명이 근무 중에 습격당했다.",
     "note": "reel hospital-prologue, beat 1/6 · the line itself · speaker Detective Reyes",
-    "rev": "6bb9369a00b5"
+    "rev": "1b1dc6807f28"
   },
   {
     "id": "H1-three",
@@ -66,10 +66,10 @@
   {
     "id": "H1-mon",
     "field": "text",
-    "source": "Monday, it's the `Supply Room`. Amira Saleh.",
-    "text": "월요일, 비품실(`Supply Room`). Amira Saleh.",
+    "source": "On Monday, Amira Saleh got attacked from behind in the `Supply Room`, and the attacker stole the morphine she had just taken.",
+    "text": "월요일, Amira Saleh가 비품실(`Supply Room`)에서 뒤에서 습격당했고 범인은 피해자가 방금 챙긴 모르핀을 훔쳐 갔다.",
     "note": "reel hospital-prologue, beat 2/6 · the line itself · speaker Detective Reyes",
-    "rev": "a396f41611f1"
+    "rev": "bc428264684b"
   },
   {
     "id": "H1-mon",
@@ -90,10 +90,10 @@
   {
     "id": "H1-wed",
     "field": "text",
-    "source": "Wednesday, the `Waste Room`. Helen Shaw.",
-    "text": "수요일, 폐기물실(`Waste Room`). Helen Shaw.",
+    "source": "On Wednesday, Helen Shaw was attacked in the `Waste Room`, same circumstances.",
+    "text": "수요일, Helen Shaw가 폐기물실(`Waste Room`)에서 습격당했다. 정황은 같았다.",
     "note": "reel hospital-prologue, beat 3/6 · the line itself · speaker Detective Reyes",
-    "rev": "eaf838f20eee"
+    "rev": "29dec36b91a3"
   },
   {
     "id": "H1-wed",
@@ -114,10 +114,10 @@
   {
     "id": "H1-thu",
     "field": "text",
-    "source": "Thursday, the `Loading Bay`. Grace Mensah.",
-    "text": "목요일, 하역장(`Loading Bay`). Grace Mensah.",
+    "source": "And on Thursday, Grace Mensah again.",
+    "text": "그리고 목요일, 또 Grace Mensah다.",
     "note": "reel hospital-prologue, beat 4/6 · the line itself · speaker Detective Reyes",
-    "rev": "293db86badda"
+    "rev": "2ef290fb5461"
   },
   {
     "id": "H1-thu",
@@ -138,10 +138,10 @@
   {
     "id": "H1-box",
     "field": "text",
-    "source": "Grabbed from behind, every time, just after taking morphine out of the `Drug Reserve`. He took the box. None of them saw his face or recognised his voice.",
-    "text": "매번 뒤에서 붙잡혔다. 약품 보관실(`Drug Reserve`)에서 모르핀을 꺼낸 직후였다. 놈은 상자를 가져갔다. 얼굴을 보거나 목소리를 알아본 사람은 아무도 없다.",
+    "source": "The 3 people got grabbed from behind, and every time, the person who was attacked wasn't able to see their attacker's face.",
+    "text": "3명 모두 뒤에서 붙잡혔다. 매번 피해자는 범인의 얼굴을 보지 못했다.",
     "note": "reel hospital-prologue, beat 5/6 · the line itself · speaker Detective Reyes",
-    "rev": "268e55deb748"
+    "rev": "d463f37eaccc"
   },
   {
     "id": "H1-box",
@@ -162,10 +162,10 @@
   {
     "id": "H1-log",
     "field": "text",
-    "source": "There's a badge reader on every staff door. `door_log` has every swipe going in: who, which door, what day, what time.",
-    "text": "직원용 출입문마다 출입증 리더기가 있다. `door_log`에 들어갈 때 찍은 기록이 다 남아 있다. 누가, 어느 문으로, 무슨 요일 몇 시에 들어갔는지.",
+    "source": "On each door, there is a badge reader. You can try to use it to find who the attacker is.",
+    "text": "문마다 출입증 리더기가 있다. 그걸 써서 범인이 누구인지 찾아봐라.",
     "note": "reel hospital-prologue, beat 6/6 · the line itself · speaker Detective Reyes",
-    "rev": "502bd7af64ec"
+    "rev": "1de5645e92e7"
   },
   {
     "id": "H1-log",

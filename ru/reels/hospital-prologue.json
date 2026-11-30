@@ -42,10 +42,10 @@
   {
     "id": "H1-three",
     "field": "text",
-    "source": "Hopital Lamarck. 3 of the staff were attacked this week.",
-    "text": "Hopital Lamarck. На этой неделе напали на 3 сотрудников.",
+    "source": "This week at Hopital Lamarck, 3 staff members have been attacked during their work.",
+    "text": "На этой неделе в Hopital Lamarck 3 сотрудника подверглись нападению во время своей работы.",
     "note": "reel hospital-prologue, beat 1/6 · the line itself · speaker Detective Reyes",
-    "rev": "6bb9369a00b5"
+    "rev": "1b1dc6807f28"
   },
   {
     "id": "H1-three",
@@ -66,10 +66,10 @@
   {
     "id": "H1-mon",
     "field": "text",
-    "source": "Monday, it's the `Supply Room`. Amira Saleh.",
-    "text": "Понедельник, склад снабжения (`Supply Room`). Amira Saleh.",
+    "source": "On Monday, Amira Saleh got attacked from behind in the `Supply Room`, and the attacker stole the morphine she had just taken.",
+    "text": "В понедельник Amira Saleh подверглась нападению со спины в `Supply Room`, и нападавший украл морфин, который она только что взяла.",
     "note": "reel hospital-prologue, beat 2/6 · the line itself · speaker Detective Reyes",
-    "rev": "a396f41611f1"
+    "rev": "bc428264684b"
   },
   {
     "id": "H1-mon",
@@ -90,10 +90,10 @@
   {
     "id": "H1-wed",
     "field": "text",
-    "source": "Wednesday, the `Waste Room`. Helen Shaw.",
-    "text": "Среда, помещение для отходов (`Waste Room`). Helen Shaw.",
+    "source": "On Wednesday, Helen Shaw was attacked in the `Waste Room`, same circumstances.",
+    "text": "В среду Helen Shaw подверглась нападению в `Waste Room`, те же обстоятельства.",
     "note": "reel hospital-prologue, beat 3/6 · the line itself · speaker Detective Reyes",
-    "rev": "eaf838f20eee"
+    "rev": "29dec36b91a3"
   },
   {
     "id": "H1-wed",
@@ -114,10 +114,10 @@
   {
     "id": "H1-thu",
     "field": "text",
-    "source": "Thursday, the `Loading Bay`. Grace Mensah.",
-    "text": "Четверг, зона разгрузки (`Loading Bay`). Grace Mensah.",
+    "source": "And on Thursday, Grace Mensah again.",
+    "text": "И в четверг снова Grace Mensah.",
     "note": "reel hospital-prologue, beat 4/6 · the line itself · speaker Detective Reyes",
-    "rev": "293db86badda"
+    "rev": "2ef290fb5461"
   },
   {
     "id": "H1-thu",
@@ -138,10 +138,10 @@
   {
     "id": "H1-box",
     "field": "text",
-    "source": "Grabbed from behind, every time, just after taking morphine out of the `Drug Reserve`. He took the box. None of them saw his face or recognised his voice.",
-    "text": "Каждый раз он нападал со спины, стоило им достать морфин из хранилища лекарств (`Drug Reserve`). Он забирал коробку. Ни одна из них не разглядела его лица и не узнала голоса.",
+    "source": "The 3 people got grabbed from behind, and every time, the person who was attacked wasn't able to see their attacker's face.",
+    "text": "Все 3 человека были схвачены со спины, и каждый раз человек, на которого напали, не мог видеть лицо своего нападавшего.",
     "note": "reel hospital-prologue, beat 5/6 · the line itself · speaker Detective Reyes",
-    "rev": "268e55deb748"
+    "rev": "d463f37eaccc"
   },
   {
     "id": "H1-box",
@@ -162,10 +162,10 @@
   {
     "id": "H1-log",
     "field": "text",
-    "source": "There's a badge reader on every staff door. `door_log` has every swipe going in: who, which door, what day, what time.",
-    "text": "На каждой служебной двери стоит считыватель пропусков. `door_log` фиксирует каждый вход: кто, в какую дверь, в какой день и в какое время.",
+    "source": "On each door, there is a badge reader. You can try to use it to find who the attacker is.",
+    "text": "На каждой двери есть считыватель пропусков. Ты можешь попробовать использовать его, чтобы найти, кто этот нападавший.",
     "note": "reel hospital-prologue, beat 6/6 · the line itself · speaker Detective Reyes",
-    "rev": "502bd7af64ec"
+    "rev": "1de5645e92e7"
   },
   {
     "id": "H1-log",

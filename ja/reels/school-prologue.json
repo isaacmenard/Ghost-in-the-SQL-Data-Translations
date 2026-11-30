@@ -42,10 +42,10 @@
   {
     "id": "S1-fire",
     "field": "text",
-    "source": "14 October. The science wing of College Jean Moulin burned down.",
-    "text": "10月14日。College Jean Moulinの理科棟（`Science Wing`）が燃えた。",
+    "source": "On 14 October, the science wing of College Jean Moulin burned. We're almost sure it was criminal.",
+    "text": "10月14日、College Jean Moulinの理科棟（`Science Wing`）が燃えた。放火とみてほぼ間違いない。",
     "note": "reel school-prologue, beat 1/4 · the line itself · speaker Detective Reyes",
-    "rev": "c8512005446e"
+    "rev": "ea56d4fbf212"
   },
   {
     "id": "S1-fire",
@@ -66,10 +66,10 @@
   {
     "id": "S1-unit",
     "field": "text",
-    "source": "We're the crime unit, at La Défense. The city sends us its records.",
-    "text": "ラ・デファンスの捜査課だ。街の記録はすべてここに集まる。",
+    "source": "We are the Paris detective team at La Défense. That's why we got this case.",
+    "text": "俺たちはLa Défenseにあるパリの捜査課だ。だからこの件が回ってきた。",
     "note": "reel school-prologue, beat 2/4 · the line itself · speaker Detective Reyes",
-    "rev": "55bb10fc0a48"
+    "rev": "a8a37da8ff94"
   },
   {
     "id": "S1-unit",
@@ -90,10 +90,10 @@
   {
     "id": "S1-room",
     "field": "text",
-    "source": "Everything the switchboard passed on to us is a row in that database. A whole year.",
-    "text": "パリ緊急通報センターから回ってきた記録はすべて、あのデータベースに1行ずつ入っている。丸1年分だ。",
+    "source": "Every time someone calls for an emergency, a row is created in that table. I managed to get a whole year.",
+    "text": "誰かが緊急通報するたびに、あのテーブルに1行増える。丸1年分を手に入れた。",
     "note": "reel school-prologue, beat 3/4 · the line itself · speaker Detective Reyes",
-    "rev": "bd38de9404db"
+    "rev": "8ed1533aba2e"
   },
   {
     "id": "S1-room",
@@ -114,10 +114,10 @@
   {
     "id": "S1-handoff",
     "field": "text",
-    "source": "One of those calls came in before the first witness saw the fire. Find it.",
-    "text": "その記録の中に、最初の目撃者が炎を目にする前に入った通報が1件ある。見つけろ。",
+    "source": "One of those calls about the college was made before the first witness saw the fire start. Let's find who made that call.",
+    "text": "その中に、最初の目撃者が出火を見る前にかけられた、学校についての通報が1件ある。その通報をした者を探すぞ。",
     "note": "reel school-prologue, beat 4/4 · the line itself · speaker Detective Reyes",
-    "rev": "f3982930976f"
+    "rev": "8d44eb340b6e"
   },
   {
     "id": "S1-handoff",

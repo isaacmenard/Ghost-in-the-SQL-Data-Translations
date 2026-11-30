@@ -9,19 +9,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "The call on `LINE 4417` at 20:58 was made from the `Lodge`, the caretaker's room. The school keeps a record of every badge read at every door.",
-    "text": "A ligação na `LINE 4417` às 20:58 partiu da sala do zelador (`Lodge`). A escola guarda o registro de cada crachá em cada porta.",
-    "note": "dossier \"ORDER BY\" · the dossier's own summary",
-    "rev": "8ed045306d17"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "Somebody called from the `Lodge` telephone at 20:58. That was 14 minutes before the first witness saw the fire.\n\nThe school sent its badge record: every door, up to the night of the fire.",
-    "text": "Alguém ligou do telefone da sala do zelador (`Lodge`) às 20:58. Foi 14 minutos antes da primeira testemunha ver o fogo.\n\nA escola enviou o registro de crachás: cada porta, até a noite do incêndio.",
+    "source": "The call on `LINE 4417` at 20:58 was made from the `Lodge`, the caretaker's room. The school keeps a record of every badge read at every door.\n\nSomebody called from the `Lodge` telephone at 20:58. That was 14 minutes before the first witness saw the fire.\n\nThe school sent its badge record: every door, up to the night of the fire.",
+    "text": "A ligação na `LINE 4417` às 20:58 partiu da sala do zelador (`Lodge`). A escola guarda o registro de cada crachá em cada porta.\n\nAlguém ligou do telefone da sala do zelador (`Lodge`) às 20:58. Foi 14 minutos antes da primeira testemunha ver o fogo.\n\nA escola enviou o registro de crachás: cada porta, até a noite do incêndio.",
     "note": "dossier \"ORDER BY\" · the dossier's own pitchMarkdown",
-    "rev": "c9be856080b0"
+    "rev": "32ae80f274af"
   },
   {
     "id": "",
@@ -34,10 +26,10 @@
   {
     "id": "",
     "field": "openQuestion",
-    "source": "Who called from the `Lodge` at 20:58, and where did they go before calling?",
-    "text": "Quem ligou da sala do zelador (`Lodge`) às 20:58, e para onde essa pessoa foi antes de ligar?",
+    "source": "Now we need to find who called from the `Lodge`, and where he went before calling.",
+    "text": "Agora precisamos descobrir quem ligou da sala do zelador (`Lodge`), e aonde ele foi antes de ligar.",
     "note": "dossier \"ORDER BY\" · the dossier's own openQuestion",
-    "rev": "43b3b7a68ef0"
+    "rev": "f3bd25c0ba2e"
   },
   {
     "id": "newsletter",
@@ -106,18 +98,18 @@
   {
     "id": "steps[last-out]",
     "field": "instructions",
-    "source": "First the `Main Gate`, then the `Lodge`. Every door in `keycard_log` reads a badge going in. The `Main Gate` also reads it going out.",
-    "text": "Primeiro a entrada principal (`Main Gate`), depois a sala do zelador (`Lodge`). Cada porta em `keycard_log` lê o crachá na entrada. A entrada principal (`Main Gate`) também lê na saída.",
+    "source": "We have every employee's badge logs: when someone goes in through a door, a row shows up in `keycard_log`. Everyone must pass through the `Main Gate` to enter and exit.",
+    "text": "Temos todas as passagens de crachá dos funcionários: quando alguém entra por uma porta, aparece uma linha em `keycard_log`. Todo mundo passa pela entrada principal (`Main Gate`) para entrar e sair.",
     "note": "dossier \"ORDER BY\" · checkpoint 1/3 \"The *Last* Out\" — instructions",
-    "rev": "63b21ff587ac"
+    "rev": "9a679bf4cc51"
   },
   {
     "id": "steps[last-out]",
     "field": "expectedResult",
-    "source": "Whoever made the call was inside at 20:58. The last person to leave is the obvious suspect. Who left last on `2025-10-14`, through `Main Gate`? `ORDER BY at_time DESC` sorts from the latest to the earliest, and `LIMIT 1` keeps only the first row. Return one row: the name, the door and the time.",
-    "text": "Quem ligou estava dentro às 20:58. O último a sair é o suspeito óbvio. Quem saiu por último em `2025-10-14`, pela entrada principal (`Main Gate`)? `ORDER BY at_time DESC` ordena do mais recente ao mais antigo, e `LIMIT 1` mantém só a primeira linha. Retorna uma linha: o nome, a porta e a hora.",
+    "source": "At 20:58 the school is supposed to be closed; only a few employees should still be inside. Let's try to find the last person who left the school. On `2025-10-14`, through the `Main Gate`, use `ORDER BY at_time DESC` to order rows from last to first. Use `LIMIT 1` to return only the first row of the table.",
+    "text": "Às 20:58, a escola devia estar fechada. Só alguns funcionários ainda deviam estar lá dentro. Vamos tentar achar a última pessoa que saiu da escola. Em `2025-10-14`, pela entrada principal (`Main Gate`), usa `ORDER BY at_time DESC` para ordenar as linhas da última à primeira. Usa `LIMIT 1` para retornar só a primeira linha da tabela.",
     "note": "dossier \"ORDER BY\" · checkpoint 1/3 \"The *Last* Out\" — expectedResult",
-    "rev": "77fd838ef8c5"
+    "rev": "38121548359f"
   },
   {
     "id": "steps[last-out]",
@@ -130,10 +122,10 @@
   {
     "id": "steps[last-out]",
     "field": "afterText",
-    "source": "Ruth Abasi, 21:19, 7 minutes after the flames were seen. Nobody went through the `Main Gate` after her. Now the `Lodge`, and who was in it at 20:58.",
-    "text": "Ruth Abasi, 21:19, 7 minutos depois de verem as chamas. Ninguém passou pela entrada principal (`Main Gate`) depois dela. Agora a sala do zelador (`Lodge`), e quem estava lá às 20:58.",
+    "source": "Ruth Abasi, 21:19. She left 7 minutes after the flames were seen, and that's the last person who went through the `Main Gate`. Now let's check who was in the `Lodge` at 20:58.",
+    "text": "Ruth Abasi, 21:19. Ela saiu 7 minutos depois que viram as chamas, e foi a última pessoa a passar pela entrada principal (`Main Gate`). Agora vamos ver quem estava na sala do zelador (`Lodge`) às 20:58.",
     "note": "dossier \"ORDER BY\" · checkpoint 1/3 \"The *Last* Out\" — afterText",
-    "rev": "7d9cadcc84b8"
+    "rev": "feef7990b77a"
   },
   {
     "id": "steps[before-the-call]",
@@ -146,18 +138,18 @@
   {
     "id": "steps[before-the-call]",
     "field": "instructions",
-    "source": "The 20:58 call was made from the `Lodge`. Its door reads every badge going in. The last one in before 20:58 was in the room.",
-    "text": "A ligação das 20:58 partiu da sala do zelador (`Lodge`). A porta lê cada crachá na entrada. A última pessoa a entrar antes das 20:58 estava na sala.",
+    "source": "Now find the last person who entered the `Lodge` before that call at 20:58.",
+    "text": "Agora descobre a última pessoa que entrou na sala do zelador (`Lodge`) antes daquela chamada das 20:58.",
     "note": "dossier \"ORDER BY\" · checkpoint 2/3 \"Before the *Call*\" — instructions",
-    "rev": "3a23d7b7e2d5"
+    "rev": "95e7557b3ba0"
   },
   {
     "id": "steps[before-the-call]",
     "field": "expectedResult",
-    "source": "Search `keycard_log` again. Who made that call? Return one row: that person's name and the time they went in.",
-    "text": "Consulta `keycard_log` de novo. Quem fez essa ligação? Retorna uma linha: o nome dessa pessoa e a hora em que entrou.",
+    "source": "Return only one row: who entered and when.",
+    "text": "Retorna só uma linha: quem entrou e quando.",
     "note": "dossier \"ORDER BY\" · checkpoint 2/3 \"Before the *Call*\" — expectedResult",
-    "rev": "83dec77a3c1b"
+    "rev": "bbeabcd047b1"
   },
   {
     "id": "steps[before-the-call]",
@@ -170,18 +162,18 @@
   {
     "id": "steps[before-the-call]",
     "field": "afterText",
-    "source": "Victor Pell, 20:44. 14 minutes before the call. Bring him to the station and take his statement.",
-    "text": "Victor Pell, 20:44. 14 minutos antes da ligação. Leva ele para a delegacia e colhe o depoimento dele.",
+    "source": "You found a suspect! Victor Pell. Let's bring him in to take his statement.",
+    "text": "Você achou um suspeito! Victor Pell. Vamos trazer ele para tomar o depoimento.",
     "note": "dossier \"ORDER BY\" · checkpoint 2/3 \"Before the *Call*\" — afterText",
-    "rev": "ce12d7dfe641"
+    "rev": "25e15243e16e"
   },
   {
     "id": "steps[before-the-call]",
     "field": "lead",
-    "source": "Check the doors in `keycard_log`. Somebody was in the `Lodge` when the call was made.",
-    "text": "Confere as portas em `keycard_log`. Tinha alguém na sala do zelador (`Lodge`) na hora da chamada.",
+    "source": "With `keycard_log`, find who called from inside the `Lodge`, just before the call.",
+    "text": "Com `keycard_log`, descobre quem ligou de dentro da sala do zelador (`Lodge`), logo antes da chamada.",
     "note": "dossier \"ORDER BY\" · checkpoint 2/3 \"Before the *Call*\" — lead",
-    "rev": "5978f2878cd8"
+    "rev": "10f01c0f3370"
   },
   {
     "id": "steps[the-statement]",
@@ -194,18 +186,18 @@
   {
     "id": "steps[the-statement]",
     "field": "instructions",
-    "source": "Firefighters: the fire was started with white spirit, a paint thinner, probably from the `Boiler Room`.",
-    "text": "Os bombeiros: o fogo começou com aguarrás, um solvente de tinta, provavelmente da sala da caldeira (`Boiler Room`).",
+    "source": "We have a suspect. Firefighters said that the fire was started with some kind of white spirit, and the head teacher said that they keep it in the `Boiler Room`. When we asked Victor Pell where he was before the fire, he said he only went to the `Gym`, then the `Science Wing`.",
+    "text": "Temos um suspeito. Os bombeiros disseram que o fogo começou com algum tipo de aguarrás. Segundo a direção da escola, ela fica guardada na sala da caldeira (`Boiler Room`). Quando perguntamos a Victor Pell onde ele estava antes do incêndio, ele disse que só foi ao ginásio (`Gym`), depois à ala de ciências (`Science Wing`).",
     "note": "dossier \"ORDER BY\" · checkpoint 3/3 \"His *Statement*\" — instructions",
-    "rev": "0ffb296efc8a"
+    "rev": "23a8e3714ce2"
   },
   {
     "id": "steps[the-statement]",
     "field": "expectedResult",
-    "source": "Victor Pell's statement: that evening he went only to the `Gym`, then the `Science Wing`. Did he take the white spirit? Return the row from `keycard_log` that answers it: name, door, day and time.",
-    "text": "Declaração de Victor Pell: naquela noite, foi apenas ao ginásio (`Gym`), depois à ala de ciências (`Science Wing`). Ele pegou a aguarrás? Retorna a linha de `keycard_log` que responde a isso: nome, porta, dia e hora.",
+    "source": "I don't think Victor Pell is telling the truth. Can you try to find a row that contradicts his statement?",
+    "text": "Acho que Victor Pell não está dizendo a verdade. Você consegue achar uma linha que contradiga o depoimento dele?",
     "note": "dossier \"ORDER BY\" · checkpoint 3/3 \"His *Statement*\" — expectedResult",
-    "rev": "94c196346f18"
+    "rev": "df0bb04f8cb6"
   },
   {
     "id": "steps[the-statement]",
@@ -218,34 +210,34 @@
   {
     "id": "steps[the-statement]",
     "field": "afterText",
-    "source": "The `Boiler Room` at 20:35. He named only the `Gym` and the `Science Wing`. He lied about where he went. Bring him back to the station.",
-    "text": "A sala da caldeira (`Boiler Room`) às 20:35. Ele só falou do ginásio (`Gym`) e da ala de ciências (`Science Wing`). Mentiu sobre onde foi. Traz ele de volta para a delegacia.",
+    "source": "He said the `Gym` and the `Science Wing`, but he went to the `Boiler Room` at 20:35. We were right, he lied. Let's bring him back to the station. Good job!",
+    "text": "Ele falou do ginásio (`Gym`) e da ala de ciências (`Science Wing`), mas foi à sala da caldeira (`Boiler Room`) às 20:35. A gente tinha razão, ele mentiu. Vamos trazer ele de volta para a delegacia. Bom trabalho!",
     "note": "dossier \"ORDER BY\" · checkpoint 3/3 \"His *Statement*\" — afterText",
-    "rev": "40701a04287f"
+    "rev": "ad0fc8335802"
   },
   {
     "id": "steps[the-statement]",
     "field": "lead",
-    "source": "Check all of Victor Pell's movements on the day of the fire, in `keycard_log`. One of them does not match his statement.",
-    "text": "Confere todos os movimentos de Victor Pell no dia do incêndio, em `keycard_log`. Um deles não bate com a declaração dele.",
+    "source": "Check all of Victor Pell's logs that evening. There is something weird.",
+    "text": "Confere todas as passagens de Victor Pell naquela noite. Tem alguma coisa estranha.",
     "note": "dossier \"ORDER BY\" · checkpoint 3/3 \"His *Statement*\" — lead",
-    "rev": "d40e3b709c44"
+    "rev": "13004df57f82"
   },
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "Flames at 21:12 → `dispatch_log` → one school fire call before it: 20:58, `LINE 4417`.",
-    "text": "Chamas às 21:12 → `dispatch_log` → uma chamada sobre o incêndio da escola antes delas: 20:58, `LINE 4417`.",
+    "source": "Flames at 21:12 → `dispatch_log` → 20:58, `LINE 4417`.",
+    "text": "Chamas às 21:12 → `dispatch_log` → 20:58, `LINE 4417`.",
     "note": "dossier \"ORDER BY\" · the cleared sheet's chain, step 1/4 — text",
-    "rev": "d2913b0af757"
+    "rev": "ccece4311896"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "20:58 is between 18:00 and 22:00 → `line_register` → then `LINE 4417` is the `Lodge`.",
-    "text": "20:58 fica entre 18:00 e 22:00 → `line_register` → então `LINE 4417` é a sala do zelador (`Lodge`).",
+    "source": "20:58 is between 18:00 and 22:00 → `line_register` → then `LINE 4417` is in the `Lodge`.",
+    "text": "20:58 fica entre 18:00 e 22:00 → `line_register` → então `LINE 4417` fica na sala do zelador (`Lodge`).",
     "note": "dossier \"ORDER BY\" · the cleared sheet's chain, step 2/4 — text",
-    "rev": "c148cb65f478"
+    "rev": "9aff61b4b51e"
   },
   {
     "id": "explanation[step-3]",
@@ -258,9 +250,9 @@
   {
     "id": "explanation[step-4]",
     "field": "text",
-    "source": "In his statement: the `Gym` and the `Science Wing`. The school's white spirit is in the `Boiler Room` → `keycard_log` → Victor Pell, `Boiler Room`, 20:35.",
-    "text": "No depoimento dele: o ginásio (`Gym`) e a ala de ciências (`Science Wing`). O solvente da escola fica na sala da caldeira (`Boiler Room`) → `keycard_log` → Victor Pell, `Boiler Room`, 20:35.",
+    "source": "Victor Pell lied: he went to the `Boiler Room`, where the white spirit is kept → `keycard_log` → Victor Pell, `Boiler Room`, 20:35.",
+    "text": "Victor Pell mentiu: ele foi à sala da caldeira (`Boiler Room`), onde fica a aguarrás → `keycard_log` → Victor Pell, `Boiler Room`, 20:35.",
     "note": "dossier \"ORDER BY\" · the cleared sheet's chain, step 4/4 — text",
-    "rev": "b22b274e778d"
+    "rev": "15d061871080"
   }
 ]

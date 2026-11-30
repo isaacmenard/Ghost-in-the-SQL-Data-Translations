@@ -25,19 +25,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "Between stage 1.2 and stage 1.3. The `Lodge` at 20:58, and every badge swipe of that week.",
-    "text": "ステージ1.2とステージ1.3の間。20:58の用務員室（`Lodge`）と、その週のすべてのバッジ読み取り。",
-    "note": "dossier \"Who Went In\" · the dossier's own summary",
-    "rev": "201149a19feb"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "30 seconds, no typing. Reyes says what the second stage found and what to find next.",
-    "text": "30秒、入力なし。第2ステージで判明したことと、次に探すべきものをレイエスが語る。",
+    "source": "Between stage 1.2 and stage 1.3. The `Lodge` at 20:58, and every badge swipe of that week.\n\n30 seconds, no typing. Reyes says what the second stage found and what to find next.",
+    "text": "ステージ1.2とステージ1.3の間。20:58の用務員室（`Lodge`）と、その週のすべてのバッジ読み取り。\n\n30秒、入力なし。第2ステージで判明したことと、次に探すべきものをレイエスが語る。",
     "note": "dossier \"Who Went In\" · the dossier's own pitchMarkdown",
-    "rev": "817b9e5ab226"
+    "rev": "ef622c376ad1"
   },
   {
     "id": "newsletter",

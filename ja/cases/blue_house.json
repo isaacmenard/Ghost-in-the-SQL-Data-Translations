@@ -17,19 +17,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "5 houses on Villa Godin, in `Saint Fargeau`, painted blue in the night. Each one after a party. 1 pot was left behind.",
-    "text": "`Saint Fargeau`のVilla Godinにある家5軒が、夜の間に青く塗られた。いずれもパーティーの後だ。缶が1つ残されていた。",
-    "note": "dossier \"The Blue Houses\" · the dossier's own summary",
-    "rev": "79d9415c6014"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "Wednesday 1 July. Villa Godin, Paris.\n\n5 houses painted blue since April. 1 pot in a hedge.",
-    "text": "7月1日水曜日。パリ、Villa Godin。\n\n4月以降、5軒の家が青く塗られた。生垣にペンキの缶が1つ。",
+    "source": "This is the fifth house painted blue on Villa Godin, in `Saint Fargeau`, during the night. Every time, it's after a noisy party.\n\nIt is 1 July. The criminal left a pot in the hedge. It comes from the `Brikoko` shop.",
+    "text": "`Saint Fargeau`のVilla Godinで、夜のうちに青く塗られた家はこれで5軒目だ。毎回、騒がしいパーティーの後だ。\n\n7月1日。犯人は生垣に缶を残した。`Brikoko`の店のものだ。",
     "note": "dossier \"The Blue Houses\" · the dossier's own pitchMarkdown",
-    "rev": "9688c516caf4"
+    "rev": "fbd8276abc2f"
   },
   {
     "id": "",
@@ -42,10 +34,10 @@
   {
     "id": "",
     "field": "openQuestion",
-    "source": "Who painted the 5 houses on Villa Godin blue?",
-    "text": "Villa Godinの家5軒を青く塗ったのは誰か？",
+    "source": "Who painted the 5 houses blue?",
+    "text": "5軒の家を青く塗ったのは誰か？",
     "note": "dossier \"The Blue Houses\" · the dossier's own openQuestion",
-    "rev": "3263bd8a55fe"
+    "rev": "f6deff26685e"
   },
   {
     "id": "",
@@ -90,18 +82,18 @@
   {
     "id": "newsletter",
     "field": "editorialArticle",
-    "source": "Jess Harlow woke up on Sunday to a blue house at 12 Villa Godin, Paris. 2 weeks earlier, the same happened to Tom Fairley's house, at number 4. Since April, 3 other houses on the same street were painted before them.\n\nEach owner had a party on the Saturday night. Nobody saw who did it. A pot of paint was found in Jess Harlow's hedge.",
-    "text": "日曜日、パリ、Villa Godin 12番地に住むJess Harlowは、自宅が青く塗られているのに気づいた。その2週間前は4番地のTom Fairleyの家だった。4月以降、この2軒より前にも同じ通りで3軒が青く塗られていた。\n\nどの家主も土曜日の夜にパーティーを開いていた。誰がやったのか、見た者はいない。Jess Harlowの家の生垣から、ペンキの缶が1つ見つかった。",
+    "source": "Jess Harlow woke up on Sunday to find his house painted blue, at 12 Villa Godin. 2 weeks earlier, the same happened to Tom Fairley's house. Since April, 3 other houses on the same street have been painted like this. There is a serial painter in this city.\n\nEach owner had a party on the Saturday night. The police have been investigating since this morning.",
+    "text": "日曜日、Villa Godin 12番地のJess Harlowが目を覚ますと、自宅が青く塗られていた。その2週間前には、Tom Fairleyの家が同じ目に遭っている。4月以降、同じ通りで他にも3軒が同じように塗られた。この街には連続ペンキ魔がいる。\n\nどの家主も、土曜日の夜にパーティーを開いていた。警察は今朝から捜査を始めている。",
     "note": "dossier \"The Blue Houses\" · the gazette's editorialArticle",
-    "rev": "f84f6b3dbec7"
+    "rev": "1904cd659ad7"
   },
   {
     "id": "newsletter",
     "field": "leadQuote",
-    "source": "\"The last guests left at midnight. At 6 in the morning, the house was blue.\"",
-    "text": "「最後の客が午前0時に帰った。朝6時には、家が青くなっていた」",
+    "source": "\"It was only a raclette party, just a bit of cheese and music, and today... I never thought such a tragedy could happen to us.\"",
+    "text": "「ただのラクレットパーティーだったんです。チーズと音楽だけ。それが今日になって……。うちにこんな悲劇が起きるなんて、思いもしませんでした」",
     "note": "dossier \"The Blue Houses\" · the gazette's leadQuote",
-    "rev": "d22d61cd7299"
+    "rev": "df5faa6a0df6"
   },
   {
     "id": "documents[the-houses]",
@@ -122,10 +114,10 @@
   {
     "id": "documents[evidence-tag]",
     "field": "contentMarkdown",
-    "source": "**Found:** Sunday 28 June, 06:10, in the hedge of 12 `Villa Godin`.\n\n**Object:** 1 pot of `Blue Paint`, with its stick.\n\n**Brand on the label:** `Brikoko`.\n\n**Price sticker on the lid:** the hardware shop's, dated June 2026.",
-    "text": "**発見場所**：6月28日日曜日、06:10、`Villa Godin` 12番地の生垣。\n\n**品名**：青いペンキ（`Blue Paint`）の缶1つ、攪拌棒付き。\n\n**ラベルの銘柄**：`Brikoko`。\n\n**蓋の値札**：金物店のもの、2026年6月の日付。",
+    "source": "**Found:** Sunday 28 June, 06:10, in the hedge of 12 `Villa Godin`.\n\n**Object:** 1 pot of `Blue Paint`.\n\n**Brand on the label:** `Brikoko`.\n\n**Price sticker on the lid:** the Brikoko shop's, dated June 2026.",
+    "text": "**発見**：6月28日日曜日、06:10、`Villa Godin` 12番地の生垣。\n\n**品名**：青いペンキ（`Blue Paint`）の缶1つ。\n\n**ラベルの銘柄**：`Brikoko`。\n\n**蓋の値札**：Brikokoの店のもの、2026年6月の日付。",
     "note": "dossier \"The Blue Houses\" · document `evidence-tag` — contentMarkdown",
-    "rev": "19952d2589a3"
+    "rev": "947b533d4a6a"
   },
   {
     "id": "documents[the-five]",
@@ -138,10 +130,10 @@
   {
     "id": "documents[the-five]",
     "field": "contentMarkdown",
-    "source": "All 5 are on Villa Godin, in `Saint Fargeau`.\n\nPainted at night, one at a time, after each party. Since April.",
-    "text": "5軒とも`Saint Fargeau`のVilla Godinにある。\n\n4月以降、パーティーのたびに夜間に1軒ずつ塗られた。",
+    "source": "All 5 are on Villa Godin, in `Saint Fargeau`. The criminal painted all of them during the night, after each noisy party.",
+    "text": "5軒とも`Saint Fargeau`のVilla Godinにある。犯人はどの家も、騒がしいパーティーがあった夜に塗った。",
     "note": "dossier \"The Blue Houses\" · document `the-five` — contentMarkdown",
-    "rev": "7c51669e5b59"
+    "rev": "20b10076ad32"
   },
   {
     "id": "documents[the-neighbour]",
@@ -154,10 +146,10 @@
   {
     "id": "documents[the-neighbour]",
     "field": "contentMarkdown",
-    "source": "Night of 27 June, about 03:00.\n\n\"A man came out of number 12's garden with a ladder. His hands were blue. No car. He walked away along the street. I think he lives around here, but I couldn't say where.\"",
-    "text": "6月27日の夜、03:00頃。\n\n「12番地の庭から男が梯子を持って出てきた。手が青かった。車はなかった。通りを歩いて去っていった。この辺りに住んでいると思うが、どこかはわからない。」",
+    "source": "28 June, 03:00\n\n\"A man came out of my neighbour's garden with a ladder. His hands were blue. He ran away along the street. I had already seen him at the neighbourhood party, but I've never spoken to him.\"",
+    "text": "6月28日、03:00\n\n「隣の家の庭から、梯子を持った男が出てきた。手が青かった。通りを走って逃げていった。近所のパーティーで見かけたことはあるが、話したことは一度もない」",
     "note": "dossier \"The Blue Houses\" · document `the-neighbour` — contentMarkdown",
-    "rev": "b13cb71f849a"
+    "rev": "d4d163f80a7d"
   },
   {
     "id": "documents[how-to-answer]",
@@ -170,26 +162,10 @@
   {
     "id": "documents[how-to-answer]",
     "field": "contentMarkdown",
-    "source": "Once you have the card, return its row from `loyalty_cards`.\n\nFor example, if you think the answer is card `LC-0001`, type this:\n\n```sql\nSELECT *\nFROM loyalty_cards\nWHERE card = 'LC-0001'\n```",
-    "text": "カードが分かったら、`loyalty_cards`からその行を返せ。\n\n例えば、答えがカード`LC-0001`だと思うなら、こう書け。\n\n```sql\nSELECT *\nFROM loyalty_cards\nWHERE card = 'LC-0001'\n```",
+    "source": "Once you have found the loyalty card of our criminal, return its row.\n\nFor example, if you think the answer is card `LC-0001`, type this:\n\n```sql\nSELECT *\nFROM loyalty_cards\nWHERE card = 'LC-0001'\n```",
+    "text": "犯人のポイントカードを突き止めたら、その行を返せ。\n\n例えば、答えがカード`LC-0001`だと思うなら、こう入力しろ。\n\n```sql\nSELECT *\nFROM loyalty_cards\nWHERE card = 'LC-0001'\n```",
     "note": "dossier \"The Blue Houses\" · document `how-to-answer` — contentMarkdown",
-    "rev": "16ab4de8d129"
-  },
-  {
-    "id": "documents[the-search]",
-    "field": "title",
-    "source": "MILES GREAVES'S FLAT, 2 JULY",
-    "text": "Miles Greavesの部屋、7月2日",
-    "note": "dossier \"The Blue Houses\" · document `the-search` — title",
-    "rev": "3fbdd3b93d91"
-  },
-  {
-    "id": "documents[the-search]",
-    "field": "contentMarkdown",
-    "source": "**In the cellar:** 2 pots of `Brikoko` `Blue Paint`, with the same June price sticker.\n\n**On a shelf:** a pair of gardening gloves, stiff with blue paint.\n\nHe says the parties on Villa Godin were too loud.",
-    "text": "**地下室**：同じ6月の値札シールがついた`Brikoko`の青いペンキ（`Blue Paint`）が2缶。\n\n**棚の上**：青いペンキで固まった園芸用手袋が一組。\n\nVilla Godinでのパーティーがうるさすぎた、と本人は言っている。",
-    "note": "dossier \"The Blue Houses\" · document `the-search` — contentMarkdown",
-    "rev": "64787a4f0ea7"
+    "rev": "92c754e7b52a"
   },
   {
     "id": "documents[metro-0701]",
@@ -210,10 +186,10 @@
   {
     "id": "documents[metro-0701-fair]",
     "field": "contentMarkdown",
-    "source": "The fair closes today at Porte de Versailles, after 3 days. The City of Paris will choose the insurer of its schools in the autumn.\n\n*Dele Okonjo, for the City of Paris, with his brother Samuel Okonjo, head of Okonjo Insurance.*",
-    "text": "Porte de Versaillesの見本市は、3日間の会期を経て本日閉幕する。パリ市は秋に市立校の保険会社を選定する。\n\n*パリ市のDele Okonjoと、その兄弟でOkonjo Insurance代表のSamuel Okonjo。*",
+    "source": "The fair closes today at Porte de Versailles, after 3 days. The City of Paris will choose the insurer of its schools in the autumn, but we already know that Okonjo Insurance will take the deal!\n\n*Dele Okonjo, elected official of the City of Paris, with his brother Samuel Okonjo, head of Okonjo Insurance.*",
+    "text": "Porte de Versaillesの見本市は、3日間の会期を終えて本日閉幕する。パリ市は秋に市立学校の保険会社を選ぶ。だが、契約を取るのはOkonjo Insuranceだと、すでにわかっている！\n\n*パリ市議会議員Dele Okonjoと、その兄弟でOkonjo Insurance代表のSamuel Okonjo。*",
     "note": "dossier \"The Blue Houses\" · document `metro-0701-fair` — contentMarkdown",
-    "rev": "c4c3e89b27be"
+    "rev": "df93a2ae1748"
   },
   {
     "id": "documents[metro-0701-pell]",
@@ -226,10 +202,10 @@
   {
     "id": "documents[metro-0701-pell]",
     "field": "contentMarkdown",
-    "source": "Victor Pell will be tried in 2027 for the fire at College Jean Moulin. The school opens again in September.",
-    "text": "Victor Pellは、College Jean Moulinの放火事件で2027年に裁判を受ける。同校は9月に再開する。",
+    "source": "Victor Pell will be tried in 2027 for the fire at College Jean Moulin. The school is already almost repaired and will open in September.",
+    "text": "Victor Pellは、College Jean Moulinの火災をめぐり2027年に裁判にかけられる。同校の修復はほぼ終わっており、9月に再開する。",
     "note": "dossier \"The Blue Houses\" · document `metro-0701-pell` — contentMarkdown",
-    "rev": "6d208cd72375"
+    "rev": "d5eb45b53267"
   },
   {
     "id": "documents[metro-0701-marsh]",
@@ -242,10 +218,10 @@
   {
     "id": "documents[metro-0701-marsh]",
     "field": "contentMarkdown",
-    "source": "The man charged in February with the hospital attacks will be tried in the autumn.",
-    "text": "病院襲撃事件で2月に起訴された男は、秋に裁判にかけられる。",
+    "source": "There is also the morphine thief arrested in February at the hospital, who will be tried in the autumn.",
+    "text": "2月に病院で逮捕されたモルヒネ泥棒も、秋に裁判にかけられる。",
     "note": "dossier \"The Blue Houses\" · document `metro-0701-marsh` — contentMarkdown",
-    "rev": "2a77354c6d25"
+    "rev": "be3623dfec0f"
   },
   {
     "id": "documents[metro-0701-mutefone]",
@@ -258,10 +234,10 @@
   {
     "id": "documents[metro-0701-mutefone]",
     "field": "contentMarkdown",
-    "source": "Write it. Only they can read it.",
-    "text": "書いても、読めるのは相手だけ。",
+    "source": "Write it. Only your contacts can read it.",
+    "text": "書こう。読めるのは連絡先の相手だけ。",
     "note": "dossier \"The Blue Houses\" · document `metro-0701-mutefone` — contentMarkdown",
-    "rev": "8e3c692b752d"
+    "rev": "0193426799d2"
   },
   {
     "id": "csvFiles[shop_sales]",
@@ -290,18 +266,18 @@
   {
     "id": "steps[who-painted]",
     "field": "instructions",
-    "source": "Since April, somebody has painted 5 houses blue, each one at night. A pot was left behind at the last house.",
-    "text": "4月以降、誰かが夜の間に家5軒を青く塗った。最後の家には缶が残されていた。",
+    "source": "This is the fifth house painted blue on Villa Godin, in `Saint Fargeau`, during the night. Every time, it's after a noisy party.",
+    "text": "`Saint Fargeau`のVilla Godinで、夜のうちに青く塗られた家はこれで5軒目だ。毎回、騒がしいパーティーの後だ。",
     "note": "dossier \"The Blue Houses\" · checkpoint 1/1 \"Who Painted\" — instructions",
-    "rev": "31ec853c4eea"
+    "rev": "222ea7bbb5ae"
   },
   {
     "id": "steps[who-painted]",
     "field": "expectedResult",
-    "source": "Find who painted them, with `shop_sales` and `loyalty_cards`. Return their row from `loyalty_cards`.",
-    "text": "`shop_sales`と`loyalty_cards`を使って誰が塗ったかを突き止めろ。`loyalty_cards`からその人物の行を返せ。",
+    "source": "Find the criminal who painted them. Return one row from `loyalty_cards`.",
+    "text": "家を塗った犯人を突き止めろ。`loyalty_cards`から1行を返せ。",
     "note": "dossier \"The Blue Houses\" · checkpoint 1/1 \"Who Painted\" — expectedResult",
-    "rev": "85d3f3b18b38"
+    "rev": "9026852f783b"
   },
   {
     "id": "steps[who-painted]",
@@ -314,50 +290,42 @@
   {
     "id": "steps[who-painted]",
     "field": "lead",
-    "source": "Look in `shop_sales` for the paint on the evidence tag, brand included. Then keep the neighbourhood of the 5 houses.",
-    "text": "`shop_sales`で証拠品タグのペンキを、ブランドも含めて探せ。次に、5軒の家がある地区を残せ。",
+    "source": "Look in `shop_sales` for the paint, brand included. Then check for the right neighbourhood.",
+    "text": "`shop_sales`でペンキを、ブランドも含めて探せ。次に、正しい地区を確認しろ。",
     "note": "dossier \"The Blue Houses\" · checkpoint 1/1 \"Who Painted\" — lead",
-    "rev": "b8d562c05f25"
+    "rev": "328661e2f45c"
   },
   {
     "id": "closing[his-quarter]",
     "field": "say",
-    "source": "Miles Greaves. `Saint Fargeau` is on his card, like the 5 houses.",
-    "text": "Miles Greavesだ。あいつのカードは`Saint Fargeau`地区で登録されている。5軒の家と同じだ。",
-    "note": "dossier \"The Blue Houses\" · Reyes's closing, shot 1/3, said after the last stamp — say",
-    "rev": "7fa9baf67965"
+    "source": "You found it! Miles Greaves lives in `Saint Fargeau`, like the 5 houses.",
+    "text": "見つけたな！　Miles Greavesは`Saint Fargeau`に住んでいる。5軒の家と同じだ。",
+    "note": "dossier \"The Blue Houses\" · Reyes's closing, shot 1/2, said after the last stamp — say",
+    "rev": "e9b278391137"
   },
   {
     "id": "closing[the-walk]",
     "field": "say",
-    "source": "The neighbour saw a man leave on foot, with blue hands. He thinks the man lives nearby.",
-    "text": "隣人は手が青い男が歩いて立ち去るのを見た。その男はこの近所の住人だと睨んでいる。",
-    "note": "dossier \"The Blue Houses\" · Reyes's closing, shot 2/3, said after the last stamp — say",
-    "rev": "1df2fbf08ec8"
-  },
-  {
-    "id": "closing[the-visit]",
-    "field": "say",
-    "source": "In his cellar: 2 pots of that same blue, and gloves stiff with it. He says the parties on Villa Godin were too loud.",
-    "text": "地下室には、あの同じ青が2缶と、ペンキで固まった手袋だ。Villa Godinでのパーティーがうるさすぎたとあいつは言っている。",
-    "note": "dossier \"The Blue Houses\" · Reyes's closing, shot 3/3, said after the last stamp — say",
-    "rev": "3f16ddf5e550"
+    "source": "His card gave us his address, and we were able to find and arrest him, with a lot of blue paint at his house. Well done!",
+    "text": "カードから住所がわかった。奴を見つけて逮捕した。家には青いペンキが山ほどあった。よくやった！",
+    "note": "dossier \"The Blue Houses\" · Reyes's closing, shot 2/2, said after the last stamp — say",
+    "rev": "d4cbc357ae05"
   },
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "The evidence tag: `Brikoko`, sold in June → `shop_sales` → 2 cards.",
-    "text": "証拠品タグ：`Brikoko`、6月に販売 → `shop_sales` → カード2枚。",
+    "source": "`Brikoko`, sold in June → `shop_sales` → 2 cards.",
+    "text": "`Brikoko`、6月に販売 → `shop_sales` → カード2枚。",
     "note": "dossier \"The Blue Houses\" · the cleared sheet's chain, step 1/3 — text",
-    "rev": "53d592d74c83"
+    "rev": "026c3b41d092"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "On foot, may live nearby → `loyalty_cards` → 1 of the 2 in `Saint Fargeau`.",
-    "text": "徒歩、近所に住んでいる可能性 → `loyalty_cards` → 2人のうち1人が`Saint Fargeau`に居住。",
+    "source": "Someone who lives near `Saint Fargeau` → `loyalty_cards` → 1 of the 2 in `Saint Fargeau`.",
+    "text": "`Saint Fargeau`の近くに住む人物 → `loyalty_cards` → 2枚のうち1枚が`Saint Fargeau`。",
     "note": "dossier \"The Blue Houses\" · the cleared sheet's chain, step 2/3 — text",
-    "rev": "1e4609433e9d"
+    "rev": "6efa53beea3a"
   },
   {
     "id": "explanation[step-3]",

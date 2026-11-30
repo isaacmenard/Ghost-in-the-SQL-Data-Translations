@@ -9,19 +9,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "The call on `LINE 4417` at 20:58 was made from the `Lodge`, the caretaker's room. The school keeps a record of every badge read at every door.",
-    "text": "20:58，`LINE 4417`的电话是从校工室（`Lodge`）打出的。学校记录了每扇门上的每一次刷卡。",
-    "note": "dossier \"ORDER BY\" · the dossier's own summary",
-    "rev": "8ed045306d17"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "Somebody called from the `Lodge` telephone at 20:58. That was 14 minutes before the first witness saw the fire.\n\nThe school sent its badge record: every door, up to the night of the fire.",
-    "text": "有人在20:58用校工室（`Lodge`）电话报了警。比第一位目击者看到火情早14分钟。\n\n学校送来了刷卡记录：涵盖每一扇门，记录截至起火当晚。",
+    "source": "The call on `LINE 4417` at 20:58 was made from the `Lodge`, the caretaker's room. The school keeps a record of every badge read at every door.\n\nSomebody called from the `Lodge` telephone at 20:58. That was 14 minutes before the first witness saw the fire.\n\nThe school sent its badge record: every door, up to the night of the fire.",
+    "text": "20:58，`LINE 4417`的电话是从校工室（`Lodge`）打出的。学校记录了每扇门上的每一次刷卡。\n\n有人在20:58用校工室（`Lodge`）电话报了警。比第一位目击者看到火情早14分钟。\n\n学校送来了刷卡记录：涵盖每一扇门，记录截至起火当晚。",
     "note": "dossier \"ORDER BY\" · the dossier's own pitchMarkdown",
-    "rev": "c9be856080b0"
+    "rev": "32ae80f274af"
   },
   {
     "id": "",
@@ -34,10 +26,10 @@
   {
     "id": "",
     "field": "openQuestion",
-    "source": "Who called from the `Lodge` at 20:58, and where did they go before calling?",
-    "text": "谁在20:58从校工室（`Lodge`）打了电话，打电话之前去过哪儿？",
+    "source": "Now we need to find who called from the `Lodge`, and where he went before calling.",
+    "text": "现在要查出是谁从校工室（`Lodge`）打的电话，以及他打电话之前去过哪儿。",
     "note": "dossier \"ORDER BY\" · the dossier's own openQuestion",
-    "rev": "43b3b7a68ef0"
+    "rev": "f3bd25c0ba2e"
   },
   {
     "id": "newsletter",
@@ -106,18 +98,18 @@
   {
     "id": "steps[last-out]",
     "field": "instructions",
-    "source": "First the `Main Gate`, then the `Lodge`. Every door in `keycard_log` reads a badge going in. The `Main Gate` also reads it going out.",
-    "text": "先是正门（`Main Gate`），然后是校工室（`Lodge`）。`keycard_log`里的每扇门进门时都要刷卡。正门（`Main Gate`）出门时也需要刷卡。",
+    "source": "We have every employee's badge logs: when someone goes in through a door, a row shows up in `keycard_log`. Everyone must pass through the `Main Gate` to enter and exit.",
+    "text": "我们有每个员工的刷卡记录：有人从一扇门进去，`keycard_log`里就多一行。每个人进出都要经过正门（`Main Gate`）。",
     "note": "dossier \"ORDER BY\" · checkpoint 1/3 \"The *Last* Out\" — instructions",
-    "rev": "63b21ff587ac"
+    "rev": "9a679bf4cc51"
   },
   {
     "id": "steps[last-out]",
     "field": "expectedResult",
-    "source": "Whoever made the call was inside at 20:58. The last person to leave is the obvious suspect. Who left last on `2025-10-14`, through `Main Gate`? `ORDER BY at_time DESC` sorts from the latest to the earliest, and `LIMIT 1` keeps only the first row. Return one row: the name, the door and the time.",
-    "text": "来电人在20:58就在学校里。最后离开的人嫌疑最大。`2025-10-14`当天，最后从正门（`Main Gate`）离开学校的是谁？`ORDER BY at_time DESC`按时间从晚到早排序，`LIMIT 1`只保留第一行。返回一行：姓名、门和时间。",
+    "source": "At 20:58 the school is supposed to be closed; only a few employees should still be inside. Let's try to find the last person who left the school. On `2025-10-14`, through the `Main Gate`, use `ORDER BY at_time DESC` to order rows from last to first. Use `LIMIT 1` to return only the first row of the table.",
+    "text": "20:58学校应该已经关门，里面只该剩几个员工。我们先找出最后离开学校的人。查`2025-10-14`当天经过正门（`Main Gate`）的记录，用`ORDER BY at_time DESC`把行从晚到早排。用`LIMIT 1`只返回表里的第一行。",
     "note": "dossier \"ORDER BY\" · checkpoint 1/3 \"The *Last* Out\" — expectedResult",
-    "rev": "77fd838ef8c5"
+    "rev": "38121548359f"
   },
   {
     "id": "steps[last-out]",
@@ -130,10 +122,10 @@
   {
     "id": "steps[last-out]",
     "field": "afterText",
-    "source": "Ruth Abasi, 21:19, 7 minutes after the flames were seen. Nobody went through the `Main Gate` after her. Now the `Lodge`, and who was in it at 20:58.",
-    "text": "Ruth Abasi，21:19，比目击到火光的时间晚了7分钟。在她之后没人再经过正门（`Main Gate`）。现在查校工室（`Lodge`），看20:58谁在里面。",
+    "source": "Ruth Abasi, 21:19. She left 7 minutes after the flames were seen, and that's the last person who went through the `Main Gate`. Now let's check who was in the `Lodge` at 20:58.",
+    "text": "Ruth Abasi，21:19。她在有人看到火光7分钟后离开，是最后一个经过正门（`Main Gate`）的人。现在查20:58谁在校工室（`Lodge`）。",
     "note": "dossier \"ORDER BY\" · checkpoint 1/3 \"The *Last* Out\" — afterText",
-    "rev": "7d9cadcc84b8"
+    "rev": "feef7990b77a"
   },
   {
     "id": "steps[before-the-call]",
@@ -146,18 +138,18 @@
   {
     "id": "steps[before-the-call]",
     "field": "instructions",
-    "source": "The 20:58 call was made from the `Lodge`. Its door reads every badge going in. The last one in before 20:58 was in the room.",
-    "text": "20:58那通电话是从校工室（`Lodge`）打出的。校工室的门会记下每张进门的门禁卡。20:58之前最后一个进去的人就在屋里。",
+    "source": "Now find the last person who entered the `Lodge` before that call at 20:58.",
+    "text": "现在找出20:58那通电话之前，最后一个进校工室（`Lodge`）的人。",
     "note": "dossier \"ORDER BY\" · checkpoint 2/3 \"Before the *Call*\" — instructions",
-    "rev": "3a23d7b7e2d5"
+    "rev": "95e7557b3ba0"
   },
   {
     "id": "steps[before-the-call]",
     "field": "expectedResult",
-    "source": "Search `keycard_log` again. Who made that call? Return one row: that person's name and the time they went in.",
-    "text": "再查`keycard_log`。是谁打了那通电话？返回一行：此人的姓名和进入时间。",
+    "source": "Return only one row: who entered and when.",
+    "text": "只返回一行：谁进去的，什么时候。",
     "note": "dossier \"ORDER BY\" · checkpoint 2/3 \"Before the *Call*\" — expectedResult",
-    "rev": "83dec77a3c1b"
+    "rev": "bbeabcd047b1"
   },
   {
     "id": "steps[before-the-call]",
@@ -170,18 +162,18 @@
   {
     "id": "steps[before-the-call]",
     "field": "afterText",
-    "source": "Victor Pell, 20:44. 14 minutes before the call. Bring him to the station and take his statement.",
-    "text": "Victor Pell，20:44。比那通电话早14分钟。带他回警局，录口供。",
+    "source": "You found a suspect! Victor Pell. Let's bring him in to take his statement.",
+    "text": "你找到了一个嫌疑人！Victor Pell。带他回来录口供。",
     "note": "dossier \"ORDER BY\" · checkpoint 2/3 \"Before the *Call*\" — afterText",
-    "rev": "ce12d7dfe641"
+    "rev": "25e15243e16e"
   },
   {
     "id": "steps[before-the-call]",
     "field": "lead",
-    "source": "Check the doors in `keycard_log`. Somebody was in the `Lodge` when the call was made.",
-    "text": "查`keycard_log`里的每扇门。来电的时候，校工室（`Lodge`）里有人。",
+    "source": "With `keycard_log`, find who called from inside the `Lodge`, just before the call.",
+    "text": "用`keycard_log`，找出来电前一刻在校工室（`Lodge`）里、打了这通电话的人。",
     "note": "dossier \"ORDER BY\" · checkpoint 2/3 \"Before the *Call*\" — lead",
-    "rev": "5978f2878cd8"
+    "rev": "10f01c0f3370"
   },
   {
     "id": "steps[the-statement]",
@@ -194,18 +186,18 @@
   {
     "id": "steps[the-statement]",
     "field": "instructions",
-    "source": "Firefighters: the fire was started with white spirit, a paint thinner, probably from the `Boiler Room`.",
-    "text": "消防员：火是用松香水（一种油漆稀释剂）引燃的，很可能来自锅炉房（`Boiler Room`）。",
+    "source": "We have a suspect. Firefighters said that the fire was started with some kind of white spirit, and the head teacher said that they keep it in the `Boiler Room`. When we asked Victor Pell where he was before the fire, he said he only went to the `Gym`, then the `Science Wing`.",
+    "text": "我们有了嫌疑人。消防员说火是用某种松香水点的，校长说学校把松香水放在锅炉房（`Boiler Room`）。我们问Victor Pell起火前在哪儿，他说只去了体育馆（`Gym`），然后是理科楼（`Science Wing`）。",
     "note": "dossier \"ORDER BY\" · checkpoint 3/3 \"His *Statement*\" — instructions",
-    "rev": "0ffb296efc8a"
+    "rev": "23a8e3714ce2"
   },
   {
     "id": "steps[the-statement]",
     "field": "expectedResult",
-    "source": "Victor Pell's statement: that evening he went only to the `Gym`, then the `Science Wing`. Did he take the white spirit? Return the row from `keycard_log` that answers it: name, door, day and time.",
-    "text": "Victor Pell的陈述：那天晚上他只去了体育馆（`Gym`），然后是理科楼（`Science Wing`）。他拿了松香水吗？返回`keycard_log`里能回答这个问题的那一行：姓名、门、日期和时间。",
+    "source": "I don't think Victor Pell is telling the truth. Can you try to find a row that contradicts his statement?",
+    "text": "我觉得Victor Pell没说实话。你能找出跟他的口供矛盾的一行吗？",
     "note": "dossier \"ORDER BY\" · checkpoint 3/3 \"His *Statement*\" — expectedResult",
-    "rev": "94c196346f18"
+    "rev": "df0bb04f8cb6"
   },
   {
     "id": "steps[the-statement]",
@@ -218,34 +210,34 @@
   {
     "id": "steps[the-statement]",
     "field": "afterText",
-    "source": "The `Boiler Room` at 20:35. He named only the `Gym` and the `Science Wing`. He lied about where he went. Bring him back to the station.",
-    "text": "20:35在锅炉房（`Boiler Room`）。他只提了体育馆（`Gym`）和理科楼（`Science Wing`）。他在行踪上撒了谎。带他回警局。",
+    "source": "He said the `Gym` and the `Science Wing`, but he went to the `Boiler Room` at 20:35. We were right, he lied. Let's bring him back to the station. Good job!",
+    "text": "他说的是体育馆（`Gym`）和理科楼（`Science Wing`），可他20:35进了锅炉房（`Boiler Room`）。我们没猜错，他撒了谎。带他回警局。干得好！",
     "note": "dossier \"ORDER BY\" · checkpoint 3/3 \"His *Statement*\" — afterText",
-    "rev": "40701a04287f"
+    "rev": "ad0fc8335802"
   },
   {
     "id": "steps[the-statement]",
     "field": "lead",
-    "source": "Check all of Victor Pell's movements on the day of the fire, in `keycard_log`. One of them does not match his statement.",
-    "text": "在`keycard_log`里查Victor Pell起火当天的全部行踪。其中一次跟他的口供对不上。",
+    "source": "Check all of Victor Pell's logs that evening. There is something weird.",
+    "text": "查Victor Pell那天晚上所有的记录。有点不对劲。",
     "note": "dossier \"ORDER BY\" · checkpoint 3/3 \"His *Statement*\" — lead",
-    "rev": "d40e3b709c44"
+    "rev": "13004df57f82"
   },
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "Flames at 21:12 → `dispatch_log` → one school fire call before it: 20:58, `LINE 4417`.",
-    "text": "21:12见到火光 → `dispatch_log` → 在此之前有一通学校火警电话：20:58，`LINE 4417`。",
+    "source": "Flames at 21:12 → `dispatch_log` → 20:58, `LINE 4417`.",
+    "text": "21:12的火光 → `dispatch_log` → 20:58，`LINE 4417`。",
     "note": "dossier \"ORDER BY\" · the cleared sheet's chain, step 1/4 — text",
-    "rev": "d2913b0af757"
+    "rev": "ccece4311896"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "20:58 is between 18:00 and 22:00 → `line_register` → then `LINE 4417` is the `Lodge`.",
-    "text": "20:58在18:00与22:00之间 → `line_register` → 此时`LINE 4417`就是校工室（`Lodge`）。",
+    "source": "20:58 is between 18:00 and 22:00 → `line_register` → then `LINE 4417` is in the `Lodge`.",
+    "text": "20:58在18:00到22:00之间 → `line_register` → 所以`LINE 4417`在校工室（`Lodge`）。",
     "note": "dossier \"ORDER BY\" · the cleared sheet's chain, step 2/4 — text",
-    "rev": "c148cb65f478"
+    "rev": "9aff61b4b51e"
   },
   {
     "id": "explanation[step-3]",
@@ -258,9 +250,9 @@
   {
     "id": "explanation[step-4]",
     "field": "text",
-    "source": "In his statement: the `Gym` and the `Science Wing`. The school's white spirit is in the `Boiler Room` → `keycard_log` → Victor Pell, `Boiler Room`, 20:35.",
-    "text": "他的陈述提到体育馆（`Gym`）和理科楼（`Science Wing`）。学校的松香水在锅炉房（`Boiler Room`） → `keycard_log` → Victor Pell，`Boiler Room`，20:35。",
+    "source": "Victor Pell lied: he went to the `Boiler Room`, where the white spirit is kept → `keycard_log` → Victor Pell, `Boiler Room`, 20:35.",
+    "text": "Victor Pell撒了谎：他去了放松香水的锅炉房（`Boiler Room`） → `keycard_log` → Victor Pell，`Boiler Room`，20:35。",
     "note": "dossier \"ORDER BY\" · the cleared sheet's chain, step 4/4 — text",
-    "rev": "b22b274e778d"
+    "rev": "15d061871080"
   }
 ]

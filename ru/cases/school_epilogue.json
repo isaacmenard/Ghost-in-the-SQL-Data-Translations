@@ -25,19 +25,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "After stage 3. The chain that led to Victor Pell, what he said, and one name.",
-    "text": "После этапа 3. Цепочка, приведшая к Victor Pell, его слова и одно имя.",
-    "note": "dossier \"Who Paid\" · the dossier's own summary",
-    "rev": "247102bd845a"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "1 minute, no typing. Reyes walks back through the 3 stages, then reads what Victor Pell said.",
-    "text": "1 минута, без ввода. Рейес разбирает 3 этапа, затем читает слова Victor Pell.",
+    "source": "After stage 3. The chain that led to Victor Pell, what he said, and one name.\n\n1 minute, no typing. Reyes walks back through the 3 stages, then reads what Victor Pell said.",
+    "text": "После этапа 3. Цепочка, приведшая к Victor Pell, его слова и одно имя.\n\n1 минута, без ввода. Рейес разбирает 3 этапа, затем читает слова Victor Pell.",
     "note": "dossier \"Who Paid\" · the dossier's own pitchMarkdown",
-    "rev": "2231f2f97b77"
+    "rev": "c961bcb87e88"
   },
   {
     "id": "newsletter",

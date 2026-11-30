@@ -25,19 +25,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "Before the shop's sales: 5 houses painted blue, and 1 pot.",
-    "text": "가게 판매 기록에 앞서: 파랗게 칠해진 집 5채와 페인트통 1개.",
-    "note": "dossier \"Blue on Sunday\" · the dossier's own summary",
-    "rev": "6d176f51ddca"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "1 minute, no typing. Reyes shows 2 of the 5 houses, and the pot.",
-    "text": "1분, 입력 없음. 레이에스가 집 5채 중 2채와 페인트통을 보여 준다.",
+    "source": "Before the shop's sales: 5 houses painted blue, and 1 pot.\n\n1 minute, no typing. Reyes shows 2 of the 5 houses, and the pot.",
+    "text": "가게 판매 기록에 앞서: 파랗게 칠해진 집 5채와 페인트통 1개.\n\n1분, 입력 없음. 레이에스가 집 5채 중 2채와 페인트통을 보여 준다.",
     "note": "dossier \"Blue on Sunday\" · the dossier's own pitchMarkdown",
-    "rev": "31582509e5b6"
+    "rev": "6065bada30b7"
   },
   {
     "id": "newsletter",

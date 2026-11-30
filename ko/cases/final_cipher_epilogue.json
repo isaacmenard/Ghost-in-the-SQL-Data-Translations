@@ -25,19 +25,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "After the file: 3 false alarms, the van, and the letter K.",
-    "text": "사건철 다음: 3번의 허위 경보, 호송차, 그리고 글자 K.",
-    "note": "dossier \"Tomorrow, 06:50\" · the dossier's own summary",
-    "rev": "a4a7e20f095b"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "1 minute, no typing. Reyes reads the 3 other squares, and says what is left to find.",
-    "text": "1분, 입력 없음. 레이에스가 나머지 3개 칸을 읽고 무엇을 더 찾아야 하는지 말한다.",
+    "source": "After the file: 3 false alarms, the van, and the letter K.\n\n1 minute, no typing. Reyes reads the 3 other squares, and says what is left to find.",
+    "text": "사건철 다음: 3번의 허위 경보, 호송차, 그리고 글자 K.\n\n1분, 입력 없음. 레이에스가 나머지 3개 칸을 읽고 무엇을 더 찾아야 하는지 말한다.",
     "note": "dossier \"Tomorrow, 06:50\" · the dossier's own pitchMarkdown",
-    "rev": "a9b4398e1524"
+    "rev": "1dd46ee18d98"
   },
   {
     "id": "newsletter",

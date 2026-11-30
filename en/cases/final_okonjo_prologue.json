@@ -22,17 +22,10 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "text": "Before the tables: the shop on the crew's map, and the claims of Okonjo Insurance.",
-    "note": "dossier \"The Kit\" · the dossier's own summary",
-    "rev": "8603242ceea0"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "text": "1 minute, no typing. Reyes shows where K's kit was ready, and the 2 brothers.",
+    "text": "Before the tables: the shop on the crew's map, and the claims of Okonjo Insurance.\n\n1 minute, no typing. Reyes shows where K's kit was ready, and the 2 brothers.",
     "note": "dossier \"The Kit\" · the dossier's own pitchMarkdown",
-    "rev": "6dffc7a104d4"
+    "rev": "d96cc8f6271c"
   },
   {
     "id": "newsletter",

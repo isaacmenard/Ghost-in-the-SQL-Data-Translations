@@ -25,19 +25,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "After the file: 3 false alarms, the van, and the letter K.",
-    "text": "事件ファイルの後：3件の誤報、護送車、Kの文字。",
-    "note": "dossier \"Tomorrow, 06:50\" · the dossier's own summary",
-    "rev": "a4a7e20f095b"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "1 minute, no typing. Reyes reads the 3 other squares, and says what is left to find.",
-    "text": "1分、入力なし。レイエスが他の3つのマスを読み、何を探すべきかを告げる。",
+    "source": "After the file: 3 false alarms, the van, and the letter K.\n\n1 minute, no typing. Reyes reads the 3 other squares, and says what is left to find.",
+    "text": "事件ファイルの後：3件の誤報、護送車、Kの文字。\n\n1分、入力なし。レイエスが他の3つのマスを読み、何を探すべきかを告げる。",
     "note": "dossier \"Tomorrow, 06:50\" · the dossier's own pitchMarkdown",
-    "rev": "a9b4398e1524"
+    "rev": "1dd46ee18d98"
   },
   {
     "id": "newsletter",

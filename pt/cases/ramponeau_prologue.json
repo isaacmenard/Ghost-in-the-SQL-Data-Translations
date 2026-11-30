@@ -25,19 +25,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "Before the first query: what a turnstile records. And the ticket left in the hall.",
-    "text": "Antes da primeira consulta: o que uma catraca registra. E o bilhete deixado no hall.",
-    "note": "dossier \"Rue Ramponeau\" · the dossier's own summary",
-    "rev": "ef692f08a934"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "2 minutes, no typing. Reyes opens the network log.",
-    "text": "2 minutos, sem digitar. Reyes abre o registro da rede.",
+    "source": "Before the first query: what a turnstile records. And the ticket left in the hall.\n\n2 minutes, no typing. Reyes opens the network log.",
+    "text": "Antes da primeira consulta: o que uma catraca registra. E o bilhete deixado no hall.\n\n2 minutos, sem digitar. Reyes abre o registro da rede.",
     "note": "dossier \"Rue Ramponeau\" · the dossier's own pitchMarkdown",
-    "rev": "6e497133d39e"
+    "rev": "39f0762c9c2c"
   },
   {
     "id": "newsletter",

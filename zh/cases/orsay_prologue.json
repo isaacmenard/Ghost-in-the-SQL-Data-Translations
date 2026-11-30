@@ -25,19 +25,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "Before the badge log: a crown gone from the `Reserve`. Then the table that recorded every badge.",
-    "text": "在门禁记录之前：王冠从库房（`Reserve`）失踪。然后是记录每次刷卡的表。",
-    "note": "dossier \"An Empty Case\" · the dossier's own summary",
-    "rev": "3130466f457d"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "1 minute, no typing. Reyes names the crown, the hours and the door, and hands over the badge log.",
-    "text": "1分钟，不用敲字。雷耶斯说出王冠、时间和门，递过门禁记录。",
+    "source": "Before the badge log: a crown gone from the `Reserve`. Then the table that recorded every badge.\n\n1 minute, no typing. Reyes names the crown, the hours and the door, and hands over the badge log.",
+    "text": "在门禁记录之前：王冠从库房（`Reserve`）失踪。然后是记录每次刷卡的表。\n\n1分钟，不用敲字。雷耶斯说出王冠、时间和门，递过门禁记录。",
     "note": "dossier \"An Empty Case\" · the dossier's own pitchMarkdown",
-    "rev": "8989ae05d7b5"
+    "rev": "0626dcb47578"
   },
   {
     "id": "newsletter",

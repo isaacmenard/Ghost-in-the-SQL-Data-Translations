@@ -42,10 +42,10 @@
   {
     "id": "R1-hallway",
     "field": "text",
-    "source": "Friday night, rue Ramponeau, Paris. A man pushes a woman aged `71` to the floor in her entrance hall. He takes her handbag.",
-    "text": "Sexta à noite, rue Ramponeau, Paris. Um homem derruba uma mulher de `71` anos no hall do prédio. Leva a bolsa dela.",
+    "source": "Friday night, rue Ramponeau in Paris. A man pushes a woman aged 71 to the floor in her entrance hall to steal her handbag.",
+    "text": "Sexta à noite, rue Ramponeau, em Paris. Um homem empurra uma mulher de 71 anos no chão do seu hall de entrada para roubar a bolsa dela.",
     "note": "reel ramponeau-prologue, beat 1/5 · the line itself · speaker Detective Reyes",
-    "rev": "52f01882cce1"
+    "rev": "fb639ac0ab15"
   },
   {
     "id": "R1-hallway",
@@ -66,10 +66,10 @@
   {
     "id": "R2-ticket",
     "field": "text",
-    "source": "We've got one thing: `the used ticket he dropped in the building's hall`.",
-    "text": "Temos uma coisa: `o bilhete usado que ele deixou cair no hall do prédio`.",
+    "source": "But during the attack, he dropped a very promising piece of evidence on the floor: a metro ticket.",
+    "text": "Mas, durante a agressão, ele deixou cair uma prova muito promissora no chão: um bilhete de metrô.",
     "note": "reel ramponeau-prologue, beat 2/5 · the line itself · speaker Detective Reyes",
-    "rev": "20ee5a4350de"
+    "rev": "fde04c5f4243"
   },
   {
     "id": "R2-ticket",
@@ -90,10 +90,10 @@
   {
     "id": "R3-network",
     "field": "text",
-    "source": "Every gate in the city records the card that opens it. `7 lines, 2 months`.",
-    "text": "Cada catraca da cidade registra o cartão que a abre. `7 linhas, 2 meses`.",
+    "source": "I managed to get you the records of the metro tickets on all 7 lines.",
+    "text": "Te consegui os registros dos bilhetes de metrô em todas as 7 linhas.",
     "note": "reel ramponeau-prologue, beat 3/5 · the line itself · speaker Detective Reyes",
-    "rev": "5abda15bb118"
+    "rev": "73d91bb1f633"
   },
   {
     "id": "R3-network",
@@ -138,10 +138,10 @@
   {
     "id": "R6-handoff",
     "field": "text",
-    "source": "Ours is a paper card for 10 trips. No name on it. Start there.",
-    "text": "O nosso é um bilhete de papel de 10 viagens. Sem nome. Começa por aí.",
+    "source": "From that ticket, find out who the attacker is.",
+    "text": "A partir desse bilhete, descobre quem é o agressor.",
     "note": "reel ramponeau-prologue, beat 5/5 · the line itself · speaker Detective Reyes",
-    "rev": "44e916597bf2"
+    "rev": "4820035cb814"
   },
   {
     "id": "R6-handoff",

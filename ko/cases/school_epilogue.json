@@ -25,19 +25,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "After stage 3. The chain that led to Victor Pell, what he said, and one name.",
-    "text": "3단계를 마친 뒤. Victor Pell로 이어진 연결 고리, 그의 진술, 그리고 이름 하나.",
-    "note": "dossier \"Who Paid\" · the dossier's own summary",
-    "rev": "247102bd845a"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "1 minute, no typing. Reyes walks back through the 3 stages, then reads what Victor Pell said.",
-    "text": "1분, 입력 없음. 레이에스가 3단계를 되짚은 뒤 Victor Pell의 진술을 읽는다.",
+    "source": "After stage 3. The chain that led to Victor Pell, what he said, and one name.\n\n1 minute, no typing. Reyes walks back through the 3 stages, then reads what Victor Pell said.",
+    "text": "3단계를 마친 뒤. Victor Pell로 이어진 연결 고리, 그의 진술, 그리고 이름 하나.\n\n1분, 입력 없음. 레이에스가 3단계를 되짚은 뒤 Victor Pell의 진술을 읽는다.",
     "note": "dossier \"Who Paid\" · the dossier's own pitchMarkdown",
-    "rev": "2231f2f97b77"
+    "rev": "c961bcb87e88"
   },
   {
     "id": "newsletter",

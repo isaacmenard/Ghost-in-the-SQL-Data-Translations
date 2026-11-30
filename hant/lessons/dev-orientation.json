@@ -1,0 +1,90 @@
+[
+  {
+    "id": "V1-desk",
+    "field": "goal",
+    "source": "Your desk.",
+    "text": "你的查詢控制台。",
+    "note": "lesson dev-orientation, beat 1/5 · speaker Detective Reyes",
+    "rev": "5b31a74d1f48"
+  },
+  {
+    "id": "V1-desk",
+    "field": "sayName",
+    "source": "Detective Reyes",
+    "text": "雷耶斯警探",
+    "note": "lesson dev-orientation, beat 1/5 · speaker Detective Reyes · goal: Your desk.",
+    "rev": "43c2841a616c"
+  },
+  {
+    "id": "V1-desk",
+    "field": "say",
+    "source": "Welcome to your desk. Let me show you how things work.",
+    "text": "歡迎來到查詢控制台。我來教你怎麼查。",
+    "note": "lesson dev-orientation, beat 1/5 · speaker Detective Reyes · goal: Your desk.",
+    "rev": "682f50ab77f3"
+  },
+  {
+    "id": "V2-editor",
+    "field": "goal",
+    "source": "Write inside the query desk.",
+    "text": "在查詢控制台裡寫。",
+    "note": "lesson dev-orientation, beat 2/5",
+    "rev": "dd43743f7d03"
+  },
+  {
+    "id": "V2-editor",
+    "field": "coach",
+    "source": "This is where you will write SQL.",
+    "text": "這是你將要寫SQL的地方。",
+    "note": "lesson dev-orientation, beat 2/5 · goal: Write inside the query desk.",
+    "rev": "f3ffa31aeb2d"
+  },
+  {
+    "id": "V3-run",
+    "field": "goal",
+    "source": "Run to execute your code.",
+    "text": "執行以執行你的程式碼。",
+    "note": "lesson dev-orientation, beat 3/5 · difficulty 1",
+    "rev": "18f7bed83951"
+  },
+  {
+    "id": "V3-run",
+    "field": "coach",
+    "source": "Press the Run button to test your code.",
+    "text": "按「執行」按鈕測試你的程式碼。",
+    "note": "lesson dev-orientation, beat 3/5 · difficulty 1 · goal: Run to execute your code.",
+    "rev": "3955d3cf9102"
+  },
+  {
+    "id": "V4-verify",
+    "field": "goal",
+    "source": "Verify to validate the step.",
+    "text": "核實以確認這一步。",
+    "note": "lesson dev-orientation, beat 4/5 · difficulty 1",
+    "rev": "4822ce05ac5a"
+  },
+  {
+    "id": "V4-verify",
+    "field": "coach",
+    "source": "Verify allows you to let me check your work and validate it.",
+    "text": "「核實」讓你可以讓我檢查你的工作並確認它。",
+    "note": "lesson dev-orientation, beat 4/5 · difficulty 1 · goal: Verify to validate the step.",
+    "rev": "c1ebea895bf3"
+  },
+  {
+    "id": "V5-card",
+    "field": "goal",
+    "source": "This card lists every clause.",
+    "text": "這張卡列出所有子句。",
+    "note": "lesson dev-orientation, beat 5/5",
+    "rev": "0d05596a0a08"
+  },
+  {
+    "id": "V5-card",
+    "field": "coach",
+    "source": "This card will help you with SQL. Don't hesitate to read what's inside.",
+    "text": "這張卡能幫你寫SQL。讀裡面的內容。",
+    "note": "lesson dev-orientation, beat 5/5 · goal: This card lists every clause.",
+    "rev": "dc5610145b8f"
+  }
+]

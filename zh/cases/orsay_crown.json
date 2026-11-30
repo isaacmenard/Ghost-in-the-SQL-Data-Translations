@@ -17,19 +17,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "A crown gone from the `Reserve` on the evening of the ceremony. Every door in the museum keeps a record of the badges that opened it.",
-    "text": "典礼当晚，王冠从库房（`Reserve`）不见了。博物馆里的每扇门都会记录开门的门禁卡。",
-    "note": "dossier \"The Orsay Crown\" · the dossier's own summary",
-    "rev": "6357123eac5b"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "Thursday 19 November, 19:00. Musee d'Orsay.\n\nThe crown for the opening tonight is gone from the `Reserve`. The ceremony is at 20:00.\n\nEvery door in the building reads a badge.",
-    "text": "11月19日星期四，19:00。Musee d'Orsay。\n\n今晚开幕式要用的王冠从库房（`Reserve`）不见了。典礼在20:00举行。\n\n馆内每扇门都要刷门禁卡。",
+    "source": "Thursday 19 November, 19:00, at the Musee d'Orsay.\n\nA historic crown has been stolen from the `Reserve` on the evening of its own exhibition opening. Fortunately for us, every door of the museum has a scanner that records everyone who passes.\n\nThe ceremony was planned for 20:00.",
+    "text": "11月19日星期四，19:00，在Musee d'Orsay。\n\n一顶具有历史意义的王冠在其自身展览开幕当晚从库房（`Reserve`）被盗。对我们来说幸运的是，博物馆的每扇门都有一个扫描仪，会记录通过的每一个人。\n\n典礼原定在20:00举行。",
     "note": "dossier \"The Orsay Crown\" · the dossier's own pitchMarkdown",
-    "rev": "744f30270240"
+    "rev": "903048bfd605"
   },
   {
     "id": "",
@@ -114,10 +106,10 @@
   {
     "id": "documents[the-timetable]",
     "field": "contentMarkdown",
-    "source": "17:30. The crown is locked in its case in the `Reserve`. Claire Fontanel has just left the room.\n\n18:40. A guard goes to fetch it. The case is empty.\n\n20:00. The ceremony.",
-    "text": "17:30。王冠锁在库房（`Reserve`）的展柜里。Claire Fontanel刚离开房间。\n\n18:40。警卫（`Security Guard`）前去取王冠。展柜空了。\n\n20:00。典礼。",
+    "source": "Here is what happened, according to Claire Fontanel, who manages the exhibition:\n\n17:30. The crown is locked in its case in the `Reserve`. It was Claire Fontanel's last check before the ceremony.\n\n18:40. A guard discovers that the crown has been stolen.",
+    "text": "以下是所发生的事情，根据负责展览的Claire Fontanel：\n\n17:30。王冠被锁在库房（`Reserve`）中它的展柜里。这是Claire Fontanel在典礼前的最后一次检查。\n\n18:40。一名警卫发现王冠被盗了。",
     "note": "dossier \"The Orsay Crown\" · document `the-timetable` — contentMarkdown",
-    "rev": "84dfa1b47eb2"
+    "rev": "980f514e95e1"
   },
   {
     "id": "documents[vasseur-statement]",
@@ -130,26 +122,10 @@
   {
     "id": "documents[vasseur-statement]",
     "field": "contentMarkdown",
-    "source": "Fine all day. He missed lunch. At 16:48 he took the meal kept for him in the `Kitchen` fridge. He worked in the `Staff Room` and did not eat it until about 17:25. He was ill after the first bite: food poisoning. Nobody else on the staff was ill. In the `Restrooms` from 17:30 until 19:00.\n\nThe badge was clipped to his jacket. It was gone when he came out.",
-    "text": "一整天都好好的。他没吃午饭。16:48拿了厨房（`Kitchen`）冰箱里留给他的饭。他在员工休息室（`Staff Room`）工作，17:25左右才吃。吃了第一口就开始不舒服：食物中毒。员工里没别人生病。在洗手间（`Restrooms`）从17:30一直待到19:00。\n\n门禁卡别在夹克上。出来时不见了。",
+    "source": "He had been fine all day until his lunch at 17:25. He took his meal from the `Kitchen` fridge at 16:48 and worked a bit before taking his break. But just after one bite, he felt very sick and had to go to the `Restrooms` from 17:30 until at least 19:00.",
+    "text": "他一整天都好好的，直到17:25吃午饭。他在16:48从厨房（`Kitchen`）冰箱里拿了饭，并在休息前工作了一会儿。但仅仅咬了一口之后，他就觉得非常不舒服，不得不去洗手间（`Restrooms`），从17:30直到至少19:00。",
     "note": "dossier \"The Orsay Crown\" · document `vasseur-statement` — contentMarkdown",
-    "rev": "7f10a5bef447"
-  },
-  {
-    "id": "documents[the-badge]",
-    "field": "title",
-    "source": "FOUND AT THE RESERVE DOOR, 18:40",
-    "text": "在库房门口发现，18:40",
-    "note": "dossier \"The Orsay Crown\" · document `the-badge` — title",
-    "rev": "ef94d5f9d3d8"
-  },
-  {
-    "id": "documents[the-badge]",
-    "field": "contentMarkdown",
-    "source": "On the corridor floor, outside the `Reserve` door: a staff badge.\n\n`B-0218`. Etienne Vasseur, Registrar.\n\nThe `Reserve` door read it at 17:55, going in, and at 18:01, going out.",
-    "text": "走廊地上，库房（`Reserve`）门外：员工门禁卡。\n\n`B-0218`。Etienne Vasseur，登记员（`Registrar`）。\n\n库房（`Reserve`）门在17:55读到它进门，在18:01读到它出门。",
-    "note": "dossier \"The Orsay Crown\" · document `the-badge` — contentMarkdown",
-    "rev": "aa697e527234"
+    "rev": "d1475209716f"
   },
   {
     "id": "documents[his-badge]",
@@ -202,18 +178,18 @@
   {
     "id": "steps[the-reserve-door]",
     "field": "instructions",
-    "source": "At 17:30 the crown was locked in the `Reserve`. At 18:40 a guard went to fetch it, and the case was empty.",
-    "text": "17:30时，王冠锁在库房（`Reserve`）里。18:40，一名警卫（`Security Guard`）前去取王冠，展柜空了。",
+    "source": "At 17:30 the crown was locked in the `Reserve`, but when the guard checked at 18:40, the case was already empty.",
+    "text": "17:30时，王冠锁在库房（`Reserve`）里，但警卫在18:40查看时，展柜已经空了。",
     "note": "dossier \"The Orsay Crown\" · checkpoint 1/2 \"The Reserve Door\" — instructions",
-    "rev": "1bdb190ebc5b"
+    "rev": "a82187361bd5"
   },
   {
     "id": "steps[the-reserve-door]",
     "field": "expectedResult",
-    "source": "Find the badge used to steal the crown from the `'Reserve'`. Search `badge_passages`, and give the row of that badge in `badge_holders`.",
-    "text": "找出从库房（`'Reserve'`）偷走王冠所用的门禁卡。查`badge_passages`，给出该门禁卡在`badge_holders`里的那一行。",
+    "source": "Find the badge that could have been used to steal the crown.",
+    "text": "找出可能用来偷走王冠的门禁卡。",
     "note": "dossier \"The Orsay Crown\" · checkpoint 1/2 \"The Reserve Door\" — expectedResult",
-    "rev": "5a6daa4abc2e"
+    "rev": "0b9946f21db1"
   },
   {
     "id": "steps[the-reserve-door]",
@@ -226,18 +202,18 @@
   {
     "id": "steps[the-reserve-door]",
     "field": "afterText",
-    "source": "Between Claire Fontanel leaving and 18:40, only 1 badge opened the `Reserve`: Etienne Vasseur's. We found it outside the door. He's been sick in the `Restrooms` since 17:30. Somebody took his badge. Find out who.",
-    "text": "Claire Fontanel走后到18:40，只有1张门禁卡开过库房（`Reserve`），是Etienne Vasseur的。在门外捡到的。他17:30起就不舒服，一直在洗手间（`Restrooms`）里。有人拿走了他的门禁卡。查出是谁。",
+    "source": "Indeed, Etienne Vasseur's badge opened the door. But when I sent police officers to find him, he was very sick in the `Restrooms`. A colleague of his said he had been inside since 17:30, just after his meal. Somebody must have taken his badge. Find out who.",
+    "text": "确实，Etienne Vasseur的门禁卡开了门。但我派警员去找他时，他在`Restrooms`里病得很厉害。他的一位同事说他从17:30起就在里面，就在他吃完饭之后。肯定是有人拿了他的门禁卡。查出是谁。",
     "note": "dossier \"The Orsay Crown\" · checkpoint 1/2 \"The Reserve Door\" — afterText",
-    "rev": "2a0a20b1b960"
+    "rev": "27465982ea31"
   },
   {
     "id": "steps[the-reserve-door]",
     "field": "lead",
-    "source": "You need a badge to enter the `Reserve`. Check which badges went in.",
-    "text": "进库房（`Reserve`）要门禁卡。查哪些门禁卡进去了。",
+    "source": "You need to find the badge that entered the reserve from 17:30 to 18:40.",
+    "text": "你需要找出在17:30至18:40进入库房（`Reserve`）的门禁卡。",
     "note": "dossier \"The Orsay Crown\" · checkpoint 1/2 \"The Reserve Door\" — lead",
-    "rev": "1dc599c65857"
+    "rev": "97df3ce01f22"
   },
   {
     "id": "steps[the-thief]",
@@ -250,18 +226,18 @@
   {
     "id": "steps[the-thief]",
     "field": "instructions",
-    "source": "Food poisoning made Etienne Vasseur sick after the first bite. Nobody else was ill. From 17:30 to 19:00 he was in the `Restrooms`.",
-    "text": "食物中毒让Etienne Vasseur吃了第一口就开始不舒服。别人都没生病。从17:30到19:00他在洗手间（`Restrooms`）。",
+    "source": "Etienne Vasseur was probably poisoned. Nobody else was ill. Etienne Vasseur stayed in the `Restrooms` from 17:30 to 19:00.",
+    "text": "Etienne Vasseur很可能是中毒了。没有其他人生病。Etienne Vasseur从17:30到19:00待在洗手间（`Restrooms`）。",
     "note": "dossier \"The Orsay Crown\" · checkpoint 2/2 \"The Thief\" — instructions",
-    "rev": "03606d65defc"
+    "rev": "61ca4bf33609"
   },
   {
     "id": "steps[the-thief]",
     "field": "expectedResult",
-    "source": "When he came out, his badge was gone. Every door reads badges both ways. Who took the badge, and the crown? Search `badge_passages`, and give the row of that person in `badge_holders`.",
-    "text": "他出来时，门禁卡不见了。每道门进出都会读门禁卡。谁拿走了门禁卡和王冠？查`badge_passages`，在`badge_holders`中给出该人的那一行。",
+    "source": "When he came out to talk to us, he noticed that his badge was gone. Who took the badge, and the crown?",
+    "text": "当他出来和我们说话时，他注意到他的门禁卡不见了。谁拿走了门禁卡，以及王冠？",
     "note": "dossier \"The Orsay Crown\" · checkpoint 2/2 \"The Thief\" — expectedResult",
-    "rev": "c6dcb13acca5"
+    "rev": "b4f7c30e7efa"
   },
   {
     "id": "steps[the-thief]",
@@ -274,34 +250,34 @@
   {
     "id": "steps[the-thief]",
     "field": "lead",
-    "source": "Check who went into the `Restrooms` at the same time as Etienne Vasseur. That person may also have poisoned his meal. Check the `Kitchen` too.",
-    "text": "查谁和Etienne Vasseur同一时间进了洗手间（`Restrooms`）。这人可能还在他的饭里下了毒。厨房（`Kitchen`）也查一下。",
+    "source": "Understand why he got sick, and who could have stolen his badge inside the Restrooms. This man probably went to the Kitchen.",
+    "text": "弄清他为什么生病，以及谁可能在洗手间（`Restrooms`）内偷了他的门禁卡。这个人大概去过厨房（`Kitchen`）。",
     "note": "dossier \"The Orsay Crown\" · checkpoint 2/2 \"The Thief\" — lead",
-    "rev": "1353e0e6ffc7"
+    "rev": "0571d77d1dcb"
   },
   {
     "id": "closing[his-statement]",
     "field": "say",
-    "source": "Etienne Vasseur was sick from 17:30, in the `Restrooms`. His badge was on his jacket. When he came out, it was gone.",
-    "text": "Etienne Vasseur从17:30起就身体不适，一直在洗手间（`Restrooms`）里。门禁卡别在夹克上。等他出来，门禁卡没了。",
+    "source": "Etienne Vasseur was sick from 17:30, in the `Restrooms`. His badge was on his jacket, but when he came out to us, it was already gone.",
+    "text": "Etienne Vasseur从17:30起就病了，在`Restrooms`里。他的门禁卡在夹克上，但当他出来见我们时，它已经不见了。",
     "note": "dossier \"The Orsay Crown\" · Reyes's closing, shot 1/3, said after the last stamp — say",
-    "rev": "c45ed21f085c"
+    "rev": "563784eacb93"
   },
   {
     "id": "closing[the-restrooms]",
     "field": "say",
-    "source": "Hugo Delorme went into the `Restrooms` after Etienne Vasseur. He never badged out of that door with his own badge. Etienne Vasseur's badge went out at 17:38, while Etienne Vasseur was still inside.",
-    "text": "Hugo Delorme在Etienne Vasseur之后进了洗手间（`Restrooms`）。他没用自己的门禁卡从那扇门刷出来过。17:38，Etienne Vasseur的门禁卡刷卡出了门，而Etienne Vasseur本人还在里面。",
+    "source": "Hugo Delorme went into the `Restrooms` after Etienne Vasseur. After that, he never badged out of that door with his own badge. Etienne Vasseur's badge went out at 17:38, while Etienne Vasseur was still inside.",
+    "text": "Hugo Delorme在Etienne Vasseur之后进了`Restrooms`。在那之后，他再也没有用自己的门禁卡从那扇门刷出来。Etienne Vasseur的门禁卡在17:38出去了，而Etienne Vasseur当时还在里面。",
     "note": "dossier \"The Orsay Crown\" · Reyes's closing, shot 2/3, said after the last stamp — say",
-    "rev": "679dfc2f894b"
+    "rev": "706513906c36"
   },
   {
     "id": "closing[the-reserve]",
     "field": "say",
-    "source": "Etienne Vasseur's badge went into the `Reserve` at 17:55 and out at 18:01. Then it was left outside the door. Etienne Vasseur was still in the `Restrooms`.",
-    "text": "Etienne Vasseur的门禁卡17:55进了库房（`Reserve`），18:01出来。然后落在了门外。Etienne Vasseur还在洗手间（`Restrooms`）里。",
+    "source": "Etienne Vasseur's badge went into the `Reserve` at 17:55 and out at 18:01. So it must have been Hugo Delorme. I'm issuing a criminal wanted notice. We have to find him. Congrats, Detective!",
+    "text": "Etienne Vasseur的门禁卡在17:55进入了`Reserve`并在18:01出来。所以那肯定就是Hugo Delorme了。我正在发布一份刑事通缉令。我们必须找到他。祝贺你，警探！",
     "note": "dossier \"The Orsay Crown\" · Reyes's closing, shot 3/3, said after the last stamp — say",
-    "rev": "a8a44695e5ea"
+    "rev": "0fd3dca63b32"
   },
   {
     "id": "explanation[step-1]",

@@ -1,0 +1,210 @@
+[
+  {
+    "id": "",
+    "field": "title",
+    "source": "Intro",
+    "text": "導言",
+    "note": "dossier \"Intro\" · the dossier's own title",
+    "rev": "24601bcaae6e"
+  },
+  {
+    "id": "",
+    "field": "pitchMarkdown",
+    "source": "This evening, a school burnt. The firefighters said it was a criminal fire. This is why we were assigned to solve this case. We just received the emergency calls made in Paris over a year. Some teacher said that the call had been registered before anyone saw the first flame.\n\nThe fire started in the science wing of Jean Moulin College. Fortunately, nobody was hurt.",
+    "text": "今晚一所學校起火。消防隊說是縱火。這就是我們接手調查這起案件的原因。我們剛收到巴黎一整年的緊急報案紀錄。有位老師說，在任何人看到第一道火光之前，就有一通電話打進來了。\n\n起火點在College Jean Moulin的理科大樓。幸好無人受傷。",
+    "note": "dossier \"Intro\" · the dossier's own pitchMarkdown",
+    "rev": "e06619bfc6f0"
+  },
+  {
+    "id": "",
+    "field": "rulesMarkdown",
+    "source": "Use `dispatch_log`, which contains the emergency call logs.",
+    "text": "使用`dispatch_log`，裡面有緊急報案紀錄。",
+    "note": "dossier \"Intro\" · the dossier's own rulesMarkdown",
+    "rev": "b8c422b3127e"
+  },
+  {
+    "id": "",
+    "field": "openQuestion",
+    "source": "We need to find which call reported the fire first.",
+    "text": "我們要找出哪一通電話最先通報火災。",
+    "note": "dossier \"Intro\" · the dossier's own openQuestion",
+    "rev": "b76d4137a12f"
+  },
+  {
+    "id": "newsletter",
+    "field": "date",
+    "source": "OCTOBER 15, 2025",
+    "text": "2025年10月15日",
+    "note": "dossier \"Intro\" · the gazette's date",
+    "rev": "25c2a9a3f95a"
+  },
+  {
+    "id": "newsletter",
+    "field": "author",
+    "source": "Chief Forensics Reporter",
+    "text": "首席鑑識記者",
+    "note": "dossier \"Intro\" · the gazette's author",
+    "rev": "a499e29ad81a"
+  },
+  {
+    "id": "newsletter",
+    "field": "headline",
+    "source": "Criminal Fire Destroys Science Wing at College Jean Moulin",
+    "text": "蓄意縱火燒毀College Jean Moulin理科大樓",
+    "note": "dossier \"Intro\" · the gazette's headline",
+    "rev": "9b567c5f31b0"
+  },
+  {
+    "id": "newsletter",
+    "field": "subheadline",
+    "source": "Flames Seen From the Street at 21:12. Neighbours Insist It Was Deliberate",
+    "text": "21:12從街上可見火舌。鄰居堅稱起火為蓄意所致",
+    "note": "dossier \"Intro\" · the gazette's subheadline",
+    "rev": "d73761861262"
+  },
+  {
+    "id": "newsletter",
+    "field": "editorialArticle",
+    "source": "The science wing of College Jean Moulin burned last night. Nobody was hurt. A passer-by saw flames at 21:12, and the firefighters were there a minute later. By the next morning the district said somebody started it on purpose. There was a chemistry store, and no system to put out a fire.\n\nThe police have no suspects and one file. It holds a year of calls from the Paris Emergency Switchboard. Detectives have to find one night in a year of calls. Then they have to find the time of that call.",
+    "text": "College Jean Moulin的理科大樓昨晚起火。無人受傷。路人在21:12看見火光，消防隊一分鐘後抵達。隔天早上區裡說有人蓄意縱火。那是化學品儲藏室，而且沒有滅火系統。\n\n警方沒有嫌疑人，只有一份檔案。裡面是巴黎緊急報案中心一整年的報案紀錄。調查員得在一整年的電話裡找出那一個夜晚。接著，他們得找出那通電話的時間。",
+    "note": "dossier \"Intro\" · the gazette's editorialArticle",
+    "rev": "373db2f3dbdb"
+  },
+  {
+    "id": "newsletter",
+    "field": "leadQuote",
+    "source": "\"One call reached us 14 minutes before anyone on the street saw a flame.\"",
+    "text": "「有一通電話在街上任何人看見火光前14分鐘打到了我們這裡。」",
+    "note": "dossier \"Intro\" · the gazette's leadQuote",
+    "rev": "2a67c4aa556e"
+  },
+  {
+    "id": "csvFiles[dispatch_log]",
+    "field": "description",
+    "source": "A year at the Paris Emergency Switchboard: every call, sighting, alarm panel, patrol and fire engine in Paris, with the day and the hour it was written down.",
+    "text": "巴黎緊急報案中心的一年紀錄：巴黎處理的每通電話、目擊通報、警報箱、巡邏與消防車，附帶登錄的日期與時間。",
+    "note": "dossier \"Intro\" · the `dispatch_log` table — description",
+    "rev": "1d81c8a3f444"
+  },
+  {
+    "id": "steps[open-the-archive]",
+    "field": "title",
+    "source": "Open the *Archive*",
+    "text": "打開*檔案庫*",
+    "note": "dossier \"Intro\" · checkpoint 1/3 \"Open the *Archive*\" — title",
+    "rev": "4a8001986460"
+  },
+  {
+    "id": "steps[open-the-archive]",
+    "field": "instructions",
+    "source": "Use `dispatch_log`, which contains the emergency call logs.",
+    "text": "使用`dispatch_log`，裡面有緊急報案紀錄。",
+    "note": "dossier \"Intro\" · checkpoint 1/3 \"Open the *Archive*\" — instructions",
+    "rev": "b8c422b3127e"
+  },
+  {
+    "id": "steps[open-the-archive]",
+    "field": "expectedResult",
+    "source": "Type `SELECT * FROM dispatch_log` and click \"Run\", then click \"Verify\".\n\nNote: `SELECT *` shows everything, and `FROM` says which table we are looking in.",
+    "text": "輸入`SELECT * FROM dispatch_log`，點「執行」，再點「核實」。\n\n注意：`SELECT *`會顯示所有內容，而`FROM`指出查哪一張資料表。",
+    "note": "dossier \"Intro\" · checkpoint 1/3 \"Open the *Archive*\" — expectedResult",
+    "rev": "59af19b50d89"
+  },
+  {
+    "id": "steps[open-the-archive]",
+    "field": "expectedShapeNote",
+    "source": "Every row of the year, with all 8 columns.",
+    "text": "一整年的每一列，共8個欄位。",
+    "note": "dossier \"Intro\" · checkpoint 1/3 \"Open the *Archive*\" — expectedShapeNote",
+    "rev": "96eec5578a93"
+  },
+  {
+    "id": "steps[open-the-archive]",
+    "field": "afterText",
+    "source": "We got 2,400 rows! But not only calls: also witnesses, alarms, patrols...",
+    "text": "我們拿到了2,400列！但不僅僅是電話：還有目擊者、警報、巡邏隊…",
+    "note": "dossier \"Intro\" · checkpoint 1/3 \"Open the *Archive*\" — afterText",
+    "rev": "d00f193fc838"
+  },
+  {
+    "id": "steps[the-night]",
+    "field": "title",
+    "source": "The *Night*",
+    "text": "當*晚*",
+    "note": "dossier \"Intro\" · checkpoint 2/3 \"The *Night*\" — title",
+    "rev": "a325233e428a"
+  },
+  {
+    "id": "steps[the-night]",
+    "field": "instructions",
+    "source": "The fire started this evening, on 14 October.",
+    "text": "火災在今晚發生，也就是10月14日。",
+    "note": "dossier \"Intro\" · checkpoint 2/3 \"The *Night*\" — instructions",
+    "rev": "ab639cca048e"
+  },
+  {
+    "id": "steps[the-night]",
+    "field": "expectedResult",
+    "source": "Filter the rows on their date: `2025-10-14`. Use `WHERE X = 'SomeText'` to add a condition and apply this filter.",
+    "text": "按日期篩選列：`2025-10-14`。用`WHERE X = 'SomeText'`加上條件並套用篩選。",
+    "note": "dossier \"Intro\" · checkpoint 2/3 \"The *Night*\" — expectedResult",
+    "rev": "3116292a6feb"
+  },
+  {
+    "id": "steps[the-night]",
+    "field": "expectedShapeNote",
+    "source": "16 rows: everything logged that day.",
+    "text": "16列：當天記錄的所有內容。",
+    "note": "dossier \"Intro\" · checkpoint 2/3 \"The *Night*\" — expectedShapeNote",
+    "rev": "08103ab5882e"
+  },
+  {
+    "id": "steps[too-early]",
+    "field": "title",
+    "source": "Too *Early*",
+    "text": "為時*過早*",
+    "note": "dossier \"Intro\" · checkpoint 3/3 \"Too *Early*\" — title",
+    "rev": "70ebd44fc27e"
+  },
+  {
+    "id": "steps[too-early]",
+    "field": "instructions",
+    "source": "A witness saw the fire explode and start for no reason, like a chemical reaction made on purpose. The witness reported it at 21:12. One call about the fire was made before that witness.",
+    "text": "目擊者看見火勢毫無徵兆地爆開竄起，像是蓄意引發的化學反應。目擊者在21:12報案。在那位目擊者之前，就有人打過一通通報火災的電話。",
+    "note": "dossier \"Intro\" · checkpoint 3/3 \"Too *Early*\" — instructions",
+    "rev": "1d8c8801c7c3"
+  },
+  {
+    "id": "steps[too-early]",
+    "field": "expectedResult",
+    "source": "Find the row of this call. Use `AND` to add multiple conditions after a `WHERE X = 'SomeText'`.",
+    "text": "找出這通電話的列。在`WHERE X = 'SomeText'`之後用`AND`加上多個條件。",
+    "note": "dossier \"Intro\" · checkpoint 3/3 \"Too *Early*\" — expectedResult",
+    "rev": "4a2540394d34"
+  },
+  {
+    "id": "steps[too-early]",
+    "field": "expectedShapeNote",
+    "source": "One row: the early call.",
+    "text": "一列：更早的那通電話。",
+    "note": "dossier \"Intro\" · checkpoint 3/3 \"Too *Early*\" — expectedShapeNote",
+    "rev": "f47b0870a81b"
+  },
+  {
+    "id": "steps[too-early]",
+    "field": "afterText",
+    "source": "20:58, exactly 14 minutes before the first witness saw the fire start...",
+    "text": "20:58，正好是第一位目擊者看到起火前的14分鐘…",
+    "note": "dossier \"Intro\" · checkpoint 3/3 \"Too *Early*\" — afterText",
+    "rev": "74fda853c455"
+  },
+  {
+    "id": "explanation[step-1]",
+    "field": "text",
+    "source": "Flames at 21:12 → `dispatch_log` → the row at 20:58, `LINE 4417`.",
+    "text": "21:12看見火光 → `dispatch_log` → 20:58的那一列，`LINE 4417`。",
+    "note": "dossier \"Intro\" · the cleared sheet's chain, step 1/1 — text",
+    "rev": "39537ad7fdfc"
+  }
+]

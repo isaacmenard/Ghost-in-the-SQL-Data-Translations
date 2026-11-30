@@ -17,19 +17,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "A fire killed Odile Vernet, a plant scientist, in her Paris greenhouses. Her Elixir V was 3 flowers, and nobody knows which.",
-    "text": "植物学家Odile Vernet在巴黎的温室遭遇火灾不幸丧生。她的Elixir V用了3种花，没人知道是哪3种。",
-    "note": "dossier \"Elixir V\" · the dossier's own summary",
-    "rev": "7efad4c6c4de"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "Monday 23 November 2026. Paris, Auteuil.\n\nOdile Vernet, a plant scientist, made 1 extract, Elixir V, from 3 flowers. It was a medicine, not ready yet, and very promising. On 21 October a fire destroyed her private greenhouses. She died in it, trying to save her work. It started on the bench where her last bottle stood, so the police have the file.\n\n1 bottle is left. Find its 3 flowers.",
-    "text": "2026年11月23日星期一。巴黎，Auteuil。\n\n植物学家Odile Vernet用3种花做出了1种提取液：Elixir V。这是药，还没研制好，很有前景。10月21日，一场火烧毁了她的私人温室。她想抢救自己的成果，不幸在火灾中丧生。火是从放着她最后一瓶的工作台上烧起来的，所以案卷交给了警方。\n\n只剩1瓶。找出它的3种花。",
+    "source": "An unexpected fire killed Odile Vernet on 21 October, in her Paris greenhouse. She was a famous plant scientist. She worked on a very promising medicine, a prototype named Elixir V, composed of 3 flowers. But nobody knows which.\n\nFind its 3 flowers, based on the remaining documents that were saved.",
+    "text": "一场意外火灾于10月21日在Odile Vernet的巴黎温室中夺去了她的生命。她是著名的植物学家。她在研制一种很有前景的药，名为Elixir V的原型，由3种花组成。但没人知道是哪些。\n\n找出它的3种花，基于保存下来的残留文件。",
     "note": "dossier \"Elixir V\" · the dossier's own pitchMarkdown",
-    "rev": "7ff9565dad40"
+    "rev": "2479a2d41ee5"
   },
   {
     "id": "",
@@ -50,10 +42,10 @@
   {
     "id": "",
     "field": "verdictText",
-    "source": "German Chamomile, Lemon Balm, True Lavender",
-    "text": "German Chamomile、Lemon Balm、True Lavender",
+    "source": "Lemon Balm, German Chamomile, True Lavender",
+    "text": "Lemon Balm、German Chamomile、True Lavender",
     "note": "dossier \"Elixir V\" · the dossier's own verdictText",
-    "rev": "8ce53b96d600"
+    "rev": "9fc3c925c3e6"
   },
   {
     "id": "newsletter",
@@ -90,18 +82,18 @@
   {
     "id": "newsletter",
     "field": "editorialArticle",
-    "source": "On 21 October a fire destroyed Odile Vernet's private greenhouses in Auteuil, in Paris. She died in the fire, trying to save her work. The fire started on the bench where her last bottle stood. Her lab and every plant she had grown were lost. 2 pages of her notebook were found, burnt.\n\nShe had made 1 extract, Elixir V, from 3 flowers. It was a medicine, not ready yet, and very promising. The foundation that paid for her work wants to make it again. 1 bottle is left.",
-    "text": "10月21日，一场火烧毁了Odile Vernet在巴黎Auteuil的私人温室。她想抢救自己的成果，不幸在火灾中丧生。火是从放着她最后一瓶的工作台上烧起来的。她的实验室和她种的所有植物都毁了。她的笔记本找到了2页，已经烧焦。\n\n她做过1种提取液，Elixir V，用了3种花。这是药，还没研制好，很有前景。资助她研究的基金会想再做出来。只剩1瓶。",
+    "source": "On 21 October a fire destroyed Odile Vernet's private greenhouses in Auteuil, in Paris. She died in the fire while trying to save her work.\n\nShe had made 1 extract, Elixir V, from 3 flowers. Now talented scientists are working hard to find how to reproduce Elixir V.",
+    "text": "10月21日，一场火烧毁了Odile Vernet在巴黎Auteuil的私人温室。她在试图抢救自己的工作时死于火灾。\n\n她曾用3种花制成了1种提取液，Elixir V。现在优秀的科学家们正努力寻找如何复原Elixir V。",
     "note": "dossier \"Elixir V\" · the gazette's editorialArticle",
-    "rev": "21d4d5b54953"
+    "rev": "bea782847246"
   },
   {
     "id": "newsletter",
     "field": "leadQuote",
-    "source": "\"She never wrote the 3 names down. We have 1 bottle and 2 burnt pages,\" says the director of her foundation.",
-    "text": "“她从来不把那3个名字写下来。我们手里只有1瓶和2页烧焦的纸，”她的基金会负责人说。",
+    "source": "\"We didn't find any documentation left of how she did it. We have 1 bottle and 2 burnt pages,\" says the director of her foundation.",
+    "text": "“我们没有找到任何关于她是怎样做出来的留存文件。我们有1个瓶子和2页烧焦的页面，”她的基金会负责人说。",
     "note": "dossier \"Elixir V\" · the gazette's leadQuote",
-    "rev": "c2b01de6748b"
+    "rev": "ac7ff97c6c9d"
   },
   {
     "id": "documents[the-bottle]",
@@ -130,10 +122,10 @@
   {
     "id": "documents[odile-notebook]",
     "field": "contentMarkdown",
-    "source": "**5 July 2025, 14:00.** Elixir V, my only batch.\n\n2 `fresh` flowers and 1 `dried` flower, in equal parts.\n\nThis week I picked all 3 in my greenhouse while they were in bloom. The third one took 2 days to dry.\n\nThis batch meets my 3 limits.",
-    "text": "**2025年7月5日，14:00**。Elixir V，我仅有的一批。\n\n2种鲜花（`fresh`）和1种干花（`dried`），等量混合。\n\n这3种花都是我这周在温室里采的，采的时候正开着花。第3种晾了2天才干。\n\n这一批符合我的3项限制。",
+    "source": "**5 July 2025, 14:00.** Elixir V, the first version of the prototype Elixir V. It's composed of 2 `fresh` flowers and 1 `dried` flower, in equal parts. The first fresh flower is from the mint family, `Lamiaceae`.\n\nThis week I picked all 3 in my greenhouse while they were in bloom. The third one took 2 days to dry.",
+    "text": "**2025年7月5日，14:00。**Elixir V，原型Elixir V的第一版。它由等量的2种鲜花（`fresh`）和1种干花（`dried`）组成。第一种鲜花来自薄荷科，`Lamiaceae`。\n\n这周趁它们开花时，我在我的温室里采摘了全部3种。第3种花了2天变干。",
     "note": "dossier \"Elixir V\" · document `odile-notebook` — contentMarkdown",
-    "rev": "10b0b156e277"
+    "rev": "41f808e1a2e5"
   },
   {
     "id": "documents[lab-report]",
@@ -146,10 +138,10 @@
   {
     "id": "documents[lab-report]",
     "field": "contentMarkdown",
-    "source": "An independent lab tested the bottle. The batch had to meet Odile Vernet's limits. The limits are on 3 figures, `A`, `K` and `F`, from the 3 flowers.\n\n**In the formulas.** 1 and 2 are the fresh flowers, 3 is the dried one. `D` is `dpph_ic50`. `N` is `nfkb_ic50`. `P` is `phenols_100g`. `h₃` is the `moisture` of flower 3.\n\n**Why (1−h₃).** The figures of the dried flower are for its dry weight, without water. In the mix, only (1−h₃) of its weight is that dry part.\n\n**The limits.** A batch passes only if all 3 hold. `F` must be 17 or more, and 21 or less. `K` is rounded to 2 places, then compared: `ROUND(K, 2) = 29`. In `F`, use `K` as it is, not rounded.\n\n**The tests.** `A` comes from the DPPH test. `K` comes from the NF-κB test. `F` counts the phenols. `abts_ic50` is another test, and the limits do not use it.",
-    "text": "一家独立实验室化验了瓶子。这一批必须符合Odile Vernet的限制。限制针对3个数值：`A`、`K`和`F`，由这3种花算出。\n\n**公式里**。1和2是鲜花，3是干花。`D`是`dpph_ic50`。`N`是`nfkb_ic50`。`P`是`phenols_100g`。`h₃`是第3朵花的`moisture`。\n\n**为什么(1−h₃)**。干花的化验数值按干重算，不含水分。放进混合物后，它的重量里只有(1−h₃)是这部分干重。\n\n**限制**。3项全部满足，这一批才算通过。`F`必须为17或以上，21或以下。`K`四舍五入到2位小数再比较：`ROUND(K, 2) = 29`。在`F`里，用原本的`K`，不四舍五入。\n\n**化验**。`A`来自DPPH化验。`K`来自NF-κB化验。`F`算的是酚类。`abts_ic50`是另一项化验，限制不用它。",
+    "source": "An independent lab tested the bottle that was left. The combination of flowers had to meet Odile Vernet's rules and limits. The limits are on 3 figures, `A`, `K` and `F`, from the 3 flowers.\n\n**In the formulas.** 1 and 2 are the fresh flowers, 3 is the dried one. `D` is `dpph_ic50`. `N` is `nfkb_ic50`. `P` is `phenols_100g`. `h₃` is the `moisture` of flower 3.\n\n**Why (1−h₃).** The figures of the dried flower are for its dry weight, without water. In the mix, only (1−h₃) of its weight is that dry part.\n\n**The limits.** A batch passes only if all 3 hold. `F` must be 17 or more, and 21 or less.\n\n**The tests.** `A` comes from the DPPH test. `K` comes from the NF-κB test. `F` counts the phenols. `abts_ic50` is another test, and the limits do not use it.",
+    "text": "一家独立实验室化验了留存的瓶子。花的组合必须符合Odile Vernet的规则和限制。限制涉及来自这3种花的3个数值，`A`、`K`和`F`。\n\n**公式里。**1和2是鲜花，3是干花。`D`是`dpph_ic50`。`N`是`nfkb_ic50`。`P`是`phenols_100g`。`h₃`是第3种花的`moisture`。\n\n**为什么是(1−h₃)。**干花的数值代表其干重，不含水。在混合物中，其重量中只有(1−h₃)是那部分干成分。\n\n**限制。**只有当3项全部成立时，一批才算合格。`F`必须为17或以上，以及21或以下。\n\n**测试。**`A`来自DPPH测试。`K`来自NF-κB测试。`F`计算酚类。`abts_ic50`是另一项测试，限制不使用它。",
     "note": "dossier \"Elixir V\" · document `lab-report` — contentMarkdown",
-    "rev": "bd2d99a85bc4"
+    "rev": "2dad567e4d86"
   },
   {
     "id": "documents[the-formulas]",
@@ -178,10 +170,10 @@
   {
     "id": "documents[three-times]",
     "field": "contentMarkdown",
-    "source": "`FROM flowers AS a, flowers AS b, flowers AS c`\n\nEach flower is paired with every flower, itself included. Keep `a` and `b` `'fresh'`, `c` `'dried'`. Each mix is then on 2 rows: `a` then `b`, and `b` then `a`. When only 1 mix is left, end with `LIMIT 1`.",
-    "text": "`FROM flowers AS a, flowers AS b, flowers AS c`\n\n每种花都和每种花配对，包括它自己。`a`和`b`只留鲜花（`'fresh'`），`c`只留干花（`'dried'`）。这样每种配方占2行：先`a`后`b`，再`b`后`a`。只剩1种配方时，用`LIMIT 1`结尾。",
+    "source": "`FROM flowers AS a, flowers AS b, flowers AS c`\n\nEach flower is paired with every flower, itself included. Keep `a` and `b` `'fresh'`, `c` `'dried'`. `a` is her first fresh flower.",
+    "text": "`FROM flowers AS a, flowers AS b, flowers AS c`\n\n每种花都和每种花配对，包括它自己。保持`a`和`b`为`'fresh'`，`c`为`'dried'`。`a`是她的第一种鲜花。",
     "note": "dossier \"Elixir V\" · document `three-times` — contentMarkdown",
-    "rev": "0c2545f9bbef"
+    "rev": "bfdf15c063e8"
   },
   {
     "id": "documents[how-to-answer]",
@@ -194,10 +186,10 @@
   {
     "id": "documents[how-to-answer]",
     "field": "contentMarkdown",
-    "source": "Once you have found the 3 flowers, type their names yourself. Put each one in single quotes, and name its column:\n\n```sql\nSELECT 'Flower name' AS flower_a,\n  'Flower name' AS flower_b,\n  'Flower name' AS flower_c\n```\n\n`flower_a` and `flower_b` are the 2 fresh flowers, in either order. `flower_c` is the dried one. Run it, then press Verify.",
-    "text": "找到那3种花以后，自己输入它们的名字。每个名字用单引号括起来，再给它的列起个名字：\n\n```sql\nSELECT 'Flower name' AS flower_a,\n  'Flower name' AS flower_b,\n  'Flower name' AS flower_c\n```\n\n`flower_a`和`flower_b`是那2种鲜花，顺序随意。`flower_c`是干花。运行，然后点“核实”。",
+    "source": "Once you have found the 3 flowers, type their names yourself. Put each one in single quotes, and name its column:\n\n```sql\nSELECT 'Flower name' AS flower_a,\n  'Flower name' AS flower_b,\n  'Flower name' AS flower_c\n```",
+    "text": "一旦你找到了这3种花，自己输入它们的名字。将每一个放入单引号中，并命名它的列：\n\n```sql\nSELECT 'Flower name' AS flower_a,\n  'Flower name' AS flower_b,\n  'Flower name' AS flower_c\n```",
     "note": "dossier \"Elixir V\" · document `how-to-answer` — contentMarkdown",
-    "rev": "f3a1d035a982"
+    "rev": "3b737796a635"
   },
   {
     "id": "documents[metro-1123]",
@@ -218,10 +210,10 @@
   {
     "id": "documents[metro-1123-auteuil]",
     "field": "contentMarkdown",
-    "source": "The cause of the fire in Odile Vernet's greenhouses is still unknown. Okonjo Insurance is handling the claim.",
-    "text": "Odile Vernet温室的起火原因目前无人知晓。Okonjo Insurance正在处理理赔。",
+    "source": "The cause of the fire in Odile Vernet's greenhouses is still unknown. One of her coworkers said: \"She always respected the security protocols. Even if one mistake can happen, she can't be the origin of the fire.\" Again, Okonjo Insurance is handling the claim.",
+    "text": "Odile Vernet温室起火的原因仍然未知。她的一位同事说：“她向来遵守安全规程。就算可能会发生一次失误，她也不可能是火灾的起因。”又一次，Okonjo Insurance正在处理理赔。",
     "note": "dossier \"Elixir V\" · document `metro-1123-auteuil` — contentMarkdown",
-    "rev": "8c52c07d522a"
+    "rev": "a2f9b8ba849d"
   },
   {
     "id": "documents[metro-1123-hautin]",
@@ -234,10 +226,10 @@
   {
     "id": "documents[metro-1123-hautin]",
     "field": "contentMarkdown",
-    "source": "The man arrested on 4 November will be tried in the spring for the attack.",
-    "text": "警方11月4日逮捕的男子将于春季因袭击受审。",
+    "source": "The man arrested on 4 November will be tried in the spring for the attack on Ilse Kessler.",
+    "text": "11月4日被捕的男子将于春季因袭击Ilse Kessler受审。",
     "note": "dossier \"Elixir V\" · document `metro-1123-hautin` — contentMarkdown",
-    "rev": "d3dacb000d06"
+    "rev": "7a66078718b8"
   },
   {
     "id": "documents[metro-1123-orsay]",
@@ -250,10 +242,10 @@
   {
     "id": "documents[metro-1123-orsay]",
     "field": "contentMarkdown",
-    "source": "The crown was stolen on 19 November. A man has been charged. The museum says nothing more.",
-    "text": "11月19日王冠失窃。一名男子受到指控。博物馆方面未透露更多信息。",
+    "source": "The crown stolen on 19 November was found a few days later and is now on display again in the museum, with better security protocols.",
+    "text": "11月19日失窃的王冠在数日后寻回，目前已在博物馆重新展出，带有更好的安全规程。",
     "note": "dossier \"Elixir V\" · document `metro-1123-orsay` — contentMarkdown",
-    "rev": "7ad1e53b5c71"
+    "rev": "08515e073eed"
   },
   {
     "id": "documents[metro-1123-mutefone]",
@@ -266,10 +258,10 @@
   {
     "id": "documents[metro-1123-mutefone]",
     "field": "contentMarkdown",
-    "source": "Nobody else reads it. Not even us.",
-    "text": "其他人谁也看不到。连我们也不行。",
+    "source": "Nobody else reads it. Not even us! Secrecy is the real quality!",
+    "text": "没有其他人读它。连我们也不读！保密才是真正的品质！",
     "note": "dossier \"Elixir V\" · document `metro-1123-mutefone` — contentMarkdown",
-    "rev": "0eaee87e1abc"
+    "rev": "2f6d43adc609"
   },
   {
     "id": "csvFiles[flowers]",
@@ -290,18 +282,18 @@
   {
     "id": "steps[the-elixir]",
     "field": "instructions",
-    "source": "Odile Vernet made 1 batch of Elixir V from 3 flowers, and it met her limits. The lab report and her notebook say the rest.",
-    "text": "Odile Vernet用3种花做了1批Elixir V，符合她的限制。其余的写在化验报告和她的笔记本里。",
+    "source": "Odile Vernet made 1 bottle of Elixir V from 3 flowers. The lab report and her notebook provide some information about how she made it.",
+    "text": "Odile Vernet用3种花做了1瓶Elixir V。化验报告和她的笔记本提供了一些关于她是怎样做出来的信息。",
     "note": "dossier \"Elixir V\" · checkpoint 1/1 \"The Elixir\" — instructions",
-    "rev": "75f09054e299"
+    "rev": "7e43d1062c5f"
   },
   {
     "id": "steps[the-elixir]",
     "field": "expectedResult",
-    "source": "First, search `flowers` and find her mix. Then give me only the 3 names, in 1 row: `flower_a`, `flower_b` and `flower_c`.",
-    "text": "先查`flowers`，找出她的配方。然后只给我那3个名字，放在1行里：`flower_a`、`flower_b`和`flower_c`。",
+    "source": "First, search `flowers` and find her mix. Then give me only the 3 flowers' names.",
+    "text": "先查`flowers`并找出她的混合物。然后只给我那3种花的名字。",
     "note": "dossier \"Elixir V\" · checkpoint 1/1 \"The Elixir\" — expectedResult",
-    "rev": "6073c70594b2"
+    "rev": "20ea0976e7aa"
   },
   {
     "id": "steps[the-elixir]",
@@ -314,18 +306,18 @@
   {
     "id": "steps[the-elixir]",
     "field": "lead",
-    "source": "Start with the lab report, formulas and limits. More than 1 mix meets them. Then check each flower's `season`. 2 rows remain: one mix, in 2 orders. Keep 1.",
-    "text": "从化验报告、公式和限制开始。符合条件的配方不止1种。然后查每种花的`season`。还剩2行：同一种配方，2种顺序。留1行。",
+    "source": "You can start with the lab report, formulas and limits, then apply each rule until you have only one solution left.",
+    "text": "你可以从化验报告、公式和限制开始，然后套用每条规则，直到你只剩下1个解。",
     "note": "dossier \"Elixir V\" · checkpoint 1/1 \"The Elixir\" — lead",
-    "rev": "5828167f6309"
+    "rev": "5d9cc459cd4b"
   },
   {
     "id": "closing[the-key]",
     "field": "say",
-    "source": "The bottle met the limits: 3 flowers, 2 `fresh` and 1 `dried`.",
-    "text": "瓶子符合限制：3种花，2种鲜花（`fresh`），1种干花（`dried`）。",
+    "source": "You found it! Your solution met the limits!",
+    "text": "你找到了！你的解法符合限制！",
     "note": "dossier \"Elixir V\" · Reyes's closing, shot 1/3, said after the last stamp — say",
-    "rev": "855b7fa867f4"
+    "rev": "61d74bf4cb7a"
   },
   {
     "id": "closing[july]",
@@ -338,25 +330,25 @@
   {
     "id": "closing[the-three]",
     "field": "say",
-    "source": "`German Chamomile`, `Lemon Balm`, `True Lavender`. The foundation can make Elixir V again.",
-    "text": "`German Chamomile`、`Lemon Balm`、`True Lavender`。基金会又能配制Elixir V了。",
+    "source": "`Lemon Balm`, `German Chamomile`, `True Lavender`. Thanks to you, the foundation can make Elixir V again. Congrats, Scientific Detective!",
+    "text": "`Lemon Balm`、`German Chamomile`、`True Lavender`。多亏了你，基金会又能配制Elixir V了。恭喜，科学侦探！",
     "note": "dossier \"Elixir V\" · Reyes's closing, shot 3/3, said after the last stamp — say",
-    "rev": "789de22a3843"
+    "rev": "2bffc799fd99"
   },
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "The limits → `flowers`, 3 at a time → the mixes that meet them.",
-    "text": "限制 → `flowers`，每次3种 → 符合限制的混合配方。",
+    "source": "The rules → `flowers`, 3 at a time → the mixes that meet them.",
+    "text": "规则 → `flowers`，一次3种 → 符合它们的混合物。",
     "note": "dossier \"Elixir V\" · the cleared sheet's chain, step 1/2 — text",
-    "rev": "e67390d41016"
+    "rev": "39132c3c00f5"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "Made 5 July → `flowers.season` → 1 mix: `German Chamomile`, `Lemon Balm`, `True Lavender`.",
-    "text": "7月5日配制 → `flowers.season` → 1种配方：`German Chamomile`、`Lemon Balm`、`True Lavender`。",
+    "source": "Made 5 July → `flowers.season` → first fresh flower `Lamiaceae` → 1 mix: `Lemon Balm`, `German Chamomile`, `True Lavender`.",
+    "text": "7月5日配制 → `flowers.season` → 第一种鲜花`Lamiaceae` → 1种混合物：`Lemon Balm`、`German Chamomile`、`True Lavender`。",
     "note": "dossier \"Elixir V\" · the cleared sheet's chain, step 2/2 — text",
-    "rev": "e1d0806ed1bc"
+    "rev": "ab7b7edffd8d"
   }
 ]

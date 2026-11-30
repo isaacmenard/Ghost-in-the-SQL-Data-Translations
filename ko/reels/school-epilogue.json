@@ -58,10 +58,10 @@
   {
     "id": "E1-call",
     "field": "text",
-    "source": "20:58, a call from `LINE 4417`. The first witness saw flames at 21:12. That's 14 minutes after the call.",
-    "text": "20:58, `LINE 4417`에서 걸려온 전화. 최초 목격자가 불길을 본 시각은 21:12다. 전화가 오고 14분 뒤지.",
+    "source": "20:58, a call from `LINE 4417`. The first witness saw the fire start at 21:12. This call was 14 minutes earlier.",
+    "text": "20:58, `LINE 4417`에서 온 신고. 첫 목격자가 불이 나는 걸 본 건 21:12다. 이 신고가 14분 빨랐다.",
     "note": "reel school-epilogue, beat 1/16 · the line itself · speaker Detective Reyes",
-    "rev": "6ceafeedb6f2"
+    "rev": "955f051ecc18"
   },
   {
     "id": "E1-call",
@@ -82,10 +82,10 @@
   {
     "id": "E2-room",
     "field": "text",
-    "source": "From 18:00 to 22:00, `LINE 4417` is the telephone in the `Lodge`. The call was made from there.",
-    "text": "18:00부터 22:00까지 `LINE 4417`은 관리실(`Lodge`)의 전화기다. 전화는 거기서 걸려왔어.",
+    "source": "You managed to find that from 18:00 to 22:00, `LINE 4417` is the telephone in the `Lodge`. We know that the call was made from there.",
+    "text": "18:00부터 22:00까지 `LINE 4417`이 관리실(`Lodge`) 전화라는 걸 네가 찾아냈다. 신고는 거기서 걸려 왔다.",
     "note": "reel school-epilogue, beat 2/16 · the line itself · speaker Detective Reyes",
-    "rev": "3a0138cd1d69"
+    "rev": "947b7b384e27"
   },
   {
     "id": "E2-room",
@@ -106,10 +106,10 @@
   {
     "id": "E3-pell",
     "field": "text",
-    "source": "The last one into the `Lodge` before the call was Victor Pell, the caretaker. 20:44.",
-    "text": "전화가 오기 전 마지막으로 관리실(`Lodge`)에 들어간 인물은 관리인(`Caretaker`) Victor Pell이다. 20:44.",
+    "source": "The last one who entered the `Lodge` before the call was Victor Pell, the caretaker. He entered at 20:44.",
+    "text": "신고 전에 마지막으로 관리실(`Lodge`)에 들어간 사람은 관리인(`Caretaker`) Victor Pell이다. 20:44에 들어갔다.",
     "note": "reel school-epilogue, beat 3/16 · the line itself · speaker Detective Reyes",
-    "rev": "b5b214fa1bde"
+    "rev": "7b666968e49b"
   },
   {
     "id": "E3-pell",
@@ -154,10 +154,10 @@
   {
     "id": "E3-said",
     "field": "text",
-    "source": "When we asked him, he said it wasn't him. Only his usual round: the `Gym`, then the `Science Wing`.",
-    "text": "우리가 캐물었을 때, 그자는 자기가 한 짓이 아니라고 했어. 그저 평소 돌던 순찰뿐이었다고. 체육관(`Gym`), 그다음엔 과학관(`Science Wing`).",
+    "source": "Then you found Victor Pell, but when we asked him, he said it wasn't him. He only made his usual round: the `Gym`, then the `Science Wing`.",
+    "text": "그렇게 Victor Pell을 찾았지. 그런데 물어보니 자기가 아니라더군. 평소처럼 순찰만 돌았다고 했다. 체육관(`Gym`), 그다음 과학관(`Science Wing`).",
     "note": "reel school-epilogue, beat 5/16 · the line itself · speaker Detective Reyes",
-    "rev": "1988be42fb09"
+    "rev": "11eae525e831"
   },
   {
     "id": "E3-said",
@@ -178,10 +178,10 @@
   {
     "id": "E3-boiler",
     "field": "text",
-    "source": "No badge at the `Gym` that evening. He badged into the `Boiler Room` at 20:35. That's where the white spirit is kept.",
-    "text": "그날 저녁 체육관(`Gym`)에는 출입 기록이 없다. 그자는 20:35에 보일러실(`Boiler Room`)에 출입증을 찍었다. 시너를 보관하는 곳이다.",
+    "source": "But he lied. You managed to find that he went into the `Boiler Room` at 20:35. That's exactly where the white spirit is kept.",
+    "text": "하지만 거짓말이었다. 그가 20:35에 보일러실(`Boiler Room`)에 들어간 걸 네가 찾아냈지. 바로 시너를 보관하는 곳이다.",
     "note": "reel school-epilogue, beat 6/16 · the line itself · speaker Detective Reyes",
-    "rev": "a5ef1cc215ff"
+    "rev": "ee6b41b11b4a"
   },
   {
     "id": "E3-boiler",
@@ -202,10 +202,10 @@
   {
     "id": "E4-confessed",
     "field": "text",
-    "source": "Victor Pell confessed. A man paid him in cash to burn the science wing.",
-    "text": "Victor Pell은 자백했다. 어떤 남자가 과학관(`Science Wing`)을 태우라며 현금을 쥐여줬다고 하더군.",
+    "source": "And after that proof, Victor Pell confessed. A man paid him in cash to burn the science wing.",
+    "text": "그 증거를 내밀자 Victor Pell이 자백했다. 어떤 남자가 과학관(`Science Wing`)을 태우라고 현금을 줬다더군.",
     "note": "reel school-epilogue, beat 7/16 · the line itself · speaker Detective Reyes",
-    "rev": "cbde1bba6b52"
+    "rev": "fa82fb009e1f"
   },
   {
     "id": "E4-confessed",
@@ -226,10 +226,10 @@
   {
     "id": "E4-envelope",
     "field": "text",
-    "source": "His words: \"A man came to the lodge on Monday morning. He left an envelope of cash.\"",
-    "text": "그자의 말은 이랬다. “월요일 아침에 한 남자가 관리실(`Lodge`)로 찾아왔다. 현금이 든 봉투를 두고 갔다.”",
+    "source": "He said: \"A man came to the lodge on Monday morning and he left an envelope of cash with a message.\"",
+    "text": "그자는 이렇게 말했다. “월요일 아침에 어떤 남자가 관리실(`Lodge`)에 와서 현금 봉투와 쪽지를 두고 갔어요.”",
     "note": "reel school-epilogue, beat 8/16 · the line itself · speaker Detective Reyes",
-    "rev": "1c9e880bdf16"
+    "rev": "69e163ddebbe"
   },
   {
     "id": "E4-envelope",
@@ -250,10 +250,10 @@
   {
     "id": "E4-photos",
     "field": "text",
-    "source": "\"There were photos of my daughter in it too. If I said no, he could hurt her.\"",
-    "text": "“그 안에는 내 딸 사진도 들어 있었다. 내가 거절하면 그놈이 그 애를 해칠 수도 있었다.”",
+    "source": "\"There were photos of my daughter in it. If I refused, who knows what could happen to her?\"",
+    "text": "“봉투 안에 제 딸 사진이 있었어요. 거절하면 딸한테 무슨 일이 생길지 누가 알겠어요?”",
     "note": "reel school-epilogue, beat 9/16 · the line itself · speaker Detective Reyes",
-    "rev": "e9e57e1f7f26"
+    "rev": "a73f0f753219"
   },
   {
     "id": "E4-photos",
@@ -274,10 +274,10 @@
   {
     "id": "E4-job",
     "field": "text",
-    "source": "\"Burn the science wing at night, when it's empty. Nobody gets hurt. That was what we agreed.\"",
-    "text": "“밤에 아무도 없을 때 과학관(`Science Wing`)을 태워라. 다치는 사람은 없다. 그게 우리가 합의한 거였다.”",
+    "source": "\"Burn the science wing at night, wait for it to be empty. I want nobody to get hurt, just destruction. That was what he wrote.\"",
+    "text": "“「밤에 과학관(`Science Wing`)이 빌 때를 기다렸다가 태워라. 아무도 다치면 안 된다. 부수기만 해라.」 그 남자가 그렇게 썼어요.”",
     "note": "reel school-epilogue, beat 10/16 · the line itself · speaker Detective Reyes",
-    "rev": "246c46224af7"
+    "rev": "4c350ff1635b"
   },
   {
     "id": "E4-job",
@@ -298,10 +298,10 @@
   {
     "id": "E4-spirit",
     "field": "text",
-    "source": "\"20:35. The boiler room. I took the school's white spirit.\"",
-    "text": "“20:35. 보일러실(`Boiler Room`). 학교 시너를 가져왔다.”",
+    "source": "\"Then I took the school's white spirit, and you know the rest.\"",
+    "text": "“그래서 학교 시너를 가져갔어요. 나머지는 아시잖아요.”",
     "note": "reel school-epilogue, beat 11/16 · the line itself · speaker Detective Reyes",
-    "rev": "c00b6d7028c5"
+    "rev": "5bde3b0710b6"
   },
   {
     "id": "E4-spirit",
@@ -322,10 +322,10 @@
   {
     "id": "E4-call",
     "field": "text",
-    "source": "\"I started the fire and went back to the lodge. At 20:58 I phoned the emergency line myself.\"",
-    "text": "“불을 지르고 관리실(`Lodge`)로 돌아갔다. 20:58에 내가 직접 긴급 신고 전화를 걸었다.”",
+    "source": "\"But I realised that if I called the emergency services before anyone saw the fire, the damage would be limited, so I called first. That wasn't part of the deal. Please don't let anyone know that. I want to protect my family.\"",
+    "text": "“그런데 누가 불을 보기 전에 긴급 신고를 하면 피해가 줄겠다는 생각이 들었어요. 그래서 제가 먼저 전화했어요. 그건 약속에 없던 일이에요. 제발 아무한테도 알리지 마세요. 가족을 지키고 싶어요.”",
     "note": "reel school-epilogue, beat 12/16 · the line itself · speaker Detective Reyes",
-    "rev": "79d9e0d4af27"
+    "rev": "b45c59a08342"
   },
   {
     "id": "E4-call",
@@ -346,10 +346,10 @@
   {
     "id": "E4-why",
     "field": "text",
-    "source": "\"I wanted it to burn. Not to kill anyone.\"",
-    "text": "“불만 지르려 했다. 사람을 죽이려던 게 아니다.”",
+    "source": "\"I promise, I didn't want to kill anyone.\"",
+    "text": "“맹세해요, 아무도 죽이고 싶지 않았어요.”",
     "note": "reel school-epilogue, beat 13/16 · the line itself · speaker Detective Reyes",
-    "rev": "6bca03dfbea5"
+    "rev": "a5324c3f0002"
   },
   {
     "id": "E4-why",
@@ -370,10 +370,10 @@
   {
     "id": "E5-insurer",
     "field": "text",
-    "source": "He doesn't know that man's name. He only knows the money came from Okonjo Insurance.",
-    "text": "그 남자의 이름은 모른다. 돈이 Okonjo Insurance에서 나왔다는 사실만 알 뿐이지.",
+    "source": "He doesn't know the name of the man who sent the letter, but it was signed 'Okonjo'.",
+    "text": "쪽지를 보낸 남자의 이름은 모른다더군. 하지만 서명은 “Okonjo”였다.",
     "note": "reel school-epilogue, beat 14/16 · the line itself · speaker Detective Reyes",
-    "rev": "4c139242b27a"
+    "rev": "d429b4bcbe40"
   },
   {
     "id": "E5-insurer",
@@ -418,10 +418,10 @@
   {
     "id": "E7-name",
     "field": "text",
-    "source": "I know that name.",
-    "text": "아는 이름이군.",
+    "source": "I know that name...",
+    "text": "아는 이름인데...",
     "note": "reel school-epilogue, beat 16/16 · the line itself · speaker Detective Reyes",
-    "rev": "575b1ff75517"
+    "rev": "5532b599e9ec"
   },
   {
     "id": "E7-name",

@@ -2,50 +2,50 @@
   {
     "id": "C1-envelope",
     "field": "goal",
-    "source": "Open the case mail.",
-    "text": "Die Fallpost öffnen.",
+    "source": "Open this document.",
+    "text": "Dieses Dokument öffnen.",
     "note": "lesson board-tour, beat 1/11 · difficulty 1",
-    "rev": "dd88c9329a30"
+    "rev": "e08ef9215d87"
   },
   {
     "id": "C1-envelope",
     "field": "coach",
-    "source": "Everything we have is in the case mail. Open it.",
-    "text": "Alles, was wir haben, ist in der Fallpost. Öffne sie.",
-    "note": "lesson board-tour, beat 1/11 · difficulty 1 · goal: Open the case mail.",
-    "rev": "f80661209459"
+    "source": "This is the case envelope. Open it.",
+    "text": "Das ist die Fallpost. Öffne sie.",
+    "note": "lesson board-tour, beat 1/11 · difficulty 1 · goal: Open this document.",
+    "rev": "77ef5f5f4e08"
   },
   {
     "id": "C2-dealt",
     "field": "goal",
-    "source": "Your board.",
-    "text": "Deine Ermittlungswand.",
+    "source": "The board.",
+    "text": "Die Pinnwand.",
     "note": "lesson board-tour, beat 2/11",
-    "rev": "cad5f748bb84"
+    "rev": "eb2770fd529c"
   },
   {
     "id": "C3-name-it",
     "field": "goal",
-    "source": "What came out of the envelope.",
-    "text": "Was aus dem Umschlag kam.",
+    "source": "Check what came out of the envelope.",
+    "text": "Nachsehen, was in der Fallpost war.",
     "note": "lesson board-tour, beat 3/11",
-    "rev": "c96a11c51036"
+    "rev": "bd425b274dd5"
   },
   {
     "id": "C4-pan",
     "field": "goal",
-    "source": "Look around the board.",
-    "text": "Sich an der Wand umsehen.",
+    "source": "Try to move and look around the board.",
+    "text": "Die Pinnwand verschieben und sich umsehen.",
     "note": "lesson board-tour, beat 4/11 · difficulty 3",
-    "rev": "69b867a38e50"
+    "rev": "b228ff4a9497"
   },
   {
     "id": "C4-pan",
     "field": "coach",
-    "source": "Hold `Space` and drag. The board is wider than the screen.",
-    "text": "`Space` halten und ziehen. Die Wand ist breiter als der Bildschirm.",
-    "note": "lesson board-tour, beat 4/11 · difficulty 3 · goal: Look around the board.",
-    "rev": "3952178b248a"
+    "source": "Move the camera by holding `Space` or the mouse wheel, and dragging.",
+    "text": "Halte `Space` oder das Mausrad gedrückt und ziehe, um die Kamera zu bewegen.",
+    "note": "lesson board-tour, beat 4/11 · difficulty 3 · goal: Try to move and look around the board.",
+    "rev": "3a1cb0c9e648"
   },
   {
     "id": "C5-zoom",
@@ -58,50 +58,50 @@
   {
     "id": "C5-zoom",
     "field": "coach",
-    "source": "Hold `Ctrl` and scroll. On a trackpad, pinch.",
-    "text": "`Ctrl` halten und das Rad drehen. Auf dem Trackpad die Finger zusammenziehen oder spreizen.",
+    "source": "To zoom in and out, hold `Ctrl` and scroll. On a trackpad, pinch.",
+    "text": "Zum Zoomen halte `Ctrl` gedrückt und scrolle. Auf dem Trackpad ziehst du die Finger zusammen oder spreizt sie.",
     "note": "lesson board-tour, beat 5/11 · difficulty 2 · goal: Zoom in and out.",
-    "rev": "1bbc4d1a3705"
+    "rev": "bbcfba0c75dd"
   },
   {
     "id": "C6-settle",
     "field": "goal",
-    "source": "This is your board. You can reach all of it.",
-    "text": "Das ist deine Wand. Du kommst überall hin.",
+    "source": "This is your board now.",
+    "text": "Das ist jetzt deine Pinnwand.",
     "note": "lesson board-tour, beat 6/11",
-    "rev": "50703f5ae669"
+    "rev": "b8c0f5f98281"
   },
   {
     "id": "C7-brief",
     "field": "goal",
-    "source": "The briefing.",
-    "text": "Das Briefing.",
+    "source": "Here is the briefing, same as before.",
+    "text": "Hier ist das Briefing, wie vorhin.",
     "note": "lesson board-tour, beat 7/11",
-    "rev": "0e009cc7ea76"
+    "rev": "6be1d1cb5014"
   },
   {
     "id": "C8-header",
     "field": "goal",
-    "source": "The checkpoints, and where you are in them.",
-    "text": "Die Kontrollpunkte, und wo du gerade stehst.",
+    "source": "Here are the checkpoints, same as before.",
+    "text": "Hier sind die Kontrollpunkte, wie vorhin.",
     "note": "lesson board-tour, beat 8/11 · speaker Detective Reyes",
-    "rev": "bcf73fd82ede"
+    "rev": "29678ece30cc"
   },
   {
     "id": "C8-header",
     "field": "sayName",
     "source": "Detective Reyes",
     "text": "Inspektor Reyes",
-    "note": "lesson board-tour, beat 8/11 · speaker Detective Reyes · goal: The checkpoints, and where you are in them.",
+    "note": "lesson board-tour, beat 8/11 · speaker Detective Reyes · goal: Here are the checkpoints, same as before.",
     "rev": "43c2841a616c"
   },
   {
     "id": "C8-header",
     "field": "say",
-    "source": "Every checkpoint on this file, up here.",
-    "text": "Jeder Kontrollpunkt zu dieser Akte, hier oben.",
-    "note": "lesson board-tour, beat 8/11 · speaker Detective Reyes · goal: The checkpoints, and where you are in them.",
-    "rev": "21755d40ade4"
+    "source": "Here are the checkpoints, same as before.",
+    "text": "Hier sind die Kontrollpunkte, wie vorhin.",
+    "note": "lesson board-tour, beat 8/11 · speaker Detective Reyes · goal: Here are the checkpoints, same as before.",
+    "rev": "29678ece30cc"
   },
   {
     "id": "C9-dossier",
@@ -114,10 +114,10 @@
   {
     "id": "C9-dossier",
     "field": "coach",
-    "source": "Every checkpoint, and the one you are on. The same brief you read in the window.",
-    "text": "Jeder Kontrollpunkt, und der, an dem du gerade sitzt. Derselbe Auftrag, den du im Fenster liest.",
+    "source": "You already know that window.",
+    "text": "Das Fenster kennst du schon.",
     "note": "lesson board-tour, beat 9/11 · goal: The case file.",
-    "rev": "73661418045a"
+    "rev": "e9956c231e86"
   },
   {
     "id": "C11-console",
@@ -130,17 +130,17 @@
   {
     "id": "C12-fit",
     "field": "goal",
-    "source": "Frame the whole board.",
-    "text": "Die ganze Wand ins Bild setzen.",
+    "source": "Reset zoom.",
+    "text": "Zoom zurücksetzen.",
     "note": "lesson board-tour, beat 11/11 · difficulty 1",
-    "rev": "c4284db4cb9c"
+    "rev": "ecdd310ac9d1"
   },
   {
     "id": "C12-fit",
     "field": "coach",
-    "source": "Your board holds more papers now. This shows the whole board.",
-    "text": "An deiner Wand hängen jetzt mehr Papiere. Das hier zeigt die ganze Wand.",
-    "note": "lesson board-tour, beat 11/11 · difficulty 1 · goal: Frame the whole board.",
-    "rev": "0d46225c23ab"
+    "source": "Click here to get a clear view of the case.",
+    "text": "Klick hier, dann hast du den ganzen Fall wieder im Blick.",
+    "note": "lesson board-tour, beat 11/11 · difficulty 1 · goal: Reset zoom.",
+    "rev": "8709a93e4768"
   }
 ]

@@ -25,19 +25,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "Before the first case: the fire, and the table of every emergency in Paris.",
-    "text": "Avant la première enquête : l’incendie, et la table qui contient chaque urgence à Paris.",
-    "note": "dossier \"One Year, One Table\" · the dossier's own summary",
-    "rev": "334b49e62b00"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "30 seconds, no typing. Reyes names the fire and the table.",
-    "text": "30 secondes, sans toucher au clavier. Reyes nomme l’incendie et la table.",
+    "source": "Before the first case: the fire, and the table of every emergency in Paris.\n\n30 seconds, no typing. Reyes names the fire and the table.",
+    "text": "Avant la première enquête : l’incendie, et la table qui contient chaque urgence à Paris.\n\n30 secondes, sans toucher au clavier. Reyes nomme l’incendie et la table.",
     "note": "dossier \"One Year, One Table\" · the dossier's own pitchMarkdown",
-    "rev": "75bf639ce343"
+    "rev": "7f2f234b5493"
   },
   {
     "id": "newsletter",

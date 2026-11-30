@@ -25,19 +25,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "Before the door log: 3 attacks in one week, and the table that recorded every badge.",
-    "text": "门禁记录之前：一周3起袭击，以及记录每张门禁卡的表。",
-    "note": "dossier \"Three Back Rooms\" · the dossier's own summary",
-    "rev": "e6d645f9f364"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "1 minute, no typing. Reyes names the 3 attacks and hands over the door log.",
-    "text": "1分钟，不用敲字。雷耶斯点出这3起袭击，递过门禁记录。",
+    "source": "Before the door log: 3 attacks in one week, and the table that recorded every badge.\n\n1 minute, no typing. Reyes names the 3 attacks and hands over the door log.",
+    "text": "门禁记录之前：一周3起袭击，以及记录每张门禁卡的表。\n\n1分钟，不用敲字。雷耶斯点出这3起袭击，递过门禁记录。",
     "note": "dossier \"Three Back Rooms\" · the dossier's own pitchMarkdown",
-    "rev": "a66c5b21350d"
+    "rev": "bf84b908ab60"
   },
   {
     "id": "newsletter",

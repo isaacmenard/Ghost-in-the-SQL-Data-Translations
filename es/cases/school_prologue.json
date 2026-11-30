@@ -25,19 +25,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "Before the first case: the fire, and the table of every emergency in Paris.",
-    "text": "Antes del primer expediente: el incendio y la tabla de todas las emergencias de París.",
-    "note": "dossier \"One Year, One Table\" · the dossier's own summary",
-    "rev": "334b49e62b00"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "30 seconds, no typing. Reyes names the fire and the table.",
-    "text": "30 segundos, sin teclear. Reyes presenta el incendio y la tabla.",
+    "source": "Before the first case: the fire, and the table of every emergency in Paris.\n\n30 seconds, no typing. Reyes names the fire and the table.",
+    "text": "Antes del primer expediente: el incendio y la tabla de todas las emergencias de París.\n\n30 segundos, sin teclear. Reyes presenta el incendio y la tabla.",
     "note": "dossier \"One Year, One Table\" · the dossier's own pitchMarkdown",
-    "rev": "75bf639ce343"
+    "rev": "7f2f234b5493"
   },
   {
     "id": "newsletter",

@@ -42,10 +42,10 @@
   {
     "id": "K1-room",
     "field": "text",
-    "source": "So it was the `Lodge`. Somebody was in it at 20:58.",
-    "text": "Era la guardiola (`Lodge`), allora. C’era qualcuno dentro alle 20:58.",
+    "source": "You found it! The `Lodge`! Let's find who was there at 20:58.",
+    "text": "L’hai trovata! La guardiola (`Lodge`)! Vediamo chi c’era alle 20:58.",
     "note": "reel school-lodge-intro, beat 1/3 · the line itself · speaker Detective Reyes",
-    "rev": "d20415476d38"
+    "rev": "f31456ade59d"
   },
   {
     "id": "K1-room",
@@ -66,10 +66,10 @@
   {
     "id": "K1-doors",
     "field": "text",
-    "source": "There's a badge reader on every door. The school sent us every swipe since Monday.",
-    "text": "C’è un lettore di badge su ogni porta. La scuola ci ha mandato ogni passaggio da lunedì.",
+    "source": "There's a badge reader on every door. We will use it to know who made that call from that room.",
+    "text": "C’è un lettore di badge su ogni porta. Ci servirà per sapere chi ha fatto quella chiamata da quella stanza.",
     "note": "reel school-lodge-intro, beat 2/3 · the line itself · speaker Detective Reyes",
-    "rev": "9722d8928323"
+    "rev": "80a7c074276a"
   },
   {
     "id": "K1-doors",
@@ -90,10 +90,10 @@
   {
     "id": "K1-handoff",
     "field": "text",
-    "source": "Find who was in there. A name, and the time they went in.",
-    "text": "Trova chi c’era dentro. Un nome, e l’ora di entrata.",
+    "source": "Find and tell me who was there. This time, I want a name.",
+    "text": "Trova chi c’era e dimmelo. Stavolta voglio un nome.",
     "note": "reel school-lodge-intro, beat 3/3 · the line itself · speaker Detective Reyes",
-    "rev": "e42900a0a6f2"
+    "rev": "e537fcf6ca7a"
   },
   {
     "id": "K1-handoff",

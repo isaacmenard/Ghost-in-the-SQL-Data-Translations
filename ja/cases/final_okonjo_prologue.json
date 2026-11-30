@@ -25,19 +25,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "Before the tables: the shop on the crew's map, and the claims of Okonjo Insurance.",
-    "text": "テーブルの確認前に。犯行グループの地図にあった店と、オコンジョ保険会社への保険金請求。",
-    "note": "dossier \"The Kit\" · the dossier's own summary",
-    "rev": "8603242ceea0"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "1 minute, no typing. Reyes shows where K's kit was ready, and the 2 brothers.",
-    "text": "1分、入力なし。レイエスがKの道具の調達場所と、2人の兄弟を示す。",
+    "source": "Before the tables: the shop on the crew's map, and the claims of Okonjo Insurance.\n\n1 minute, no typing. Reyes shows where K's kit was ready, and the 2 brothers.",
+    "text": "テーブルの確認前に。犯行グループの地図にあった店と、オコンジョ保険会社への保険金請求。\n\n1分、入力なし。レイエスがKの道具の調達場所と、2人の兄弟を示す。",
     "note": "dossier \"The Kit\" · the dossier's own pitchMarkdown",
-    "rev": "6dffc7a104d4"
+    "rev": "d96cc8f6271c"
   },
   {
     "id": "newsletter",

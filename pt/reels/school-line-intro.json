@@ -42,10 +42,10 @@
   {
     "id": "L1-call",
     "field": "text",
-    "source": "LINE 4417. I can't send a police car to a line number.",
-    "text": "LINE 4417. Não posso mandar uma viatura para um número de linha.",
+    "source": "LINE 4417. Unfortunately, I can't send a police car to a line number. We need something more precise.",
+    "text": "LINE 4417. Infelizmente, não dá para mandar uma viatura para um número de linha. A gente precisa de algo mais preciso.",
     "note": "reel school-line-intro, beat 1/3 · the line itself · speaker Detective Reyes",
-    "rev": "c3c6a1fb36fa"
+    "rev": "17ca5d61b84d"
   },
   {
     "id": "L1-call",
@@ -66,10 +66,10 @@
   {
     "id": "L1-register",
     "field": "text",
-    "source": "The telephone company sent us its register. Every line it bills, and the room its telephone is in.",
-    "text": "A companhia telefônica nos mandou o registro. Cada linha faturada e a sala onde fica o telefone.",
+    "source": "The telephone company sent us its table. We should be able to match the line number with its subscriber.",
+    "text": "A companhia telefônica mandou a tabela para a gente. A gente deve conseguir cruzar o número da linha com o assinante.",
     "note": "reel school-line-intro, beat 2/3 · the line itself · speaker Detective Reyes",
-    "rev": "6107ecfad4f1"
+    "rev": "86654de7e8ed"
   },
   {
     "id": "L1-register",
@@ -90,10 +90,10 @@
   {
     "id": "L1-handoff",
     "field": "text",
-    "source": "Match the register to the calls. I want the room each call was made from.",
-    "text": "Cruza o registro com as chamadas. Quero a sala de onde veio cada chamada.",
+    "source": "First, try to make a query that matches the line number with its subscriber. Because these are business numbers, we also have the room.",
+    "text": "Primeiro, tenta montar uma consulta que cruze o número da linha com o assinante. Como são números comerciais, a gente também tem a sala.",
     "note": "reel school-line-intro, beat 3/3 · the line itself · speaker Detective Reyes",
-    "rev": "9f3636987c2a"
+    "rev": "4276ce23cd0e"
   },
   {
     "id": "L1-handoff",

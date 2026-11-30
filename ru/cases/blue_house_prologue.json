@@ -25,19 +25,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "Before the shop's sales: 5 houses painted blue, and 1 pot.",
-    "text": "До таблицы продаж: 5 домов, покрашенных в синий цвет, и 1 банка.",
-    "note": "dossier \"Blue on Sunday\" · the dossier's own summary",
-    "rev": "6d176f51ddca"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "1 minute, no typing. Reyes shows 2 of the 5 houses, and the pot.",
-    "text": "1 минута, без ввода. Рейес показывает 2 из 5 домов и банку.",
+    "source": "Before the shop's sales: 5 houses painted blue, and 1 pot.\n\n1 minute, no typing. Reyes shows 2 of the 5 houses, and the pot.",
+    "text": "До таблицы продаж: 5 домов, покрашенных в синий цвет, и 1 банка.\n\n1 минута, без ввода. Рейес показывает 2 из 5 домов и банку.",
     "note": "dossier \"Blue on Sunday\" · the dossier's own pitchMarkdown",
-    "rev": "31582509e5b6"
+    "rev": "6065bada30b7"
   },
   {
     "id": "newsletter",

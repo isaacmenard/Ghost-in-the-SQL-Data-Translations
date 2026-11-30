@@ -52,23 +52,23 @@
     "field": "name",
     "source": "Detective Reyes",
     "text": "레이에스 형사",
-    "note": "reel orsay-prologue, beat 1/7 · the byline · speaker Detective Reyes",
+    "note": "reel orsay-prologue, beat 1/5 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "O1-crown",
     "field": "text",
-    "source": "Musee d'Orsay, Thursday. The exhibition opens tonight at 20:00, with a crown on show.",
-    "text": "Musee d'Orsay, 목요일. 오늘 밤 20:00에 전시가 개막하며, 왕관이 전시된다.",
-    "note": "reel orsay-prologue, beat 1/7 · the line itself · speaker Detective Reyes",
-    "rev": "2b9cec2e0597"
+    "source": "This evening at the Musee d'Orsay, a big exhibition opens at 20:00, with a famous crown on show.",
+    "text": "오늘 저녁 Musee d'Orsay에서 20:00에 대형 전시가 열리고, 유명한 왕관이 전시된다.",
+    "note": "reel orsay-prologue, beat 1/5 · the line itself · speaker Detective Reyes",
+    "rev": "79e920075cba"
   },
   {
     "id": "O1-crown",
     "field": "subject",
     "source": "THE CROWN",
     "text": "왕관",
-    "note": "reel orsay-prologue, beat 1/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "note": "reel orsay-prologue, beat 1/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "e9bae01d4061"
   },
   {
@@ -76,47 +76,23 @@
     "field": "name",
     "source": "Detective Reyes",
     "text": "레이에스 형사",
-    "note": "reel orsay-prologue, beat 2/7 · the byline · speaker Detective Reyes",
+    "note": "reel orsay-prologue, beat 2/5 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "O1-locked",
     "field": "text",
-    "source": "17:30, it was locked in its case, in the `Reserve`.",
-    "text": "17:30, 수장고(`Reserve`) 진열장에 잠겨 있었다.",
-    "note": "reel orsay-prologue, beat 2/7 · the line itself · speaker Detective Reyes",
-    "rev": "415603b03f32"
+    "source": "But they called us at 18:50, because someone stole it.",
+    "text": "하지만 누군가 그것을 훔쳤기 때문에 그들은 18:50에 우리에게 전화했다.",
+    "note": "reel orsay-prologue, beat 2/5 · the line itself · speaker Detective Reyes",
+    "rev": "8a8bb0d40928"
   },
   {
     "id": "O1-locked",
     "field": "subject",
     "source": "THE CROWN",
     "text": "왕관",
-    "note": "reel orsay-prologue, beat 2/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "e9bae01d4061"
-  },
-  {
-    "id": "O1-empty",
-    "field": "name",
-    "source": "Detective Reyes",
-    "text": "레이에스 형사",
-    "note": "reel orsay-prologue, beat 3/7 · the byline · speaker Detective Reyes",
-    "rev": "43c2841a616c"
-  },
-  {
-    "id": "O1-empty",
-    "field": "text",
-    "source": "18:40, a guard went to fetch it. Empty.",
-    "text": "18:40, 경비원(`Security Guard`)이 가지러 갔다. 텅 비어 있었다.",
-    "note": "reel orsay-prologue, beat 3/7 · the line itself · speaker Detective Reyes",
-    "rev": "b972a3620fa5"
-  },
-  {
-    "id": "O1-empty",
-    "field": "subject",
-    "source": "THE CROWN",
-    "text": "왕관",
-    "note": "reel orsay-prologue, beat 3/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "note": "reel orsay-prologue, beat 2/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "e9bae01d4061"
   },
   {
@@ -124,47 +100,23 @@
     "field": "name",
     "source": "Detective Reyes",
     "text": "레이에스 형사",
-    "note": "reel orsay-prologue, beat 4/7 · the byline · speaker Detective Reyes",
+    "note": "reel orsay-prologue, beat 3/5 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "O1-door",
     "field": "text",
-    "source": "The `Reserve` door wasn't forced. Staff badges only.",
-    "text": "수장고(`Reserve`) 문에 강제 침입 흔적은 없다. 직원 배지로만 열린다.",
-    "note": "reel orsay-prologue, beat 4/7 · the line itself · speaker Detective Reyes",
-    "rev": "06258a864afe"
+    "source": "At 17:30, the crown was still here, but at 18:40, nothing. The `Reserve` door wasn't forced, so it's probably someone from the staff.",
+    "text": "17:30에는 왕관이 아직 여기 있었지만, 18:40에는 아무것도 없었다. `Reserve` 문은 강제로 열리지 않았으니, 아마 직원 중 한 명일 것이다.",
+    "note": "reel orsay-prologue, beat 3/5 · the line itself · speaker Detective Reyes",
+    "rev": "a86fa889248a"
   },
   {
     "id": "O1-door",
     "field": "subject",
     "source": "THE CROWN",
     "text": "왕관",
-    "note": "reel orsay-prologue, beat 4/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "e9bae01d4061"
-  },
-  {
-    "id": "O1-sick",
-    "field": "name",
-    "source": "Detective Reyes",
-    "text": "레이에스 형사",
-    "note": "reel orsay-prologue, beat 5/7 · the byline · speaker Detective Reyes",
-    "rev": "43c2841a616c"
-  },
-  {
-    "id": "O1-sick",
-    "field": "text",
-    "source": "Etienne Vasseur, the registrar, ate a late lunch. Food poisoning, right after the first bite. Nobody else was sick.",
-    "text": "등록 담당관(`Registrar`) Etienne Vasseur는 점심을 늦게 먹었다. 첫 술을 뜨자마자 식중독 증세를 보였다. 다른 사람은 아무 탈 없었다.",
-    "note": "reel orsay-prologue, beat 5/7 · the line itself · speaker Detective Reyes",
-    "rev": "f50bcbaa90eb"
-  },
-  {
-    "id": "O1-sick",
-    "field": "subject",
-    "source": "THE CROWN",
-    "text": "왕관",
-    "note": "reel orsay-prologue, beat 5/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "note": "reel orsay-prologue, beat 3/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "e9bae01d4061"
   },
   {
@@ -172,23 +124,23 @@
     "field": "name",
     "source": "Detective Reyes",
     "text": "레이에스 형사",
-    "note": "reel orsay-prologue, beat 6/7 · the byline · speaker Detective Reyes",
+    "note": "reel orsay-prologue, beat 4/5 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "O1-log",
     "field": "text",
-    "source": "Every door in the museum reads a badge, going in and going out. `badge_passages` holds every swipe.",
-    "text": "미술관의 모든 문은 들어갈 때와 나갈 때 배지를 인식한다. `badge_passages`에 모든 출입 기록이 들어 있다.",
-    "note": "reel orsay-prologue, beat 6/7 · the line itself · speaker Detective Reyes",
-    "rev": "29781d1c8ce9"
+    "source": "To confirm that, we can use the `badge_passages` database. It holds everyone's movements from one room to another, by their badges.",
+    "text": "그것을 확인하기 위해, 우리는 `badge_passages` 데이터베이스를 사용할 수 있다. 배지를 통한 방과 방 사이의 모든 사람의 이동이 들어 있다.",
+    "note": "reel orsay-prologue, beat 4/5 · the line itself · speaker Detective Reyes",
+    "rev": "eab269a04207"
   },
   {
     "id": "O1-log",
     "field": "subject",
     "source": "THE BADGES",
     "text": "배지",
-    "note": "reel orsay-prologue, beat 6/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "note": "reel orsay-prologue, beat 4/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "ae0092f0db83"
   },
   {
@@ -196,23 +148,23 @@
     "field": "name",
     "source": "Detective Reyes",
     "text": "레이에스 형사",
-    "note": "reel orsay-prologue, beat 7/7 · the byline · speaker Detective Reyes",
+    "note": "reel orsay-prologue, beat 5/5 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "O1-order",
     "field": "text",
-    "source": "`badge_holders` says whose badge is whose. Find the badge that opened the `Reserve`, then whose badge it was.",
-    "text": "`badge_holders`에 어느 배지가 누구 것인지 나와 있다. 수장고(`Reserve`)를 연 배지를 찾고, 그다음 누구 배지였는지 찾아라.",
-    "note": "reel orsay-prologue, beat 7/7 · the line itself · speaker Detective Reyes",
-    "rev": "d7e403765e7f"
+    "source": "`badge_holders` says whose badge is whose. Now, find the badge that opened the `Reserve` and stole the crown.",
+    "text": "`badge_holders`에 누구 배지가 누구 것인지 나와 있다. 이제 `Reserve`를 열고 왕관을 훔쳐 간 배지를 찾아라.",
+    "note": "reel orsay-prologue, beat 5/5 · the line itself · speaker Detective Reyes",
+    "rev": "905ffbadc0db"
   },
   {
     "id": "O1-order",
     "field": "subject",
     "source": "THE BADGES",
     "text": "배지",
-    "note": "reel orsay-prologue, beat 7/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "note": "reel orsay-prologue, beat 5/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "ae0092f0db83"
   }
 ]

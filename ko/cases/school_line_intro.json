@@ -25,19 +25,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "Between stage 1.1 and stage 1.2. The call from LINE 4417, and the register of telephone lines.",
-    "text": "1.1단계와 1.2단계 사이. LINE 4417에서 걸려온 통화, 그리고 전화 회선 등록부.",
-    "note": "dossier \"Where It Came From\" · the dossier's own summary",
-    "rev": "3e00afe70b19"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "30 seconds, no typing. Reyes says what the first stage found and what to find next.",
-    "text": "30초, 입력은 없다. 레이에스가 1단계에서 알아낸 사실과 다음에 찾아야 할 내용을 말한다.",
+    "source": "Between stage 1.1 and stage 1.2. The call from LINE 4417, and the register of telephone lines.\n\n30 seconds, no typing. Reyes says what the first stage found and what to find next.",
+    "text": "1.1단계와 1.2단계 사이. LINE 4417에서 걸려온 통화, 그리고 전화 회선 등록부.\n\n30초, 입력은 없다. 레이에스가 1단계에서 알아낸 사실과 다음에 찾아야 할 내용을 말한다.",
     "note": "dossier \"Where It Came From\" · the dossier's own pitchMarkdown",
-    "rev": "7ad475fbe78e"
+    "rev": "6a2c991138d8"
   },
   {
     "id": "newsletter",

@@ -9,35 +9,27 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "A school burned on a Tuesday night. The whole district said somebody set it on fire. The Paris Emergency Switchboard sent the crime unit a year of its calls, alarms and patrols. One call came in before the first witness saw the fire.",
-    "text": "Uma escola pegou fogo em uma noite de terça-feira. O bairro inteiro disse que o incêndio foi criminoso. A Central de Emergência de Paris enviou à unidade criminal um ano de chamadas, alarmes e patrulhas. Uma chamada chegou antes de a primeira testemunha ver o fogo.",
-    "note": "dossier \"Intro\" · the dossier's own summary",
-    "rev": "b09da2d3ca91"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "The science wing of College Jean Moulin burned on the evening of 14 October. Nobody was hurt. Everybody has a theory.\n\nYou have a year of the Paris Emergency Switchboard's log and 4 words of SQL.",
-    "text": "A ala de ciências (`Science Wing`) do College Jean Moulin pegou fogo na noite de 14 de outubro. Ninguém se feriu. Todo mundo tem uma teoria.\n\nVocê tem um ano de registros da Central de Emergência de Paris e 4 palavras de SQL.",
+    "source": "This evening, a school burnt. The firefighters said it was a criminal fire. This is why we were assigned to solve this case. We just received the emergency calls made in Paris over a year. Some teacher said that the call had been registered before anyone saw the first flame.\n\nThe fire started in the science wing of Jean Moulin College. Fortunately, nobody was hurt.",
+    "text": "Esta noite, uma escola pegou fogo. Os bombeiros disseram que o incêndio foi criminoso. Por isso o caso ficou conosco. Acabamos de receber as chamadas de emergência feitas em Paris durante um ano. Um professor disse que a chamada foi registrada antes de alguém ver a primeira chama.\n\nO incêndio começou na ala de ciências (`Science Wing`) do College Jean Moulin. Por sorte, ninguém se feriu.",
     "note": "dossier \"Intro\" · the dossier's own pitchMarkdown",
-    "rev": "eef3928ea309"
+    "rev": "e06619bfc6f0"
   },
   {
     "id": "",
     "field": "rulesMarkdown",
-    "source": "One table, `dispatch_log`: a year of the Paris Emergency Switchboard's log.",
-    "text": "Uma tabela, `dispatch_log`: um ano de registros da Central de Emergência de Paris.",
+    "source": "Use `dispatch_log`, which contains the emergency call logs.",
+    "text": "Usa `dispatch_log`, a tabela das chamadas de emergência.",
     "note": "dossier \"Intro\" · the dossier's own rulesMarkdown",
-    "rev": "37eb104a63ae"
+    "rev": "b8c422b3127e"
   },
   {
     "id": "",
     "field": "openQuestion",
-    "source": "Which call reported the school fire before the first witness saw it?",
-    "text": "Qual chamada comunicou o incêndio da escola antes de a primeira testemunha ver o fogo?",
+    "source": "We need to find which call reported the fire first.",
+    "text": "Precisamos descobrir qual chamada avisou do incêndio primeiro.",
     "note": "dossier \"Intro\" · the dossier's own openQuestion",
-    "rev": "8be22eafd8aa"
+    "rev": "b76d4137a12f"
   },
   {
     "id": "newsletter",
@@ -106,18 +98,18 @@
   {
     "id": "steps[open-the-archive]",
     "field": "instructions",
-    "source": "The Paris Emergency Switchboard logged a year of emergency calls in Paris.",
-    "text": "A Central de Emergência de Paris registrou um ano de chamadas de emergência em Paris.",
+    "source": "Use `dispatch_log`, which contains the emergency call logs.",
+    "text": "Usa `dispatch_log`, a tabela das chamadas de emergência.",
     "note": "dossier \"Intro\" · checkpoint 1/3 \"Open the *Archive*\" — instructions",
-    "rev": "796bcdde51f9"
+    "rev": "b8c422b3127e"
   },
   {
     "id": "steps[open-the-archive]",
     "field": "expectedResult",
-    "source": "Type `SELECT * FROM dispatch_log` and Run it. When the rows are there, press Verify. `SELECT *` asks for every column, and `FROM` names the table.",
-    "text": "Digita `SELECT * FROM dispatch_log` e clica em Executar. Quando as linhas aparecerem, clica em Verificar. `SELECT *` pede todas as colunas, e `FROM` indica a tabela.",
+    "source": "Type `SELECT * FROM dispatch_log` and click \"Run\", then click \"Verify\".\n\nNote: `SELECT *` shows everything, and `FROM` says which table we are looking in.",
+    "text": "Digita `SELECT * FROM dispatch_log` e clica em “Executar”, depois em “Verificar”.\n\nNota: `SELECT *` mostra tudo, e `FROM` diz em qual tabela estamos procurando.",
     "note": "dossier \"Intro\" · checkpoint 1/3 \"Open the *Archive*\" — expectedResult",
-    "rev": "022c5c3a8f9a"
+    "rev": "59af19b50d89"
   },
   {
     "id": "steps[open-the-archive]",
@@ -130,10 +122,10 @@
   {
     "id": "steps[open-the-archive]",
     "field": "afterText",
-    "source": "2,400 rows in a year. Calls, witnesses, alarms, patrols.",
-    "text": "2.400 linhas em um ano. Chamadas, testemunhas, alarmes, patrulhas.",
+    "source": "We got 2,400 rows! But not only calls: also witnesses, alarms, patrols...",
+    "text": "Temos 2.400 linhas! Mas não são só chamadas: também testemunhas, alarmes, patrulhas...",
     "note": "dossier \"Intro\" · checkpoint 1/3 \"Open the *Archive*\" — afterText",
-    "rev": "618ee8457308"
+    "rev": "d00f193fc838"
   },
   {
     "id": "steps[the-night]",
@@ -146,18 +138,18 @@
   {
     "id": "steps[the-night]",
     "field": "instructions",
-    "source": "The fire was on 14 October.",
-    "text": "O incêndio aconteceu em 14 de outubro.",
+    "source": "The fire started this evening, on 14 October.",
+    "text": "O incêndio começou esta noite, em 14 de outubro.",
     "note": "dossier \"Intro\" · checkpoint 2/3 \"The *Night*\" — instructions",
-    "rev": "58b4470217ab"
+    "rev": "ab639cca048e"
   },
   {
     "id": "steps[the-night]",
     "field": "expectedResult",
-    "source": "Keep only the rows of that day, `2025-10-14`, from `dispatch_log`. `WHERE` keeps the rows where a condition is true. Write the column, `=`, then the value in single quotes.",
-    "text": "Em `dispatch_log`, mantém apenas as linhas daquele dia, `2025-10-14`. `WHERE` mantém as linhas em que uma condição é verdadeira. Escreve a coluna, `=`, depois o valor entre aspas simples.",
+    "source": "Filter the rows on their date: `2025-10-14`. Use `WHERE X = 'SomeText'` to add a condition and apply this filter.",
+    "text": "Filtra as linhas pela data: `2025-10-14`. Usa `WHERE X = 'SomeText'` para adicionar uma condição e aplicar esse filtro.",
     "note": "dossier \"Intro\" · checkpoint 2/3 \"The *Night*\" — expectedResult",
-    "rev": "d8938759f698"
+    "rev": "3116292a6feb"
   },
   {
     "id": "steps[the-night]",
@@ -178,18 +170,18 @@
   {
     "id": "steps[too-early]",
     "field": "instructions",
-    "source": "The first witness saw the school's flames at 21:12. One call about the fire came in before that.",
-    "text": "A primeira testemunha viu as chamas da escola às 21:12. Uma chamada sobre o incêndio chegou antes.",
+    "source": "A witness saw the fire explode and start for no reason, like a chemical reaction made on purpose. The witness reported it at 21:12. One call about the fire was made before that witness.",
+    "text": "Uma testemunha viu o fogo explodir do nada, como uma reação química feita de propósito. A testemunha avisou às 21:12. Uma chamada sobre o incêndio foi feita antes dessa testemunha.",
     "note": "dossier \"Intro\" · checkpoint 3/3 \"Too *Early*\" — instructions",
-    "rev": "ce5078b69894"
+    "rev": "1d8c8801c7c3"
   },
   {
     "id": "steps[too-early]",
     "field": "expectedResult",
-    "source": "Find that call in `dispatch_log` and return its row. `AND` adds a second condition to a `WHERE`.",
-    "text": "Encontra essa chamada em `dispatch_log` e retorna a linha dela. `AND` adiciona uma segunda condição ao `WHERE`.",
+    "source": "Find the row of this call. Use `AND` to add multiple conditions after a `WHERE X = 'SomeText'`.",
+    "text": "Encontra a linha dessa chamada. Usa `AND` para adicionar várias condições depois de um `WHERE X = 'SomeText'`.",
     "note": "dossier \"Intro\" · checkpoint 3/3 \"Too *Early*\" — expectedResult",
-    "rev": "b884ce09b8f9"
+    "rev": "4a2540394d34"
   },
   {
     "id": "steps[too-early]",
@@ -202,17 +194,17 @@
   {
     "id": "steps[too-early]",
     "field": "afterText",
-    "source": "20:58. 14 minutes before the first witness saw the fire.",
-    "text": "20:58. 14 minutos antes da primeira testemunha ver o fogo.",
+    "source": "20:58, exactly 14 minutes before the first witness saw the fire start...",
+    "text": "20:58, exatamente 14 minutos antes de a primeira testemunha ver o fogo começar...",
     "note": "dossier \"Intro\" · checkpoint 3/3 \"Too *Early*\" — afterText",
-    "rev": "152ae094925a"
+    "rev": "74fda853c455"
   },
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "Flames at 21:12 → `dispatch_log` → one school fire call before it: 20:58, `LINE 4417`.",
-    "text": "Chamas às 21:12 → `dispatch_log` → uma chamada sobre o incêndio da escola antes delas: 20:58, `LINE 4417`.",
+    "source": "Flames at 21:12 → `dispatch_log` → the row at 20:58, `LINE 4417`.",
+    "text": "Chamas às 21:12 → `dispatch_log` → a linha das 20:58, `LINE 4417`.",
     "note": "dossier \"Intro\" · the cleared sheet's chain, step 1/1 — text",
-    "rev": "d2913b0af757"
+    "rev": "39537ad7fdfc"
   }
 ]

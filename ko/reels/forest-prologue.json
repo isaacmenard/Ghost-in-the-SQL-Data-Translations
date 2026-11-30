@@ -1,0 +1,170 @@
+[
+  {
+    "id": "",
+    "field": "chapter",
+    "source": "Standalone",
+    "text": "단편",
+    "note": "reel forest-prologue · the chapter head, top left · chapter: Standalone",
+    "rev": "c697bed3453e"
+  },
+  {
+    "id": "",
+    "field": "subject",
+    "source": "FONTAINEBLEAU",
+    "text": "퐁텐블로",
+    "note": "reel forest-prologue · the line beside the chapter head · chapter: Standalone",
+    "rev": "e89f9f6e6709"
+  },
+  {
+    "id": "table",
+    "field": "meta",
+    "source": "151 ROWS · 10 COLUMNS",
+    "text": "151행 · 10열",
+    "note": "reel forest-prologue · the words around the figures of the forest_fires set piece · chapter: Standalone",
+    "rev": "f8cc193e4d39"
+  },
+  {
+    "id": "table",
+    "field": "more",
+    "source": "… 149 more rows, and 4 more columns",
+    "text": "… 149개 행과 4개 열 더",
+    "note": "reel forest-prologue · what the forest_fires sample leaves out · chapter: Standalone",
+    "rev": "8de48b26846c"
+  },
+  {
+    "id": "second",
+    "field": "meta",
+    "source": "40,948 ROWS · 7 COLUMNS",
+    "text": "40,948행 · 7열",
+    "note": "reel forest-prologue · the second set piece (plate_reads) · chapter: Standalone",
+    "rev": "58f513d42d2f"
+  },
+  {
+    "id": "second",
+    "field": "more",
+    "source": "… 40,946 more rows, and 2 more columns",
+    "text": "… 40,946개 행과 2개 열 더",
+    "note": "reel forest-prologue · what the second sample leaves out · chapter: Standalone",
+    "rev": "16a0f7494981"
+  },
+  {
+    "id": "F1-burn",
+    "field": "name",
+    "source": "Detective Reyes",
+    "text": "레이에스 형사",
+    "note": "reel forest-prologue, beat 1/5 · the byline · speaker Detective Reyes",
+    "rev": "43c2841a616c"
+  },
+  {
+    "id": "F1-burn",
+    "field": "text",
+    "source": "Last night, a fire burnt 5 km of a private forest of Christmas trees. It was insured by Okonjo Insurance again.",
+    "text": "어젯밤 화재로 사유지인 크리스마스트리 숲 5 km가 탔다. 이번에도 Okonjo Insurance에 보험이 들어 있었지.",
+    "note": "reel forest-prologue, beat 1/5 · the line itself · speaker Detective Reyes",
+    "rev": "29826bbc93a8"
+  },
+  {
+    "id": "F1-burn",
+    "field": "subject",
+    "source": "FONTAINEBLEAU",
+    "text": "퐁텐블로",
+    "note": "reel forest-prologue, beat 1/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "e89f9f6e6709"
+  },
+  {
+    "id": "F1-series",
+    "field": "name",
+    "source": "Detective Reyes",
+    "text": "레이에스 형사",
+    "note": "reel forest-prologue, beat 2/5 · the byline · speaker Detective Reyes",
+    "rev": "43c2841a616c"
+  },
+  {
+    "id": "F1-series",
+    "field": "text",
+    "source": "But it's not the first one. Since May, the forest office has found fire after fire. A lot of them are criminal.",
+    "text": "하지만 그것이 처음은 아니다. 5월 이래로, 산림청은 잇따라 화재를 발견했다. 그중 많은 것이 범죄다.",
+    "note": "reel forest-prologue, beat 2/5 · the line itself · speaker Detective Reyes",
+    "rev": "2821d2d814a1"
+  },
+  {
+    "id": "F1-series",
+    "field": "subject",
+    "source": "FONTAINEBLEAU",
+    "text": "퐁텐블로",
+    "note": "reel forest-prologue, beat 2/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "e89f9f6e6709"
+  },
+  {
+    "id": "F1-cells",
+    "field": "name",
+    "source": "Detective Reyes",
+    "text": "레이에스 형사",
+    "note": "reel forest-prologue, beat 3/5 · the byline · speaker Detective Reyes",
+    "rev": "43c2841a616c"
+  },
+  {
+    "id": "F1-cells",
+    "field": "text",
+    "source": "On this map, you can see which squares of the forest burnt.",
+    "text": "이 지도에서 숲의 어느 구역이 탔는지 볼 수 있다.",
+    "note": "reel forest-prologue, beat 3/5 · the line itself · speaker Detective Reyes",
+    "rev": "32f26f3c3067"
+  },
+  {
+    "id": "F1-cells",
+    "field": "subject",
+    "source": "FONTAINEBLEAU",
+    "text": "퐁텐블로",
+    "note": "reel forest-prologue, beat 3/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "e89f9f6e6709"
+  },
+  {
+    "id": "F1-plates",
+    "field": "name",
+    "source": "Detective Reyes",
+    "text": "레이에스 형사",
+    "note": "reel forest-prologue, beat 4/5 · the byline · speaker Detective Reyes",
+    "rev": "43c2841a616c"
+  },
+  {
+    "id": "F1-plates",
+    "field": "text",
+    "source": "We have cameras that read every plate. They are at the car parks and on the main roads.",
+    "text": "우리에게는 모든 번호판을 읽는 카메라들이 있다. 그것들은 주차장과 주요 도로에 있다.",
+    "note": "reel forest-prologue, beat 4/5 · the line itself · speaker Detective Reyes",
+    "rev": "d9bba47f392a"
+  },
+  {
+    "id": "F1-plates",
+    "field": "subject",
+    "source": "THE CAR PARKS",
+    "text": "주차장",
+    "note": "reel forest-prologue, beat 4/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "971af6aa8a3b"
+  },
+  {
+    "id": "F1-end",
+    "field": "name",
+    "source": "Detective Reyes",
+    "text": "레이에스 형사",
+    "note": "reel forest-prologue, beat 5/5 · the byline · speaker Detective Reyes",
+    "rev": "43c2841a616c"
+  },
+  {
+    "id": "F1-end",
+    "field": "text",
+    "source": "Find who could have set these criminal fires.",
+    "text": "이 범죄적인 화재들을 질렀을 수 있는 자를 찾아라.",
+    "note": "reel forest-prologue, beat 5/5 · the line itself · speaker Detective Reyes",
+    "rev": "0d152268d589"
+  },
+  {
+    "id": "F1-end",
+    "field": "subject",
+    "source": "THE CAR PARKS",
+    "text": "주차장",
+    "note": "reel forest-prologue, beat 5/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "971af6aa8a3b"
+  }
+]

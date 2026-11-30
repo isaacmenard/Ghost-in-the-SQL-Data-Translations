@@ -25,19 +25,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "Between stage 1.2 and stage 1.3. The `Lodge` at 20:58, and every badge swipe of that week.",
-    "text": "Между этапом 1.2 и этапом 1.3. Сторожка (`Lodge`) в 20:58 и все проходы по пропускам за эту неделю.",
-    "note": "dossier \"Who Went In\" · the dossier's own summary",
-    "rev": "201149a19feb"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "30 seconds, no typing. Reyes says what the second stage found and what to find next.",
-    "text": "30 секунд, вводить ничего не нужно. Рейес говорит, что удалось выяснить на втором этапе и что искать дальше.",
+    "source": "Between stage 1.2 and stage 1.3. The `Lodge` at 20:58, and every badge swipe of that week.\n\n30 seconds, no typing. Reyes says what the second stage found and what to find next.",
+    "text": "Между этапом 1.2 и этапом 1.3. Сторожка (`Lodge`) в 20:58 и все проходы по пропускам за эту неделю.\n\n30 секунд, вводить ничего не нужно. Рейес говорит, что удалось выяснить на втором этапе и что искать дальше.",
     "note": "dossier \"Who Went In\" · the dossier's own pitchMarkdown",
-    "rev": "817b9e5ab226"
+    "rev": "ef622c376ad1"
   },
   {
     "id": "newsletter",

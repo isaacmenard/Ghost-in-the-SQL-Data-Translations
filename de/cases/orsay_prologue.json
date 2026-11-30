@@ -25,19 +25,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "Before the badge log: a crown gone from the `Reserve`. Then the table that recorded every badge.",
-    "text": "Vor dem Ausweisprotokoll: Eine Krone ist aus dem Depot (`Reserve`) verschwunden. Dann die Tabelle, die jeden Ausweis erfasst hat.",
-    "note": "dossier \"An Empty Case\" · the dossier's own summary",
-    "rev": "3130466f457d"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "1 minute, no typing. Reyes names the crown, the hours and the door, and hands over the badge log.",
-    "text": "1 Minute, ohne Tippen. Reyes nennt die Krone, die Zeiten und die Tür und übergibt das Ausweisprotokoll.",
+    "source": "Before the badge log: a crown gone from the `Reserve`. Then the table that recorded every badge.\n\n1 minute, no typing. Reyes names the crown, the hours and the door, and hands over the badge log.",
+    "text": "Vor dem Ausweisprotokoll: Eine Krone ist aus dem Depot (`Reserve`) verschwunden. Dann die Tabelle, die jeden Ausweis erfasst hat.\n\n1 Minute, ohne Tippen. Reyes nennt die Krone, die Zeiten und die Tür und übergibt das Ausweisprotokoll.",
     "note": "dossier \"An Empty Case\" · the dossier's own pitchMarkdown",
-    "rev": "8989ae05d7b5"
+    "rev": "0626dcb47578"
   },
   {
     "id": "newsletter",

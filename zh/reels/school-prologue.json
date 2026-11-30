@@ -42,10 +42,10 @@
   {
     "id": "S1-fire",
     "field": "text",
-    "source": "14 October. The science wing of College Jean Moulin burned down.",
-    "text": "10月14日。College Jean Moulin的理科楼（`Science Wing`）烧毁了。",
+    "source": "On 14 October, the science wing of College Jean Moulin burned. We're almost sure it was criminal.",
+    "text": "10月14日，College Jean Moulin的理科楼烧了。我们几乎可以肯定，是有人故意放的火。",
     "note": "reel school-prologue, beat 1/4 · the line itself · speaker Detective Reyes",
-    "rev": "c8512005446e"
+    "rev": "ea56d4fbf212"
   },
   {
     "id": "S1-fire",
@@ -66,10 +66,10 @@
   {
     "id": "S1-unit",
     "field": "text",
-    "source": "We're the crime unit, at La Défense. The city sends us its records.",
-    "text": "我们是重案组，在La Défense。全城记录下来的警情数据，都送到了我们这儿。",
+    "source": "We are the Paris detective team at La Défense. That's why we got this case.",
+    "text": "我们是巴黎重案组，在La Défense。所以这个案件交给了我们。",
     "note": "reel school-prologue, beat 2/4 · the line itself · speaker Detective Reyes",
-    "rev": "55bb10fc0a48"
+    "rev": "a8a37da8ff94"
   },
   {
     "id": "S1-unit",
@@ -90,10 +90,10 @@
   {
     "id": "S1-room",
     "field": "text",
-    "source": "Everything the switchboard passed on to us is a row in that database. A whole year.",
-    "text": "总机转给我们的所有记录，在那个数据库里各占一行。整整一年。",
+    "source": "Every time someone calls for an emergency, a row is created in that table. I managed to get a whole year.",
+    "text": "每次有人打紧急电话，那张表里就多一行。我弄到了整整一年的记录。",
     "note": "reel school-prologue, beat 3/4 · the line itself · speaker Detective Reyes",
-    "rev": "bd38de9404db"
+    "rev": "8ed1533aba2e"
   },
   {
     "id": "S1-room",
@@ -114,10 +114,10 @@
   {
     "id": "S1-handoff",
     "field": "text",
-    "source": "One of those calls came in before the first witness saw the fire. Find it.",
-    "text": "其中有一通电话比第一位目击者发现起火还要早打入。找出来。",
+    "source": "One of those calls about the college was made before the first witness saw the fire start. Let's find who made that call.",
+    "text": "其中有一通关于学校的电话，比第一位目击者看到起火还早。我们来查是谁打的。",
     "note": "reel school-prologue, beat 4/4 · the line itself · speaker Detective Reyes",
-    "rev": "f3982930976f"
+    "rev": "8d44eb340b6e"
   },
   {
     "id": "S1-handoff",

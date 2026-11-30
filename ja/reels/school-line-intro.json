@@ -42,10 +42,10 @@
   {
     "id": "L1-call",
     "field": "text",
-    "source": "LINE 4417. I can't send a police car to a line number.",
-    "text": "LINE 4417。回線番号にパトカーは出せない。",
+    "source": "LINE 4417. Unfortunately, I can't send a police car to a line number. We need something more precise.",
+    "text": "LINE 4417。あいにく、回線番号にパトカーは送れない。もっと正確なものが要る。",
     "note": "reel school-line-intro, beat 1/3 · the line itself · speaker Detective Reyes",
-    "rev": "c3c6a1fb36fa"
+    "rev": "17ca5d61b84d"
   },
   {
     "id": "L1-call",
@@ -66,10 +66,10 @@
   {
     "id": "L1-register",
     "field": "text",
-    "source": "The telephone company sent us its register. Every line it bills, and the room its telephone is in.",
-    "text": "電話会社が回線台帳を寄こした。請求対象の全回線と、電話機が置いてある部屋だ。",
+    "source": "The telephone company sent us its table. We should be able to match the line number with its subscriber.",
+    "text": "電話会社が加入者名簿を寄こした。これで回線番号と加入者を突き合わせられるはずだ。",
     "note": "reel school-line-intro, beat 2/3 · the line itself · speaker Detective Reyes",
-    "rev": "6107ecfad4f1"
+    "rev": "86654de7e8ed"
   },
   {
     "id": "L1-register",
@@ -90,10 +90,10 @@
   {
     "id": "L1-handoff",
     "field": "text",
-    "source": "Match the register to the calls. I want the room each call was made from.",
-    "text": "回線台帳を通報と突き合わせろ。知りたいのは各通報がどの部屋から発信されたかだ。",
+    "source": "First, try to make a query that matches the line number with its subscriber. Because these are business numbers, we also have the room.",
+    "text": "まず、回線番号と加入者を突き合わせるクエリを書いてみろ。業務用の番号だから、部屋もわかる。",
     "note": "reel school-line-intro, beat 3/3 · the line itself · speaker Detective Reyes",
-    "rev": "9f3636987c2a"
+    "rev": "4276ce23cd0e"
   },
   {
     "id": "L1-handoff",

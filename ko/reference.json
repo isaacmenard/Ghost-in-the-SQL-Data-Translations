@@ -240,6 +240,22 @@
     "rev": "f79793d9716c"
   },
   {
+    "id": "CASE WHEN … THEN … END",
+    "field": "what",
+    "source": "A new column whose value depends on a condition. The first `WHEN` that holds gives the value. `ELSE` gives it for every other row.",
+    "text": "조건에 따라 값이 결정되는 새 열입니다. 참이 되는 첫 번째 `WHEN`의 값을 반환합니다. 그 외의 모든 행에는 `ELSE`의 값을 반환합니다.",
+    "note": "the SQL reference card, entry `CASE WHEN … THEN … END` · what the clause does, in the player's terms · its example: SELECT column_1, column_2, CASE WHEN column_2 < 15 THEN 'small' ELSE 'big' END A…",
+    "rev": "c7360b2ea0cd"
+  },
+  {
+    "id": "CASE WHEN … THEN … END",
+    "field": "note",
+    "source": "5 rows, 1 new column. `CASE` stops at the first `WHEN` that holds, so write the narrow condition first. With no `ELSE`, a row that matches nothing gets an empty cell.",
+    "text": "5행, 1개의 새 열. `CASE`는 참이 되는 첫 번째 `WHEN`에서 멈추므로, 가장 좁은 조건을 먼저 작성하십시오. `ELSE`가 없으면 일치하는 조건이 없는 행은 빈 셀이 됩니다.",
+    "note": "the SQL reference card, entry `CASE WHEN … THEN … END` · the caveat under it · its example: SELECT column_1, column_2, CASE WHEN column_2 < 15 THEN 'small' ELSE 'big' END A…",
+    "rev": "30a4d247c127"
+  },
+  {
     "id": "FROM, twice",
     "field": "what",
     "source": "Uses the same table twice, side by side: every row next to every row, itself included. Give each copy a name after `AS`, and write `a.` or `b.` before each column.",

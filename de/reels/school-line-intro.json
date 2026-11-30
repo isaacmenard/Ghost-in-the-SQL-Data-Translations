@@ -42,10 +42,10 @@
   {
     "id": "L1-call",
     "field": "text",
-    "source": "LINE 4417. I can't send a police car to a line number.",
-    "text": "LINE 4417. Zu einer Leitungsnummer kann ich keinen Wagen schicken.",
+    "source": "LINE 4417. Unfortunately, I can't send a police car to a line number. We need something more precise.",
+    "text": "LINE 4417. Leider kann ich keinen Streifenwagen zu einer Leitungsnummer schicken. Wir brauchen was Genaueres.",
     "note": "reel school-line-intro, beat 1/3 · the line itself · speaker Detective Reyes",
-    "rev": "c3c6a1fb36fa"
+    "rev": "17ca5d61b84d"
   },
   {
     "id": "L1-call",
@@ -66,10 +66,10 @@
   {
     "id": "L1-register",
     "field": "text",
-    "source": "The telephone company sent us its register. Every line it bills, and the room its telephone is in.",
-    "text": "Die Telefongesellschaft hat uns ihr Verzeichnis geschickt. Jede Leitung, die sie abrechnet, und den Raum, in dem ihr Telefon steht.",
+    "source": "The telephone company sent us its table. We should be able to match the line number with its subscriber.",
+    "text": "Die Telefongesellschaft hat uns ihre Tabelle geschickt. Damit sollten wir die Leitungsnummer ihrem Anschlussinhaber zuordnen können.",
     "note": "reel school-line-intro, beat 2/3 · the line itself · speaker Detective Reyes",
-    "rev": "6107ecfad4f1"
+    "rev": "86654de7e8ed"
   },
   {
     "id": "L1-register",
@@ -90,10 +90,10 @@
   {
     "id": "L1-handoff",
     "field": "text",
-    "source": "Match the register to the calls. I want the room each call was made from.",
-    "text": "Gleiche das Verzeichnis mit den Anrufen ab. Ich will den Raum, aus dem jeder Anruf kam.",
+    "source": "First, try to make a query that matches the line number with its subscriber. Because these are business numbers, we also have the room.",
+    "text": "Schreib zuerst eine Abfrage, die die Leitungsnummer ihrem Anschlussinhaber zuordnet. Es sind Geschäftsnummern, deshalb haben wir auch den Raum.",
     "note": "reel school-line-intro, beat 3/3 · the line itself · speaker Detective Reyes",
-    "rev": "9f3636987c2a"
+    "rev": "4276ce23cd0e"
   },
   {
     "id": "L1-handoff",

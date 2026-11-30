@@ -176,36 +176,12 @@
     "rev": "a1d3aaea1ce5"
   },
   {
-    "id": "menu.price",
+    "id": "menu.news",
     "field": "",
-    "source": "Price €1.50",
-    "text": "Preis 1,50 €",
-    "note": "The paper's cover price, on the date line beside the paper's name. A Paris paper, so euros, and the separator and the place of the sign are the language's own: `1,50 €` in French and German.",
-    "rev": "aa47e1a3d960"
-  },
-  {
-    "id": "menu.leadStart",
-    "field": "",
-    "source": "Start the investigation",
-    "text": "Ermittlung beginnen",
-    "note": "The lead column, which is the one thing on the page that knows what the player has done. `leadStart` and `leadResume` are the button. Two whole keys rather than one sentence with a verb slot, for the reason `checkpointCopy` gives: a composed sentence is right in English and unreliable everywhere else. `teaser` is the line above it and is the SAME sentence either way — a new player reads episode 1…",
-    "rev": "f628e893d6fc"
-  },
-  {
-    "id": "menu.leadResume",
-    "field": "",
-    "source": "Resume the investigation",
-    "text": "Ermittlung fortsetzen",
-    "note": "group menu: The front page, which is a newspaper and not a menu. Everything here is set as print: a masthead and a dateline.",
-    "rev": "6b645b1cbe73"
-  },
-  {
-    "id": "menu.teaser",
-    "field": "",
-    "source": "{collection}, episode {n}",
-    "text": "{collection}, Folge {n}",
-    "note": "group menu: The front page, which is a newspaper and not a menu. Everything here is set as print: a masthead and a dateline.",
-    "rev": "925d4299bbc8"
+    "source": "See the latest announcements",
+    "text": "Neueste Ankündigungen ansehen",
+    "note": "The foot of the front page, beside the community links: opens the latest announcements (NewsNotice). It stays in the game, so no arrow.",
+    "rev": "6a4fe804d41e"
   },
   {
     "id": "credits.titleLead",
@@ -272,6 +248,30 @@
     "rev": "6eb00b4b2614"
   },
   {
+    "id": "credits.translations",
+    "field": "",
+    "source": "Translations",
+    "text": "Übersetzungen",
+    "note": "The translators, one row per language, under the name the language gives itself. `byAi` stands where nobody has claimed a language yet; and `improvable` follows the English translator's name in brackets.",
+    "rev": "266a41b90d4f"
+  },
+  {
+    "id": "credits.byAi",
+    "field": "",
+    "source": "AI",
+    "text": "KI",
+    "note": "group credits: The colophon: who made it, who is thanked, and what the tools were. A page of the same paper as the rest, so it is written the way a masthead colophon is written — flat statements of fact, no thank-you speech.",
+    "rev": "11fb682be0a0"
+  },
+  {
+    "id": "credits.improvable",
+    "field": "",
+    "source": "can be improved",
+    "text": "verbesserungsfähig",
+    "note": "group credits: The colophon: who made it, who is thanked, and what the tools were. A page of the same paper as the rest, so it is written the way a masthead colophon is written — flat statements of fact, no thank-you speech.",
+    "rev": "0a773da4898a"
+  },
+  {
     "id": "credits.aiLabel",
     "field": "",
     "source": "Use of AI",
@@ -310,14 +310,6 @@
     "text": "Optionen",
     "note": "group levelSelect: The newsstand: the run of gazettes, one per case, and the rack they sit in. Two things to know before translating a word of it.",
     "rev": "d0db8b5e364b"
-  },
-  {
-    "id": "levelSelect.price",
-    "field": "",
-    "source": "PRICE €1.50",
-    "text": "PREIS 1,50 €",
-    "note": "A cover price. The figure and its punctuation follow the language, `1,50 €` in French and German, and the currency is the euro: the paper is printed in Paris.",
-    "rev": "14f7ef9d91e9"
   },
   {
     "id": "levelSelect.loading",
@@ -432,14 +424,6 @@
     "rev": "7ca8791fc4f7"
   },
   {
-    "id": "levelSelect.collectionsResume",
-    "field": "",
-    "source": "Resume {n}",
-    "text": "{n} fortsetzen",
-    "note": "`{n}` is the episode, Arabic in every language.",
-    "rev": "80fb91e21c80"
-  },
-  {
     "id": "levelSelect.soloTitle",
     "field": "",
     "source": "Standalone cases",
@@ -456,27 +440,11 @@
     "rev": "8884f9a8253a"
   },
   {
-    "id": "levelSelect.soloOpen",
-    "field": "",
-    "source": "Open the section",
-    "text": "Abschnitt öffnen",
-    "note": "group levelSelect: The newsstand: the run of gazettes, one per case, and the rack they sit in. Two things to know before translating a word of it.",
-    "rev": "ffc1c8ba9208"
-  },
-  {
-    "id": "levelSelect.soloCount",
-    "field": "",
-    "source": "{n} cases open",
-    "text": "{n} Fälle offen",
-    "note": "The count on the hub column: the standalone cases this build really holds, never the placeholders beside them. Plural in English at every count this ever shows.",
-    "rev": "291a0124a2fa"
-  },
-  {
     "id": "levelSelect.readersTitle",
     "field": "",
     "source": "Community cases",
     "text": "Fälle der Community",
-    "note": "group levelSelect: The newsstand: the run of gazettes, one per case, and the rack they sit in. Two things to know before translating a word of it.",
+    "note": "The count on the hub column: the standalone cases this build really holds, never the placeholders beside them. Plural in English at every count this ever shows.",
     "rev": "3cd0c6721f58"
   },
   {
@@ -488,19 +456,11 @@
     "rev": "6540e0b281e4"
   },
   {
-    "id": "levelSelect.readersTeaser",
-    "field": "",
-    "source": "On the Steam Workshop",
-    "text": "Im Steam Workshop",
-    "note": "The readers' column, open in the full game: the Steam Workshop.",
-    "rev": "b0c180c492b0"
-  },
-  {
     "id": "levelSelect.readersFullGame",
     "field": "",
     "source": "In the full game",
     "text": "In der Vollversion",
-    "note": "The same column in the demo, which has no Workshop.",
+    "note": "The readers' column, open in the full game: the Steam Workshop. The same column in the demo, which has no Workshop. Also the foot of a standalone card the demo does not ship (`TeaserCard`): the file is shown, and these words say why it does not open here.",
     "rev": "d8dc44893bbf"
   },
   {
@@ -618,34 +578,34 @@
   {
     "id": "levelSelect.lessonOpen",
     "field": "",
-    "source": "This is the shelf. Everything we've got, and everything you haven't opened yet.",
-    "text": "Das ist das Regal. Alles, was wir haben, und alles, was du noch nicht aufgemacht hast.",
+    "source": "Here are all the cases that we are working on.",
+    "text": "Hier sind alle Fälle, an denen wir arbeiten.",
     "note": "group levelSelect: The newsstand: the run of gazettes, one per case, and the rack they sit in. Two things to know before translating a word of it.",
-    "rev": "a0afa9f7d160"
+    "rev": "2d8086f3d42c"
   },
   {
     "id": "levelSelect.lessonCampaign",
     "field": "",
-    "source": "That column's the one you're in. It goes in order, and it teaches as it goes.",
-    "text": "In der Spalte bist du. Sie geht der Reihe nach und bringt dir unterwegs was bei.",
+    "source": "We can continue the fire case here.",
+    "text": "Hier können wir mit dem Brandfall weitermachen.",
     "note": "COLUMN, not row. The hub is a page of a newspaper and the three sections are its columns; a pass wrote `That row's the one you're in`, which names an object that is not on the screen. The physical thing is what he names — see `neverSays` about describing a control.",
-    "rev": "3dfcfb8035a7"
+    "rev": "550248993eb4"
   },
   {
     "id": "levelSelect.lessonSolo",
     "field": "",
-    "source": "If you want to work without me, the standalone rack's over here. Pick a case, solve it yourself, and nobody's standing over your shoulder.",
-    "text": "Wenn du ohne mich arbeiten willst, steht das Regal für die Einzelfälle hier drüben. Nimm dir einen Fall, lös ihn selbst, und keiner schaut dir über die Schulter.",
+    "source": "But if you don't want to continue with me and feel ready to solve cases on your own, go to the standalone cases.",
+    "text": "Aber wenn du nicht mit mir weitermachen willst und dich bereit fühlst, Fälle allein zu lösen, geh zu den Einzelfällen.",
     "note": "group levelSelect: The newsstand: the run of gazettes, one per case, and the rack they sit in. Two things to know before translating a word of it.",
-    "rev": "b951dfed3576"
+    "rev": "e1a1ec6b8963"
   },
   {
     "id": "levelSelect.lessonBack",
     "field": "",
-    "source": "Otherwise we carry on. Next case.",
-    "text": "Sonst machen wir weiter. Nächster Fall.",
+    "source": "Otherwise, let's continue.",
+    "text": "Sonst machen wir weiter.",
     "note": "group levelSelect: The newsstand: the run of gazettes, one per case, and the rack they sit in. Two things to know before translating a word of it.",
-    "rev": "ea2d5e3ceab3"
+    "rev": "7d577f6ca32f"
   },
   {
     "id": "jacket.pick",
@@ -1088,6 +1048,38 @@
     "rev": "3cf8146e529f"
   },
   {
+    "id": "desk.closePin",
+    "field": "",
+    "source": "Close this tab. The card stays on the board.",
+    "text": "Diesen Reiter schließen. Die Karte bleibt an der Tafel.",
+    "note": "The x on a tab holding a card picked up on the board. Closing it takes the tab off the strip and never the card off the board, so it says so.",
+    "rev": "9ad8558f8101"
+  },
+  {
+    "id": "desk.closePinAria",
+    "field": "",
+    "source": "Close the tab of {name}",
+    "text": "Reiter von {name} schließen",
+    "note": "group desk: The query desk and the whiteboard around it — the screen a player spends every hour of the game on.",
+    "rev": "2522eae74fcb"
+  },
+  {
+    "id": "desk.renamePin",
+    "field": "",
+    "source": "Rename this card",
+    "text": "Diese Karte umbenennen",
+    "note": "The pencil on a card's tab. The tab's name is the card's title, so this renames the card on the board too.",
+    "rev": "fc108e9c46d6"
+  },
+  {
+    "id": "desk.pinHeld",
+    "field": "",
+    "source": "Edit not applied. Open the tab to finish it or cancel it.",
+    "text": "Änderung nicht übernommen. Öffnen Sie den Reiter, um sie abzuschließen oder zu verwerfen.",
+    "note": "On the tab of a card whose edit was left by changing tab: the typed text waits there and the card on the board still holds the old query.",
+    "rev": "81f4a24a5f82"
+  },
+  {
     "id": "desk.keepAria",
     "field": "",
     "source": "Keep {name}",
@@ -1482,34 +1474,34 @@
   {
     "id": "board.touchPan",
     "field": "",
-    "source": "Drag with two fingers. The board is wider than the screen.",
-    "text": "Mit zwei Fingern ziehen. Die Pinnwand ist breiter als der Bildschirm.",
+    "source": "Use the pad with 2 fingers to move the board.",
+    "text": "Verschiebe die Pinnwand mit 2 Fingern auf dem Touchpad.",
     "note": "Reyes's two camera notes in the board tour, for fingers: on a Steam Deck they replace \"Hold `Space` and drag\" and \"Hold `Ctrl` and scroll\" (beats C4-pan and C5-zoom of ftueScriptBoard). His handwriting, so the familiar second person and no contraction, like every other coach mark.",
-    "rev": "69a8b7fe6f76"
+    "rev": "c48244abc657"
   },
   {
     "id": "board.touchZoom",
     "field": "",
-    "source": "Pinch or spread two fingers.",
-    "text": "Mit zwei Fingern zusammenziehen oder spreizen.",
+    "source": "Pinch or spread two fingers to zoom in and out.",
+    "text": "Ziehe zwei Finger zusammen oder spreize sie, um hinein- und herauszuzoomen.",
     "note": "group board: The corkboard and the HUD along its edge. Almost all of it is a TOOLTIP on an icon — a hand, a pen, an eraser, a magnifier — so the string is the only thing naming the tool, and the shortcut in parentheses is part of it.",
-    "rev": "15dc6871b61c"
+    "rev": "d72d05dd4afb"
   },
   {
     "id": "board.padPan",
     "field": "",
-    "source": "Move the right stick. The board is wider than the screen.",
-    "text": "Rechten Stick bewegen. Die Pinnwand ist breiter als der Bildschirm.",
+    "source": "Use the right stick to move the board.",
+    "text": "Verschiebe die Pinnwand mit dem rechten Stick.",
     "note": "The same two notes when a gamepad is the input (lib/input/gamepad): the right stick slides the board, the two triggers zoom.",
-    "rev": "6c3561d78bf4"
+    "rev": "0317c23063e5"
   },
   {
     "id": "board.padZoom",
     "field": "",
-    "source": "Press the triggers.",
-    "text": "Die Trigger drücken.",
+    "source": "Press the triggers to zoom in and out.",
+    "text": "Drücke die Trigger, um hinein- und herauszuzoomen.",
     "note": "group board: The corkboard and the HUD along its edge. Almost all of it is a TOOLTIP on an icon — a hand, a pen, an eraser, a magnifier — so the string is the only thing naming the tool, and the shortcut in parentheses is part of it.",
-    "rev": "b3852203017d"
+    "rev": "8a1237160aac"
   },
   {
     "id": "board.resize",
@@ -2128,14 +2120,6 @@
     "rev": "1d123d86e62d"
   },
   {
-    "id": "newspaper.price",
-    "field": "",
-    "source": "Price €1.50",
-    "text": "Preis 1,50 €",
-    "note": "Right of the dateline: what the paper costs.",
-    "rev": "aa47e1a3d960"
-  },
-  {
     "id": "newspaper.ad",
     "field": "",
     "source": "Advertisement",
@@ -2310,6 +2294,22 @@
     "text": "4 Messeausweise in einem Asservatenbeutel. 2 tragen das Datum 29.06-01.07.2026: OKONJO, DELE, CITY OF PARIS, F-101 und GERMON, KEVIN, VIGIE ASSURANCES, F-131. 2 tragen das Datum 22-23.12.2026: OKONJO, DELE, CITY OF PARIS, F-0412 und GERMON, KEVIN, VIGIE ASSURANCES, F-0587.",
     "note": "group evidence: The photographed exhibits, described for a player who cannot see them.",
     "rev": "065c52b4a4b2"
+  },
+  {
+    "id": "evidence.forestPlanAlt",
+    "field": "",
+    "source": "Road map of the Fontainebleau forest with a grid over it: columns A to J, rows 1 to 8. A black P marks each of the 13 car parks, with its name: Bas-Breau, Canon, Mont Ussy, Fouteau, Chene Brule, Grand Duc, Franchard, Gabrielle, Long Rocher, Croix de Toulouse, Marlotte, Recloses, Pignons. A blue square marks each of the 7 road cameras. The Grands Sapins estate is outlined in G7 and G8.",
+    "text": "Straßenkarte des Waldes von Fontainebleau mit Gitternetz: Spalten A bis J, Zeilen 1 bis 8. Ein schwarzes P markiert jeden der 13 Parkplätze mit seinem Namen: Bas-Breau, Canon, Mont Ussy, Fouteau, Chene Brule, Grand Duc, Franchard, Gabrielle, Long Rocher, Croix de Toulouse, Marlotte, Recloses, Pignons. Ein blaues Quadrat markiert jede der 7 Straßenkameras. Das Anwesen Grands Sapins ist in G7 und G8 umrandet.",
+    "note": "forest-fires, the plan. The names are the `cameras` cells, English in every language.",
+    "rev": "421565019bf3"
+  },
+  {
+    "id": "evidence.forestBurnSatAlt",
+    "field": "",
+    "source": "A satellite photograph of the forest south of Fontainebleau. A long, narrow burnt zone, hatched in orange, runs from north to south and ends at a road near Bourron-Marlotte.",
+    "text": "Satellitenaufnahme des Waldes südlich von Fontainebleau. Eine lange, schmale Brandzone, orange schraffiert, verläuft von Nord nach Süd und endet an einer Straße bei Bourron-Marlotte.",
+    "note": "forest-fires, the paper's photograph of the last burn.",
+    "rev": "77354afb6fd0"
   },
   {
     "id": "evidence.finalCipherMapAlt",
@@ -3744,6 +3744,46 @@
     "rev": "03564cabc110"
   },
   {
+    "id": "walk.caseWhen.twoTitle",
+    "field": "",
+    "source": "2 values",
+    "text": "2 Werte",
+    "note": "group walk: The walkthrough \"Show me how\" opens. A full-screen sheet: the example tables on the left, the result on the right, an editor the player can type in, and one caption per step.",
+    "rev": "6a0c29db0ba7"
+  },
+  {
+    "id": "walk.caseWhen.two",
+    "field": "",
+    "source": "`CASE` makes a new column, `size`. A row under 15 is `small`. Every other row is `big`.",
+    "text": "`CASE` erzeugt eine neue Spalte, `size`. Eine Zeile unter 15 ist `small`. Jede andere ist `big`.",
+    "note": "group walk: The walkthrough \"Show me how\" opens. A full-screen sheet: the example tables on the left, the result on the right, an editor the player can type in, and one caption per step.",
+    "rev": "f3869b89169d"
+  },
+  {
+    "id": "walk.caseWhen.threeTitle",
+    "field": "",
+    "source": "3 values",
+    "text": "3 Werte",
+    "note": "group walk: The walkthrough \"Show me how\" opens. A full-screen sheet: the example tables on the left, the result on the right, an editor the player can type in, and one caption per step.",
+    "rev": "7fd110df935a"
+  },
+  {
+    "id": "walk.caseWhen.three",
+    "field": "",
+    "source": "One `WHEN` per value. `CASE` stops at the first `WHEN` that holds: `5` is `small`, never `medium`.",
+    "text": "Ein `WHEN` pro Wert. `CASE` hält beim ersten `WHEN`, das zutrifft: `5` ist `small`, nie `medium`.",
+    "note": "group walk: The walkthrough \"Show me how\" opens. A full-screen sheet: the example tables on the left, the result on the right, an editor the player can type in, and one caption per step.",
+    "rev": "0ce0235982c1"
+  },
+  {
+    "id": "walk.caseWhen.task",
+    "field": "",
+    "source": "Make a column `level`: `low` where `column_2` is 15 or less, `high` for every other row.",
+    "text": "Erzeugen Sie eine Spalte `level`: `low`, wo `column_2` 15 oder weniger ist, `high` für jede andere Zeile.",
+    "note": "group walk: The walkthrough \"Show me how\" opens. A full-screen sheet: the example tables on the left, the result on the right, an editor the player can type in, and one caption per step.",
+    "rev": "a9d57001e38e"
+  },
+  {
     "id": "drawer.offOutline",
     "field": "",
     "source": "This is not what the outline says. Compare the result from here.",
@@ -3904,14 +3944,6 @@
     "rev": "752273fe73d9"
   },
   {
-    "id": "modal.cleared.price",
-    "field": "",
-    "source": "Price €1.50",
-    "text": "Preis 1,50 €",
-    "note": "group modal: The dispatches, the cleared front page, the create dialog, the curtain.",
-    "rev": "aa47e1a3d960"
-  },
-  {
     "id": "modal.cleared.headlineLead",
     "field": "",
     "source": "Case",
@@ -4056,6 +4088,70 @@
     "rev": "02fcf01edaf6"
   },
   {
+    "id": "modal.news.kicker",
+    "field": "",
+    "source": "From the Steam page",
+    "text": "Von der Steam-Seite",
+    "note": "group modal.news: The Steam announcements, over the menu at launch when one is new. See NewsNotice.",
+    "rev": "757ba0ac3388"
+  },
+  {
+    "id": "modal.news.title",
+    "field": "",
+    "source": "Latest announcements",
+    "text": "Neueste Ankündigungen",
+    "note": "group modal.news: The Steam announcements, over the menu at launch when one is new. See NewsNotice.",
+    "rev": "3c5c5cef246c"
+  },
+  {
+    "id": "modal.news.english",
+    "field": "",
+    "source": "Posted in English.",
+    "text": "Auf Englisch veröffentlicht.",
+    "note": "group modal.news: The Steam announcements, over the menu at launch when one is new. See NewsNotice.",
+    "rev": "f4969ed9d2b5"
+  },
+  {
+    "id": "modal.news.isNew",
+    "field": "",
+    "source": "Unread",
+    "text": "Ungelesen",
+    "note": "group modal.news: The Steam announcements, over the menu at launch when one is new. See NewsNotice.",
+    "rev": "1b9f384c1436"
+  },
+  {
+    "id": "modal.news.kindMajor",
+    "field": "",
+    "source": "Announcement",
+    "text": "Ankündigung",
+    "note": "group modal.news: The Steam announcements, over the menu at launch when one is new. See NewsNotice.",
+    "rev": "028cd1c88345"
+  },
+  {
+    "id": "modal.news.kindMinor",
+    "field": "",
+    "source": "Update",
+    "text": "Update",
+    "note": "group modal.news: The Steam announcements, over the menu at launch when one is new. See NewsNotice.",
+    "rev": "c1c1009d3f37"
+  },
+  {
+    "id": "modal.news.read",
+    "field": "",
+    "source": "Read on Steam",
+    "text": "Auf Steam lesen",
+    "note": "group modal.news: The Steam announcements, over the menu at launch when one is new. See NewsNotice.",
+    "rev": "20a85d385733"
+  },
+  {
+    "id": "modal.news.close",
+    "field": "",
+    "source": "Continue",
+    "text": "Weiter",
+    "note": "group modal.news: The Steam announcements, over the menu at launch when one is new. See NewsNotice.",
+    "rev": "31fbef162594"
+  },
+  {
     "id": "modal.demo.kicker",
     "field": "",
     "source": "Notice to readers",
@@ -4160,6 +4256,22 @@
     "rev": "edc279c643e5"
   },
   {
+    "id": "modal.fullGame.body",
+    "field": "",
+    "source": "This case is not available in the demo.",
+    "text": "Dieser Fall ist in der Demo nicht verfügbar.",
+    "note": "group modal.fullGame: The sheet a demo player gets on pressing a standalone file the demo does not ship. See FullGameNotice.",
+    "rev": "9bb09c83c15e"
+  },
+  {
+    "id": "modal.fullGame.buy",
+    "field": "",
+    "source": "Buy the full game",
+    "text": "Vollversion kaufen",
+    "note": "group modal.fullGame: The sheet a demo player gets on pressing a standalone file the demo does not ship. See FullGameNotice.",
+    "rev": "dd4f3bd6c23e"
+  },
+  {
     "id": "modal.steamGate.title",
     "field": "",
     "source": "Steam did not confirm this copy",
@@ -4170,10 +4282,10 @@
   {
     "id": "modal.steamGate.steamAbsent",
     "field": "",
-    "source": "Steam is not running, or you are not signed in. Open Steam, then start the game from your library.",
-    "text": "Steam läuft nicht, oder Sie sind nicht angemeldet. Öffnen Sie Steam und starten Sie das Spiel aus Ihrer Bibliothek.",
+    "source": "Steam did not answer. Open Steam and sign in, then press Check again.",
+    "text": "Steam hat nicht geantwortet. Öffnen Sie Steam und melden Sie sich an, dann drücken Sie auf Erneut prüfen.",
     "note": "group modal.steamGate: The ownership gate, drawn instead of the game when a Steam release could not confirm the copy. See electron/integrity.cjs.",
-    "rev": "fbedbfcb96e5"
+    "rev": "2ff58bd196b9"
   },
   {
     "id": "modal.steamGate.notOwned",
@@ -4206,6 +4318,22 @@
     "text": "In Steam öffnen",
     "note": "group modal.steamGate: The ownership gate, drawn instead of the game when a Steam release could not confirm the copy. See electron/integrity.cjs.",
     "rev": "6905a35effee"
+  },
+  {
+    "id": "modal.steamGate.retry",
+    "field": "",
+    "source": "Check again",
+    "text": "Erneut prüfen",
+    "note": "group modal.steamGate: The ownership gate, drawn instead of the game when a Steam release could not confirm the copy. See electron/integrity.cjs.",
+    "rev": "fb7099ad8e81"
+  },
+  {
+    "id": "modal.steamGate.checking",
+    "field": "",
+    "source": "Checking with Steam…",
+    "text": "Steam wird gefragt …",
+    "note": "group modal.steamGate: The ownership gate, drawn instead of the game when a Steam release could not confirm the copy. See electron/integrity.cjs.",
+    "rev": "458964c1255f"
   },
   {
     "id": "modal.steamGate.quit",
@@ -5648,22 +5776,6 @@
     "rev": "b4e62347893c"
   },
   {
-    "id": "shape.typoOne",
-    "field": "",
-    "source": "The answer to this checkpoint reads {want} here, not {got}. One character apart. Capitals count inside quotes.",
-    "text": "Die Antwort für diesen Kontrollpunkt lautet hier {want}, nicht {got}. Ein Zeichen Unterschied. In Anführungszeichen zählt Groß- und Kleinschreibung.",
-    "note": "One word out from the checkpoint's own answer. `{want}` and `{got}` are SQL the player typed or has to type, so neither is translated. Two keys because the number is part of the grammar around it, not a slot.",
-    "rev": "24df7976c8cc"
-  },
-  {
-    "id": "shape.typoTwo",
-    "field": "",
-    "source": "The answer to this checkpoint reads {want} here, not {got}. 2 characters apart. Capitals count inside quotes.",
-    "text": "Die Antwort für diesen Kontrollpunkt lautet hier {want}, nicht {got}. 2 Zeichen Unterschied. In Anführungszeichen zählt Groß- und Kleinschreibung.",
-    "note": "",
-    "rev": "0e5b6984b2bf"
-  },
-  {
     "id": "shape.missingBefore",
     "field": "",
     "source": "{name} belongs just before this.",
@@ -6670,6 +6782,14 @@
     "text": "Meine Level",
     "note": "group workshop: The Steam Workshop: the readers' cases, and the desk where a player writes one. Premium only.",
     "rev": "0a3c74e006f7"
+  },
+  {
+    "id": "workshop.repaired",
+    "field": "",
+    "source": "Steam had not received the files of {titles}. They have been sent again.",
+    "text": "Steam hatte die Dateien von „{titles}“ nicht erhalten. Sie wurden erneut gesendet.",
+    "note": "Said once on the Workshop sheet after launch: a case that reached Steam with no files (a Proton bug) was uploaded again. {titles} is the case title, or several joined by commas.",
+    "rev": "c1d7bc279f09"
   },
   {
     "id": "workshop.back.modes",
@@ -9320,6 +9440,14 @@
     "rev": "97c65b3dbad8"
   },
   {
+    "id": "workshop.validate.emptyUpload",
+    "field": "",
+    "source": "Steam kept the title but not the files. Nobody else can see the case. Try again.",
+    "text": "Steam hat den Titel gespeichert, aber nicht die Dateien. Niemand sonst sieht den Fall. Erneut versuchen.",
+    "note": "Steam saved the title but not the case files or the picture, so the item is hidden. Seen under Proton on Linux.",
+    "rev": "6f7d8d38772d"
+  },
+  {
     "id": "workshop.rules.title",
     "field": "",
     "source": "Workshop rules",
@@ -9984,6 +10112,54 @@
     "rev": "c507c9d81725"
   },
   {
+    "id": "tableColumns.score_requests.request_id",
+    "field": "",
+    "source": "number of the line",
+    "text": "Nummer der Zeile",
+    "note": "group tableColumns: What each column of each table holds, by table then by column, in the order of the CSV header.",
+    "rev": "8d01cfb9978f"
+  },
+  {
+    "id": "tableColumns.score_requests.on_date",
+    "field": "",
+    "source": "day the sheet was opened",
+    "text": "Tag, an dem das Blatt geöffnet wurde",
+    "note": "group tableColumns: What each column of each table holds, by table then by column, in the order of the CSV header.",
+    "rev": "18010f0a7bdb"
+  },
+  {
+    "id": "tableColumns.score_requests.at_time",
+    "field": "",
+    "source": "hour it was opened",
+    "text": "Stunde, zu der es geöffnet wurde",
+    "note": "group tableColumns: What each column of each table holds, by table then by column, in the order of the CSV header.",
+    "rev": "b5239a7d41c4"
+  },
+  {
+    "id": "tableColumns.score_requests.login",
+    "field": "",
+    "source": "account that opened it",
+    "text": "Konto, das es geöffnet hat",
+    "note": "group tableColumns: What each column of each table holds, by table then by column, in the order of the CSV header.",
+    "rev": "07c49c98edd3"
+  },
+  {
+    "id": "tableColumns.score_requests.company",
+    "field": "",
+    "source": "company of that account",
+    "text": "Unternehmen dieses Kontos",
+    "note": "group tableColumns: What each column of each table holds, by table then by column, in the order of the CSV header.",
+    "rev": "dc8d2e56ddc5"
+  },
+  {
+    "id": "tableColumns.score_requests.bank_id",
+    "field": "",
+    "source": "bank whose sheet it is",
+    "text": "Bank, deren Blatt es ist",
+    "note": "group tableColumns: What each column of each table holds, by table then by column, in the order of the CSV header.",
+    "rev": "ec6fe6a48457"
+  },
+  {
     "id": "tableColumns.brikoko_cards.card",
     "field": "",
     "source": "loyalty card number",
@@ -10202,10 +10378,10 @@
   {
     "id": "tableColumns.dispatch_log.kind",
     "field": "",
-    "source": "how it reached the switchboard",
-    "text": "wie es die Notrufzentrale erreichte",
+    "source": "how it reached the switchboard, or the kind of vehicle sent",
+    "text": "wie der Anruf die Notrufzentrale erreichte oder welche Art von Fahrzeug entsandt wurde",
     "note": "group tableColumns: What each column of each table holds, by table then by column, in the order of the CSV header.",
-    "rev": "199af60f4660"
+    "rev": "c6e28633ff2c"
   },
   {
     "id": "tableColumns.dispatch_log.source",
@@ -10214,6 +10390,174 @@
     "text": "wer angerufen oder gemeldet hat",
     "note": "group tableColumns: What each column of each table holds, by table then by column, in the order of the CSV header.",
     "rev": "6294774074b4"
+  },
+  {
+    "id": "tableColumns.dispatch_log.unit",
+    "field": "",
+    "source": "the vehicle sent, by its call sign",
+    "text": "das entsandte Fahrzeug, nach Funkrufnamen",
+    "note": "group tableColumns: What each column of each table holds, by table then by column, in the order of the CSV header.",
+    "rev": "afc63d807a18"
+  },
+  {
+    "id": "tableColumns.dispatch_log.plate",
+    "field": "",
+    "source": "number plate of the vehicle",
+    "text": "Kennzeichen des Fahrzeugs",
+    "note": "group tableColumns: What each column of each table holds, by table then by column, in the order of the CSV header.",
+    "rev": "ee9c94378927"
+  },
+  {
+    "id": "tableColumns.dispatch_log.station",
+    "field": "",
+    "source": "where the vehicle is based",
+    "text": "Standort des Fahrzeugs",
+    "note": "group tableColumns: What each column of each table holds, by table then by column, in the order of the CSV header.",
+    "rev": "42d988e0b7fe"
+  },
+  {
+    "id": "tableColumns.dispatch_log.back_at",
+    "field": "",
+    "source": "time the vehicle came back",
+    "text": "Uhrzeit der Rückkehr des Fahrzeugs",
+    "note": "group tableColumns: What each column of each table holds, by table then by column, in the order of the CSV header.",
+    "rev": "d4200434ae85"
+  },
+  {
+    "id": "tableColumns.forest_fires.id",
+    "field": "",
+    "source": "fire number",
+    "text": "Brandnummer",
+    "note": "group tableColumns: What each column of each table holds, by table then by column, in the order of the CSV header.",
+    "rev": "fbdbaabffc7c"
+  },
+  {
+    "id": "tableColumns.forest_fires.on_date",
+    "field": "",
+    "source": "date",
+    "text": "Datum",
+    "note": "group tableColumns: What each column of each table holds, by table then by column, in the order of the CSV header.",
+    "rev": "0e87632cd46b"
+  },
+  {
+    "id": "tableColumns.forest_fires.found_at",
+    "field": "",
+    "source": "time the fire was found",
+    "text": "Uhrzeit der Entdeckung des Brandes",
+    "note": "group tableColumns: What each column of each table holds, by table then by column, in the order of the CSV header.",
+    "rev": "ad3cb2b6d81d"
+  },
+  {
+    "id": "tableColumns.forest_fires.burnt_cells",
+    "field": "",
+    "source": "every square of the map it burnt, or the one it scorched",
+    "text": "jedes Planquadrat der Karte, das die Flammen erfassten, oder dasjenige, das angesengt wurde",
+    "note": "group tableColumns: What each column of each table holds, by table then by column, in the order of the CSV header.",
+    "rev": "72773f2df517"
+  },
+  {
+    "id": "tableColumns.forest_fires.cause",
+    "field": "",
+    "source": "what started it",
+    "text": "Brandursache",
+    "note": "group tableColumns: What each column of each table holds, by table then by column, in the order of the CSV header.",
+    "rev": "a5589cf117ee"
+  },
+  {
+    "id": "tableColumns.forest_fires.took",
+    "field": "",
+    "source": "did the fire catch: yes or no",
+    "text": "hat das Feuer gefangen: ja oder nein",
+    "note": "group tableColumns: What each column of each table holds, by table then by column, in the order of the CSV header.",
+    "rev": "9d5054f05980"
+  },
+  {
+    "id": "tableColumns.forest_fires.spread_m",
+    "field": "",
+    "source": "how far it ran, in metres",
+    "text": "zurückgelegte Strecke des Feuers, in Metern",
+    "note": "group tableColumns: What each column of each table holds, by table then by column, in the order of the CSV header.",
+    "rev": "6e1324882ce4"
+  },
+  {
+    "id": "tableColumns.forest_fires.ran_min",
+    "field": "",
+    "source": "how long it ran before it was found, in minutes",
+    "text": "Laufzeit vor der Entdeckung, in Minuten",
+    "note": "group tableColumns: What each column of each table holds, by table then by column, in the order of the CSV header.",
+    "rev": "607a1940fb77"
+  },
+  {
+    "id": "tableColumns.forest_fires.wind_direction",
+    "field": "",
+    "source": "where the wind blew the fire when it was found, e.g. NE",
+    "text": "Richtung, in die der Wind das Feuer bei der Entdeckung trieb, z. B. NO",
+    "note": "group tableColumns: What each column of each table holds, by table then by column, in the order of the CSV header.",
+    "rev": "ff591aa135d7"
+  },
+  {
+    "id": "tableColumns.forest_fires.wind_kmh",
+    "field": "",
+    "source": "wind speed when it was found, in km/h",
+    "text": "Windgeschwindigkeit bei der Entdeckung, in km/h",
+    "note": "group tableColumns: What each column of each table holds, by table then by column, in the order of the CSV header.",
+    "rev": "194a2631edba"
+  },
+  {
+    "id": "tableColumns.plate_reads.id",
+    "field": "",
+    "source": "number of the reading",
+    "text": "Nummer der Messung",
+    "note": "group tableColumns: What each column of each table holds, by table then by column, in the order of the CSV header.",
+    "rev": "5e6d22d1c274"
+  },
+  {
+    "id": "tableColumns.plate_reads.on_date",
+    "field": "",
+    "source": "date",
+    "text": "Datum",
+    "note": "group tableColumns: What each column of each table holds, by table then by column, in the order of the CSV header.",
+    "rev": "0e87632cd46b"
+  },
+  {
+    "id": "tableColumns.plate_reads.camera",
+    "field": "",
+    "source": "name of the camera",
+    "text": "Name der Kamera",
+    "note": "group tableColumns: What each column of each table holds, by table then by column, in the order of the CSV header.",
+    "rev": "87791ac2762b"
+  },
+  {
+    "id": "tableColumns.plate_reads.cell",
+    "field": "",
+    "source": "square of the map the camera is in",
+    "text": "Planquadrat der Karte, in dem die Kamera steht",
+    "note": "group tableColumns: What each column of each table holds, by table then by column, in the order of the CSV header.",
+    "rev": "2a1c8c248f68"
+  },
+  {
+    "id": "tableColumns.plate_reads.plate",
+    "field": "",
+    "source": "number plate of the car",
+    "text": "Kennzeichen des Wagens",
+    "note": "group tableColumns: What each column of each table holds, by table then by column, in the order of the CSV header.",
+    "rev": "23ba5b2c5710"
+  },
+  {
+    "id": "tableColumns.plate_reads.in_at",
+    "field": "",
+    "source": "time the car came in",
+    "text": "Einfahrtszeit des Wagens",
+    "note": "group tableColumns: What each column of each table holds, by table then by column, in the order of the CSV header.",
+    "rev": "5f320cc9ea8d"
+  },
+  {
+    "id": "tableColumns.plate_reads.out_at",
+    "field": "",
+    "source": "time the car left",
+    "text": "Ausfahrtszeit des Wagens",
+    "note": "group tableColumns: What each column of each table holds, by table then by column, in the order of the CSV header.",
+    "rev": "c1fe8f73a108"
   },
   {
     "id": "tableColumns.door_log.badge",

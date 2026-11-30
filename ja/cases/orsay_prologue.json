@@ -25,19 +25,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "Before the badge log: a crown gone from the `Reserve`. Then the table that recorded every badge.",
-    "text": "バッジ台帳の前に、収蔵庫（`Reserve`）から消えた王冠。次に、すべてのバッジを記録したテーブル。",
-    "note": "dossier \"An Empty Case\" · the dossier's own summary",
-    "rev": "3130466f457d"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "1 minute, no typing. Reyes names the crown, the hours and the door, and hands over the badge log.",
-    "text": "1分、入力なし。Reyesは王冠、時間、扉を挙げ、バッジ台帳を手渡す。",
+    "source": "Before the badge log: a crown gone from the `Reserve`. Then the table that recorded every badge.\n\n1 minute, no typing. Reyes names the crown, the hours and the door, and hands over the badge log.",
+    "text": "バッジ台帳の前に、収蔵庫（`Reserve`）から消えた王冠。次に、すべてのバッジを記録したテーブル。\n\n1分、入力なし。Reyesは王冠、時間、扉を挙げ、バッジ台帳を手渡す。",
     "note": "dossier \"An Empty Case\" · the dossier's own pitchMarkdown",
-    "rev": "8989ae05d7b5"
+    "rev": "0626dcb47578"
   },
   {
     "id": "newsletter",

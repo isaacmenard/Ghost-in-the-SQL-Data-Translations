@@ -25,19 +25,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "Before the tables: the 3 men in \"La Sante\" prison, and their telephone.",
-    "text": "Antes de las tablas: los 3 hombres de la prisión de «La Sante» y el teléfono.",
-    "note": "dossier \"La Sante\" · the dossier's own summary",
-    "rev": "d198454fefd1"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "1 minute, no typing. Reyes shows what the 3 men who robbed the banks write from prison.",
-    "text": "1 minuto, sin teclear. Reyes muestra lo que escriben desde la prisión los 3 hombres que atracaron los bancos.",
+    "source": "Before the tables: the 3 men in \"La Sante\" prison, and their telephone.\n\n1 minute, no typing. Reyes shows what the 3 men who robbed the banks write from prison.",
+    "text": "Antes de las tablas: los 3 hombres de la prisión de «La Sante» y el teléfono.\n\n1 minuto, sin teclear. Reyes muestra lo que escriben desde la prisión los 3 hombres que atracaron los bancos.",
     "note": "dossier \"La Sante\" · the dossier's own pitchMarkdown",
-    "rev": "30da6284bd5b"
+    "rev": "8dcc14388056"
   },
   {
     "id": "newsletter",

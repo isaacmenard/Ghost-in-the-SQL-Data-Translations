@@ -25,19 +25,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "Before the flower table: a fire, a bottle, and 3 flowers nobody can name.",
-    "text": "До таблицы цветов: пожар, флакон и 3 цветка, которые никто не может назвать.",
-    "note": "dossier \"The Last Bottle\" · the dossier's own summary",
-    "rev": "d5fa0f38c9e4"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "1 minute, no typing. Reyes shows what the fire left.",
-    "text": "1 минута, без ввода. Reyes показывает, что оставил пожар.",
+    "source": "Before the flower table: a fire, a bottle, and 3 flowers nobody can name.\n\n1 minute, no typing. Reyes shows what the fire left.",
+    "text": "До таблицы цветов: пожар, флакон и 3 цветка, которые никто не может назвать.\n\n1 минута, без ввода. Reyes показывает, что оставил пожар.",
     "note": "dossier \"The Last Bottle\" · the dossier's own pitchMarkdown",
-    "rev": "405607a64893"
+    "rev": "1134dfa580db"
   },
   {
     "id": "newsletter",

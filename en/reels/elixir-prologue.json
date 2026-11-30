@@ -37,9 +37,9 @@
   {
     "id": "E1-fire",
     "field": "text",
-    "text": "October 2026, Paris. A fire destroyed the private greenhouses of Odile Vernet, in Auteuil. She was a plant scientist.",
+    "text": "On 21 October 2026, a fire destroyed the private greenhouses of Odile Vernet and killed her. She was a famous, very talented plant scientist.",
     "note": "reel elixir-prologue, beat 1/8 · the line itself · speaker Detective Reyes",
-    "rev": "0d77aff6b5f8"
+    "rev": "5d65827f670c"
   },
   {
     "id": "E1-fire",
@@ -79,9 +79,9 @@
   {
     "id": "E1-elixir",
     "field": "text",
-    "text": "Her work was Elixir V, a medicine. It wasn't ready yet, but it was very promising.",
+    "text": "She worked on Elixir V, a promising medicine, but still in the prototyping phase.",
     "note": "reel elixir-prologue, beat 3/8 · the line itself · speaker Detective Reyes",
-    "rev": "f2d47e4ad04e"
+    "rev": "c493a554cbeb"
   },
   {
     "id": "E1-elixir",
@@ -142,9 +142,9 @@
   {
     "id": "E1-left",
     "field": "text",
-    "text": "What's left: this bottle. A lab tested it for us.",
+    "text": "But scientists weren't able to find how she made it. They found only one intact bottle and some documents. A lab tested the bottle and got some indications of how the Elixir was made.",
     "note": "reel elixir-prologue, beat 6/8 · the line itself · speaker Detective Reyes",
-    "rev": "dbefa7e7ffc2"
+    "rev": "ca9cdaff784e"
   },
   {
     "id": "E1-left",
@@ -163,9 +163,9 @@
   {
     "id": "E1-table",
     "field": "text",
-    "text": "The fire started on the bench where the bottle stood, so it's evidence. Her foundation sent us every flower she tested: `flowers`.",
+    "text": "Also, her foundation sent us every flower she tested, in the `flowers` database.",
     "note": "reel elixir-prologue, beat 7/8 · the line itself · speaker Detective Reyes",
-    "rev": "02792b8b7385"
+    "rev": "1a8ee6f6b357"
   },
   {
     "id": "E1-table",
@@ -184,9 +184,9 @@
   {
     "id": "E1-order",
     "field": "text",
-    "text": "1 row per flower, with its lab figures. Find the 3 she used. Her work's too important to lose.",
+    "text": "Find the 3 flowers she used to make the Elixir. Her work's too important to be lost.",
     "note": "reel elixir-prologue, beat 8/8 · the line itself · speaker Detective Reyes",
-    "rev": "831e7ac475af"
+    "rev": "7e8311990864"
   },
   {
     "id": "E1-order",

@@ -42,10 +42,10 @@
   {
     "id": "S1-fire",
     "field": "text",
-    "source": "14 October. The science wing of College Jean Moulin burned down.",
-    "text": "14 октября. Сгорело научное крыло (`Science Wing`) College Jean Moulin.",
+    "source": "On 14 October, the science wing of College Jean Moulin burned. We're almost sure it was criminal.",
+    "text": "14 октября сгорело научное крыло (`Science Wing`) College Jean Moulin. Мы почти уверены, что это поджог.",
     "note": "reel school-prologue, beat 1/4 · the line itself · speaker Detective Reyes",
-    "rev": "c8512005446e"
+    "rev": "ea56d4fbf212"
   },
   {
     "id": "S1-fire",
@@ -66,10 +66,10 @@
   {
     "id": "S1-unit",
     "field": "text",
-    "source": "We're the crime unit, at La Défense. The city sends us its records.",
-    "text": "Мы — криминальный отдел в Ла-Дефанс. Город передаёт нам всё, что фиксирует.",
+    "source": "We are the Paris detective team at La Défense. That's why we got this case.",
+    "text": "Мы — парижский криминальный отдел в Ла-Дефанс. Поэтому дело досталось нам.",
     "note": "reel school-prologue, beat 2/4 · the line itself · speaker Detective Reyes",
-    "rev": "55bb10fc0a48"
+    "rev": "a8a37da8ff94"
   },
   {
     "id": "S1-unit",
@@ -90,10 +90,10 @@
   {
     "id": "S1-room",
     "field": "text",
-    "source": "Everything the switchboard passed on to us is a row in that database. A whole year.",
-    "text": "Всё, что нам передал коммутатор, — это отдельная строка в этой базе данных. Целый год.",
+    "source": "Every time someone calls for an emergency, a row is created in that table. I managed to get a whole year.",
+    "text": "Каждый раз, когда кто-то звонит в экстренную службу, в этой таблице появляется строка. Я достал записи за целый год.",
     "note": "reel school-prologue, beat 3/4 · the line itself · speaker Detective Reyes",
-    "rev": "bd38de9404db"
+    "rev": "8ed1533aba2e"
   },
   {
     "id": "S1-room",
@@ -114,10 +114,10 @@
   {
     "id": "S1-handoff",
     "field": "text",
-    "source": "One of those calls came in before the first witness saw the fire. Find it.",
-    "text": "Один из этих звонков поступил до того, как первый свидетель увидел пожар. Найди его.",
+    "source": "One of those calls about the college was made before the first witness saw the fire start. Let's find who made that call.",
+    "text": "Один из звонков о школе поступил до того, как первый свидетель увидел начало пожара. Давай выясним, кто звонил.",
     "note": "reel school-prologue, beat 4/4 · the line itself · speaker Detective Reyes",
-    "rev": "f3982930976f"
+    "rev": "8d44eb340b6e"
   },
   {
     "id": "S1-handoff",

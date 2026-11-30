@@ -42,10 +42,10 @@
   {
     "id": "R1-hallway",
     "field": "text",
-    "source": "Friday night, rue Ramponeau, Paris. A man pushes a woman aged `71` to the floor in her entrance hall. He takes her handbag.",
-    "text": "周五夜里，Paris，rue Ramponeau。一名男子在门厅里把一名`71`岁的女性推倒在地，抢走了她的手提包。",
+    "source": "Friday night, rue Ramponeau in Paris. A man pushes a woman aged 71 to the floor in her entrance hall to steal her handbag.",
+    "text": "周五夜里，巴黎的rue Ramponeau。一名男子在她的大楼门厅里把一名71岁的女性推倒在地以偷走她的手提包。",
     "note": "reel ramponeau-prologue, beat 1/5 · the line itself · speaker Detective Reyes",
-    "rev": "52f01882cce1"
+    "rev": "fb639ac0ab15"
   },
   {
     "id": "R1-hallway",
@@ -66,10 +66,10 @@
   {
     "id": "R2-ticket",
     "field": "text",
-    "source": "We've got one thing: `the used ticket he dropped in the building's hall`.",
-    "text": "我们手头只有一样东西：`他掉在大楼门厅里的那张用过的车票`。",
+    "source": "But during the attack, he dropped a very promising piece of evidence on the floor: a metro ticket.",
+    "text": "但袭击时，他把一件很有价值的证据掉在地上：一张地铁车票。",
     "note": "reel ramponeau-prologue, beat 2/5 · the line itself · speaker Detective Reyes",
-    "rev": "20ee5a4350de"
+    "rev": "fde04c5f4243"
   },
   {
     "id": "R2-ticket",
@@ -90,10 +90,10 @@
   {
     "id": "R3-network",
     "field": "text",
-    "source": "Every gate in the city records the card that opens it. `7 lines, 2 months`.",
-    "text": "全市每一台闸机都会记录刷开它的卡。`7条线路，2个月`。",
+    "source": "I managed to get you the records of the metro tickets on all 7 lines.",
+    "text": "我设法为你弄到了全部7条线路上的地铁车票记录。",
     "note": "reel ramponeau-prologue, beat 3/5 · the line itself · speaker Detective Reyes",
-    "rev": "5abda15bb118"
+    "rev": "73d91bb1f633"
   },
   {
     "id": "R3-network",
@@ -138,10 +138,10 @@
   {
     "id": "R6-handoff",
     "field": "text",
-    "source": "Ours is a paper card for 10 trips. No name on it. Start there.",
-    "text": "我们这张是10次乘车的纸质车票。没有名字。从这儿查起。",
+    "source": "From that ticket, find out who the attacker is.",
+    "text": "从那张车票，查出袭击者是谁。",
     "note": "reel ramponeau-prologue, beat 5/5 · the line itself · speaker Detective Reyes",
-    "rev": "44e916597bf2"
+    "rev": "4820035cb814"
   },
   {
     "id": "R6-handoff",

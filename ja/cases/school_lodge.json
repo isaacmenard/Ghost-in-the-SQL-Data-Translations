@@ -9,19 +9,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "The call on `LINE 4417` at 20:58 was made from the `Lodge`, the caretaker's room. The school keeps a record of every badge read at every door.",
-    "text": "20:58に`LINE 4417`からあった通報は、用務員室（`Lodge`）からだった。学校は、すべての扉のバッジ読み取りを記録している。",
-    "note": "dossier \"ORDER BY\" · the dossier's own summary",
-    "rev": "8ed045306d17"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "Somebody called from the `Lodge` telephone at 20:58. That was 14 minutes before the first witness saw the fire.\n\nThe school sent its badge record: every door, up to the night of the fire.",
-    "text": "誰かが20:58に用務員室（`Lodge`）の電話から通報した。最初の目撃者が火災を発見する14分前だ。\n\n学校は、火災の夜までのすべての扉のバッジ記録を提出した。",
+    "source": "The call on `LINE 4417` at 20:58 was made from the `Lodge`, the caretaker's room. The school keeps a record of every badge read at every door.\n\nSomebody called from the `Lodge` telephone at 20:58. That was 14 minutes before the first witness saw the fire.\n\nThe school sent its badge record: every door, up to the night of the fire.",
+    "text": "20:58に`LINE 4417`からあった通報は、用務員室（`Lodge`）からだった。学校は、すべての扉のバッジ読み取りを記録している。\n\n誰かが20:58に用務員室（`Lodge`）の電話から通報した。最初の目撃者が火災を発見する14分前だ。\n\n学校は、火災の夜までのすべての扉のバッジ記録を提出した。",
     "note": "dossier \"ORDER BY\" · the dossier's own pitchMarkdown",
-    "rev": "c9be856080b0"
+    "rev": "32ae80f274af"
   },
   {
     "id": "",
@@ -34,10 +26,10 @@
   {
     "id": "",
     "field": "openQuestion",
-    "source": "Who called from the `Lodge` at 20:58, and where did they go before calling?",
-    "text": "20:58に用務員室（`Lodge`）から通報したのは誰か。その人物は通報の前にどこへ行ったのか。",
+    "source": "Now we need to find who called from the `Lodge`, and where he went before calling.",
+    "text": "次は、用務員室（`Lodge`）から通報したのは誰か、そして通報の前にどこへ行ったかを突き止める。",
     "note": "dossier \"ORDER BY\" · the dossier's own openQuestion",
-    "rev": "43b3b7a68ef0"
+    "rev": "f3bd25c0ba2e"
   },
   {
     "id": "newsletter",
@@ -106,18 +98,18 @@
   {
     "id": "steps[last-out]",
     "field": "instructions",
-    "source": "First the `Main Gate`, then the `Lodge`. Every door in `keycard_log` reads a badge going in. The `Main Gate` also reads it going out.",
-    "text": "まず正門（`Main Gate`）、次に用務員室（`Lodge`）だ。`keycard_log`の扉はどれも、人が入る時にバッジを読み取る。正門（`Main Gate`）は出る時にも読み取る。",
+    "source": "We have every employee's badge logs: when someone goes in through a door, a row shows up in `keycard_log`. Everyone must pass through the `Main Gate` to enter and exit.",
+    "text": "職員全員のキーカードの記録がある。誰かが扉から入るたびに、`keycard_log`に1行が加わる。出入りの際は、全員が正門（`Main Gate`）を通らなければならない。",
     "note": "dossier \"ORDER BY\" · checkpoint 1/3 \"The *Last* Out\" — instructions",
-    "rev": "63b21ff587ac"
+    "rev": "9a679bf4cc51"
   },
   {
     "id": "steps[last-out]",
     "field": "expectedResult",
-    "source": "Whoever made the call was inside at 20:58. The last person to leave is the obvious suspect. Who left last on `2025-10-14`, through `Main Gate`? `ORDER BY at_time DESC` sorts from the latest to the earliest, and `LIMIT 1` keeps only the first row. Return one row: the name, the door and the time.",
-    "text": "通報者は20:58に学校の中にいた。最後に退出した者が有力な容疑者だ。`2025-10-14`に正門（`Main Gate`）を通って最後に学校を出たのは誰か。`ORDER BY at_time DESC`は遅い時刻から早い時刻へ並べ替え、`LIMIT 1`は先頭の1行だけを残す。氏名、扉、時刻の1行を返せ。",
+    "source": "At 20:58 the school is supposed to be closed; only a few employees should still be inside. Let's try to find the last person who left the school. On `2025-10-14`, through the `Main Gate`, use `ORDER BY at_time DESC` to order rows from last to first. Use `LIMIT 1` to return only the first row of the table.",
+    "text": "20:58には学校は閉まっているはずで、中に残る職員はわずかだ。学校を最後に出た人物を探すぞ。`2025-10-14`の正門（`Main Gate`）の記録を、`ORDER BY at_time DESC`で遅い順に並べろ。`LIMIT 1`で、先頭の1行だけを返せ。",
     "note": "dossier \"ORDER BY\" · checkpoint 1/3 \"The *Last* Out\" — expectedResult",
-    "rev": "77fd838ef8c5"
+    "rev": "38121548359f"
   },
   {
     "id": "steps[last-out]",
@@ -130,10 +122,10 @@
   {
     "id": "steps[last-out]",
     "field": "afterText",
-    "source": "Ruth Abasi, 21:19, 7 minutes after the flames were seen. Nobody went through the `Main Gate` after her. Now the `Lodge`, and who was in it at 20:58.",
-    "text": "Ruth Abasi、21:19。火の手が見えてから7分後だ。彼女の後に正門（`Main Gate`）を通った者はいない。次は用務員室（`Lodge`）だ。20:58に誰が中にいたかを突き止めるぞ。",
+    "source": "Ruth Abasi, 21:19. She left 7 minutes after the flames were seen, and that's the last person who went through the `Main Gate`. Now let's check who was in the `Lodge` at 20:58.",
+    "text": "Ruth Abasi、21:19。炎が目撃された7分後に出ている。正門（`Main Gate`）を最後に通った人物だ。次は、20:58に用務員室（`Lodge`）に誰がいたかを確認するぞ。",
     "note": "dossier \"ORDER BY\" · checkpoint 1/3 \"The *Last* Out\" — afterText",
-    "rev": "7d9cadcc84b8"
+    "rev": "feef7990b77a"
   },
   {
     "id": "steps[before-the-call]",
@@ -146,18 +138,18 @@
   {
     "id": "steps[before-the-call]",
     "field": "instructions",
-    "source": "The 20:58 call was made from the `Lodge`. Its door reads every badge going in. The last one in before 20:58 was in the room.",
-    "text": "20:58の通報は用務員室（`Lodge`）からだった。その扉は入室時にすべてのバッジを読み取る。20:58より前に入った最後の人物が、その部屋にいた。",
+    "source": "Now find the last person who entered the `Lodge` before that call at 20:58.",
+    "text": "次は、20:58の通報より前に、最後に用務員室（`Lodge`）へ入った人物を探せ。",
     "note": "dossier \"ORDER BY\" · checkpoint 2/3 \"Before the *Call*\" — instructions",
-    "rev": "3a23d7b7e2d5"
+    "rev": "95e7557b3ba0"
   },
   {
     "id": "steps[before-the-call]",
     "field": "expectedResult",
-    "source": "Search `keycard_log` again. Who made that call? Return one row: that person's name and the time they went in.",
-    "text": "`keycard_log`をもう一度調べろ。あの通報をしたのは誰か。その人物の氏名と入った時刻の1行を返せ。",
+    "source": "Return only one row: who entered and when.",
+    "text": "1行だけ返せ。誰が、いつ入ったかだ。",
     "note": "dossier \"ORDER BY\" · checkpoint 2/3 \"Before the *Call*\" — expectedResult",
-    "rev": "83dec77a3c1b"
+    "rev": "bbeabcd047b1"
   },
   {
     "id": "steps[before-the-call]",
@@ -170,18 +162,18 @@
   {
     "id": "steps[before-the-call]",
     "field": "afterText",
-    "source": "Victor Pell, 20:44. 14 minutes before the call. Bring him to the station and take his statement.",
-    "text": "Victor Pell、20:44。通報の14分前だ。署に連行して供述を取れ。",
+    "source": "You found a suspect! Victor Pell. Let's bring him in to take his statement.",
+    "text": "容疑者が見つかったな！　Victor Pellだ。署に呼んで供述を取るぞ。",
     "note": "dossier \"ORDER BY\" · checkpoint 2/3 \"Before the *Call*\" — afterText",
-    "rev": "ce12d7dfe641"
+    "rev": "25e15243e16e"
   },
   {
     "id": "steps[before-the-call]",
     "field": "lead",
-    "source": "Check the doors in `keycard_log`. Somebody was in the `Lodge` when the call was made.",
-    "text": "`keycard_log`の扉を確認しろ。通報があった時、用務員室（`Lodge`）に誰かがいた。",
+    "source": "With `keycard_log`, find who called from inside the `Lodge`, just before the call.",
+    "text": "`keycard_log`を使って、用務員室（`Lodge`）から通報したのが誰かを探せ。通報の直前だ。",
     "note": "dossier \"ORDER BY\" · checkpoint 2/3 \"Before the *Call*\" — lead",
-    "rev": "5978f2878cd8"
+    "rev": "10f01c0f3370"
   },
   {
     "id": "steps[the-statement]",
@@ -194,18 +186,18 @@
   {
     "id": "steps[the-statement]",
     "field": "instructions",
-    "source": "Firefighters: the fire was started with white spirit, a paint thinner, probably from the `Boiler Room`.",
-    "text": "消防隊によると、出火には塗料用シンナーのホワイトスピリットが使われた。おそらくボイラー室（`Boiler Room`）のものだ。",
+    "source": "We have a suspect. Firefighters said that the fire was started with some kind of white spirit, and the head teacher said that they keep it in the `Boiler Room`. When we asked Victor Pell where he was before the fire, he said he only went to the `Gym`, then the `Science Wing`.",
+    "text": "容疑者がいる。消防によれば、火はホワイトスピリットのようなものでつけられた。校長によれば、学校ではそれをボイラー室（`Boiler Room`）に置いている。出火前にどこにいたかVictor Pellに聞くと、体育館（`Gym`）、それから理科棟（`Science Wing`）に行っただけだと答えた。",
     "note": "dossier \"ORDER BY\" · checkpoint 3/3 \"His *Statement*\" — instructions",
-    "rev": "0ffb296efc8a"
+    "rev": "23a8e3714ce2"
   },
   {
     "id": "steps[the-statement]",
     "field": "expectedResult",
-    "source": "Victor Pell's statement: that evening he went only to the `Gym`, then the `Science Wing`. Did he take the white spirit? Return the row from `keycard_log` that answers it: name, door, day and time.",
-    "text": "Victor Pellの供述では、その晩に行ったのは体育館（`Gym`）、それから理科棟（`Science Wing`）だけだ。ホワイトスピリットを持ち出したか。`keycard_log`からその行を返せ。氏名、扉、日付、時刻だ。",
+    "source": "I don't think Victor Pell is telling the truth. Can you try to find a row that contradicts his statement?",
+    "text": "Victor Pellが本当のことを言っているとは思えない。その供述と食い違う行を探せるか？",
     "note": "dossier \"ORDER BY\" · checkpoint 3/3 \"His *Statement*\" — expectedResult",
-    "rev": "94c196346f18"
+    "rev": "df0bb04f8cb6"
   },
   {
     "id": "steps[the-statement]",
@@ -218,34 +210,34 @@
   {
     "id": "steps[the-statement]",
     "field": "afterText",
-    "source": "The `Boiler Room` at 20:35. He named only the `Gym` and the `Science Wing`. He lied about where he went. Bring him back to the station.",
-    "text": "20:35、ボイラー室（`Boiler Room`）だ。口にしたのは体育館（`Gym`）と理科棟（`Science Wing`）だけだ。行き先について嘘をついた。署に連れ戻せ。",
+    "source": "He said the `Gym` and the `Science Wing`, but he went to the `Boiler Room` at 20:35. We were right, he lied. Let's bring him back to the station. Good job!",
+    "text": "本人は体育館（`Gym`）と理科棟（`Science Wing`）と言ったが、20:35にボイラー室（`Boiler Room`）へ行っている。思ったとおり、嘘だった。署に連れ戻すぞ。よくやった！",
     "note": "dossier \"ORDER BY\" · checkpoint 3/3 \"His *Statement*\" — afterText",
-    "rev": "40701a04287f"
+    "rev": "ad0fc8335802"
   },
   {
     "id": "steps[the-statement]",
     "field": "lead",
-    "source": "Check all of Victor Pell's movements on the day of the fire, in `keycard_log`. One of them does not match his statement.",
-    "text": "`keycard_log`で、火災当日のVictor Pellの動きをすべて確認しろ。そのうち1つが供述と一致しない。",
+    "source": "Check all of Victor Pell's logs that evening. There is something weird.",
+    "text": "その晩のVictor Pellの記録を全部確認しろ。おかしな点がある。",
     "note": "dossier \"ORDER BY\" · checkpoint 3/3 \"His *Statement*\" — lead",
-    "rev": "d40e3b709c44"
+    "rev": "13004df57f82"
   },
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "Flames at 21:12 → `dispatch_log` → one school fire call before it: 20:58, `LINE 4417`.",
-    "text": "21:12に炎を目撃 → `dispatch_log` → それ以前の学校火災の通報は1件のみ：20:58、`LINE 4417`。",
+    "source": "Flames at 21:12 → `dispatch_log` → 20:58, `LINE 4417`.",
+    "text": "21:12の炎 → `dispatch_log` → 20:58、`LINE 4417`。",
     "note": "dossier \"ORDER BY\" · the cleared sheet's chain, step 1/4 — text",
-    "rev": "d2913b0af757"
+    "rev": "ccece4311896"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "20:58 is between 18:00 and 22:00 → `line_register` → then `LINE 4417` is the `Lodge`.",
-    "text": "20:58は18:00から22:00の間 → `line_register` → したがって`LINE 4417`は用務員室（`Lodge`）。",
+    "source": "20:58 is between 18:00 and 22:00 → `line_register` → then `LINE 4417` is in the `Lodge`.",
+    "text": "20:58は18:00から22:00の間 → `line_register` → その時間、`LINE 4417`は用務員室（`Lodge`）にある。",
     "note": "dossier \"ORDER BY\" · the cleared sheet's chain, step 2/4 — text",
-    "rev": "c148cb65f478"
+    "rev": "9aff61b4b51e"
   },
   {
     "id": "explanation[step-3]",
@@ -258,9 +250,9 @@
   {
     "id": "explanation[step-4]",
     "field": "text",
-    "source": "In his statement: the `Gym` and the `Science Wing`. The school's white spirit is in the `Boiler Room` → `keycard_log` → Victor Pell, `Boiler Room`, 20:35.",
-    "text": "本人の供述では、体育館（`Gym`）と理科棟（`Science Wing`）。学校のホワイトスピリットはボイラー室（`Boiler Room`）にある → `keycard_log` → Victor Pell、`Boiler Room`、20:35。",
+    "source": "Victor Pell lied: he went to the `Boiler Room`, where the white spirit is kept → `keycard_log` → Victor Pell, `Boiler Room`, 20:35.",
+    "text": "Victor Pellは嘘をついた。ホワイトスピリットのあるボイラー室（`Boiler Room`）に行っていた → `keycard_log` → Victor Pell、`Boiler Room`、20:35。",
     "note": "dossier \"ORDER BY\" · the cleared sheet's chain, step 4/4 — text",
-    "rev": "b22b274e778d"
+    "rev": "15d061871080"
   }
 ]

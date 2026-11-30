@@ -25,19 +25,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "Before the door log: 3 attacks in one week, and the table that recorded every badge.",
-    "text": "출입문 기록 이전: 일주일 동안 발생한 3건의 습격, 그리고 모든 출입증을 기록한 테이블.",
-    "note": "dossier \"Three Back Rooms\" · the dossier's own summary",
-    "rev": "e6d645f9f364"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "1 minute, no typing. Reyes names the 3 attacks and hands over the door log.",
-    "text": "1분, 입력 없음. Reyes가 3건의 습격을 언급하고 출입문 기록을 넘긴다.",
+    "source": "Before the door log: 3 attacks in one week, and the table that recorded every badge.\n\n1 minute, no typing. Reyes names the 3 attacks and hands over the door log.",
+    "text": "출입문 기록 이전: 일주일 동안 발생한 3건의 습격, 그리고 모든 출입증을 기록한 테이블.\n\n1분, 입력 없음. Reyes가 3건의 습격을 언급하고 출입문 기록을 넘긴다.",
     "note": "dossier \"Three Back Rooms\" · the dossier's own pitchMarkdown",
-    "rev": "a66c5b21350d"
+    "rev": "bf84b908ab60"
   },
   {
     "id": "newsletter",

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "",
+    "field": "title",
+    "source": "Who Paid",
+    "text": "誰付了錢",
+    "note": "dossier \"Who Paid\" · the dossier's own title",
+    "rev": "b47e0837279f"
+  },
+  {
+    "id": "",
+    "field": "arcTitle",
+    "source": "The School Fire",
+    "text": "學校火災",
+    "note": "dossier \"Who Paid\" · the dossier's own arcTitle",
+    "rev": "03c1ee9badba"
+  },
+  {
+    "id": "",
+    "field": "partLabel",
+    "source": "EPILOGUE",
+    "text": "尾聲",
+    "note": "dossier \"Who Paid\" · the dossier's own partLabel",
+    "rev": "e42f50aedfc3"
+  },
+  {
+    "id": "",
+    "field": "pitchMarkdown",
+    "source": "After stage 3. The chain that led to Victor Pell, what he said, and one name.\n\n1 minute, no typing. Reyes walks back through the 3 stages, then reads what Victor Pell said.",
+    "text": "第3階段之後。通往Victor Pell的線索鏈、他說了什麼，以及一個名字。\n\n1分鐘，不按鍵盤。雷耶斯回顧這3個階段，接著讀出Victor Pell說的話。",
+    "note": "dossier \"Who Paid\" · the dossier's own pitchMarkdown",
+    "rev": "c961bcb87e88"
+  },
+  {
+    "id": "newsletter",
+    "field": "date",
+    "source": "OCTOBER 17, 2025",
+    "text": "2025年10月17日",
+    "note": "dossier \"Who Paid\" · the gazette's date",
+    "rev": "1f35b463209b"
+  },
+  {
+    "id": "newsletter",
+    "field": "headline",
+    "source": "Who Paid",
+    "text": "誰付了錢",
+    "note": "dossier \"Who Paid\" · the gazette's headline",
+    "rev": "b47e0837279f"
+  },
+  {
+    "id": "newsletter",
+    "field": "subheadline",
+    "source": "Paris Emergency Switchboard",
+    "text": "巴黎緊急報案中心",
+    "note": "dossier \"Who Paid\" · the gazette's subheadline",
+    "rev": "1008cf6d0d18"
+  },
+  {
+    "id": "steps[epilogue-watched]",
+    "field": "title",
+    "source": "Epilogue",
+    "text": "尾聲",
+    "note": "dossier \"Who Paid\" · checkpoint 1/1 \"Epilogue\" — title",
+    "rev": "64186d3a47fa"
+  },
+  {
+    "id": "steps[epilogue-watched]",
+    "field": "instructions",
+    "source": "Watch the briefing.",
+    "text": "看簡報。",
+    "note": "dossier \"Who Paid\" · checkpoint 1/1 \"Epilogue\" — instructions",
+    "rev": "addbdc1e1f91"
+  }
+]

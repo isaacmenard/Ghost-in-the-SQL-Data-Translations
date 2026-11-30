@@ -1,0 +1,74 @@
+[
+  {
+    "id": "",
+    "field": "title",
+    "source": "Fire After Fire",
+    "text": "잇따른 화재",
+    "note": "dossier \"Fire After Fire\" · the dossier's own title",
+    "rev": "363a90fa401f"
+  },
+  {
+    "id": "",
+    "field": "arcTitle",
+    "source": "Fontainebleau Forest on Fire Before Christmas",
+    "text": "크리스마스를 앞두고 불타는 퐁텐블로 숲",
+    "note": "dossier \"Fire After Fire\" · the dossier's own arcTitle",
+    "rev": "56d2cc4364a8"
+  },
+  {
+    "id": "",
+    "field": "partLabel",
+    "source": "PROLOGUE",
+    "text": "프롤로그",
+    "note": "dossier \"Fire After Fire\" · the dossier's own partLabel",
+    "rev": "186d5f51dbfd"
+  },
+  {
+    "id": "",
+    "field": "pitchMarkdown",
+    "source": "Before the tables: the burnt forest, the plan of the forest and its cameras.\n\n1 minute, no typing. Reyes shows the burn, the plan and the car parks.",
+    "text": "테이블 전: 불탄 숲, 숲의 평면도 및 그 카메라들.\n\n1분, 입력 없음. 레이에스가 불탄 구역, 평면도 및 주차장들을 보여준다.",
+    "note": "dossier \"Fire After Fire\" · the dossier's own pitchMarkdown",
+    "rev": "4b236700f89e"
+  },
+  {
+    "id": "newsletter",
+    "field": "date",
+    "source": "NOVEMBER 29, 2026",
+    "text": "2026년 11월 29일",
+    "note": "dossier \"Fire After Fire\" · the gazette's date",
+    "rev": "e7d77cf14480"
+  },
+  {
+    "id": "newsletter",
+    "field": "headline",
+    "source": "Fire After Fire",
+    "text": "잇따른 화재",
+    "note": "dossier \"Fire After Fire\" · the gazette's headline",
+    "rev": "363a90fa401f"
+  },
+  {
+    "id": "newsletter",
+    "field": "subheadline",
+    "source": "Fontainebleau",
+    "text": "퐁텐블로",
+    "note": "dossier \"Fire After Fire\" · the gazette's subheadline",
+    "rev": "f26d0e90a3bd"
+  },
+  {
+    "id": "steps[forest-prologue-watched]",
+    "field": "title",
+    "source": "Prologue",
+    "text": "프롤로그",
+    "note": "dossier \"Fire After Fire\" · checkpoint 1/1 \"Prologue\" — title",
+    "rev": "eb7f661e0d35"
+  },
+  {
+    "id": "steps[forest-prologue-watched]",
+    "field": "instructions",
+    "source": "Watch the briefing.",
+    "text": "브리핑을 봐라.",
+    "note": "dossier \"Fire After Fire\" · checkpoint 1/1 \"Prologue\" — instructions",
+    "rev": "addbdc1e1f91"
+  }
+]

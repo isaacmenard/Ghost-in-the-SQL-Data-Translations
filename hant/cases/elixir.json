@@ -1,0 +1,354 @@
+[
+  {
+    "id": "",
+    "field": "title",
+    "source": "Elixir V",
+    "text": "Elixir V",
+    "note": "dossier \"Elixir V\" · the dossier's own title",
+    "rev": "a1e9dee954fd"
+  },
+  {
+    "id": "",
+    "field": "arcTitle",
+    "source": "Elixir V",
+    "text": "Elixir V",
+    "note": "dossier \"Elixir V\" · the dossier's own arcTitle",
+    "rev": "a1e9dee954fd"
+  },
+  {
+    "id": "",
+    "field": "pitchMarkdown",
+    "source": "An unexpected fire killed Odile Vernet on 21 October, in her Paris greenhouse. She was a famous plant scientist. She worked on a very promising medicine, a prototype named Elixir V, composed of 3 flowers. But nobody knows which.\n\nFind its 3 flowers, based on the remaining documents that were saved.",
+    "text": "10月21日，一場突如其來的火災奪走了Odile Vernet的生命，地點在她位於巴黎的溫室。她是著名的植物學家。她當時正在研發一種前景極佳的新藥，名為Elixir V的原型藥劑，由3種花配製而成。但沒人知道是哪3種。\n\n根據搶救出來的殘存文件，找出這3種花。",
+    "note": "dossier \"Elixir V\" · the dossier's own pitchMarkdown",
+    "rev": "2479a2d41ee5"
+  },
+  {
+    "id": "",
+    "field": "rulesMarkdown",
+    "source": "1 table.\n\n`flowers` is every flower Odile Vernet tested, 1 row each, with its lab figures. `state` is `'fresh'` or `'dried'`. `moisture` is the share of water in a dried flower, from 0 to 1. It is empty for a fresh one.\n\nOdile Vernet never heated her greenhouses, so a flower bloomed only in its `season`. `spring` is March to May. `summer` is June to August. `autumn` is September to November. `winter` is December to February. A flower marked `ALL` is in bloom all year.\n\nYou can use one table 3 times in one query, as 3 copies: `FROM flowers AS a, flowers AS b, flowers AS c`. That puts every flower beside every flower, itself included. Write `a.common_name`, `b.common_name` and `c.common_name` to tell the copies apart.",
+    "text": "1個資料表。\n\n`flowers`是Odile Vernet測試過的每一種花，每一列一種，附帶實驗資料。`state`是`'fresh'`或`'dried'`。`moisture`是乾燥花所含的水分比例，介於0到1之間。新鮮的花該欄位為空值。\n\nOdile Vernet從不給溫室供暖，所以花朵只在自己的`season`開花。`spring`是3月到5月。`summer`是6月到8月。`autumn`是9月到11月。`winter`是12月到2月。標記為`ALL`的花整年都在開花。\n\n可以在同一個查詢中使用同一個資料表3次，當成3份複本：`FROM flowers AS a, flowers AS b, flowers AS c`。這樣會把每一種花與每一種花擺在一起，包括花朵本身。寫上`a.common_name`、`b.common_name`與`c.common_name`來區分這些複本。",
+    "note": "dossier \"Elixir V\" · the dossier's own rulesMarkdown",
+    "rev": "0e384219ec87"
+  },
+  {
+    "id": "",
+    "field": "openQuestion",
+    "source": "Which 3 flowers did Odile Vernet put in Elixir V?",
+    "text": "Odile Vernet在Elixir V裡放了哪3種花？",
+    "note": "dossier \"Elixir V\" · the dossier's own openQuestion",
+    "rev": "266bb5f3da62"
+  },
+  {
+    "id": "",
+    "field": "verdictText",
+    "source": "Lemon Balm, German Chamomile, True Lavender",
+    "text": "Lemon Balm, German Chamomile, True Lavender",
+    "note": "dossier \"Elixir V\" · the dossier's own verdictText",
+    "rev": "9fc3c925c3e6"
+  },
+  {
+    "id": "newsletter",
+    "field": "date",
+    "source": "NOVEMBER 23, 2026",
+    "text": "2026年11月23日",
+    "note": "dossier \"Elixir V\" · the gazette's date",
+    "rev": "940382e7453a"
+  },
+  {
+    "id": "newsletter",
+    "field": "author",
+    "source": "Paris Crime Newsletter",
+    "text": "巴黎犯罪快報",
+    "note": "dossier \"Elixir V\" · the gazette's author",
+    "rev": "1d123d86e62d"
+  },
+  {
+    "id": "newsletter",
+    "field": "headline",
+    "source": "Which 3 Flowers Made Elixir V?",
+    "text": "是哪3種花調出了Elixir V？",
+    "note": "dossier \"Elixir V\" · the gazette's headline",
+    "rev": "d32f51ed5d83"
+  },
+  {
+    "id": "newsletter",
+    "field": "subheadline",
+    "source": "Odile Vernet Dies in a Fire at Her Greenhouses",
+    "text": "Odile Vernet於她的溫室火災中喪生",
+    "note": "dossier \"Elixir V\" · the gazette's subheadline",
+    "rev": "e64d7674ecde"
+  },
+  {
+    "id": "newsletter",
+    "field": "editorialArticle",
+    "source": "On 21 October a fire destroyed Odile Vernet's private greenhouses in Auteuil, in Paris. She died in the fire while trying to save her work.\n\nShe had made 1 extract, Elixir V, from 3 flowers. Now talented scientists are working hard to find how to reproduce Elixir V.",
+    "text": "10月21日，一場火災燒毀了Odile Vernet位於巴黎Auteuil的私人溫室。她在火場中試圖搶救自己的研究成果時不幸喪生。\n\n她曾用3種花製成1種萃取物，也就是Elixir V。如今，優秀的科學家正努力找出重現Elixir V的方法。",
+    "note": "dossier \"Elixir V\" · the gazette's editorialArticle",
+    "rev": "bea782847246"
+  },
+  {
+    "id": "newsletter",
+    "field": "leadQuote",
+    "source": "\"We didn't find any documentation left of how she did it. We have 1 bottle and 2 burnt pages,\" says the director of her foundation.",
+    "text": "「我們找不到任何記錄她製作方法的殘存文件。我們手頭只有1個小瓶和2頁燒焦的紙，」她的基金會負責人說。",
+    "note": "dossier \"Elixir V\" · the gazette's leadQuote",
+    "rev": "ac7ff97c6c9d"
+  },
+  {
+    "id": "documents[the-bottle]",
+    "field": "title",
+    "source": "THE BOTTLE",
+    "text": "瓶子",
+    "note": "dossier \"Elixir V\" · document `the-bottle` — title",
+    "rev": "7187fccad696"
+  },
+  {
+    "id": "documents[the-mix]",
+    "field": "title",
+    "source": "ELIXIR V: 3 FLOWERS",
+    "text": "Elixir V：3種花",
+    "note": "dossier \"Elixir V\" · document `the-mix` — title",
+    "rev": "819bd7897cab"
+  },
+  {
+    "id": "documents[odile-notebook]",
+    "field": "title",
+    "source": "ODILE VERNET'S NOTEBOOK",
+    "text": "ODILE VERNET的筆記本",
+    "note": "dossier \"Elixir V\" · document `odile-notebook` — title",
+    "rev": "8302737c52d3"
+  },
+  {
+    "id": "documents[odile-notebook]",
+    "field": "contentMarkdown",
+    "source": "**5 July 2025, 14:00.** Elixir V, the first version of the prototype Elixir V. It's composed of 2 `fresh` flowers and 1 `dried` flower, in equal parts. The first fresh flower is from the mint family, `Lamiaceae`.\n\nThis week I picked all 3 in my greenhouse while they were in bloom. The third one took 2 days to dry.",
+    "text": "**2025年7月5日14:00。**Elixir V，原型藥劑Elixir V的最初版本。由2種`fresh`花朵和1種`dried`花朵等比例配製而成。第一種新鮮花朵屬於薄荷家族，即`Lamiaceae`。\n\n這星期趁著花期，我在溫室裡採摘了這3種花。第三種花了2天時間晾乾。",
+    "note": "dossier \"Elixir V\" · document `odile-notebook` — contentMarkdown",
+    "rev": "41f808e1a2e5"
+  },
+  {
+    "id": "documents[lab-report]",
+    "field": "title",
+    "source": "LAB REPORT: THE BOTTLE",
+    "text": "檢驗報告：瓶子",
+    "note": "dossier \"Elixir V\" · document `lab-report` — title",
+    "rev": "8b23d90c1804"
+  },
+  {
+    "id": "documents[lab-report]",
+    "field": "contentMarkdown",
+    "source": "An independent lab tested the bottle that was left. The combination of flowers had to meet Odile Vernet's rules and limits. The limits are on 3 figures, `A`, `K` and `F`, from the 3 flowers.\n\n**In the formulas.** 1 and 2 are the fresh flowers, 3 is the dried one. `D` is `dpph_ic50`. `N` is `nfkb_ic50`. `P` is `phenols_100g`. `h₃` is the `moisture` of flower 3.\n\n**Why (1−h₃).** The figures of the dried flower are for its dry weight, without water. In the mix, only (1−h₃) of its weight is that dry part.\n\n**The limits.** A batch passes only if all 3 hold. `F` must be 17 or more, and 21 or less.\n\n**The tests.** `A` comes from the DPPH test. `K` comes from the NF-κB test. `F` counts the phenols. `abts_ic50` is another test, and the limits do not use it.",
+    "text": "一家獨立實驗室檢驗了留下的那個小瓶。花朵組合必須符合Odile Vernet設定的規則與限制。這些限制針對取自這3種花計算出來的3個數值：`A`、`K`與`F`。\n\n**公式說明。**1和2是新鮮花朵，3是乾燥花。`D`是`dpph_ic50`。`N`是`nfkb_ic50`。`P`是`phenols_100g`。`h₃`是第3種花的`moisture`。\n\n**為什麼(1−h₃)。**乾燥花的各項數值是按不含水分的乾重計算。在混合物中，該乾燥部分僅占其重量的(1−h₃)。\n\n**限制。**3項條件全部滿足，該批次才算合格。`F`必須大於等於17，且小於等於21。\n\n**檢驗項目。**`A`來自DPPH檢驗。`K`來自NF-κB檢驗。`F`計算酚類含量。`abts_ic50`是另一項檢驗，數值限制中沒有用到它。",
+    "note": "dossier \"Elixir V\" · document `lab-report` — contentMarkdown",
+    "rev": "2dad567e4d86"
+  },
+  {
+    "id": "documents[the-formulas]",
+    "field": "title",
+    "source": "THE FORMULAS",
+    "text": "配方",
+    "note": "dossier \"Elixir V\" · document `the-formulas` — title",
+    "rev": "5f5ccb0bcb0c"
+  },
+  {
+    "id": "documents[the-key]",
+    "field": "title",
+    "source": "THE LIMITS",
+    "text": "界線",
+    "note": "dossier \"Elixir V\" · document `the-key` — title",
+    "rev": "cd6c803ef857"
+  },
+  {
+    "id": "documents[three-times]",
+    "field": "title",
+    "source": "USE THE TABLE 3 TIMES",
+    "text": "使用這張資料表3次",
+    "note": "dossier \"Elixir V\" · document `three-times` — title",
+    "rev": "27182212f5c5"
+  },
+  {
+    "id": "documents[three-times]",
+    "field": "contentMarkdown",
+    "source": "`FROM flowers AS a, flowers AS b, flowers AS c`\n\nEach flower is paired with every flower, itself included. Keep `a` and `b` `'fresh'`, `c` `'dried'`. `a` is her first fresh flower.",
+    "text": "`FROM flowers AS a, flowers AS b, flowers AS c`\n\n每一種花都會與每一種花配對，包括花朵本身。保持`a`和`b`為`'fresh'`，`c`為`'dried'`。`a`是她的第一種新鮮花朵。",
+    "note": "dossier \"Elixir V\" · document `three-times` — contentMarkdown",
+    "rev": "bfdf15c063e8"
+  },
+  {
+    "id": "documents[how-to-answer]",
+    "field": "title",
+    "source": "HOW TO GIVE THE ANSWER",
+    "text": "如何提供答案",
+    "note": "dossier \"Elixir V\" · document `how-to-answer` — title",
+    "rev": "d0bb7b6a1e06"
+  },
+  {
+    "id": "documents[how-to-answer]",
+    "field": "contentMarkdown",
+    "source": "Once you have found the 3 flowers, type their names yourself. Put each one in single quotes, and name its column:\n\n```sql\nSELECT 'Flower name' AS flower_a,\n  'Flower name' AS flower_b,\n  'Flower name' AS flower_c\n```",
+    "text": "找出這3種花之後，自己輸入它們的名稱。把每個名稱放在單引號裡，並為欄位命名：\n\n```sql\nSELECT 'Flower name' AS flower_a,\n  'Flower name' AS flower_b,\n  'Flower name' AS flower_c\n```",
+    "note": "dossier \"Elixir V\" · document `how-to-answer` — contentMarkdown",
+    "rev": "3b737796a635"
+  },
+  {
+    "id": "documents[metro-1123]",
+    "field": "title",
+    "source": "Monday 23 November 2026",
+    "text": "2026年11月23日星期一",
+    "note": "dossier \"Elixir V\" · document `metro-1123` — title",
+    "rev": "961fe4164e8d"
+  },
+  {
+    "id": "documents[metro-1123-auteuil]",
+    "field": "title",
+    "source": "Auteuil Fire: The Insurer Is Waiting",
+    "text": "Auteuil火災：保險公司正在等待",
+    "note": "dossier \"Elixir V\" · document `metro-1123-auteuil` — title",
+    "rev": "2e33142c9fb8"
+  },
+  {
+    "id": "documents[metro-1123-auteuil]",
+    "field": "contentMarkdown",
+    "source": "The cause of the fire in Odile Vernet's greenhouses is still unknown. One of her coworkers said: \"She always respected the security protocols. Even if one mistake can happen, she can't be the origin of the fire.\" Again, Okonjo Insurance is handling the claim.",
+    "text": "Odile Vernet溫室火災的起因至今不明。她的一位同事表示：「她一向嚴格遵守安全規範。就算有可能一時疏忽，也絕不可能是起火原因。」Okonjo Insurance再次負責處理這筆理賠。",
+    "note": "dossier \"Elixir V\" · document `metro-1123-auteuil` — contentMarkdown",
+    "rev": "a2f9b8ba849d"
+  },
+  {
+    "id": "documents[metro-1123-hautin]",
+    "field": "title",
+    "source": "Rue Ramponeau: Trial in the Spring",
+    "text": "Rue Ramponeau：春天開庭",
+    "note": "dossier \"Elixir V\" · document `metro-1123-hautin` — title",
+    "rev": "9894ebe9bf7b"
+  },
+  {
+    "id": "documents[metro-1123-hautin]",
+    "field": "contentMarkdown",
+    "source": "The man arrested on 4 November will be tried in the spring for the attack on Ilse Kessler.",
+    "text": "11月4日被捕的男子將在春季因襲擊Ilse Kessler出庭受審。",
+    "note": "dossier \"Elixir V\" · document `metro-1123-hautin` — contentMarkdown",
+    "rev": "7a66078718b8"
+  },
+  {
+    "id": "documents[metro-1123-orsay]",
+    "field": "title",
+    "source": "Orsay: A Man Charged Over the Crown",
+    "text": "Orsay：一名男子因王冠遭到起訴",
+    "note": "dossier \"Elixir V\" · document `metro-1123-orsay` — title",
+    "rev": "9bdf28f4e421"
+  },
+  {
+    "id": "documents[metro-1123-orsay]",
+    "field": "contentMarkdown",
+    "source": "The crown stolen on 19 November was found a few days later and is now on display again in the museum, with better security protocols.",
+    "text": "11月19日失竊的王冠在數日後被尋獲，如今在更嚴格的安全規範下重新在博物館展出。",
+    "note": "dossier \"Elixir V\" · document `metro-1123-orsay` — contentMarkdown",
+    "rev": "08515e073eed"
+  },
+  {
+    "id": "documents[metro-1123-mutefone]",
+    "field": "title",
+    "source": "MUTEFONE 5",
+    "text": "MUTEFONE 5",
+    "note": "dossier \"Elixir V\" · document `metro-1123-mutefone` — title",
+    "rev": "1cb2ffb4d69b"
+  },
+  {
+    "id": "documents[metro-1123-mutefone]",
+    "field": "contentMarkdown",
+    "source": "Nobody else reads it. Not even us! Secrecy is the real quality!",
+    "text": "沒人看得到。連我們也看不到！保密才是真正的品質！",
+    "note": "dossier \"Elixir V\" · document `metro-1123-mutefone` — contentMarkdown",
+    "rev": "2f6d43adc609"
+  },
+  {
+    "id": "csvFiles[flowers]",
+    "field": "description",
+    "source": "Every flower Odile Vernet tested, 1 row each: its `state`, its `season`, and its lab figures. `moisture` is empty for a fresh flower.",
+    "text": "Odile Vernet測試過的每種花，一種花一列：它的`state`、`season`和檢驗資料。新鮮的花，`moisture`是空的。",
+    "note": "dossier \"Elixir V\" · the `flowers` table — description",
+    "rev": "84cb6060ba76"
+  },
+  {
+    "id": "steps[the-elixir]",
+    "field": "title",
+    "source": "The Elixir",
+    "text": "靈藥",
+    "note": "dossier \"Elixir V\" · checkpoint 1/1 \"The Elixir\" — title",
+    "rev": "76f1aaa66955"
+  },
+  {
+    "id": "steps[the-elixir]",
+    "field": "instructions",
+    "source": "Odile Vernet made 1 bottle of Elixir V from 3 flowers. The lab report and her notebook provide some information about how she made it.",
+    "text": "Odile Vernet用3種花製成了1瓶Elixir V。實驗室報告和她的筆記本提供了一些關於她製作方式的資訊。",
+    "note": "dossier \"Elixir V\" · checkpoint 1/1 \"The Elixir\" — instructions",
+    "rev": "7e43d1062c5f"
+  },
+  {
+    "id": "steps[the-elixir]",
+    "field": "expectedResult",
+    "source": "First, search `flowers` and find her mix. Then give me only the 3 flowers' names.",
+    "text": "先查`flowers`找出她的配方。然後只要給我這3種花的名稱。",
+    "note": "dossier \"Elixir V\" · checkpoint 1/1 \"The Elixir\" — expectedResult",
+    "rev": "20ea0976e7aa"
+  },
+  {
+    "id": "steps[the-elixir]",
+    "field": "expectedShapeNote",
+    "source": "1 row: the 3 names of her mix.",
+    "text": "1列：她配方中3種花的名稱。",
+    "note": "dossier \"Elixir V\" · checkpoint 1/1 \"The Elixir\" — expectedShapeNote",
+    "rev": "551699c4d00b"
+  },
+  {
+    "id": "steps[the-elixir]",
+    "field": "lead",
+    "source": "You can start with the lab report, formulas and limits, then apply each rule until you have only one solution left.",
+    "text": "你可以從檢驗報告、化學式和限制值著手，接著套用每條規則，直到只剩一種解法。",
+    "note": "dossier \"Elixir V\" · checkpoint 1/1 \"The Elixir\" — lead",
+    "rev": "5d9cc459cd4b"
+  },
+  {
+    "id": "closing[the-key]",
+    "field": "say",
+    "source": "You found it! Your solution met the limits!",
+    "text": "你找到了！你的解法符合了限制條件！",
+    "note": "dossier \"Elixir V\" · Reyes's closing, shot 1/3, said after the last stamp — say",
+    "rev": "61d74bf4cb7a"
+  },
+  {
+    "id": "closing[july]",
+    "field": "say",
+    "source": "Odile Vernet made the batch on 5 July. So each flower had to be in bloom in July: `summer` or `ALL`. Only 1 mix meets the limits and the season.",
+    "text": "Odile Vernet是在7月5日調配這批原料的。所以每種花都得在7月盛開：`summer`或`ALL`。符合限制和花期的配方只有1種。",
+    "note": "dossier \"Elixir V\" · Reyes's closing, shot 2/3, said after the last stamp — say",
+    "rev": "d04f68c1ffde"
+  },
+  {
+    "id": "closing[the-three]",
+    "field": "say",
+    "source": "`Lemon Balm`, `German Chamomile`, `True Lavender`. Thanks to you, the foundation can make Elixir V again. Congrats, Scientific Detective!",
+    "text": "香蜂草`Lemon Balm`、德國洋甘菊`German Chamomile`、真正薰衣草`True Lavender`。多虧你，基金會又能調配Elixir V了。恭喜，科學警探！",
+    "note": "dossier \"Elixir V\" · Reyes's closing, shot 3/3, said after the last stamp — say",
+    "rev": "2bffc799fd99"
+  },
+  {
+    "id": "explanation[step-1]",
+    "field": "text",
+    "source": "The rules → `flowers`, 3 at a time → the mixes that meet them.",
+    "text": "規則 → `flowers`，一次3種 → 符合條件的配方。",
+    "note": "dossier \"Elixir V\" · the cleared sheet's chain, step 1/2 — text",
+    "rev": "39132c3c00f5"
+  },
+  {
+    "id": "explanation[step-2]",
+    "field": "text",
+    "source": "Made 5 July → `flowers.season` → first fresh flower `Lamiaceae` → 1 mix: `Lemon Balm`, `German Chamomile`, `True Lavender`.",
+    "text": "7月5日製作 → `flowers.season` → 第一種新鮮花朵為`Lamiaceae` → 1種配方：`Lemon Balm`、`German Chamomile`、`True Lavender`。",
+    "note": "dossier \"Elixir V\" · the cleared sheet's chain, step 2/2 — text",
+    "rev": "ab7b7edffd8d"
+  }
+]

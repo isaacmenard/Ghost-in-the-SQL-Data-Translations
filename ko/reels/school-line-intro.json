@@ -42,10 +42,10 @@
   {
     "id": "L1-call",
     "field": "text",
-    "source": "LINE 4417. I can't send a police car to a line number.",
-    "text": "LINE 4417. 회선 번호로는 순찰차를 못 보내.",
+    "source": "LINE 4417. Unfortunately, I can't send a police car to a line number. We need something more precise.",
+    "text": "LINE 4417. 아쉽지만 회선 번호로는 순찰차를 못 보내. 더 정확한 게 필요하다.",
     "note": "reel school-line-intro, beat 1/3 · the line itself · speaker Detective Reyes",
-    "rev": "c3c6a1fb36fa"
+    "rev": "17ca5d61b84d"
   },
   {
     "id": "L1-call",
@@ -66,10 +66,10 @@
   {
     "id": "L1-register",
     "field": "text",
-    "source": "The telephone company sent us its register. Every line it bills, and the room its telephone is in.",
-    "text": "전화 회사에서 등록부를 보내왔다. 요금이 청구되는 모든 회선과 각 전화기가 있는 방이 적혀 있다.",
+    "source": "The telephone company sent us its table. We should be able to match the line number with its subscriber.",
+    "text": "전화 회사가 자기네 테이블을 보내왔다. 회선 번호와 가입자를 맞춰 볼 수 있을 거다.",
     "note": "reel school-line-intro, beat 2/3 · the line itself · speaker Detective Reyes",
-    "rev": "6107ecfad4f1"
+    "rev": "86654de7e8ed"
   },
   {
     "id": "L1-register",
@@ -90,10 +90,10 @@
   {
     "id": "L1-handoff",
     "field": "text",
-    "source": "Match the register to the calls. I want the room each call was made from.",
-    "text": "등록부를 신고와 대조해라. 각 신고가 걸려 온 방을 알아내라.",
+    "source": "First, try to make a query that matches the line number with its subscriber. Because these are business numbers, we also have the room.",
+    "text": "먼저 회선 번호와 가입자를 맞추는 질의를 짜 봐. 업무용 번호라서 방도 나와 있다.",
     "note": "reel school-line-intro, beat 3/3 · the line itself · speaker Detective Reyes",
-    "rev": "9f3636987c2a"
+    "rev": "4276ce23cd0e"
   },
   {
     "id": "L1-handoff",

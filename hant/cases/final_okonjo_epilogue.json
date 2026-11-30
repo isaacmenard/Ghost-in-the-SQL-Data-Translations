@@ -1,0 +1,74 @@
+[
+  {
+    "id": "",
+    "field": "title",
+    "source": "The Last Meeting",
+    "text": "最後一次會面",
+    "note": "dossier \"The Last Meeting\" · the dossier's own title",
+    "rev": "ac204103d9d0"
+  },
+  {
+    "id": "",
+    "field": "arcTitle",
+    "source": "The Finale",
+    "text": "終局",
+    "note": "dossier \"The Last Meeting\" · the dossier's own arcTitle",
+    "rev": "b460ffb71d8b"
+  },
+  {
+    "id": "",
+    "field": "partLabel",
+    "source": "EPILOGUE",
+    "text": "尾聲",
+    "note": "dossier \"The Last Meeting\" · the dossier's own partLabel",
+    "rev": "e42f50aedfc3"
+  },
+  {
+    "id": "",
+    "field": "pitchMarkdown",
+    "source": "After the file: what Dele Okonjo told his brother, and the meeting he set.\n\n1 minute, no typing. Reyes closes the finale.",
+    "text": "案卷之後：Dele Okonjo對他哥哥說的話，以及他約定的碰面。\n\n1分鐘，不用打字。雷耶斯為完結篇收尾。",
+    "note": "dossier \"The Last Meeting\" · the dossier's own pitchMarkdown",
+    "rev": "66ad7becee0f"
+  },
+  {
+    "id": "newsletter",
+    "field": "date",
+    "source": "DECEMBER 16, 2026",
+    "text": "2026年12月16日",
+    "note": "dossier \"The Last Meeting\" · the gazette's date",
+    "rev": "78b24ad3ab9e"
+  },
+  {
+    "id": "newsletter",
+    "field": "headline",
+    "source": "The Last Meeting",
+    "text": "最後一次會面",
+    "note": "dossier \"The Last Meeting\" · the gazette's headline",
+    "rev": "ac204103d9d0"
+  },
+  {
+    "id": "newsletter",
+    "field": "subheadline",
+    "source": "Paris",
+    "text": "巴黎",
+    "note": "dossier \"The Last Meeting\" · the gazette's subheadline",
+    "rev": "5dd272b4f316"
+  },
+  {
+    "id": "steps[final-okonjo-epilogue-watched]",
+    "field": "title",
+    "source": "Epilogue",
+    "text": "尾聲",
+    "note": "dossier \"The Last Meeting\" · checkpoint 1/1 \"Epilogue\" — title",
+    "rev": "64186d3a47fa"
+  },
+  {
+    "id": "steps[final-okonjo-epilogue-watched]",
+    "field": "instructions",
+    "source": "Watch the briefing.",
+    "text": "看簡報。",
+    "note": "dossier \"The Last Meeting\" · checkpoint 1/1 \"Epilogue\" — instructions",
+    "rev": "addbdc1e1f91"
+  }
+]

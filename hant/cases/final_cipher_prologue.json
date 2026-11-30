@@ -1,0 +1,74 @@
+[
+  {
+    "id": "",
+    "field": "title",
+    "source": "La Sante",
+    "text": "La Sante",
+    "note": "dossier \"La Sante\" · the dossier's own title",
+    "rev": "1166e675e989"
+  },
+  {
+    "id": "",
+    "field": "arcTitle",
+    "source": "The Finale",
+    "text": "終局",
+    "note": "dossier \"La Sante\" · the dossier's own arcTitle",
+    "rev": "b460ffb71d8b"
+  },
+  {
+    "id": "",
+    "field": "partLabel",
+    "source": "PROLOGUE",
+    "text": "序幕",
+    "note": "dossier \"La Sante\" · the dossier's own partLabel",
+    "rev": "186d5f51dbfd"
+  },
+  {
+    "id": "",
+    "field": "pitchMarkdown",
+    "source": "Before the tables: the 3 men in \"La Sante\" prison, and their telephone.\n\n1 minute, no typing. Reyes shows what the 3 men who robbed the banks write from prison.",
+    "text": "看資料表之前：「La Sante」監獄裡的3名男子及其電話。\n\n1分鐘，不必打字。雷耶斯展示搶銀行的3名男子從獄中寫的內容。",
+    "note": "dossier \"La Sante\" · the dossier's own pitchMarkdown",
+    "rev": "8dcc14388056"
+  },
+  {
+    "id": "newsletter",
+    "field": "date",
+    "source": "DECEMBER 14, 2026",
+    "text": "2026年12月14日",
+    "note": "dossier \"La Sante\" · the gazette's date",
+    "rev": "7c325b17778c"
+  },
+  {
+    "id": "newsletter",
+    "field": "headline",
+    "source": "La Sante",
+    "text": "La Sante",
+    "note": "dossier \"La Sante\" · the gazette's headline",
+    "rev": "1166e675e989"
+  },
+  {
+    "id": "newsletter",
+    "field": "subheadline",
+    "source": "Paris",
+    "text": "巴黎",
+    "note": "dossier \"La Sante\" · the gazette's subheadline",
+    "rev": "5dd272b4f316"
+  },
+  {
+    "id": "steps[final-cipher-prologue-watched]",
+    "field": "title",
+    "source": "Prologue",
+    "text": "序幕",
+    "note": "dossier \"La Sante\" · checkpoint 1/1 \"Prologue\" — title",
+    "rev": "eb7f661e0d35"
+  },
+  {
+    "id": "steps[final-cipher-prologue-watched]",
+    "field": "instructions",
+    "source": "Watch the briefing.",
+    "text": "看簡報。",
+    "note": "dossier \"La Sante\" · checkpoint 1/1 \"Prologue\" — instructions",
+    "rev": "addbdc1e1f91"
+  }
+]

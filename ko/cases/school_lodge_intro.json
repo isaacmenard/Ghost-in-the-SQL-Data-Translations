@@ -25,19 +25,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "Between stage 1.2 and stage 1.3. The `Lodge` at 20:58, and every badge swipe of that week.",
-    "text": "1.2단계와 1.3단계 사이. 20:58의 관리실(`Lodge`), 그리고 그 주의 모든 출입증 태그 기록.",
-    "note": "dossier \"Who Went In\" · the dossier's own summary",
-    "rev": "201149a19feb"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "30 seconds, no typing. Reyes says what the second stage found and what to find next.",
-    "text": "30초, 입력은 없다. 레이에스가 2단계에서 알아낸 사실과 다음에 찾아야 할 내용을 말한다.",
+    "source": "Between stage 1.2 and stage 1.3. The `Lodge` at 20:58, and every badge swipe of that week.\n\n30 seconds, no typing. Reyes says what the second stage found and what to find next.",
+    "text": "1.2단계와 1.3단계 사이. 20:58의 관리실(`Lodge`), 그리고 그 주의 모든 출입증 태그 기록.\n\n30초, 입력은 없다. 레이에스가 2단계에서 알아낸 사실과 다음에 찾아야 할 내용을 말한다.",
     "note": "dossier \"Who Went In\" · the dossier's own pitchMarkdown",
-    "rev": "817b9e5ab226"
+    "rev": "ef622c376ad1"
   },
   {
     "id": "newsletter",

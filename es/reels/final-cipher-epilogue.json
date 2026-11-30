@@ -42,10 +42,10 @@
   {
     "id": "E1-route",
     "field": "text",
-    "source": "3 banks on the van's route. A false alarm at each, 5 minutes apart.",
-    "text": "3 bancos en la ruta del furgón. Una falsa alarma en cada uno, con 5 minutos de diferencia.",
+    "source": "There are 3 banks on the van's route; they really like money! But this time they don't want to steal anything, just to make the Paris police panic.",
+    "text": "Hay 3 bancos en la ruta del furgón; ¡de verdad les gusta el dinero! Pero esta vez no quieren robar nada, solo hacer cundir el pánico en la policía de París.",
     "note": "reel final-cipher-epilogue, beat 1/5 · the line itself · speaker Detective Reyes",
-    "rev": "abb256feb42f"
+    "rev": "1d7e4f86f07c"
   },
   {
     "id": "E1-route",
@@ -66,10 +66,10 @@
   {
     "id": "E1-chaos",
     "field": "text",
-    "source": "Every police car runs to the banks. The van reaches the Tribunal alone.",
-    "text": "Todos los coches de policía acuden a los bancos. El furgón llega solo al Tribunal.",
+    "source": "Because of that, the van is able to reach the Tribunal alone.",
+    "text": "Por eso, el furgón puede llegar solo al Tribunal.",
     "note": "reel final-cipher-epilogue, beat 2/5 · the line itself · speaker Detective Reyes",
-    "rev": "8792e3636b9c"
+    "rev": "a3cf81c5f20f"
   },
   {
     "id": "E1-chaos",
@@ -90,10 +90,10 @@
   {
     "id": "E1-warn",
     "field": "text",
-    "source": "Not this time. I'm warning the banks and the police now.",
-    "text": "Esta vez no. Aviso ahora a los bancos y a la policía.",
+    "source": "But not this time. I'm warning the banks and the police right now! Congrats, Detective!",
+    "text": "Pero esta vez no. ¡Estoy avisando a los bancos y a la policía ahora mismo! ¡Felicidades, detective!",
     "note": "reel final-cipher-epilogue, beat 3/5 · the line itself · speaker Detective Reyes",
-    "rev": "9569d06b1abb"
+    "rev": "f8dd2eef686d"
   },
   {
     "id": "E1-warn",
@@ -114,10 +114,10 @@
   {
     "id": "E1-letter",
     "field": "text",
-    "source": "K is still only a letter.",
-    "text": "K sigue siendo solo una letra.",
+    "source": "Also, we still have only this name: K.",
+    "text": "Seguimos teniendo solo este nombre: K.",
     "note": "reel final-cipher-epilogue, beat 4/5 · the line itself · speaker Detective Reyes",
-    "rev": "9a2635042e65"
+    "rev": "fa5f17b41144"
   },
   {
     "id": "E1-letter",
@@ -138,10 +138,10 @@
   {
     "id": "E1-name",
     "field": "text",
-    "source": "No name. No arrest. You've got everything you need. Find out who K is.",
-    "text": "Sin nombre. Sin detención. Tienes todo lo que necesitas. Averigua quién es K.",
+    "source": "Our next step is to find out who K is. Good luck!",
+    "text": "Nuestro siguiente paso es averiguar quién es K. ¡Buena suerte!",
     "note": "reel final-cipher-epilogue, beat 5/5 · the line itself · speaker Detective Reyes",
-    "rev": "c362ddb97061"
+    "rev": "9653e4b48327"
   },
   {
     "id": "E1-name",

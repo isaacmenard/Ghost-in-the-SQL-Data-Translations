@@ -17,19 +17,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "3 staff attacked in one week, each alone in a room at the back. Every staff door keeps a record of the badges that opened it.",
-    "text": "일주일 동안 직원 3명이 습격당했다. 모두 건물 안쪽 방에 혼자 있었다. 직원 출입문마다 열고 들어간 출입증 기록이 남는다.",
-    "note": "dossier \"The Hospital Stalker\" · the dossier's own summary",
-    "rev": "184f91021651"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "Friday 6 February, 12:30. Hopital Lamarck.\n\n3 staff attacked from behind in 4 days. Each had just taken a box of morphine from the `Drug Reserve`. He took it.",
-    "text": "2월6일 금요일 12:30. Hopital Lamarck.\n\n4일 동안 직원 3명이 등 뒤에서 습격당했다. 각자 약품 보관실(`Drug Reserve`)에서 막 모르핀 한 상자를 꺼낸 참이었다. 범인이 상자를 빼앗아 갔다.",
+    "source": "This week, 3 staff members have been attacked, every time alone in a room, from behind.\n\nEach victim had just taken a box of morphine from the `Drug Reserve` before, and every time he stole it.",
+    "text": "이번 주 직원 3명이 습격당했다. 매번 방 안에 혼자 있을 때 등 뒤에서 습격당했다.\n\n피해자는 각자 약품 보관실(`Drug Reserve`)에서 막 모르핀 한 상자를 꺼낸 참이었고, 범인은 매번 상자를 훔쳤다.",
     "note": "dossier \"The Hospital Stalker\" · the dossier's own pitchMarkdown",
-    "rev": "cd18680a980c"
+    "rev": "dd1fce824db4"
   },
   {
     "id": "",
@@ -42,18 +34,18 @@
   {
     "id": "",
     "field": "openQuestion",
-    "source": "Who attacked 3 of the staff, and who will he attack next?",
-    "text": "직원 3명을 습격한 자는 누구이고, 다음 표적은 누구인가?",
+    "source": "Find who this attacker is",
+    "text": "이 습격범이 누구인지 찾아라",
     "note": "dossier \"The Hospital Stalker\" · the dossier's own openQuestion",
-    "rev": "cb9035d61190"
+    "rev": "0782feadfaf9"
   },
   {
     "id": "",
     "field": "verdictText",
-    "source": "Colin Marsh. Next: Owen Clarke",
-    "text": "Colin Marsh. 다음: Owen Clarke",
+    "source": "Colin Marsh. Next victim: Owen Clarke",
+    "text": "Colin Marsh. 다음 피해자: Owen Clarke",
     "note": "dossier \"The Hospital Stalker\" · the dossier's own verdictText",
-    "rev": "643283228c91"
+    "rev": "fd4720693948"
   },
   {
     "id": "newsletter",
@@ -90,18 +82,18 @@
   {
     "id": "newsletter",
     "field": "editorialArticle",
-    "source": "3 members of staff at Hopital Lamarck were attacked this week. Each was alone in a room at the back of the building. None of them saw the attacker.\n\nEach one had just taken morphine from the hospital's Drug Reserve. The attacker took it. Every staff door in the building reads a badge.",
-    "text": "이번 주 Hopital Lamarck에서 직원 3명이 습격당했다. 각자 건물 안쪽 방에 혼자 있었다. 습격범을 본 사람은 아무도 없었다.\n\n각자 병원의 약품 보관실(`Drug Reserve`)에서 막 모르핀을 꺼낸 참이었다. 습격범이 빼앗아 갔다. 건물 안 모든 직원 출입문은 출입증을 인식한다.",
+    "source": "This week, a third member of the Hopital Lamarck staff has been attacked and robbed. The police are searching for the attacker.\n\nWe have a serial stealer in a hospital?",
+    "text": "이번 주, Hopital Lamarck 직원의 세 번째 직원이 습격당하고 털렸다. 경찰이 습격범을 찾고 있다.\n\n병원에 연쇄 절도범이 있는 건가?",
     "note": "dossier \"The Hospital Stalker\" · the gazette's editorialArticle",
-    "rev": "292ad136cc39"
+    "rev": "b6606611f2bd"
   },
   {
     "id": "newsletter",
     "field": "leadQuote",
-    "source": "\"He came in behind me. I never saw his face.\"",
-    "text": "“등 뒤로 들어왔어요. 얼굴은 전혀 보지 못했습니다.”",
+    "source": "\"He came in behind me, in the dark, when I was alone!! I never saw his face, but he said 'Thank you, HAHAHA'. I don't want to go to work anymore!\"",
+    "text": "“그는 내 등 뒤로 들어왔어요, 어둠 속에서, 내가 혼자 있을 때!! 그의 얼굴은 전혀 보지 못했지만 ‘고맙다, 으하하하’라고 말했어요. 더는 출근하고 싶지 않아요!”",
     "note": "dossier \"The Hospital Stalker\" · the gazette's leadQuote",
-    "rev": "0930adc961b3"
+    "rev": "578a5a6c3b03"
   },
   {
     "id": "documents[the-plan]",
@@ -122,10 +114,10 @@
   {
     "id": "documents[statements]",
     "field": "contentMarkdown",
-    "source": "**Amira Saleh, Monday `2026-02-02`.** Around 15:30 I took morphine from the `Drug Reserve`. Then I went into the `Supply Room` alone. A few minutes later I heard the badge reader, and the door opened behind me. A hand over my mouth. \"The box,\" he said, and took it. I never saw his face, and I did not recognise his voice. I reported it. All that day, somebody was behind me.\n\n**Helen Shaw, Wednesday `2026-02-04`.** Around 11:10 I took morphine from the `Drug Reserve`. Then I took a bag to the `Waste Room`. I heard the badge reader, and somebody came in after me. He pushed me into the wall and took the box. He took only the box. My bag and my telephone stayed on the floor. I never saw his face, and I did not recognise his voice. I reported it. All that day, somebody was behind me.\n\n**Grace Mensah, Thursday `2026-02-05`.** Just before 16:00, I took morphine from the `Drug Reserve`. Then the `Loading Bay`. The shutter to the street was down: it is closed from 10:00 in the morning. The badge reader, the door, then his arm. He took the box. I never saw his face or recognised his voice. I reported it. All that day, somebody was behind me.",
-    "text": "**Amira Saleh, 월요일 `2026-02-02`.** 15:30 무렵 약품 보관실(`Drug Reserve`)에서 모르핀을 꺼냈다. 그러고 나서 혼자 비품실(`Supply Room`)에 들어갔다. 몇 분 뒤 출입증 리더기 소리가 들리더니 등 뒤에서 문이 열렸다. 입을 막는 손. “상자.” 그가 말하더니 빼앗아 갔다. 얼굴은 전혀 보지 못했고 목소리도 알아보지 못했다. 도난 신고를 했다. 그날 내내 누군가 등 뒤에 있었다.\n\n**Helen Shaw, 수요일 `2026-02-04`.** 11:10 무렵 약품 보관실(`Drug Reserve`)에서 모르핀을 꺼냈다. 그러고 나서 자루를 들고 폐기물실(`Waste Room`)로 갔다. 출입증 리더기 소리가 들리더니 누군가 따라 들어왔다. 그가 나를 벽으로 밀치고 상자를 빼앗아 갔다. 그는 상자만 가져갔다. 가방과 전화기는 바닥에 그대로 있었다. 얼굴은 전혀 보지 못했고 목소리도 알아보지 못했다. 도난 신고를 했다. 그날 내내 누군가 등 뒤에 있었다.\n\n**Grace Mensah, 목요일 `2026-02-05`.** 16:00 직전, 약품 보관실(`Drug Reserve`)에서 모르핀을 꺼냈다. 그다음 하역장(`Loading Bay`). 거리 쪽 셔터는 내려가 있었다. 오전 10시부터는 닫아두기 때문이다. 출입증 리더기 소리, 문, 그다음 그의 팔. 그가 상자를 빼앗아 갔다. 얼굴은 전혀 보지 못했고 목소리도 알아보지 못했다. 도난 신고를 했다. 그날 내내 누군가 등 뒤에 있었다.",
+    "source": "**Amira Saleh, Monday `2026-02-02`.** Around 15:30 I took morphine from the `Drug Reserve`. Then in the `Supply Room`, when I was alone with the morphine box, I heard someone approaching, but didn't see anything at first. Then he grabbed me, stole the box from my hand, and left laughing. He's a psychopath!\n\n**Helen Shaw, Wednesday `2026-02-04`.** Around 11:10 I also took morphine from the `Drug Reserve`. Then I wanted to take a bag to the `Waste Room` before giving that morphine. I heard the badge reader, and somebody came in after me. At first I wasn't attentive to it, but after like 3 seconds he, or she, this person pushed me into the wall and took the box. I never saw his face, and I did not recognise his voice. I don't know who could do that. But to use the badge readers, it can only be an employee.\n\n**Grace Mensah, Thursday `2026-02-05`.** Just before 16:00, I took a lot of morphine from the `Drug Reserve`. Then in the `Loading Bay`, while investigating, I noticed that the shutter to the street was down. I placed the morphine next to the door, and like, I heard someone come in. When I asked for help to fix the light, this person was already gone, with my morphine.",
+    "text": "**Amira Saleh, 월요일 `2026-02-02`.** 15:30 무렵 약품 보관실(`Drug Reserve`)에서 모르핀을 꺼냈다. 그러고 나서 모르핀 상자를 들고 혼자 비품실(`Supply Room`)에 있을 때 누군가 다가오는 소리가 들렸지만, 처음에는 아무것도 보이지 않았다. 그러더니 그가 나를 붙잡고 손에서 상자를 낚아채 웃으며 떠났다. 정신병자다!\n\n**Helen Shaw, 수요일 `2026-02-04`.** 11:10 무렵 나도 약품 보관실(`Drug Reserve`)에서 모르핀을 꺼냈다. 그러고 나서 그 모르핀을 투약하기 전에 폐기물실(`Waste Room`)에 자루를 가져다두려 했다. 출입증 리더기 소리가 들리더니 누군가 따라 들어왔다. 처음에는 신경 쓰지 않았는데, 3초쯤 지나자 그 사람인지 그 여자인지 모를 그자가 나를 벽으로 밀치고 상자를 빼앗아 갔다. 얼굴은 전혀 보지 못했고 목소리도 알아보지 못했다. 누가 그런 짓을 할 수 있는지 모르겠다. 하지만 출입증 리더기를 쓰려면 직원일 수밖에 없다.\n\n**Grace Mensah, 목요일 `2026-02-05`.** 16:00 직전, 약품 보관실(`Drug Reserve`)에서 많은 양의 모르핀을 꺼냈다. 그다음 하역장(`Loading Bay`)을 둘러보던 중 거리 쪽 셔터가 내려간 것을 보았다. 문 옆에 모르핀을 두었고, 뭐랄까, 누군가 들어오는 소리가 들렸다. 조명을 손보는 데 도움을 청했을 때는 그 사람이 이미 모르핀을 챙겨 떠난 뒤였다.",
     "note": "dossier \"The Hospital Stalker\" · document `statements` — contentMarkdown",
-    "rev": "3ebf64d9c5ae"
+    "rev": "ce26b7254fda"
   },
   {
     "id": "documents[how-to-answer]",
@@ -138,10 +130,10 @@
   {
     "id": "documents[how-to-answer]",
     "field": "contentMarkdown",
-    "source": "Once you have the name, return that person's row from `staff_badges`.\n\nFor example, if you think the answer is Amira Saleh, type this:\n\n```sql\nSELECT *\nFROM staff_badges\nWHERE holder = 'Amira Saleh'\n```",
-    "text": "이름을 찾았으면 `staff_badges`에서 그 사람의 행을 조회하라.\n\n예를 들어 답이 Amira Saleh라고 생각한다면 이렇게 입력하라:\n\n```sql\nSELECT *\nFROM staff_badges\nWHERE holder = 'Amira Saleh'\n```",
+    "source": "Once you think you found the right person, send their badge.\n\nFor example, if you think the answer is Amira Saleh, type this:\n\n```sql\nSELECT *\nFROM staff_badges\nWHERE holder = 'Amira Saleh'\n```",
+    "text": "맞는 사람을 찾았다고 생각되면 출입증을 제출하라.\n\n예를 들어 답이 Amira Saleh라고 생각한다면 이렇게 입력하라:\n\n```sql\nSELECT *\nFROM staff_badges\nWHERE holder = 'Amira Saleh'\n```",
     "note": "dossier \"The Hospital Stalker\" · document `how-to-answer` — contentMarkdown",
-    "rev": "62cb0603016b"
+    "rev": "a3e7f7c2a138"
   },
   {
     "id": "documents[his-tuesday]",
@@ -154,10 +146,10 @@
   {
     "id": "documents[his-tuesday]",
     "field": "contentMarkdown",
-    "source": "Tuesday `2026-02-03`, the day before Helen Shaw was attacked. Her badge, then his, at the same door.\n\n| door | Helen Shaw | Colin Marsh |\n| --- | --- | --- |\n| Ward B | 11:06 | 11:08 |\n| Cafeteria | 12:05 | 12:07 |\n| Ward B | 14:37 | 14:38 |\n| Ward B | 15:02 | 15:03 |\n| Ward B | 15:59 | 16:00 |\n| Staff Room | 16:09 | 16:11 |\n| Linen Room | 16:38 | 16:40 |\n\nHe works in the `Records` room. Monday to Friday, his badge never opened it.",
-    "text": "`2026-02-03` 화요일, Helen Shaw가 습격당하기 전날. 같은 문에 Helen Shaw의 출입증, 이어서 그의 출입증이 찍혔다.\n\n| door | Helen Shaw | Colin Marsh |\n| --- | --- | --- |\n| Ward B | 11:06 | 11:08 |\n| Cafeteria | 12:05 | 12:07 |\n| Ward B | 14:37 | 14:38 |\n| Ward B | 15:02 | 15:03 |\n| Ward B | 15:59 | 16:00 |\n| Staff Room | 16:09 | 16:11 |\n| Linen Room | 16:38 | 16:40 |\n\n그의 근무지는 기록실(`Records`)이다. 월요일부터 금요일까지 그의 출입증으로 그 문을 연 적은 없다.",
+    "source": "Tuesday `2026-02-03`: here is where Colin Marsh followed Helen Shaw. We now understand how he proceeds.\n\n| door | Helen Shaw | Colin Marsh |\n| --- | --- | --- |\n| Staff Entrance | 07:01 | 07:03 |\n| Locker Room | 07:04 | 07:06 |\n| Ward B | 11:06 | 11:08 |\n| Cafeteria | 12:05 | 12:07 |\n| Ward B | 14:37 | 14:38 |\n| Ward B | 15:02 | 15:03 |\n| Ward B | 15:59 | 16:00 |\n| Staff Room | 16:09 | 16:11 |\n| Linen Room | 16:38 | 16:40 |",
+    "text": "화요일 `2026-02-03`: Colin Marsh가 Helen Shaw를 미행한 동선이다. 그가 어떻게 움직이는지 이제 파악된다.\n\n| door | Helen Shaw | Colin Marsh |\n| --- | --- | --- |\n| Staff Entrance | 07:01 | 07:03 |\n| Locker Room | 07:04 | 07:06 |\n| Ward B | 11:06 | 11:08 |\n| Cafeteria | 12:05 | 12:07 |\n| Ward B | 14:37 | 14:38 |\n| Ward B | 15:02 | 15:03 |\n| Ward B | 15:59 | 16:00 |\n| Staff Room | 16:09 | 16:11 |\n| Linen Room | 16:38 | 16:40 |",
     "note": "dossier \"The Hospital Stalker\" · document `his-tuesday` — contentMarkdown",
-    "rev": "457be2893890"
+    "rev": "4e7496cf7746"
   },
   {
     "id": "documents[reserve-memo]",
@@ -170,10 +162,10 @@
   {
     "id": "documents[reserve-memo]",
     "field": "contentMarkdown",
-    "source": "Badge and code.\n\nThe code is given to the 7 staff whose `role` is `Nurse`. The `Pharmacist` has his own key. He fills the `Drug Reserve` in the evening. Nobody else gets in.",
-    "text": "출입증과 비밀번호.\n\n비밀번호는 `role`이 간호사(`Nurse`)인 직원 7명에게만 부여된다. 약사(`Pharmacist`)는 전용 열쇠가 있다. 저녁에 약품 보관실(`Drug Reserve`)의 약품을 보충한다. 그 외에는 아무도 들어가지 못한다.",
+    "source": "Only a `Nurse` can open the `Drug Reserve`. The `Pharmacist` has his own key: he is the one who fills the `Drug Reserve` during the evening.",
+    "text": "간호사(`Nurse`)만이 약품 보관실(`Drug Reserve`)을 열 수 있다. 약사(`Pharmacist`)는 전용 열쇠가 있다. 저녁에 약품 보관실(`Drug Reserve`)을 채우는 사람이다.",
     "note": "dossier \"The Hospital Stalker\" · document `reserve-memo` — contentMarkdown",
-    "rev": "e8bc47509abb"
+    "rev": "b7a522ffc91a"
   },
   {
     "id": "documents[the-arrest]",
@@ -186,10 +178,10 @@
   {
     "id": "documents[the-arrest]",
     "field": "contentMarkdown",
-    "source": "**16:48, `Linen Room`.** Owen Clarke goes in. 2 officers are already inside.\n\n**16:50.** Colin Marsh badges in behind him and shuts the door. Arrested. No resistance.\n\n**In his coat:** the box of morphine taken from Grace Mensah on Thursday.",
-    "text": "**16:48, 린넨실(`Linen Room`).** Owen Clarke가 들어간다. 경찰 2명이 이미 안에 있다.\n\n**16:50.** Colin Marsh가 뒤따라 출입증을 찍고 들어와 문을 닫는다. 체포. 저항 없음.\n\n**외투 안:** 목요일에 Grace Mensah에게서 빼앗은 모르핀 한 상자.",
+    "source": "**16:48, `Linen Room`.** Owen Clarke goes in, alone.\n\n**16:50.** Colin Marsh badges in behind him and shuts the door, 2 officers follow him. Colin Marsh is arrested before taking the morphine. He makes no resistance.\n\n**In his coat:** one of the boxes of morphine.",
+    "text": "**16:48, `Linen Room`.** Owen Clarke가 혼자 들어간다.\n\n**16:50.** Colin Marsh가 뒤따라 출입증을 찍고 들어가 문을 닫고, 경찰관 2명이 그를 뒤따른다. Colin Marsh는 모르핀을 챙기기 전에 체포된다. 저항하지 않는다.\n\n**외투 안:** 모르핀 상자 중 하나.",
     "note": "dossier \"The Hospital Stalker\" · document `the-arrest` — contentMarkdown",
-    "rev": "fb79659bfcf7"
+    "rev": "923f505ab834"
   },
   {
     "id": "documents[metro-0206]",
@@ -210,10 +202,10 @@
   {
     "id": "documents[metro-0206-pell]",
     "field": "contentMarkdown",
-    "source": "Victor Pell, caretaker of College Jean Moulin, is charged with the fire of 14 October 2025. He says the money came from Okonjo. Okonjo Insurance says it has never heard of him.",
-    "text": "College Jean Moulin의 관리인 Victor Pell이 2025년 10월 14일 화재 혐의로 기소되었다. 그는 그 돈이 Okonjo에게서 나왔다고 말한다. Okonjo Insurance는 그에 대해 들어본 적도 없다고 밝혔다.",
+    "source": "Victor Pell, caretaker of College Jean Moulin, is charged with the fire of 14 October 2025 made at his own college. He says that he was paid to do that and that the money came from Okonjo. Okonjo Insurance says it has never heard of him.",
+    "text": "College Jean Moulin의 관리인 Victor Pell이 2025년 10월 14일 본인이 근무하는 학교에 지른 방화 혐의로 기소되었다. 그는 돈을 받고 방화했으며 그 돈이 Okonjo에게서 나왔다고 말한다. Okonjo Insurance는 그에 대해 들어본 적도 없다고 밝혔다.",
     "note": "dossier \"The Hospital Stalker\" · document `metro-0206-pell` — contentMarkdown",
-    "rev": "d8bf2faabe60"
+    "rev": "d6e71b16abc5"
   },
   {
     "id": "documents[metro-0206-m13]",
@@ -226,10 +218,10 @@
   {
     "id": "documents[metro-0206-m13]",
     "field": "contentMarkdown",
-    "source": "From 4 May, at rush hour, an M13 train will come every 2 minutes. Now it is every 3.",
-    "text": "5월 4일부터 출퇴근 시간에 M13 열차는 2분 간격으로 온다. 지금은 3분 간격이다.",
+    "source": "From 4 May, at rush hour, an M13 train will come every 2 minutes. Happy travels!",
+    "text": "5월 4일부터 출퇴근 시간에 M13 열차는 2분 간격으로 운행한다. 즐거운 여행 되시길!",
     "note": "dossier \"The Hospital Stalker\" · document `metro-0206-m13` — contentMarkdown",
-    "rev": "57f93fedd6e3"
+    "rev": "f4ef9bf1e8e3"
   },
   {
     "id": "documents[metro-0206-mutefone]",
@@ -242,10 +234,10 @@
   {
     "id": "documents[metro-0206-mutefone]",
     "field": "contentMarkdown",
-    "source": "Your messages, in a code only your contact can read. No server, no copy.",
-    "text": "대화 상대만 읽는 암호 메시지. 서버도, 복사본도 없다.",
+    "source": "Your messages, encrypted in a code only your contact can read!",
+    "text": "대화 상대만 읽을 수 있는 암호로 암호화된 메시지!",
     "note": "dossier \"The Hospital Stalker\" · document `metro-0206-mutefone` — contentMarkdown",
-    "rev": "8736dc4636cc"
+    "rev": "2e0e73f2f5c0"
   },
   {
     "id": "csvFiles[door_log]",
@@ -274,18 +266,18 @@
   {
     "id": "steps[came-in-behind]",
     "field": "instructions",
-    "source": "Monday, the `Supply Room`. Wednesday, the `Waste Room`. Thursday, the `Loading Bay`. Each time, the attacker badged in after the victim.",
-    "text": "월요일에는 비품실(`Supply Room`), 수요일에는 폐기물실(`Waste Room`), 목요일에는 하역장(`Loading Bay`). 습격범은 매번 피해자 뒤에 출입증을 찍고 들어왔다.",
+    "source": "Find who attacked the staff, and understand how this attacker proceeds.",
+    "text": "직원을 습격한 자가 누구인지 찾고, 이 습격범이 어떻게 움직이는지 파악하라.",
     "note": "dossier \"The Hospital Stalker\" · checkpoint 1/2 \"Who Came In Behind\" — instructions",
-    "rev": "171b17dbe93e"
+    "rev": "f8c7e04aa118"
   },
   {
     "id": "steps[came-in-behind]",
     "field": "expectedResult",
-    "source": "Search `door_log` and find the attacker. Return their row from `staff_badges`.",
-    "text": "`door_log`를 확인해 습격범을 찾아라. `staff_badges`에서 그 사람의 행을 반환하라.",
+    "source": "Search `door_log` and find the attacker. Return their badge from `staff_badges`.",
+    "text": "`door_log`를 확인해 습격범을 찾아라. `staff_badges`에서 그 사람의 출입증을 반환하라.",
     "note": "dossier \"The Hospital Stalker\" · checkpoint 1/2 \"Who Came In Behind\" — expectedResult",
-    "rev": "75cfdf39c1fc"
+    "rev": "350c8eca5178"
   },
   {
     "id": "steps[came-in-behind]",
@@ -298,26 +290,26 @@
   {
     "id": "steps[came-in-behind]",
     "field": "afterText",
-    "source": "Colin Marsh, records clerk. On Tuesday, the day before her attack, he badged after Helen Shaw 7 times.",
-    "text": "Colin Marsh, 기록 담당자(`Records Clerk`)다. Helen Shaw가 피습당하기 전날인 화요일, 녀석은 Helen Shaw의 뒤를 따라 출입증을 7번 찍고 들어갔다.",
+    "source": "You found Colin Marsh! Indeed, on Tuesday he badged in after Helen Shaw 9 times!",
+    "text": "Colin Marsh를 찾아냈군! 실제로 화요일에 Helen Shaw 뒤를 따라 출입증을 9번 찍고 들어갔다!",
     "note": "dossier \"The Hospital Stalker\" · checkpoint 1/2 \"Who Came In Behind\" — afterText",
-    "rev": "6ab7b3fb91e0"
+    "rev": "3d2cc0b34c50"
   },
   {
     "id": "steps[came-in-behind]",
     "field": "afterTextNext",
-    "source": "Now the notice on the `Drug Reserve` door. It says who has the code.",
-    "text": "이제 약품 보관실(`Drug Reserve`) 문에 붙은 안내문이다. 비밀번호를 누가 갖고 있는지 적혀 있다.",
+    "source": "Here we can see who has access to the `Drug Reserve` door.",
+    "text": "여기 보면 약품 보관실(`Drug Reserve`) 문에 누가 출입할 수 있는지 나온다.",
     "note": "dossier \"The Hospital Stalker\" · checkpoint 1/2 \"Who Came In Behind\" — afterTextNext",
-    "rev": "c3eab133604c"
+    "rev": "3d9bda06194c"
   },
   {
     "id": "steps[came-in-behind]",
     "field": "lead",
-    "source": "The rooms are in the `door` column. Find the victim's own swipe first, then who came in over the next few minutes.",
-    "text": "각 방은 `door` 열에 있다. 먼저 피해자의 출입 기록을 찾고, 그 뒤 몇 분 사이에 누가 들어왔는지 찾아라.",
+    "source": "The rooms are in the `door` column. Find the victim's own swipe first, then who came in over the next few minutes. When were the victim and the attacker in the same room alone?",
+    "text": "각 방은 `door` 열에 있다. 먼저 피해자의 출입 기록을 찾고, 그 뒤 몇 분 사이에 누가 들어왔는지 찾아라. 피해자와 가해자가 같은 방에 단둘이 있던 때가 언제인가?",
     "note": "dossier \"The Hospital Stalker\" · checkpoint 1/2 \"Who Came In Behind\" — lead",
-    "rev": "25c9fc70713c"
+    "rev": "b03c05081eef"
   },
   {
     "id": "steps[the-next-name]",
@@ -330,18 +322,18 @@
   {
     "id": "steps[the-next-name]",
     "field": "instructions",
-    "source": "The 3 victims are each a `Nurse` in `staff_badges`. Each reported the theft and went home. Only `Nurse` staff have the `Drug Reserve` code.",
-    "text": "`staff_badges`에서 피해자 3명은 각자 간호사(`Nurse`)다. 각자 도난 신고를 하고 집으로 돌아갔다. 오직 `Nurse` 역할의 직원만이 약품 보관실(`Drug Reserve`) 비밀번호를 알고 있다.",
+    "source": "The 3 victims are each a `Nurse` in `staff_badges`.",
+    "text": "피해자 3명은 `staff_badges`에서 각자 간호사(`Nurse`)다.",
     "note": "dossier \"The Hospital Stalker\" · checkpoint 2/2 \"The Next Name\" — instructions",
-    "rev": "95d9cb3e06c5"
+    "rev": "b0722fe6c0bf"
   },
   {
     "id": "steps[the-next-name]",
     "field": "expectedResult",
-    "source": "Search `door_log` and find who Colin Marsh will attack next. Return their row from `staff_badges`.",
-    "text": "`door_log`를 확인해 Colin Marsh의 다음 표적을 찾아라. `staff_badges`에서 그 사람의 행을 반환하라.",
+    "source": "Search `door_log` and find who Colin Marsh will attack next. Then return their badge row from `staff_badges`.",
+    "text": "`door_log`를 확인해 Colin Marsh가 다음에 습격할 상대를 찾아라. 그런 다음 `staff_badges`에서 그 사람의 출입증 행을 반환하라.",
     "note": "dossier \"The Hospital Stalker\" · checkpoint 2/2 \"The Next Name\" — expectedResult",
-    "rev": "22f28135a4f6"
+    "rev": "9efc443727a3"
   },
   {
     "id": "steps[the-next-name]",
@@ -352,20 +344,28 @@
     "rev": "893374befb87"
   },
   {
+    "id": "steps[the-next-name]",
+    "field": "lead",
+    "source": "Friday, in `door_log`: where did Colin Marsh badge in? At each of those doors, who badged in just before him? I'm pretty sure he is still following one specific person.",
+    "text": "금요일, `door_log`에서: Colin Marsh는 어디에 출입 카드를 찍었지? 그 문마다 그 사람 직전에 카드를 찍은 사람은 누구인가? 나는 그가 여전히 특정 인물 한 명을 뒤쫓고 있다고 꽤 확신해.",
+    "note": "dossier \"The Hospital Stalker\" · checkpoint 2/2 \"The Next Name\" — lead",
+    "rev": "4728327fcd72"
+  },
+  {
     "id": "closing[the-code]",
     "field": "say",
-    "source": "Only staff with the `Nurse` role have the code. Colin Marsh is a `Records Clerk`. So he let the nurses bring the morphine out, then took it from them.",
-    "text": "비밀번호는 간호사(`Nurse`) 직책인 직원만 안다. Colin Marsh는 기록 담당자(`Records Clerk`)지. 그래서 간호사들이 모르핀을 꺼내 오게 둔 다음 빼앗은 거다.",
+    "source": "Only a `Nurse` can open this door. Colin Marsh can't. This is why he follows them, waiting for them to take the morphine.",
+    "text": "이 문은 간호사(`Nurse`)만 열 수 있다. Colin Marsh는 못 열지. 그래서 간호사들이 모르핀을 꺼내기를 기다리며 뒤를 밟은 거다.",
     "note": "dossier \"The Hospital Stalker\" · Reyes's closing, shot 1/2, said after the last stamp — say",
-    "rev": "51eb39494609"
+    "rev": "40c6031ff6a4"
   },
   {
     "id": "closing[the-trap]",
     "field": "say",
-    "source": "Friday afternoon, he came into the `Linen Room` behind Owen Clarke and shut the door. 2 officers were inside. They arrested him.",
-    "text": "금요일 오후, 녀석은 Owen Clarke 뒤를 따라 린넨실(`Linen Room`)로 들어와 문을 닫았다. 안에는 경찰 2명이 있었다. 경찰들이 녀석을 체포했지.",
+    "source": "Good job, I sent 2 officers who followed Owen Clarke quietly. That afternoon, Colin Marsh was indeed there to seek an opportunity. They arrested him, congrats!",
+    "text": "잘했다. 경찰관 2명을 보내 조용히 Owen Clarke 뒤를 밟게 했다. 그날 오후, Colin Marsh는 정말로 기회를 노리며 거기에 있었다. 경찰들이 녀석을 체포했다. 축하한다!",
     "note": "dossier \"The Hospital Stalker\" · Reyes's closing, shot 2/2, said after the last stamp — say",
-    "rev": "0590c19612f6"
+    "rev": "51af7a552453"
   },
   {
     "id": "explanation[step-1]",

@@ -1,0 +1,226 @@
+[
+  {
+    "id": "",
+    "field": "chapter",
+    "source": "Standalone",
+    "text": "獨立調查",
+    "note": "reel elixir-prologue · the chapter head, top left · chapter: Standalone",
+    "rev": "c697bed3453e"
+  },
+  {
+    "id": "",
+    "field": "subject",
+    "source": "HER GREENHOUSES, AUTEUIL",
+    "text": "她的溫室，AUTEUIL",
+    "note": "reel elixir-prologue · the line beside the chapter head · chapter: Standalone",
+    "rev": "76c6b77108bc"
+  },
+  {
+    "id": "table",
+    "field": "meta",
+    "source": "52 ROWS · 13 COLUMNS",
+    "text": "52列 · 13個欄位",
+    "note": "reel elixir-prologue · the words around the figures of the flowers set piece · chapter: Standalone",
+    "rev": "6813c0b9e547"
+  },
+  {
+    "id": "table",
+    "field": "more",
+    "source": "… 50 more rows, and 5 more columns",
+    "text": "… 還有50列和5個欄位",
+    "note": "reel elixir-prologue · what the flowers sample leaves out · chapter: Standalone",
+    "rev": "d38671b6f5e8"
+  },
+  {
+    "id": "E1-fire",
+    "field": "name",
+    "source": "Detective Reyes",
+    "text": "雷耶斯警探",
+    "note": "reel elixir-prologue, beat 1/8 · the byline · speaker Detective Reyes",
+    "rev": "43c2841a616c"
+  },
+  {
+    "id": "E1-fire",
+    "field": "text",
+    "source": "On 21 October 2026, a fire destroyed the private greenhouses of Odile Vernet and killed her. She was a famous, very talented plant scientist.",
+    "text": "2026年10月21日，一場火燒毀了Odile Vernet的私人溫室並害死了她。她是位有名且非常有才華的植物學家。",
+    "note": "reel elixir-prologue, beat 1/8 · the line itself · speaker Detective Reyes",
+    "rev": "5d65827f670c"
+  },
+  {
+    "id": "E1-fire",
+    "field": "subject",
+    "source": "HER GREENHOUSES, AUTEUIL",
+    "text": "她的溫室，AUTEUIL",
+    "note": "reel elixir-prologue, beat 1/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "76c6b77108bc"
+  },
+  {
+    "id": "E1-died",
+    "field": "name",
+    "source": "Detective Reyes",
+    "text": "雷耶斯警探",
+    "note": "reel elixir-prologue, beat 2/8 · the byline · speaker Detective Reyes",
+    "rev": "43c2841a616c"
+  },
+  {
+    "id": "E1-died",
+    "field": "text",
+    "source": "She died in the fire, trying to save her work.",
+    "text": "她死在火裡，試圖挽救她的研究成果。",
+    "note": "reel elixir-prologue, beat 2/8 · the line itself · speaker Detective Reyes",
+    "rev": "bc66a5d05b25"
+  },
+  {
+    "id": "E1-died",
+    "field": "subject",
+    "source": "HER GREENHOUSES, AUTEUIL",
+    "text": "她的溫室，AUTEUIL",
+    "note": "reel elixir-prologue, beat 2/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "76c6b77108bc"
+  },
+  {
+    "id": "E1-elixir",
+    "field": "name",
+    "source": "Detective Reyes",
+    "text": "雷耶斯警探",
+    "note": "reel elixir-prologue, beat 3/8 · the byline · speaker Detective Reyes",
+    "rev": "43c2841a616c"
+  },
+  {
+    "id": "E1-elixir",
+    "field": "text",
+    "source": "She worked on Elixir V, a promising medicine, but still in the prototyping phase.",
+    "text": "她致力於研發Elixir V，一種很有希望的藥物，但仍處於原型階段。",
+    "note": "reel elixir-prologue, beat 3/8 · the line itself · speaker Detective Reyes",
+    "rev": "c493a554cbeb"
+  },
+  {
+    "id": "E1-elixir",
+    "field": "subject",
+    "source": "HER GREENHOUSES, AUTEUIL",
+    "text": "她的溫室，AUTEUIL",
+    "note": "reel elixir-prologue, beat 3/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "76c6b77108bc"
+  },
+  {
+    "id": "E1-mix",
+    "field": "name",
+    "source": "Detective Reyes",
+    "text": "雷耶斯警探",
+    "note": "reel elixir-prologue, beat 4/8 · the byline · speaker Detective Reyes",
+    "rev": "43c2841a616c"
+  },
+  {
+    "id": "E1-mix",
+    "field": "text",
+    "source": "She mixed 3 flowers in equal parts: 2 `fresh`, 1 `dried`.",
+    "text": "她用等量混合了3種花：2種`fresh`，1種`dried`。",
+    "note": "reel elixir-prologue, beat 4/8 · the line itself · speaker Detective Reyes",
+    "rev": "224ab4d07db9"
+  },
+  {
+    "id": "E1-mix",
+    "field": "subject",
+    "source": "HER GREENHOUSES, AUTEUIL",
+    "text": "她的溫室，AUTEUIL",
+    "note": "reel elixir-prologue, beat 4/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "76c6b77108bc"
+  },
+  {
+    "id": "E1-lost",
+    "field": "name",
+    "source": "Detective Reyes",
+    "text": "雷耶斯警探",
+    "note": "reel elixir-prologue, beat 5/8 · the byline · speaker Detective Reyes",
+    "rev": "43c2841a616c"
+  },
+  {
+    "id": "E1-lost",
+    "field": "text",
+    "source": "Which 3 flowers? Nobody knows.",
+    "text": "哪3種花？沒人知道。",
+    "note": "reel elixir-prologue, beat 5/8 · the line itself · speaker Detective Reyes",
+    "rev": "1d832ad99554"
+  },
+  {
+    "id": "E1-lost",
+    "field": "subject",
+    "source": "HER GREENHOUSES, AUTEUIL",
+    "text": "她的溫室，AUTEUIL",
+    "note": "reel elixir-prologue, beat 5/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "76c6b77108bc"
+  },
+  {
+    "id": "E1-left",
+    "field": "name",
+    "source": "Detective Reyes",
+    "text": "雷耶斯警探",
+    "note": "reel elixir-prologue, beat 6/8 · the byline · speaker Detective Reyes",
+    "rev": "43c2841a616c"
+  },
+  {
+    "id": "E1-left",
+    "field": "text",
+    "source": "But scientists weren't able to find how she made it. They found only one intact bottle and some documents. A lab tested the bottle and got some indications of how the Elixir was made.",
+    "text": "但科學家找不出她是怎麼做出來的。他們只找到一個完好的瓶子和幾份文件。實驗室化驗了瓶子，拿到了一些關於Elixir怎麼配製的線索。",
+    "note": "reel elixir-prologue, beat 6/8 · the line itself · speaker Detective Reyes",
+    "rev": "ca9cdaff784e"
+  },
+  {
+    "id": "E1-left",
+    "field": "subject",
+    "source": "HER GREENHOUSES, AUTEUIL",
+    "text": "她的溫室，AUTEUIL",
+    "note": "reel elixir-prologue, beat 6/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "76c6b77108bc"
+  },
+  {
+    "id": "E1-table",
+    "field": "name",
+    "source": "Detective Reyes",
+    "text": "雷耶斯警探",
+    "note": "reel elixir-prologue, beat 7/8 · the byline · speaker Detective Reyes",
+    "rev": "43c2841a616c"
+  },
+  {
+    "id": "E1-table",
+    "field": "text",
+    "source": "Also, her foundation sent us every flower she tested, in the `flowers` database.",
+    "text": "還有，她的基金會把她測試過的每一種花都送來了，在`flowers`資料庫裡。",
+    "note": "reel elixir-prologue, beat 7/8 · the line itself · speaker Detective Reyes",
+    "rev": "1a8ee6f6b357"
+  },
+  {
+    "id": "E1-table",
+    "field": "subject",
+    "source": "HER FLOWERS",
+    "text": "她的花",
+    "note": "reel elixir-prologue, beat 7/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "6e1d76854ea8"
+  },
+  {
+    "id": "E1-order",
+    "field": "name",
+    "source": "Detective Reyes",
+    "text": "雷耶斯警探",
+    "note": "reel elixir-prologue, beat 8/8 · the byline · speaker Detective Reyes",
+    "rev": "43c2841a616c"
+  },
+  {
+    "id": "E1-order",
+    "field": "text",
+    "source": "Find the 3 flowers she used to make the Elixir. Her work's too important to be lost.",
+    "text": "找出她配製Elixir用的3種花。她的研究成果太重要了，不能遺失。",
+    "note": "reel elixir-prologue, beat 8/8 · the line itself · speaker Detective Reyes",
+    "rev": "7e8311990864"
+  },
+  {
+    "id": "E1-order",
+    "field": "subject",
+    "source": "HER FLOWERS",
+    "text": "她的花",
+    "note": "reel elixir-prologue, beat 8/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "6e1d76854ea8"
+  }
+]

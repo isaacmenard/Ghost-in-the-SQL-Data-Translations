@@ -42,10 +42,10 @@
   {
     "id": "E1-route",
     "field": "text",
-    "source": "3 banks on the van's route. A false alarm at each, 5 minutes apart.",
-    "text": "호송차 경로에 있는 은행 3곳. 5분 간격으로 각각 허위 경보.",
+    "source": "There are 3 banks on the van's route; they really like money! But this time they don't want to steal anything, just to make the Paris police panic.",
+    "text": "호송차의 경로에는 은행 3곳이 있다; 그들은 정말 돈을 좋아한다! 하지만 이번에 그들은 아무것도 훔치고 싶어 하지 않으며, 단지 파리 경찰을 공황에 빠뜨리려는 것뿐이다.",
     "note": "reel final-cipher-epilogue, beat 1/5 · the line itself · speaker Detective Reyes",
-    "rev": "abb256feb42f"
+    "rev": "1d7e4f86f07c"
   },
   {
     "id": "E1-route",
@@ -66,10 +66,10 @@
   {
     "id": "E1-chaos",
     "field": "text",
-    "source": "Every police car runs to the banks. The van reaches the Tribunal alone.",
-    "text": "모든 경찰차가 은행으로 달려간다. 호송차는 혼자 법원에 도착한다.",
+    "source": "Because of that, the van is able to reach the Tribunal alone.",
+    "text": "그것 때문에, 호송차는 홀로 법원에 도착할 수 있다.",
     "note": "reel final-cipher-epilogue, beat 2/5 · the line itself · speaker Detective Reyes",
-    "rev": "8792e3636b9c"
+    "rev": "a3cf81c5f20f"
   },
   {
     "id": "E1-chaos",
@@ -90,10 +90,10 @@
   {
     "id": "E1-warn",
     "field": "text",
-    "source": "Not this time. I'm warning the banks and the police now.",
-    "text": "이번엔 안 된다. 지금 은행과 경찰에 알린다.",
+    "source": "But not this time. I'm warning the banks and the police right now! Congrats, Detective!",
+    "text": "하지만 이번에는 아니다. 나는 지금 당장 은행들과 경찰에 경고한다! 축하한다, 형사!",
     "note": "reel final-cipher-epilogue, beat 3/5 · the line itself · speaker Detective Reyes",
-    "rev": "9569d06b1abb"
+    "rev": "f8dd2eef686d"
   },
   {
     "id": "E1-warn",
@@ -114,10 +114,10 @@
   {
     "id": "E1-letter",
     "field": "text",
-    "source": "K is still only a letter.",
-    "text": "K는 아직 글자 하나일 뿐이다.",
+    "source": "Also, we still have only this name: K.",
+    "text": "그리고 아직 우리에게 있는 이름은 K뿐이다.",
     "note": "reel final-cipher-epilogue, beat 4/5 · the line itself · speaker Detective Reyes",
-    "rev": "9a2635042e65"
+    "rev": "fa5f17b41144"
   },
   {
     "id": "E1-letter",
@@ -138,10 +138,10 @@
   {
     "id": "E1-name",
     "field": "text",
-    "source": "No name. No arrest. You've got everything you need. Find out who K is.",
-    "text": "이름도 없다. 체포도 없다. 필요한 건 다 있다. K가 누구인지 알아내라.",
+    "source": "Our next step is to find out who K is. Good luck!",
+    "text": "우리의 다음 단계는 K가 누구인지 알아내는 것이다. 행운을 빈다!",
     "note": "reel final-cipher-epilogue, beat 5/5 · the line itself · speaker Detective Reyes",
-    "rev": "c362ddb97061"
+    "rev": "9653e4b48327"
   },
   {
     "id": "E1-name",

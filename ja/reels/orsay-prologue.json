@@ -52,23 +52,23 @@
     "field": "name",
     "source": "Detective Reyes",
     "text": "レイエス刑事",
-    "note": "reel orsay-prologue, beat 1/7 · the byline · speaker Detective Reyes",
+    "note": "reel orsay-prologue, beat 1/5 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "O1-crown",
     "field": "text",
-    "source": "Musee d'Orsay, Thursday. The exhibition opens tonight at 20:00, with a crown on show.",
-    "text": "Musee d'Orsay、木曜日。今夜20:00、展覧会が開幕する。王冠が展示される。",
-    "note": "reel orsay-prologue, beat 1/7 · the line itself · speaker Detective Reyes",
-    "rev": "2b9cec2e0597"
+    "source": "This evening at the Musee d'Orsay, a big exhibition opens at 20:00, with a famous crown on show.",
+    "text": "今夜Musee d'Orsayで、20:00に大規模な展覧会が、有名な王冠を展示して開幕する。",
+    "note": "reel orsay-prologue, beat 1/5 · the line itself · speaker Detective Reyes",
+    "rev": "79e920075cba"
   },
   {
     "id": "O1-crown",
     "field": "subject",
     "source": "THE CROWN",
     "text": "王冠",
-    "note": "reel orsay-prologue, beat 1/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "note": "reel orsay-prologue, beat 1/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "e9bae01d4061"
   },
   {
@@ -76,47 +76,23 @@
     "field": "name",
     "source": "Detective Reyes",
     "text": "レイエス刑事",
-    "note": "reel orsay-prologue, beat 2/7 · the byline · speaker Detective Reyes",
+    "note": "reel orsay-prologue, beat 2/5 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "O1-locked",
     "field": "text",
-    "source": "17:30, it was locked in its case, in the `Reserve`.",
-    "text": "17:30、収蔵庫（`Reserve`）のケースには鍵がかけられていた。",
-    "note": "reel orsay-prologue, beat 2/7 · the line itself · speaker Detective Reyes",
-    "rev": "415603b03f32"
+    "source": "But they called us at 18:50, because someone stole it.",
+    "text": "だが、誰かがそれを盗んだので、彼らは18:50に我々に電話してきた。",
+    "note": "reel orsay-prologue, beat 2/5 · the line itself · speaker Detective Reyes",
+    "rev": "8a8bb0d40928"
   },
   {
     "id": "O1-locked",
     "field": "subject",
     "source": "THE CROWN",
     "text": "王冠",
-    "note": "reel orsay-prologue, beat 2/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "e9bae01d4061"
-  },
-  {
-    "id": "O1-empty",
-    "field": "name",
-    "source": "Detective Reyes",
-    "text": "レイエス刑事",
-    "note": "reel orsay-prologue, beat 3/7 · the byline · speaker Detective Reyes",
-    "rev": "43c2841a616c"
-  },
-  {
-    "id": "O1-empty",
-    "field": "text",
-    "source": "18:40, a guard went to fetch it. Empty.",
-    "text": "18:40、警備員（`Security Guard`）が取りに行った。空だった。",
-    "note": "reel orsay-prologue, beat 3/7 · the line itself · speaker Detective Reyes",
-    "rev": "b972a3620fa5"
-  },
-  {
-    "id": "O1-empty",
-    "field": "subject",
-    "source": "THE CROWN",
-    "text": "王冠",
-    "note": "reel orsay-prologue, beat 3/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "note": "reel orsay-prologue, beat 2/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "e9bae01d4061"
   },
   {
@@ -124,47 +100,23 @@
     "field": "name",
     "source": "Detective Reyes",
     "text": "レイエス刑事",
-    "note": "reel orsay-prologue, beat 4/7 · the byline · speaker Detective Reyes",
+    "note": "reel orsay-prologue, beat 3/5 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "O1-door",
     "field": "text",
-    "source": "The `Reserve` door wasn't forced. Staff badges only.",
-    "text": "収蔵庫（`Reserve`）の扉はこじ開けられていない。職員バッジだけだ。",
-    "note": "reel orsay-prologue, beat 4/7 · the line itself · speaker Detective Reyes",
-    "rev": "06258a864afe"
+    "source": "At 17:30, the crown was still here, but at 18:40, nothing. The `Reserve` door wasn't forced, so it's probably someone from the staff.",
+    "text": "17:30には王冠はまだここにあったが、18:40には何もなかった。`Reserve`の扉はこじ開けられていなかったので、おそらく職員の誰かだ。",
+    "note": "reel orsay-prologue, beat 3/5 · the line itself · speaker Detective Reyes",
+    "rev": "a86fa889248a"
   },
   {
     "id": "O1-door",
     "field": "subject",
     "source": "THE CROWN",
     "text": "王冠",
-    "note": "reel orsay-prologue, beat 4/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "e9bae01d4061"
-  },
-  {
-    "id": "O1-sick",
-    "field": "name",
-    "source": "Detective Reyes",
-    "text": "レイエス刑事",
-    "note": "reel orsay-prologue, beat 5/7 · the byline · speaker Detective Reyes",
-    "rev": "43c2841a616c"
-  },
-  {
-    "id": "O1-sick",
-    "field": "text",
-    "source": "Etienne Vasseur, the registrar, ate a late lunch. Food poisoning, right after the first bite. Nobody else was sick.",
-    "text": "レジストラー（`Registrar`）のEtienne Vasseurは遅い昼食をとった。一口食べた直後に食中毒を起こした。他に誰も体調を崩していない。",
-    "note": "reel orsay-prologue, beat 5/7 · the line itself · speaker Detective Reyes",
-    "rev": "f50bcbaa90eb"
-  },
-  {
-    "id": "O1-sick",
-    "field": "subject",
-    "source": "THE CROWN",
-    "text": "王冠",
-    "note": "reel orsay-prologue, beat 5/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "note": "reel orsay-prologue, beat 3/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "e9bae01d4061"
   },
   {
@@ -172,23 +124,23 @@
     "field": "name",
     "source": "Detective Reyes",
     "text": "レイエス刑事",
-    "note": "reel orsay-prologue, beat 6/7 · the byline · speaker Detective Reyes",
+    "note": "reel orsay-prologue, beat 4/5 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "O1-log",
     "field": "text",
-    "source": "Every door in the museum reads a badge, going in and going out. `badge_passages` holds every swipe.",
-    "text": "美術館の扉はどれも、出入りのたびにバッジを読み取る。`badge_passages`にすべての通過記録が残っている。",
-    "note": "reel orsay-prologue, beat 6/7 · the line itself · speaker Detective Reyes",
-    "rev": "29781d1c8ce9"
+    "source": "To confirm that, we can use the `badge_passages` database. It holds everyone's movements from one room to another, by their badges.",
+    "text": "それを確かめるため、我々は`badge_passages`のデータベースを使える。それはバッジによる、ある部屋から別の部屋への全員の移動を保持している。",
+    "note": "reel orsay-prologue, beat 4/5 · the line itself · speaker Detective Reyes",
+    "rev": "eab269a04207"
   },
   {
     "id": "O1-log",
     "field": "subject",
     "source": "THE BADGES",
     "text": "バッジ",
-    "note": "reel orsay-prologue, beat 6/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "note": "reel orsay-prologue, beat 4/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "ae0092f0db83"
   },
   {
@@ -196,23 +148,23 @@
     "field": "name",
     "source": "Detective Reyes",
     "text": "レイエス刑事",
-    "note": "reel orsay-prologue, beat 7/7 · the byline · speaker Detective Reyes",
+    "note": "reel orsay-prologue, beat 5/5 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "O1-order",
     "field": "text",
-    "source": "`badge_holders` says whose badge is whose. Find the badge that opened the `Reserve`, then whose badge it was.",
-    "text": "`badge_holders`に誰のバッジかが載っている。収蔵庫（`Reserve`）を開けたバッジを特定しろ。持ち主を突き止めるのはその次だ。",
-    "note": "reel orsay-prologue, beat 7/7 · the line itself · speaker Detective Reyes",
-    "rev": "d7e403765e7f"
+    "source": "`badge_holders` says whose badge is whose. Now, find the badge that opened the `Reserve` and stole the crown.",
+    "text": "`badge_holders`はどのバッジが誰のものかを伝えている。さあ、`Reserve`を開けて王冠を盗んだバッジを見つけろ。",
+    "note": "reel orsay-prologue, beat 5/5 · the line itself · speaker Detective Reyes",
+    "rev": "905ffbadc0db"
   },
   {
     "id": "O1-order",
     "field": "subject",
     "source": "THE BADGES",
     "text": "バッジ",
-    "note": "reel orsay-prologue, beat 7/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "note": "reel orsay-prologue, beat 5/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "ae0092f0db83"
   }
 ]

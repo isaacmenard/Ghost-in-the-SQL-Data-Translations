@@ -9,19 +9,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "A used ticket on the floor of a hall, with no name on it. Two months of turnstiles.",
-    "text": "门厅地上用过的车票，上面没有名字。两个月的闸机记录。",
-    "note": "dossier \"The Ticket With No Name\" · the dossier's own summary",
-    "rev": "3e7a1dbda5e4"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "Friday 30 October, 23:15. Madame Ilse Kessler, 71, is pushed down in the hall of her building, rue Ramponeau. Broken hip. Her door is 250 m from Belleville station.\n\nOn the tiles beside her: a paper travel card, `'C-88291'`. 10 trips, 9 left. There is no name on it.\n\nTwo months of turnstiles and the operator's register of cards.",
-    "text": "10月30日星期五，23:15。71岁的Madame Ilse Kessler在rue Ramponeau自家大楼门厅遭人推倒。髋骨骨折。她家大门距Belleville站250米。\n\n她身旁地砖上留有一张纸质车票`'C-88291'`。10次票，还剩9次。上面没有名字。\n\n两个月的闸机记录和运营方的车票登记簿。",
+    "source": "On Friday 30 October at 23:15, Madame Ilse Kessler was violently pushed to the floor in the hall of her building. It happened on rue Ramponeau, next to Belleville subway station.\n\nWe found a metro ticket on the floor. It is a ticket for 10 trips, so there is no name on it. It is the ticket `'C-88291'`.",
+    "text": "10月30日星期五23:15，Madame Ilse Kessler在她的大楼门厅被暴力推倒在地。事发在rue Ramponeau，Belleville地铁站旁。\n\n我们在地上找到了一张地铁车票。这是一张10次票，所以上面没有名字。它是车票`'C-88291'`。",
     "note": "dossier \"The Ticket With No Name\" · the dossier's own pitchMarkdown",
-    "rev": "7a0ee5af3412"
+    "rev": "57fff0b9f7ed"
   },
   {
     "id": "",
@@ -34,18 +26,18 @@
   {
     "id": "",
     "field": "openQuestion",
-    "source": "Who bought the ticket with no name, and where can we arrest him?",
-    "text": "谁买了那张没有名字的车票？在哪儿能逮捕这个人？",
+    "source": "Who is the owner of this ticket, and where can we arrest him?",
+    "text": "谁是这张车票的主人，我们在哪儿能逮捕他？",
     "note": "dossier \"The Ticket With No Name\" · the dossier's own openQuestion",
-    "rev": "fe2f2be34680"
+    "rev": "8ce811da24ea"
   },
   {
     "id": "",
     "field": "verdictText",
-    "source": "Marcel Hautin, arrested at Place de Clichy",
-    "text": "Marcel Hautin，在Place de Clichy被捕",
+    "source": "Marcel Hautin, just arrested at Place de Clichy",
+    "text": "Marcel Hautin，刚在Place de Clichy被捕",
     "note": "dossier \"The Ticket With No Name\" · the dossier's own verdictText",
-    "rev": "ef73a32f3b51"
+    "rev": "af30f39a0783"
   },
   {
     "id": "newsletter",
@@ -82,18 +74,18 @@
   {
     "id": "newsletter",
     "field": "editorialArticle",
-    "source": "The card found in the rue Ramponeau is a paper card for 10 trips. It was paid for in cash. There is no name on it. Police have 5,408 turnstile passages on 7 lines. They have no name at all.",
-    "text": "在rue Ramponeau找到的车票是一张10次乘车的纸质车票。是用现金付的款。上面没有名字。警方掌握了7条线路上的5,408次闸机记录。可他们一个名字也没有。",
+    "source": "The ticket found in the rue Ramponeau is a paper ticket for 10 trips. Despite the rumours, the police cannot find the attacker's name with it.",
+    "text": "在rue Ramponeau找到的车票是一张10次乘车的纸质车票。尽管有传言，警方无法用它查出袭击者的名字。",
     "note": "dossier \"The Ticket With No Name\" · the gazette's editorialArticle",
-    "rev": "426845737721"
+    "rev": "0b5469b20696"
   },
   {
     "id": "newsletter",
     "field": "leadQuote",
-    "source": "The card gives no name. It can still tell us where to find him.",
-    "text": "车票上没有名字，但顺着它能找到他。",
+    "source": "The police: \"We will see what we can do with it.\"",
+    "text": "警方：“我们看能拿它做些什么。”",
     "note": "dossier \"The Ticket With No Name\" · the gazette's leadQuote",
-    "rev": "8ae2686a4209"
+    "rev": "46e9b609c4ae"
   },
   {
     "id": "documents[the-ticket]",
@@ -114,10 +106,10 @@
   {
     "id": "documents[the-empty-cell]",
     "field": "contentMarkdown",
-    "source": "A `navigo_annual` pass has its holder's name in `holder_last` and `holder_first`. For a `book_of_10` or a `single_ticket`, both are empty. Paid in cash or by card, nobody gives a name.\n\nWhat the register does keep is the payment. All the cards one person buys at once share the same `payment_id`.",
-    "text": "年票（`navigo_annual`）在`holder_last`和`holder_first`里记有持票人姓名。10次票（`book_of_10`）和单程票（`single_ticket`）的这两列都是空的。无论现金还是刷卡，都没人留姓名。\n\n登记簿真正记录下来的是付款。一个人一次购买的所有车票共享同一个`payment_id`。",
+    "source": "A `navigo_annual` pass has its holder's name in `holder_last` and `holder_first`. For a `book_of_10` or a `single_ticket`, both are empty, because these tickets carry no name.\n\nBut the register keeps the payment. All the tickets one person buys at once share the same `payment_id`.",
+    "text": "`navigo_annual`通票在`holder_last`和`holder_first`中记有其持有者的姓名。对于`book_of_10`或`single_ticket`，两者都是空的，因为这些车票不带名字。\n\n但登记簿记下了付款。一个人一次购买的所有车票共享同一个`payment_id`。",
     "note": "dossier \"The Ticket With No Name\" · document `the-empty-cell` — contentMarkdown",
-    "rev": "8f7cdf71372e"
+    "rev": "0a0228264499"
   },
   {
     "id": "documents[network-plan]",
@@ -146,10 +138,10 @@
   {
     "id": "documents[the-machine]",
     "field": "contentMarkdown",
-    "source": "**07:12.** One customer. 10 paper cards for 10 trips, paid in cash. Payment `V-88410`.",
-    "text": "**07:12.** 只有一名顾客。10张10次纸质车票，现金支付。付款`V-88410`。",
+    "source": "**07:12.** One customer bought 10 paper tickets for 10 trips at once, paid in cash. The payment id is `V-88410`.",
+    "text": "**07:12.** 一名顾客一次购买了10张10次纸质车票，现金支付。付款编号是`V-88410`。",
     "note": "dossier \"The Ticket With No Name\"",
-    "rev": "1a89523d00f5"
+    "rev": "1e02444c07fb"
   },
   {
     "id": "documents[the-gazette]",
@@ -162,10 +154,10 @@
   {
     "id": "documents[the-gazette]",
     "field": "contentMarkdown",
-    "source": "*To be printed in tomorrow's paper, 4 November.*\n\n**DO YOU KNOW THIS MAN?**\n\nFilmed at a ticket machine at Gare du Nord, 07:12, Monday 28 September. Police ask anyone who knows him to call 01 45 00 17 17.",
-    "text": "*刊登在明天的报纸上，11月4日。*\n\n**你认识这个人吗？**\n\n拍摄于Gare du Nord售票机，9月28日星期一07:12。警方呼吁认识此人者拨打01 45 00 17 17。",
+    "source": "*To be printed in tomorrow's paper, 4 November.*\n\n**DO YOU KNOW THIS MAN?**\n\nFilmed at a ticket machine at Gare du Nord, 07:12, Monday 28 September. The police ask anyone who saw or knows him to call 01 45 00 17 17.",
+    "text": "*刊登在明天的报纸上，11月4日。*\n\n**你认识这个人吗？**\n\n拍摄于Gare du Nord售票机，9月28日星期一07:12。警方呼吁见过或认识此人者拨打01 45 00 17 17。",
     "note": "dossier \"The Ticket With No Name\" · document `the-gazette` — contentMarkdown",
-    "rev": "035e7679c39a"
+    "rev": "928990723d9d"
   },
   {
     "id": "documents[the-hotline]",
@@ -178,10 +170,10 @@
   {
     "id": "documents[the-hotline]",
     "field": "contentMarkdown",
-    "source": "3 NOVEMBER · 18:02 · BUSINESS LINE · NOT TRACED\n\n**OPERATOR:** Police. Take your time. I'm listening.\n\n**CALLER:** *(a woman, very low)* The man in tomorrow morning's paper. I know him.\n\n**OPERATOR:** All right. How do you know him?\n\n**CALLER:** We sell papers. A kiosk, in the metro. In the corridor between two lines. People who change lines walk past us. People who come in or go out never pass us. The gates are further on.\n\n**OPERATOR:** And you see him there?\n\n**CALLER:** Every morning. 07:15, about. Off one train, onto the other, and gone. He pays in coins. Always coins.\n\n**CALLER:** And he looks at me. Too long. I look away first.\n\n**OPERATOR:** That sounds frightening. You're safe on this line. Nobody hears this call but me. And where are you now, madame?\n\n**CALLER:** Next to the kiosk. It's at...\n\n**A MAN:** *(behind her, shouting)* Hang up. Hang up now. That man can find us.\n\n*LINE DEAD · 18:03*",
-    "text": "11月3日 · 18:02 · 单位座机 · 无法定位\n\n**接线员**：警察局。别急，我听着。\n\n**来电人：** *（女声，声音极低）*明天早上的报纸上那个人。我认识他。\n\n**接线员**：好。你怎么认识他的？\n\n**来电人**：我们卖报纸。地铁里的报亭。在两条线路之间的通道里。换线的人都从我们面前过。进站、出站的人从来不过。闸机在更外面。\n\n**接线员**：你在那儿看见他？\n\n**来电人**：每天早上。差不多07:15。从一趟车下来，换另一趟，就没影了。他拿硬币付钱。每次都是硬币。\n\n**来电人**：他还看着我。看太久了。都是我先移开目光。\n\n**接线员**：听着挺吓人。打这通电话很安全。除了我，没人听得见这通电话。女士，你现在在哪儿？\n\n**来电人**：就在报亭旁边。它在…\n\n**男子：** *（在她身后喊）*挂断。马上挂断。那个人能找到我们。\n\n*通话中断 · 18:03*",
+    "source": "3 NOVEMBER · 18:02 · BUSINESS LINE · NOT TRACED\n\n**OPERATOR:** Police. Take your time. I'm listening.\n\n**CALLER:** *(a woman, very low)* The man in tomorrow morning's paper. I know him.\n\n**OPERATOR:** All right. Tell me more. How do you know him?\n\n**CALLER:** We sell papers in a kiosk, in the metro. It is in the corridor between two lines. People who change lines walk past us. But people who come in or go out never pass us, because the gates are further on.\n\n**OPERATOR:** And you see him there?\n\n**CALLER:** Yes, every morning around 07:15. He always pays in coins.\n\n**CALLER:** And the way he looks at me. Too long. I always feel like I'm not in the right place. I always look away first.\n\n**OPERATOR:** All right. Can you tell me where you are now, madame?\n\n**CALLER:** Next to the kiosk. It's at...\n\n**A MAN:** *(behind her, shouting)* Hang up. Hang up now. That man is dangerous. He can find us.\n\n*LINE DEAD · 18:03*",
+    "text": "11月3日 · 18:02 · 业务热线 · 未追踪\n\n**接线员：**警察局。别急。我听着呢。\n\n**来电人：** *（女声，声音极低）*明天早上的报纸上那个人。我认识他。\n\n**接线员：**好。多跟我说说。你怎么认识他的？\n\n**来电人：**我们在地铁的一个报亭里卖报纸。它在两条线路之间的通道里。换乘的人都走过我们身边。但是进站或出站的人从不经过我们身边，因为闸机在更前面。\n\n**接线员：**并且你在那里看到他？\n\n**来电人：**是的，每天早上07:15左右。他总是付硬币。\n\n**来电人：**还有他看我的样子。太久了。我总是觉得自己不在正确的地方。我总是先移开目光。\n\n**接线员：**好。你能告诉我你现在在哪里吗，女士？\n\n**来电人：**在报亭旁边。它在……\n\n**一名男子：** *（在她身后大喊）*挂断。现在挂断。那个人很危险。他能找到我们。\n\n*通话中断 · 18:03*",
     "note": "dossier \"The Ticket With No Name\" · document `the-hotline` — contentMarkdown",
-    "rev": "09019be8299b"
+    "rev": "617cc9a9152f"
   },
   {
     "id": "documents[her-statement]",
@@ -194,10 +186,10 @@
   {
     "id": "documents[her-statement]",
     "field": "contentMarkdown",
-    "source": "\"That's the man in your photo. The long coat, the white hair.\n\nWhen he pushed me, a ticket fell out of his coat pocket onto the tiles. He took my handbag: my keys, my purse, my library card.\"",
-    "text": "“就是你们照片上那个人。长外套，白头发。\n\n他推我的时候，一张车票从他外套口袋里掉到了地砖上。他拿走了我的手提包：钥匙、钱包、借书卡。”",
+    "source": "\"Yes, that's the man in your photo. The long coat, the white hair, exactly him.\"",
+    "text": "“对，就是你们照片上那个人。长外套，白头发，完全是他。”",
     "note": "dossier \"The Ticket With No Name\" · document `her-statement` — contentMarkdown",
-    "rev": "4bcdaa69f08d"
+    "rev": "b50392e7e5de"
   },
   {
     "id": "documents[how-to-answer]",
@@ -210,10 +202,10 @@
   {
     "id": "documents[how-to-answer]",
     "field": "contentMarkdown",
-    "source": "You can type the answer yourself. Put it in single quotes and name the column:\n\n`SELECT 'Chatelet' AS kiosk`\n\nRun it, then press Verify.",
-    "text": "你可以自己输入答案。用单引号括起来，再给列起个名字：\n\n`SELECT 'Chatelet' AS kiosk`\n\n运行，然后点“核实”。",
+    "source": "You can type the answer yourself. Put it in single quotes and name the column like this:\n\n`SELECT 'Chatelet' AS kiosk`",
+    "text": "你可以自己输入答案。用单引号括起来，像这样给列命名：\n\n`SELECT 'Chatelet' AS kiosk`",
     "note": "dossier \"The Ticket With No Name\" · document `how-to-answer` — contentMarkdown",
-    "rev": "fcfa4f2638d7"
+    "rev": "f00330c4b12e"
   },
   {
     "id": "documents[the-arrest]",
@@ -234,10 +226,10 @@
   {
     "id": "documents[the-report]",
     "field": "contentMarkdown",
-    "source": "**07:14, `Place de Clichy`, by the kiosk.** 2 officers waiting. Marcel Hautin, 58, walks past. No resistance.\n\n**Why we arrested him.** The cards of payment `V-88410`. Every morning: in on the `M2`, out on the `M13`. On the map, the 2 lines meet only at `Place de Clichy`. The card from her building's hall, `C-88291`, on 30 October: in at `Saint-Lazare` 22:40. Out at `Belleville` 23:02.\n\n**In his coat pocket:** 5 paper cards for 10 trips, from payment `V-88410`. `C-88003`, `C-88176`, `C-88903` and `C-90417` were never used. `C-87830` has 5 trips left. In `supports` it still has 10, because our records end on 30 October. He began using it after 30 October.\n\n**In his wallet:** a library card in the name of Ilse Kessler. It was in the handbag taken from her.\n\n**15:30, photo line-up, at her hospital bed.** 5 photos. Madame Ilse Kessler points straight at number 3, Marcel Hautin.",
-    "text": "**07:14，`Place de Clichy`，报亭旁**。2名警员守候。Marcel Hautin，58岁，走过。无反抗。\n\n**为什么抓他**。付款`V-88410`的车票。每天早上：`M2`进站，`M13`出站。在线网图上，这2条线路只在`Place de Clichy`相交。在她那栋楼门厅找到的车票`C-88291`，10月30日：22:40在`Saint-Lazare`进站。23:02在`Belleville`出站。\n\n**大衣口袋**：5张10次纸质车票，来自付款`V-88410`。`C-88003`、`C-88176`、`C-88903`和`C-90417`从未用过。`C-87830`还剩5次。在`supports`里它还有10次，因为我们的记录到10月30日为止。他是10月30日之后才开始用的。\n\n**钱包**：Ilse Kessler名下的借书卡。原本在从她手里抢走的手提包里。\n\n**15:30，照片辨认，在她病床前**。5张照片。Madame Ilse Kessler立刻指出3号：Marcel Hautin。",
+    "source": "**07:14, `Place de Clichy`, by the kiosk.** 2 officers waited for Marcel Hautin. He offered no resistance.\n\n**In his coat pocket:** 5 paper tickets for 10 trips, from payment `V-88410`. `C-88003`, `C-88176`, `C-88903` and `C-90417` were never used. `C-87830` has 5 trips left. In `supports` it still has 10, because our records end on 30 October. He began using it after that.\n\n**In his wallet:** a library card in the name of Ilse Kessler. It was in the handbag taken from her.",
+    "text": "**07:14，`Place de Clichy`，报亭旁。** 2名警员等候Marcel Hautin。他没有反抗。\n\n**在他的大衣口袋里：** 5张10次纸质车票，来自付款`V-88410`。`C-88003`、`C-88176`、`C-88903`和`C-90417`从未被使用。`C-87830`还剩5次乘车。在`supports`中它仍有10次，因为我们的记录截止到10月30日。他在那之后开始使用它。\n\n**在他的钱包里：**一张Ilse Kessler名下的借书卡。它在从她那里夺走的手提包里。",
     "note": "dossier \"The Ticket With No Name\" · document `the-report` — contentMarkdown",
-    "rev": "f59aebf6cbd9"
+    "rev": "ba5f4c315bc1"
   },
   {
     "id": "documents[metro-1104]",
@@ -258,10 +250,10 @@
   {
     "id": "documents[metro-1104-wanted]",
     "field": "contentMarkdown",
-    "source": "Filmed at a ticket machine at Gare du Nord, 07:12, Monday 28 September. On Friday night, a woman of 71 was pushed over in her hall, rue Ramponeau.\n\nPolice ask anyone who knows him to call 01 45 00 17 17.",
-    "text": "9月28日星期一07:12，摄于Gare du Nord售票机。周五夜间，一名71岁妇女在rue Ramponeau门厅遭人推倒。\n\n警方呼吁认识此人者致电01 45 00 17 17。",
+    "source": "Filmed at a ticket machine at Gare du Nord, 07:12 on Monday 28 September.\n\nPolice ask anyone who knows him to call 01 45 00 17 17.",
+    "text": "在Gare du Nord售票机拍摄，9月28日星期一07:12。\n\n警方请求任何认识他的人拨打01 45 00 17 17。",
     "note": "dossier \"The Ticket With No Name\" · document `metro-1104-wanted` — contentMarkdown",
-    "rev": "4dbb27433a2f"
+    "rev": "895f2ab11b0e"
   },
   {
     "id": "documents[metro-1104-godin]",
@@ -274,10 +266,10 @@
   {
     "id": "documents[metro-1104-godin]",
     "field": "contentMarkdown",
-    "source": "No house on Villa Godin has been painted blue since June.",
-    "text": "6月以来，Villa Godin没有房屋刷成蓝色。",
+    "source": "No house on Villa Godin has been painted blue since June. A huge party is planned next week to celebrate that!",
+    "text": "自6月以来，Villa Godin上没有任何房屋被漆成蓝色。下周计划举办一场盛大聚会来庆祝这一点！",
     "note": "dossier \"The Ticket With No Name\" · document `metro-1104-godin` — contentMarkdown",
-    "rev": "c3d3cfc6fcfe"
+    "rev": "ae06d8db8819"
   },
   {
     "id": "documents[metro-1104-m13]",
@@ -306,10 +298,10 @@
   {
     "id": "documents[metro-1104-mutefone]",
     "field": "contentMarkdown",
-    "source": "Say it in code. Only your contact can read it.",
-    "text": "发暗号交流。只有你的联系人能看懂。",
+    "source": "Say it in code. Only your contact can read it. We guarantee it.",
+    "text": "用暗号说。只有你的联系人能看懂。我们为此担保。",
     "note": "dossier \"The Ticket With No Name\" · document `metro-1104-mutefone` — contentMarkdown",
-    "rev": "78c277bf5bf7"
+    "rev": "3f75317f0e15"
   },
   {
     "id": "csvFiles[supports]",
@@ -338,18 +330,18 @@
   {
     "id": "steps[the-ten-bought-together]",
     "field": "instructions",
-    "source": "The card on the floor of her building's hall carries no name. Whoever bought it may have bought other cards in the same payment.",
-    "text": "留在她那栋楼门厅地面上的车票没有名字。买下这张车票的人，可能在同一笔付款里还买了别的车票。",
+    "source": "The ticket found on the floor of her building's hall carries no name. First, check how this ticket was acquired.",
+    "text": "在她的大楼门厅地上找到的车票不带名字。首先，检查这张车票是如何获得的。",
     "note": "dossier \"The Ticket With No Name\" · checkpoint 1/2 \"The Same Payment\" — instructions",
-    "rev": "0fe1efa74eea"
+    "rev": "c87f4fc5de34"
   },
   {
     "id": "steps[the-ten-bought-together]",
     "field": "expectedResult",
-    "source": "Show every card in `supports` that has the same `payment_id` as the card `'C-88291'`.",
-    "text": "显示`supports`里和车票`'C-88291'`的`payment_id`相同的所有车票。",
+    "source": "Show every ticket in `supports` that the attacker owns, and when it was bought. We should be able to get a picture of him from the cameras, depending on where it was bought.",
+    "text": "显示袭击者在`supports`中拥有的每张车票，以及它是在何时购买的。取决于它是在哪里购买的，我们应该能够从监控摄像头中获取一张他的照片。",
     "note": "dossier \"The Ticket With No Name\" · checkpoint 1/2 \"The Same Payment\" — expectedResult",
-    "rev": "43f34dc955f0"
+    "rev": "ced9aee9589e"
   },
   {
     "id": "steps[the-ten-bought-together]",
@@ -362,26 +354,26 @@
   {
     "id": "steps[the-ten-bought-together]",
     "field": "afterText",
-    "source": "10 cards, one payment, 07:12 at Gare du Nord. There's a camera over the ticket machines. That's the buyer. A face with no name.",
-    "text": "10张车票，一次付款，07:12，Gare du Nord。售票机上方有监控。那是购票人。有长相，没名字。",
+    "source": "Perfect. We managed to get an image of him when he bought the tickets. We have a face, but no name for now.",
+    "text": "完美。我们设法在他买票时获取了一张他的图像。我们有了一张脸，但目前还没有名字。",
     "note": "dossier \"The Ticket With No Name\" · checkpoint 1/2 \"The Same Payment\" — afterText",
-    "rev": "094c74ca98ff"
+    "rev": "dd76bb5b7615"
   },
   {
     "id": "steps[the-ten-bought-together]",
     "field": "afterTextNext",
-    "source": "His photo goes in tomorrow's Paris Crime Newsletter. One call already came in this evening. A business line, and we can't trace where it came from.",
-    "text": "《巴黎罪案快报》明天登他的照片。今晚已经来了一个电话。是个单位座机，查不到是从哪儿打来的。",
+    "source": "Unfortunately, my director found the photo before me. He chose to publish his face in tomorrow's Paris Crime Newsletter, to look for evidence. Fortunately, we already got a call from a kiosk. But we didn't manage to trace where it came from.",
+    "text": "不幸的是，我的局长比我先找到了照片。他选择在明天的《巴黎罪案通讯》上公布他的脸以寻找证据。幸运的是，我们已经接到了来自一个报亭的电话。但是我们未能追踪到它是从哪里打来的。",
     "note": "dossier \"The Ticket With No Name\" · checkpoint 1/2 \"The Same Payment\" — afterTextNext",
-    "rev": "d6bbb89191c3"
+    "rev": "e2eab8f9f2c9"
   },
   {
     "id": "steps[the-ten-bought-together]",
     "field": "lead",
-    "source": "Look up `'C-88291'` in `supports`. You need its `payment_id` next.",
-    "text": "在`supports`里查`'C-88291'`。下一步要用它的`payment_id`。",
+    "source": "Use the `payment_id` of `'C-88291'`. Then you might be able to do something with it.",
+    "text": "使用`'C-88291'`的`payment_id`。然后你也许能够用它做些什么。",
     "note": "dossier \"The Ticket With No Name\" · checkpoint 1/2 \"The Same Payment\" — lead",
-    "rev": "bd214fc941a7"
+    "rev": "2eeddfd83f92"
   },
   {
     "id": "steps[her-kiosk]",
@@ -394,18 +386,18 @@
   {
     "id": "steps[her-kiosk]",
     "field": "instructions",
-    "source": "The caller's kiosk is in a corridor between two lines, with no gate. The buyer walks past it every morning, about 07:15. Find the station.",
-    "text": "来电人的报亭在两条线路之间的通道里，没有闸机。买票人每天早上差不多07:15都从那儿走过。找出车站。",
+    "source": "The woman who called works in a kiosk in a corridor between two lines. The buyer walks past it every morning, about 07:15.",
+    "text": "打电话的女人在两条线路之间通道里的报亭工作。买票人每天早上约07:15走过它。",
     "note": "dossier \"The Ticket With No Name\" · checkpoint 2/2 \"The Kiosk\" — instructions",
-    "rev": "4fe4f3829f01"
+    "rev": "473f89d61b8e"
   },
   {
     "id": "steps[her-kiosk]",
     "field": "expectedResult",
-    "source": "One row, one column: `kiosk`. It holds the station name as it appears on the map.",
-    "text": "一行一列：`kiosk`。内容是地铁线路图上显示的车站名。",
+    "source": "Find the metro station of the kiosk where the attacker passes every morning.",
+    "text": "找出袭击者每天早晨走过的报亭所在的地铁站。",
     "note": "dossier \"The Ticket With No Name\" · checkpoint 2/2 \"The Kiosk\" — expectedResult",
-    "rev": "00c1a78a4765"
+    "rev": "1229397900a3"
   },
   {
     "id": "steps[her-kiosk]",
@@ -418,10 +410,10 @@
   {
     "id": "steps[her-kiosk]",
     "field": "lead",
-    "source": "Check every column of his morning rows in `validations`. Then use the map to find the station where the kiosk is.",
-    "text": "在`validations`里查他早上的通行记录，每一列都看。然后看线网图，找出报亭所在的车站。",
+    "source": "The stations are on the map. You won't be able to find any log, because he doesn't enter or exit at the kiosk's station. But look at the line connections.",
+    "text": "车站都在地图上。你将无法找到任何记录，因为他没有在报亭所在的车站进站或出站。但看看线路连接。",
     "note": "dossier \"The Ticket With No Name\" · checkpoint 2/2 \"The Kiosk\" — lead",
-    "rev": "3097881a2f0c"
+    "rev": "82db55dee0ac"
   },
   {
     "id": "closing[the-crossing]",
@@ -442,10 +434,10 @@
   {
     "id": "closing[the-arrest]",
     "field": "say",
-    "source": "2 officers waited by the kiosk. He walked past at 07:14. They arrested him.",
-    "text": "2名警员在报亭旁守着。他在07:14路过那里，被当场抓获。",
+    "source": "2 officers waited by the kiosk, and he did walk past at 07:14. They arrested him.",
+    "text": "2名警员在报亭旁守候，而且他确实在07:14走过了。他们逮捕了他。",
     "note": "dossier \"The Ticket With No Name\" · Reyes's closing, shot 3/6, said after the last stamp — say",
-    "rev": "6b0b9510a21d"
+    "rev": "e1da858f8e5f"
   },
   {
     "id": "closing[the-paper]",
@@ -458,18 +450,18 @@
   {
     "id": "closing[the-report]",
     "field": "say",
-    "source": "5 cards from that payment in his coat, and her library card. Madame Ilse Kessler saw 5 photos and pointed at his photo.",
-    "text": "那笔付款的5张车票在他大衣里，还有她的借书卡。Madame Ilse Kessler看了5张照片，指认出了他的照片。",
+    "source": "5 tickets from that payment in his coat, and the library card of Madame Ilse Kessler.",
+    "text": "那笔付款的5张车票在他大衣里，还有Madame Ilse Kessler的借书卡。",
     "note": "dossier \"The Ticket With No Name\" · Reyes's closing, shot 5/6, said after the last stamp — say",
-    "rev": "fd5e0c15fb8d"
+    "rev": "0c284a5ac54f"
   },
   {
     "id": "closing[his-papers]",
     "field": "say",
-    "source": "His papers say Marcel Hautin. It's the face from the camera, and the man Madame Ilse Kessler saw.",
-    "text": "证件上写着Marcel Hautin。就是监控拍到的那张脸，也是Madame Ilse Kessler看见的那个男人。",
+    "source": "Congrats, Detective. You found the right man!",
+    "text": "恭喜，警探。你找对人了！",
     "note": "dossier \"The Ticket With No Name\" · Reyes's closing, shot 6/6, said after the last stamp — say",
-    "rev": "0035269231bf"
+    "rev": "8257e587ee50"
   },
   {
     "id": "explanation[step-1]",
@@ -490,9 +482,9 @@
   {
     "id": "explanation[step-3]",
     "field": "text",
-    "source": "Kiosk at `Place de Clichy` → arrest at 07:14 → photo line-up: Madame Ilse Kessler picks Marcel Hautin.",
-    "text": "`Place de Clichy`的报亭 → 07:14抓捕 → 照片辨认：Madame Ilse Kessler指认Marcel Hautin。",
+    "source": "Kiosk at `Place de Clichy` → arrest at 07:14.",
+    "text": "`Place de Clichy`的报亭 → 07:14逮捕。",
     "note": "dossier \"The Ticket With No Name\" · the cleared sheet's chain, step 3/3 — text",
-    "rev": "87f1febd1b46"
+    "rev": "ef5a49b8cd91"
   }
 ]

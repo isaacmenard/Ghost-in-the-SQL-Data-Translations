@@ -25,19 +25,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "Between stage 1.2 and stage 1.3. The `Lodge` at 20:58, and every badge swipe of that week.",
-    "text": "阶段1.2和阶段1.3之间。20:58的校工室（`Lodge`），以及那一周每一次刷卡记录。",
-    "note": "dossier \"Who Went In\" · the dossier's own summary",
-    "rev": "201149a19feb"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "30 seconds, no typing. Reyes says what the second stage found and what to find next.",
-    "text": "30秒，不用碰键盘。雷耶斯说明第2阶段查出了什么，接下来该找什么。",
+    "source": "Between stage 1.2 and stage 1.3. The `Lodge` at 20:58, and every badge swipe of that week.\n\n30 seconds, no typing. Reyes says what the second stage found and what to find next.",
+    "text": "阶段1.2和阶段1.3之间。20:58的校工室（`Lodge`），以及那一周每一次刷卡记录。\n\n30秒，不用碰键盘。雷耶斯说明第2阶段查出了什么，接下来该找什么。",
     "note": "dossier \"Who Went In\" · the dossier's own pitchMarkdown",
-    "rev": "817b9e5ab226"
+    "rev": "ef622c376ad1"
   },
   {
     "id": "newsletter",

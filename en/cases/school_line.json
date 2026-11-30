@@ -8,17 +8,10 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "text": "`LINE 4417` reported the school fire 14 minutes before the first witness saw it. The telephone company's register lists the room each line's telephone is in.",
-    "note": "dossier \"JOIN\" · the dossier's own summary",
-    "rev": "ce6c84142009"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "text": "A call reached the Paris Emergency Switchboard at 20:58 from `LINE 4417`. The first witness saw the fire at 21:12.\n\n`LINE 4417` is on the telephone company's bills.",
+    "text": "`LINE 4417` reported the school fire 14 minutes before the first witness saw it. The telephone company's register lists the room each line's telephone is in.\n\nA call reached the Paris Emergency Switchboard at 20:58 from `LINE 4417`. The first witness saw the fire at 21:12.\n\n`LINE 4417` is on the telephone company's bills.",
     "note": "dossier \"JOIN\" · the dossier's own pitchMarkdown",
-    "rev": "b94ae081fef5"
+    "rev": "ace687cda416"
   },
   {
     "id": "",
@@ -30,9 +23,9 @@
   {
     "id": "",
     "field": "openQuestion",
-    "text": "From which room of the school was the 20:58 call on `LINE 4417` made?",
+    "text": "From where did this criminal called the firefighters? We only know that it was at 20:58 and on `LINE 4417`.",
     "note": "dossier \"JOIN\" · the dossier's own openQuestion",
-    "rev": "b6c3b915afe7"
+    "rev": "db99bb2ef567"
   },
   {
     "id": "newsletter",
@@ -100,16 +93,16 @@
   {
     "id": "steps[the-line-book]",
     "field": "instructions",
-    "text": "Somebody pays a bill for `LINE 4417`. The telephone company lists every line it bills in `line_register`.",
+    "text": "We have `line_register`, which contains a list of who owns each phone line.",
     "note": "dossier \"JOIN\" · checkpoint 1/3 \"The *Register*\" — instructions",
-    "rev": "940eb8039a3d"
+    "rev": "4bbd84336054"
   },
   {
     "id": "steps[the-line-book]",
     "field": "expectedResult",
-    "text": "Instead of `*`, name the columns you want, separated by a comma. From `line_register`, show only the columns `line` and `subscriber`.",
+    "text": "This time I don't want you to return all columns with `*`, just put `line` and `subscriber`.",
     "note": "dossier \"JOIN\" · checkpoint 1/3 \"The *Register*\" — expectedResult",
-    "rev": "2ab0cef3dc3a"
+    "rev": "2705a8775ada"
   },
   {
     "id": "steps[the-line-book]",
@@ -128,16 +121,16 @@
   {
     "id": "steps[link-the-two]",
     "field": "instructions",
-    "text": "Both tables hold the line number: `source` in `dispatch_log`, `line` in `line_register`. In the register, `hours` says when the line's telephone is in that room.",
+    "text": "Did you notice? Both tables, `dispatch_log` and `line_register`, use the same information: the line's name. For professional numbers, some also use `hours` to describe when the line is enabled.",
     "note": "dossier \"JOIN\" · checkpoint 2/3 \"Join the *Two*\" — instructions",
-    "rev": "f8df19f998a7"
+    "rev": "0978a9f78c6e"
   },
   {
     "id": "steps[link-the-two]",
     "field": "expectedResult",
-    "text": "Start from the calls, `FROM dispatch_log`. Then add `JOIN line_register ON source = line`: each call from a line in the register gets that line's room. Keep the calls of `2025-10-14`. Show only the time, the line, the room and its hours.",
+    "text": "Start with a table, like `FROM dispatch_log`. Then, to merge both tables, use `JOIN line_register ON source = line`. I only want the calls made this evening, `2025-10-14`.",
     "note": "dossier \"JOIN\" · checkpoint 2/3 \"Join the *Two*\" — expectedResult",
-    "rev": "340e0a684a68"
+    "rev": "3081d3662802"
   },
   {
     "id": "steps[link-the-two]",
@@ -149,9 +142,9 @@
   {
     "id": "steps[link-the-two]",
     "field": "afterText",
-    "text": "9 rows. A call with no line in the register isn't in the result. The 20:58 call appears 3 times: `LINE 4417` has 3 rooms.",
+    "text": "Hmm, I see that `LINE 4417` is registered in 3 rooms. We need to find the right one.",
     "note": "dossier \"JOIN\" · checkpoint 2/3 \"Join the *Two*\" — afterText",
-    "rev": "84595d6da798"
+    "rev": "367022c95c25"
   },
   {
     "id": "steps[which-room]",
@@ -163,16 +156,16 @@
   {
     "id": "steps[which-room]",
     "field": "instructions",
-    "text": "The early call came from `LINE 4417` at 20:58.",
+    "text": "The call that we are looking for came from `LINE 4417` at 20:58.",
     "note": "dossier \"JOIN\" · checkpoint 3/3 \"Which *Room*\" — instructions",
-    "rev": "6dd29d687cff"
+    "rev": "f9bcf7491a77"
   },
   {
     "id": "steps[which-room]",
     "field": "expectedResult",
-    "text": "Join `dispatch_log` and `line_register` again. Which room was the call made from? Keep only that row, and only the columns `room` and `at_time`.",
+    "text": "With the same join, can you find which room that call was made from? Return only the `room` and `at_time`.",
     "note": "dossier \"JOIN\" · checkpoint 3/3 \"Which *Room*\" — expectedResult",
-    "rev": "2e9ec45dfe5c"
+    "rev": "73fb2257f045"
   },
   {
     "id": "steps[which-room]",
@@ -184,16 +177,16 @@
   {
     "id": "steps[which-room]",
     "field": "afterText",
-    "text": "The `Lodge`. At 20:58, that line was the `Lodge` telephone.",
+    "text": "Congrats, you found it! The `Lodge`. Now let's ask the school who went into that room.",
     "note": "dossier \"JOIN\" · checkpoint 3/3 \"Which *Room*\" — afterText",
-    "rev": "654ad1975a9b"
+    "rev": "fc94f421f313"
   },
   {
     "id": "steps[which-room]",
     "field": "lead",
-    "text": "`LINE 4417` has more than one row in `line_register`. Check each one against the day and the hour of the call.",
+    "text": "`LINE 4417` contains too many lines. I only want the one whose `hours` match the time of the call.",
     "note": "dossier \"JOIN\" · checkpoint 3/3 \"Which *Room*\" — lead",
-    "rev": "c615cf41d7f5"
+    "rev": "6b16cb318388"
   },
   {
     "id": "explanation[step-1]",
@@ -205,8 +198,8 @@
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "text": "20:58 is between 18:00 and 22:00 → `line_register` → then `LINE 4417` is the `Lodge`.",
+    "text": "20:58 is between 18:00 and 22:00 → `line_register` → `Lodge`.",
     "note": "dossier \"JOIN\" · the cleared sheet's chain, step 2/2 — text",
-    "rev": "c148cb65f478"
+    "rev": "3372158b8835"
   }
 ]

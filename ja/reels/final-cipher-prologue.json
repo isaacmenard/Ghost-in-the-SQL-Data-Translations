@@ -36,47 +36,23 @@
     "field": "name",
     "source": "Detective Reyes",
     "text": "レイエス刑事",
-    "note": "reel final-cipher-prologue, beat 1/9 · the byline · speaker Detective Reyes",
+    "note": "reel final-cipher-prologue, beat 1/7 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "F1-prison",
     "field": "text",
-    "source": "\"La Sante\" prison. The 3 men who robbed the banks have been here since 5 December.",
-    "text": "「ラ・サンテ」刑務所。銀行を襲った3人は12月5日からここにいる。",
-    "note": "reel final-cipher-prologue, beat 1/9 · the line itself · speaker Detective Reyes",
-    "rev": "6cde3c0655a3"
+    "source": "In \"La Sante\" prison, we got news about the 3 men who robbed the banks. They have been there since 5 December. They won't talk, unfortunately.",
+    "text": "「ラ・サンテ」刑務所で、銀行を襲った男3人についての情報が入った。彼らは12月5日からそこにいる。彼らは話そうとしない、あいにくね。",
+    "note": "reel final-cipher-prologue, beat 1/7 · the line itself · speaker Detective Reyes",
+    "rev": "3ca05c91ac03"
   },
   {
     "id": "F1-prison",
     "field": "subject",
     "source": "LA SANTE",
     "text": "ラ・サンテ",
-    "note": "reel final-cipher-prologue, beat 1/9 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "6d4fc7829b13"
-  },
-  {
-    "id": "F1-silent",
-    "field": "name",
-    "source": "Detective Reyes",
-    "text": "レイエス刑事",
-    "note": "reel final-cipher-prologue, beat 2/9 · the byline · speaker Detective Reyes",
-    "rev": "43c2841a616c"
-  },
-  {
-    "id": "F1-silent",
-    "field": "text",
-    "source": "They won't talk.",
-    "text": "奴らは口を割らない。",
-    "note": "reel final-cipher-prologue, beat 2/9 · the line itself · speaker Detective Reyes",
-    "rev": "4e6f671106a4"
-  },
-  {
-    "id": "F1-silent",
-    "field": "subject",
-    "source": "LA SANTE",
-    "text": "ラ・サンテ",
-    "note": "reel final-cipher-prologue, beat 2/9 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "note": "reel final-cipher-prologue, beat 1/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "6d4fc7829b13"
   },
   {
@@ -84,23 +60,23 @@
     "field": "name",
     "source": "Detective Reyes",
     "text": "レイエス刑事",
-    "note": "reel final-cipher-prologue, beat 3/9 · the byline · speaker Detective Reyes",
+    "note": "reel final-cipher-prologue, beat 2/7 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "F1-phone",
     "field": "text",
-    "source": "But they had a Mutefone hidden in their cell. A guard found it on 6 December.",
-    "text": "だが、独房にMutefoneを隠し持っていた。12月6日に看守が見つけた。",
-    "note": "reel final-cipher-prologue, beat 3/9 · the line itself · speaker Detective Reyes",
-    "rev": "200421cfb5db"
+    "source": "But they had a Mutefone hidden in their cell. A guard found it on 6 December, which changed everything.",
+    "text": "だが彼らは独房にMutefoneを隠していた。12月6日に看守がそれを発見し、それがすべてを変えた。",
+    "note": "reel final-cipher-prologue, beat 2/7 · the line itself · speaker Detective Reyes",
+    "rev": "ce51bf1a2ef5"
   },
   {
     "id": "F1-phone",
     "field": "subject",
     "source": "THE CELL",
     "text": "独房",
-    "note": "reel final-cipher-prologue, beat 3/9 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "note": "reel final-cipher-prologue, beat 2/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "c2176dcc201d"
   },
   {
@@ -108,47 +84,23 @@
     "field": "name",
     "source": "Detective Reyes",
     "text": "レイエス刑事",
-    "note": "reel final-cipher-prologue, beat 4/9 · the byline · speaker Detective Reyes",
+    "note": "reel final-cipher-prologue, beat 3/7 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "F1-left",
     "field": "text",
-    "source": "We put it back. Now we read everything they send.",
-    "text": "元に戻しておいた。今は奴らが送るものをすべて確認している。",
-    "note": "reel final-cipher-prologue, beat 4/9 · the line itself · speaker Detective Reyes",
-    "rev": "7aa38bb3ad5c"
+    "source": "We scanned everything they sent and received, then we put the phone back. Now we read every new message, but it's encrypted.",
+    "text": "彼らが送受信したものをすべて記録し、それから電話を元に戻した。今やすべての新しいメッセージを読んでいるが、暗号化されている。",
+    "note": "reel final-cipher-prologue, beat 3/7 · the line itself · speaker Detective Reyes",
+    "rev": "b1e074efddc1"
   },
   {
     "id": "F1-left",
     "field": "subject",
     "source": "THE CELL",
     "text": "独房",
-    "note": "reel final-cipher-prologue, beat 4/9 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "c2176dcc201d"
-  },
-  {
-    "id": "F1-codes",
-    "field": "name",
-    "source": "Detective Reyes",
-    "text": "レイエス刑事",
-    "note": "reel final-cipher-prologue, beat 5/9 · the byline · speaker Detective Reyes",
-    "rev": "43c2841a616c"
-  },
-  {
-    "id": "F1-codes",
-    "field": "text",
-    "source": "All coded. One number for each letter.",
-    "text": "すべて暗号だ。1文字につき数字が1つ。",
-    "note": "reel final-cipher-prologue, beat 5/9 · the line itself · speaker Detective Reyes",
-    "rev": "c3feb2030e3a"
-  },
-  {
-    "id": "F1-codes",
-    "field": "subject",
-    "source": "THE CELL",
-    "text": "独房",
-    "note": "reel final-cipher-prologue, beat 5/9 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "note": "reel final-cipher-prologue, beat 3/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "c2176dcc201d"
   },
   {
@@ -156,23 +108,23 @@
     "field": "name",
     "source": "Detective Reyes",
     "text": "レイエス刑事",
-    "note": "reel final-cipher-prologue, beat 6/9 · the byline · speaker Detective Reyes",
+    "note": "reel final-cipher-prologue, beat 4/7 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "F1-leak",
     "field": "text",
-    "source": "But this morning, somebody leaked online how those codes work.",
-    "text": "だが今朝、その暗号の仕組みがネット上に流出した。",
-    "note": "reel final-cipher-prologue, beat 6/9 · the line itself · speaker Detective Reyes",
-    "rev": "fe3c18e88431"
+    "source": "But this morning, somebody leaked online how those codes work! It's still a bit difficult, but I know that you can manage to decrypt them.",
+    "text": "だが今朝、誰かがそれらのコードの仕組みをネット上に流出させた！まだ少し難しいが、お前なら何とか解読できると分かっている。",
+    "note": "reel final-cipher-prologue, beat 4/7 · the line itself · speaker Detective Reyes",
+    "rev": "f787c3f9e6f1"
   },
   {
     "id": "F1-leak",
     "field": "subject",
     "source": "THE CELL",
     "text": "独房",
-    "note": "reel final-cipher-prologue, beat 6/9 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "note": "reel final-cipher-prologue, beat 4/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "c2176dcc201d"
   },
   {
@@ -180,23 +132,23 @@
     "field": "name",
     "source": "Detective Reyes",
     "text": "レイエス刑事",
-    "note": "reel final-cipher-prologue, beat 7/9 · the byline · speaker Detective Reyes",
+    "note": "reel final-cipher-prologue, beat 5/7 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "F1-k",
     "field": "text",
-    "source": "Most of the messages are with one contact.",
-    "text": "メッセージの大半は、1件の連絡先とのやり取りだ。",
-    "note": "reel final-cipher-prologue, beat 7/9 · the line itself · speaker Detective Reyes",
-    "rev": "1ccbab1768b2"
+    "source": "The prison guards have already noticed that they mostly talk to one person.",
+    "text": "看守たちは、彼らが大半は1人の人物と話していることにすでに気づいている。",
+    "note": "reel final-cipher-prologue, beat 5/7 · the line itself · speaker Detective Reyes",
+    "rev": "4eecf143d359"
   },
   {
     "id": "F1-k",
     "field": "subject",
     "source": "THE CELL",
     "text": "独房",
-    "note": "reel final-cipher-prologue, beat 7/9 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "note": "reel final-cipher-prologue, beat 5/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "c2176dcc201d"
   },
   {
@@ -204,23 +156,23 @@
     "field": "name",
     "source": "Detective Reyes",
     "text": "レイエス刑事",
-    "note": "reel final-cipher-prologue, beat 8/9 · the byline · speaker Detective Reyes",
+    "note": "reel final-cipher-prologue, beat 6/7 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "F1-map",
     "field": "text",
-    "source": "And a guard found this map in their cell today.",
-    "text": "それと今日、看守が奴らの独房でこの地図を見つけた。",
-    "note": "reel final-cipher-prologue, beat 8/9 · the line itself · speaker Detective Reyes",
-    "rev": "fbc2e2fb924d"
+    "source": "Also, another guard found this map in their cell today.",
+    "text": "それと今日、別の看守が奴らの独房でこの地図を見つけた。",
+    "note": "reel final-cipher-prologue, beat 6/7 · the line itself · speaker Detective Reyes",
+    "rev": "0311c65bb716"
   },
   {
     "id": "F1-map",
     "field": "subject",
     "source": "THE CELL",
     "text": "独房",
-    "note": "reel final-cipher-prologue, beat 8/9 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "note": "reel final-cipher-prologue, beat 6/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "c2176dcc201d"
   },
   {
@@ -228,23 +180,23 @@
     "field": "name",
     "source": "Detective Reyes",
     "text": "レイエス刑事",
-    "note": "reel final-cipher-prologue, beat 9/9 · the byline · speaker Detective Reyes",
+    "note": "reel final-cipher-prologue, beat 7/7 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "F1-order",
     "field": "text",
-    "source": "They're planning something. Find out what.",
-    "text": "奴らは何か企んでいる。何なのか突き止めろ。",
-    "note": "reel final-cipher-prologue, beat 9/9 · the line itself · speaker Detective Reyes",
-    "rev": "cffdd647bab8"
+    "source": "They're planning something. Find out what and decrypt their messages.",
+    "text": "奴らは何か企んでいる。何を企んでいるのか突き止め、メッセージを解読しろ。",
+    "note": "reel final-cipher-prologue, beat 7/7 · the line itself · speaker Detective Reyes",
+    "rev": "ed9188118e57"
   },
   {
     "id": "F1-order",
     "field": "subject",
     "source": "THE CELL",
     "text": "独房",
-    "note": "reel final-cipher-prologue, beat 9/9 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "note": "reel final-cipher-prologue, beat 7/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "c2176dcc201d"
   }
 ]

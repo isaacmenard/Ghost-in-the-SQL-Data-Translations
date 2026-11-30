@@ -9,19 +9,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "`LINE 4417` reported the school fire 14 minutes before the first witness saw it. The telephone company's register lists the room each line's telephone is in.",
-    "text": "`LINE 4417` comunicou o incêndio da escola 14 minutos antes de a primeira testemunha ver o fogo. O registro da companhia telefônica indica a sala em que fica o telefone de cada linha.",
-    "note": "dossier \"JOIN\" · the dossier's own summary",
-    "rev": "ce6c84142009"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "A call reached the Paris Emergency Switchboard at 20:58 from `LINE 4417`. The first witness saw the fire at 21:12.\n\n`LINE 4417` is on the telephone company's bills.",
-    "text": "Uma chamada de `LINE 4417` chegou à Central de Emergência de Paris às 20:58. A primeira testemunha viu o fogo às 21:12.\n\n`LINE 4417` aparece nas contas da companhia telefônica.",
+    "source": "`LINE 4417` reported the school fire 14 minutes before the first witness saw it. The telephone company's register lists the room each line's telephone is in.\n\nA call reached the Paris Emergency Switchboard at 20:58 from `LINE 4417`. The first witness saw the fire at 21:12.\n\n`LINE 4417` is on the telephone company's bills.",
+    "text": "`LINE 4417` comunicou o incêndio da escola 14 minutos antes de a primeira testemunha ver o fogo. O registro da companhia telefônica indica a sala em que fica o telefone de cada linha.\n\nUma chamada de `LINE 4417` chegou à Central de Emergência de Paris às 20:58. A primeira testemunha viu o fogo às 21:12.\n\n`LINE 4417` aparece nas contas da companhia telefônica.",
     "note": "dossier \"JOIN\" · the dossier's own pitchMarkdown",
-    "rev": "b94ae081fef5"
+    "rev": "ace687cda416"
   },
   {
     "id": "",
@@ -34,10 +26,10 @@
   {
     "id": "",
     "field": "openQuestion",
-    "source": "From which room of the school was the 20:58 call on `LINE 4417` made?",
-    "text": "De qual sala da escola foi feita a chamada das 20:58 pela `LINE 4417`?",
+    "source": "From where did this criminal called the firefighters? We only know that it was at 20:58 and on `LINE 4417`.",
+    "text": "De onde esse criminoso ligou para os bombeiros? Só sabemos que foi às 20:58, pela `LINE 4417`.",
     "note": "dossier \"JOIN\" · the dossier's own openQuestion",
-    "rev": "b6c3b915afe7"
+    "rev": "db99bb2ef567"
   },
   {
     "id": "newsletter",
@@ -114,18 +106,18 @@
   {
     "id": "steps[the-line-book]",
     "field": "instructions",
-    "source": "Somebody pays a bill for `LINE 4417`. The telephone company lists every line it bills in `line_register`.",
-    "text": "Alguém paga a conta de `LINE 4417`. A companhia telefônica lista cada linha faturada em `line_register`.",
+    "source": "We have `line_register`, which contains a list of who owns each phone line.",
+    "text": "Temos `line_register`, com a lista de quem é dono de cada linha telefônica.",
     "note": "dossier \"JOIN\" · checkpoint 1/3 \"The *Register*\" — instructions",
-    "rev": "940eb8039a3d"
+    "rev": "4bbd84336054"
   },
   {
     "id": "steps[the-line-book]",
     "field": "expectedResult",
-    "source": "Instead of `*`, name the columns you want, separated by a comma. From `line_register`, show only the columns `line` and `subscriber`.",
-    "text": "Em vez de `*`, indica as colunas desejadas, separadas por vírgula. De `line_register`, mostra apenas as colunas `line` e `subscriber`.",
+    "source": "This time I don't want you to return all columns with `*`, just put `line` and `subscriber`.",
+    "text": "Dessa vez não quero todas as colunas com `*`. Põe só `line` e `subscriber`.",
     "note": "dossier \"JOIN\" · checkpoint 1/3 \"The *Register*\" — expectedResult",
-    "rev": "2ab0cef3dc3a"
+    "rev": "2705a8775ada"
   },
   {
     "id": "steps[the-line-book]",
@@ -146,18 +138,18 @@
   {
     "id": "steps[link-the-two]",
     "field": "instructions",
-    "source": "Both tables hold the line number: `source` in `dispatch_log`, `line` in `line_register`. In the register, `hours` says when the line's telephone is in that room.",
-    "text": "As duas tabelas contêm o número da linha: `source` em `dispatch_log`, `line` em `line_register`. No registro, `hours` indica quando o telefone da linha fica naquela sala.",
+    "source": "Did you notice? Both tables, `dispatch_log` and `line_register`, use the same information: the line's name. For professional numbers, some also use `hours` to describe when the line is enabled.",
+    "text": "Reparou? As duas tabelas, `dispatch_log` e `line_register`, usam a mesma informação: o nome da linha. Nos números comerciais, algumas também usam `hours` para dizer quando a linha está ativa.",
     "note": "dossier \"JOIN\" · checkpoint 2/3 \"Join the *Two*\" — instructions",
-    "rev": "f8df19f998a7"
+    "rev": "0978a9f78c6e"
   },
   {
     "id": "steps[link-the-two]",
     "field": "expectedResult",
-    "source": "Start from the calls, `FROM dispatch_log`. Then add `JOIN line_register ON source = line`: each call from a line in the register gets that line's room. Keep the calls of `2025-10-14`. Show only the time, the line, the room and its hours.",
-    "text": "Começa pelas chamadas, `FROM dispatch_log`. Depois adiciona `JOIN line_register ON source = line`: cada chamada de uma linha no registro recebe a sala daquela linha. Mantém as chamadas de `2025-10-14`. Mostra apenas a hora da chamada, a linha, a sala e os horários da sala.",
+    "source": "Start with a table, like `FROM dispatch_log`. Then, to merge both tables, use `JOIN line_register ON source = line`. I only want the calls made this evening, `2025-10-14`.",
+    "text": "Começa por uma tabela, como `FROM dispatch_log`. Depois, para juntar as duas tabelas, usa `JOIN line_register ON source = line`. Quero só as chamadas desta noite, `2025-10-14`.",
     "note": "dossier \"JOIN\" · checkpoint 2/3 \"Join the *Two*\" — expectedResult",
-    "rev": "340e0a684a68"
+    "rev": "3081d3662802"
   },
   {
     "id": "steps[link-the-two]",
@@ -170,10 +162,10 @@
   {
     "id": "steps[link-the-two]",
     "field": "afterText",
-    "source": "9 rows. A call with no line in the register isn't in the result. The 20:58 call appears 3 times: `LINE 4417` has 3 rooms.",
-    "text": "9 linhas. Uma chamada cuja linha telefônica não está no registro fica de fora. A chamada de 20:58 aparece 3 vezes: `LINE 4417` tem 3 salas.",
+    "source": "Hmm, I see that `LINE 4417` is registered in 3 rooms. We need to find the right one.",
+    "text": "Hum, vejo que `LINE 4417` está registrada em 3 salas. Precisamos achar a certa.",
     "note": "dossier \"JOIN\" · checkpoint 2/3 \"Join the *Two*\" — afterText",
-    "rev": "84595d6da798"
+    "rev": "367022c95c25"
   },
   {
     "id": "steps[which-room]",
@@ -186,18 +178,18 @@
   {
     "id": "steps[which-room]",
     "field": "instructions",
-    "source": "The early call came from `LINE 4417` at 20:58.",
-    "text": "A chamada que chegou cedo demais veio de `LINE 4417`, às 20:58.",
+    "source": "The call that we are looking for came from `LINE 4417` at 20:58.",
+    "text": "A chamada que procuramos veio de `LINE 4417`, às 20:58.",
     "note": "dossier \"JOIN\" · checkpoint 3/3 \"Which *Room*\" — instructions",
-    "rev": "6dd29d687cff"
+    "rev": "f9bcf7491a77"
   },
   {
     "id": "steps[which-room]",
     "field": "expectedResult",
-    "source": "Join `dispatch_log` and `line_register` again. Which room was the call made from? Keep only that row, and only the columns `room` and `at_time`.",
-    "text": "Junta `dispatch_log` e `line_register` novamente. De qual sala a chamada foi feita? Mantém apenas essa linha, com somente as colunas `room` e `at_time`.",
+    "source": "With the same join, can you find which room that call was made from? Return only the `room` and `at_time`.",
+    "text": "Com a mesma junção, você consegue descobrir de qual sala veio essa chamada? Retorna só `room` e `at_time`.",
     "note": "dossier \"JOIN\" · checkpoint 3/3 \"Which *Room*\" — expectedResult",
-    "rev": "2e9ec45dfe5c"
+    "rev": "73fb2257f045"
   },
   {
     "id": "steps[which-room]",
@@ -210,18 +202,18 @@
   {
     "id": "steps[which-room]",
     "field": "afterText",
-    "source": "The `Lodge`. At 20:58, that line was the `Lodge` telephone.",
-    "text": "A sala do zelador (`Lodge`). Às 20:58, essa linha era o telefone da sala do zelador.",
+    "source": "Congrats, you found it! The `Lodge`. Now let's ask the school who went into that room.",
+    "text": "Parabéns, você achou! A sala do zelador (`Lodge`). Agora vamos perguntar à escola quem entrou nessa sala.",
     "note": "dossier \"JOIN\" · checkpoint 3/3 \"Which *Room*\" — afterText",
-    "rev": "654ad1975a9b"
+    "rev": "fc94f421f313"
   },
   {
     "id": "steps[which-room]",
     "field": "lead",
-    "source": "`LINE 4417` has more than one row in `line_register`. Check each one against the day and the hour of the call.",
-    "text": "`LINE 4417` tem mais de uma linha em `line_register`. Confere cada uma com o dia e a hora da chamada.",
+    "source": "`LINE 4417` contains too many lines. I only want the one whose `hours` match the time of the call.",
+    "text": "`LINE 4417` aparece em linhas demais. Quero só aquela cujo `hours` bate com a hora da chamada.",
     "note": "dossier \"JOIN\" · checkpoint 3/3 \"Which *Room*\" — lead",
-    "rev": "c615cf41d7f5"
+    "rev": "6b16cb318388"
   },
   {
     "id": "explanation[step-1]",
@@ -234,9 +226,9 @@
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "20:58 is between 18:00 and 22:00 → `line_register` → then `LINE 4417` is the `Lodge`.",
-    "text": "20:58 fica entre 18:00 e 22:00 → `line_register` → então `LINE 4417` é a sala do zelador (`Lodge`).",
+    "source": "20:58 is between 18:00 and 22:00 → `line_register` → `Lodge`.",
+    "text": "20:58 fica entre 18:00 e 22:00 → `line_register` → a sala do zelador (`Lodge`).",
     "note": "dossier \"JOIN\" · the cleared sheet's chain, step 2/2 — text",
-    "rev": "c148cb65f478"
+    "rev": "3372158b8835"
   }
 ]

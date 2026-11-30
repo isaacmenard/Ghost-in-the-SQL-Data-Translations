@@ -42,10 +42,10 @@
   {
     "id": "R1-hallway",
     "field": "text",
-    "source": "Friday night, rue Ramponeau, Paris. A man pushes a woman aged `71` to the floor in her entrance hall. He takes her handbag.",
-    "text": "금요일 밤, 파리 rue Ramponeau. 한 남자가 건물 현관에서 `71`세 여성을 밀쳐 넘어뜨렸다. 핸드백을 빼앗았다.",
+    "source": "Friday night, rue Ramponeau in Paris. A man pushes a woman aged 71 to the floor in her entrance hall to steal her handbag.",
+    "text": "금요일 밤, 파리 rue Ramponeau. 한 남자가 핸드백을 훔치기 위해 그녀의 현관 홀에서 71세 여성을 바닥으로 밀쳐 넘어뜨린다.",
     "note": "reel ramponeau-prologue, beat 1/5 · the line itself · speaker Detective Reyes",
-    "rev": "52f01882cce1"
+    "rev": "fb639ac0ab15"
   },
   {
     "id": "R1-hallway",
@@ -66,10 +66,10 @@
   {
     "id": "R2-ticket",
     "field": "text",
-    "source": "We've got one thing: `the used ticket he dropped in the building's hall`.",
-    "text": "우리한테 있는 건 하나다. `그자가 건물 현관에 떨어뜨린 사용한 승차권`이다.",
+    "source": "But during the attack, he dropped a very promising piece of evidence on the floor: a metro ticket.",
+    "text": "하지만 범행 중에 놈은 바닥에 아주 유력한 증거를 떨어뜨렸다: 지하철 승차권.",
     "note": "reel ramponeau-prologue, beat 2/5 · the line itself · speaker Detective Reyes",
-    "rev": "20ee5a4350de"
+    "rev": "fde04c5f4243"
   },
   {
     "id": "R2-ticket",
@@ -90,10 +90,10 @@
   {
     "id": "R3-network",
     "field": "text",
-    "source": "Every gate in the city records the card that opens it. `7 lines, 2 months`.",
-    "text": "도시의 모든 개찰구는 문을 여는 승차권을 기록한다. `7개 노선, 2개월`.",
+    "source": "I managed to get you the records of the metro tickets on all 7 lines.",
+    "text": "7개 노선 전체의 지하철 승차권 기록을 네게 구해 왔다.",
     "note": "reel ramponeau-prologue, beat 3/5 · the line itself · speaker Detective Reyes",
-    "rev": "5abda15bb118"
+    "rev": "73d91bb1f633"
   },
   {
     "id": "R3-network",
@@ -138,10 +138,10 @@
   {
     "id": "R6-handoff",
     "field": "text",
-    "source": "Ours is a paper card for 10 trips. No name on it. Start there.",
-    "text": "우리가 확보한 건 10회용 종이 승차권이다. 이름은 없다. 거기서 시작해라.",
+    "source": "From that ticket, find out who the attacker is.",
+    "text": "그 승차권으로 범인이 누구인지 알아내라.",
     "note": "reel ramponeau-prologue, beat 5/5 · the line itself · speaker Detective Reyes",
-    "rev": "44e916597bf2"
+    "rev": "4820035cb814"
   },
   {
     "id": "R6-handoff",

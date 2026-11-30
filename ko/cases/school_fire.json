@@ -9,35 +9,27 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "A school burned on a Tuesday night. The whole district said somebody set it on fire. The Paris Emergency Switchboard sent the crime unit a year of its calls, alarms and patrols. One call came in before the first witness saw the fire.",
-    "text": "화요일 밤 학교에 불이 났다. 온 동네에 누군가 불을 질렀다는 소문이 돌았다. 파리 긴급신고센터는 1년 치 신고 전화, 경보, 순찰 기록을 강력반에 넘겼다. 신고 전화 한 통은 첫 목격자가 불길을 보기 전에 들어왔다.",
-    "note": "dossier \"Intro\" · the dossier's own summary",
-    "rev": "b09da2d3ca91"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "The science wing of College Jean Moulin burned on the evening of 14 October. Nobody was hurt. Everybody has a theory.\n\nYou have a year of the Paris Emergency Switchboard's log and 4 words of SQL.",
-    "text": "College Jean Moulin 과학관(`Science Wing`)이 10월 14일 저녁에 불탔다. 다친 사람은 없다. 저마다 추측이 무성하다.\n\n주어진 것은 파리 긴급신고센터의 1년 치 신고 기록과 SQL 키워드 4개뿐이다.",
+    "source": "This evening, a school burnt. The firefighters said it was a criminal fire. This is why we were assigned to solve this case. We just received the emergency calls made in Paris over a year. Some teacher said that the call had been registered before anyone saw the first flame.\n\nThe fire started in the science wing of Jean Moulin College. Fortunately, nobody was hurt.",
+    "text": "오늘 저녁 학교에 불이 났다. 소방관들은 방화라고 했다. 그래서 이 사건이 우리에게 배정되었다. 방금 파리의 1년 치 긴급 신고 기록을 받았다. 한 교사는 누가 첫 불길을 보기도 전에 신고가 접수되었다고 했다.\n\n불은 College Jean Moulin 과학관(`Science Wing`)에서 시작되었다. 다행히 다친 사람은 없다.",
     "note": "dossier \"Intro\" · the dossier's own pitchMarkdown",
-    "rev": "eef3928ea309"
+    "rev": "e06619bfc6f0"
   },
   {
     "id": "",
     "field": "rulesMarkdown",
-    "source": "One table, `dispatch_log`: a year of the Paris Emergency Switchboard's log.",
-    "text": "테이블 하나, `dispatch_log`: 파리 긴급신고센터의 1년 치 신고 기록.",
+    "source": "Use `dispatch_log`, which contains the emergency call logs.",
+    "text": "긴급 신고 기록이 담긴 `dispatch_log`를 써라.",
     "note": "dossier \"Intro\" · the dossier's own rulesMarkdown",
-    "rev": "37eb104a63ae"
+    "rev": "b8c422b3127e"
   },
   {
     "id": "",
     "field": "openQuestion",
-    "source": "Which call reported the school fire before the first witness saw it?",
-    "text": "첫 목격자가 불길을 보기 전에 학교 화재를 알린 신고 전화는 어느 것인가?",
+    "source": "We need to find which call reported the fire first.",
+    "text": "어느 신고가 화재를 가장 먼저 알렸는지 찾아야 한다.",
     "note": "dossier \"Intro\" · the dossier's own openQuestion",
-    "rev": "8be22eafd8aa"
+    "rev": "b76d4137a12f"
   },
   {
     "id": "newsletter",
@@ -106,18 +98,18 @@
   {
     "id": "steps[open-the-archive]",
     "field": "instructions",
-    "source": "The Paris Emergency Switchboard logged a year of emergency calls in Paris.",
-    "text": "파리 긴급신고센터는 시내의 1년 치 긴급 신고 전화를 기록했다.",
+    "source": "Use `dispatch_log`, which contains the emergency call logs.",
+    "text": "긴급 신고 기록이 담긴 `dispatch_log`를 써라.",
     "note": "dossier \"Intro\" · checkpoint 1/3 \"Open the *Archive*\" — instructions",
-    "rev": "796bcdde51f9"
+    "rev": "b8c422b3127e"
   },
   {
     "id": "steps[open-the-archive]",
     "field": "expectedResult",
-    "source": "Type `SELECT * FROM dispatch_log` and Run it. When the rows are there, press Verify. `SELECT *` asks for every column, and `FROM` names the table.",
-    "text": "`SELECT * FROM dispatch_log`를 입력하고 실행을 누르라. 행이 나타나면 검증을 누르라. `SELECT *`는 모든 열을 가져오고, `FROM`은 테이블을 지정한다.",
+    "source": "Type `SELECT * FROM dispatch_log` and click \"Run\", then click \"Verify\".\n\nNote: `SELECT *` shows everything, and `FROM` says which table we are looking in.",
+    "text": "`SELECT * FROM dispatch_log`를 입력하고 “실행”을 누른 다음 “검증”을 눌러라.\n\n참고: `SELECT *`는 모든 것을 보여주고, `FROM`은 어느 테이블을 볼지 정한다.",
     "note": "dossier \"Intro\" · checkpoint 1/3 \"Open the *Archive*\" — expectedResult",
-    "rev": "022c5c3a8f9a"
+    "rev": "59af19b50d89"
   },
   {
     "id": "steps[open-the-archive]",
@@ -130,10 +122,10 @@
   {
     "id": "steps[open-the-archive]",
     "field": "afterText",
-    "source": "2,400 rows in a year. Calls, witnesses, alarms, patrols.",
-    "text": "1년에 2,400행이다. 신고, 목격 제보, 경보, 순찰.",
+    "source": "We got 2,400 rows! But not only calls: also witnesses, alarms, patrols...",
+    "text": "2,400행이 나왔다! 신고만 있는 게 아니다. 목격 제보, 경보, 순찰도 있다...",
     "note": "dossier \"Intro\" · checkpoint 1/3 \"Open the *Archive*\" — afterText",
-    "rev": "618ee8457308"
+    "rev": "d00f193fc838"
   },
   {
     "id": "steps[the-night]",
@@ -146,18 +138,18 @@
   {
     "id": "steps[the-night]",
     "field": "instructions",
-    "source": "The fire was on 14 October.",
-    "text": "화재는 10월 14일에 일어났다.",
+    "source": "The fire started this evening, on 14 October.",
+    "text": "불은 오늘 저녁, 10월 14일에 났다.",
     "note": "dossier \"Intro\" · checkpoint 2/3 \"The *Night*\" — instructions",
-    "rev": "58b4470217ab"
+    "rev": "ab639cca048e"
   },
   {
     "id": "steps[the-night]",
     "field": "expectedResult",
-    "source": "Keep only the rows of that day, `2025-10-14`, from `dispatch_log`. `WHERE` keeps the rows where a condition is true. Write the column, `=`, then the value in single quotes.",
-    "text": "`dispatch_log`에서 그날인 `2025-10-14`의 행만 남겨라. `WHERE`는 조건이 참인 행만 남긴다. 열을 적고 `=` 뒤에 작은따옴표로 감싼 값을 적어라.",
+    "source": "Filter the rows on their date: `2025-10-14`. Use `WHERE X = 'SomeText'` to add a condition and apply this filter.",
+    "text": "날짜로 행을 걸러라: `2025-10-14`. `WHERE X = 'SomeText'`로 조건을 붙여 이 필터를 적용해라.",
     "note": "dossier \"Intro\" · checkpoint 2/3 \"The *Night*\" — expectedResult",
-    "rev": "d8938759f698"
+    "rev": "3116292a6feb"
   },
   {
     "id": "steps[the-night]",
@@ -178,18 +170,18 @@
   {
     "id": "steps[too-early]",
     "field": "instructions",
-    "source": "The first witness saw the school's flames at 21:12. One call about the fire came in before that.",
-    "text": "첫 목격자가 21:12에 학교의 불길을 보았다. 그전에 화재 신고 전화가 한 통 걸려 왔다.",
+    "source": "A witness saw the fire explode and start for no reason, like a chemical reaction made on purpose. The witness reported it at 21:12. One call about the fire was made before that witness.",
+    "text": "한 목격자는 불이 아무 이유 없이 폭발하듯 붙는 것을 보았다. 일부러 일으킨 화학 반응 같았다고 한다. 그 목격자는 21:12에 신고했다. 그보다 먼저 화재 신고가 한 통 걸려 왔다.",
     "note": "dossier \"Intro\" · checkpoint 3/3 \"Too *Early*\" — instructions",
-    "rev": "ce5078b69894"
+    "rev": "1d8c8801c7c3"
   },
   {
     "id": "steps[too-early]",
     "field": "expectedResult",
-    "source": "Find that call in `dispatch_log` and return its row. `AND` adds a second condition to a `WHERE`.",
-    "text": "`dispatch_log`에서 그 신고 전화를 찾아 해당 행을 반환하라. `AND`는 `WHERE`에 두 번째 조건을 추가한다.",
+    "source": "Find the row of this call. Use `AND` to add multiple conditions after a `WHERE X = 'SomeText'`.",
+    "text": "이 신고의 행을 찾아라. `WHERE X = 'SomeText'` 뒤에 `AND`(그리고)로 조건을 여러 개 붙여라.",
     "note": "dossier \"Intro\" · checkpoint 3/3 \"Too *Early*\" — expectedResult",
-    "rev": "b884ce09b8f9"
+    "rev": "4a2540394d34"
   },
   {
     "id": "steps[too-early]",
@@ -202,17 +194,17 @@
   {
     "id": "steps[too-early]",
     "field": "afterText",
-    "source": "20:58. 14 minutes before the first witness saw the fire.",
-    "text": "20:58. 첫 목격자가 불길을 보기 14분 전이다.",
+    "source": "20:58, exactly 14 minutes before the first witness saw the fire start...",
+    "text": "20:58. 첫 목격자가 불이 나는 걸 보기 정확히 14분 전이다...",
     "note": "dossier \"Intro\" · checkpoint 3/3 \"Too *Early*\" — afterText",
-    "rev": "152ae094925a"
+    "rev": "74fda853c455"
   },
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "Flames at 21:12 → `dispatch_log` → one school fire call before it: 20:58, `LINE 4417`.",
-    "text": "21:12에 불길 목격 → `dispatch_log` → 그 이전 학교 화재 신고 한 통: 20:58, `LINE 4417`.",
+    "source": "Flames at 21:12 → `dispatch_log` → the row at 20:58, `LINE 4417`.",
+    "text": "21:12의 불길 → `dispatch_log` → 20:58의 행, `LINE 4417`.",
     "note": "dossier \"Intro\" · the cleared sheet's chain, step 1/1 — text",
-    "rev": "d2913b0af757"
+    "rev": "39537ad7fdfc"
   }
 ]

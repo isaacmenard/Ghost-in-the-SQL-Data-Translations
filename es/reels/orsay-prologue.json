@@ -52,23 +52,23 @@
     "field": "name",
     "source": "Detective Reyes",
     "text": "Inspector Reyes",
-    "note": "reel orsay-prologue, beat 1/7 · the byline · speaker Detective Reyes",
+    "note": "reel orsay-prologue, beat 1/5 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "O1-crown",
     "field": "text",
-    "source": "Musee d'Orsay, Thursday. The exhibition opens tonight at 20:00, with a crown on show.",
-    "text": "Musee d'Orsay, jueves. La exposición abre esta noche a las 20:00, con una corona expuesta.",
-    "note": "reel orsay-prologue, beat 1/7 · the line itself · speaker Detective Reyes",
-    "rev": "2b9cec2e0597"
+    "source": "This evening at the Musee d'Orsay, a big exhibition opens at 20:00, with a famous crown on show.",
+    "text": "Esta noche en el Musee d'Orsay abre una gran exposición a las 20:00, con una famosa corona expuesta.",
+    "note": "reel orsay-prologue, beat 1/5 · the line itself · speaker Detective Reyes",
+    "rev": "79e920075cba"
   },
   {
     "id": "O1-crown",
     "field": "subject",
     "source": "THE CROWN",
     "text": "LA CORONA",
-    "note": "reel orsay-prologue, beat 1/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "note": "reel orsay-prologue, beat 1/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "e9bae01d4061"
   },
   {
@@ -76,47 +76,23 @@
     "field": "name",
     "source": "Detective Reyes",
     "text": "Inspector Reyes",
-    "note": "reel orsay-prologue, beat 2/7 · the byline · speaker Detective Reyes",
+    "note": "reel orsay-prologue, beat 2/5 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "O1-locked",
     "field": "text",
-    "source": "17:30, it was locked in its case, in the `Reserve`.",
-    "text": "17:30, estaba bajo llave en su vitrina, en la reserva (`Reserve`).",
-    "note": "reel orsay-prologue, beat 2/7 · the line itself · speaker Detective Reyes",
-    "rev": "415603b03f32"
+    "source": "But they called us at 18:50, because someone stole it.",
+    "text": "Pero nos llamaron a las 18:50, porque alguien la robó.",
+    "note": "reel orsay-prologue, beat 2/5 · the line itself · speaker Detective Reyes",
+    "rev": "8a8bb0d40928"
   },
   {
     "id": "O1-locked",
     "field": "subject",
     "source": "THE CROWN",
     "text": "LA CORONA",
-    "note": "reel orsay-prologue, beat 2/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "e9bae01d4061"
-  },
-  {
-    "id": "O1-empty",
-    "field": "name",
-    "source": "Detective Reyes",
-    "text": "Inspector Reyes",
-    "note": "reel orsay-prologue, beat 3/7 · the byline · speaker Detective Reyes",
-    "rev": "43c2841a616c"
-  },
-  {
-    "id": "O1-empty",
-    "field": "text",
-    "source": "18:40, a guard went to fetch it. Empty.",
-    "text": "18:40, un vigilante (`Security Guard`) fue a buscarla. Vacía.",
-    "note": "reel orsay-prologue, beat 3/7 · the line itself · speaker Detective Reyes",
-    "rev": "b972a3620fa5"
-  },
-  {
-    "id": "O1-empty",
-    "field": "subject",
-    "source": "THE CROWN",
-    "text": "LA CORONA",
-    "note": "reel orsay-prologue, beat 3/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "note": "reel orsay-prologue, beat 2/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "e9bae01d4061"
   },
   {
@@ -124,47 +100,23 @@
     "field": "name",
     "source": "Detective Reyes",
     "text": "Inspector Reyes",
-    "note": "reel orsay-prologue, beat 4/7 · the byline · speaker Detective Reyes",
+    "note": "reel orsay-prologue, beat 3/5 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "O1-door",
     "field": "text",
-    "source": "The `Reserve` door wasn't forced. Staff badges only.",
-    "text": "Nadie forzó la puerta de la reserva (`Reserve`). Solo tarjetas del personal.",
-    "note": "reel orsay-prologue, beat 4/7 · the line itself · speaker Detective Reyes",
-    "rev": "06258a864afe"
+    "source": "At 17:30, the crown was still here, but at 18:40, nothing. The `Reserve` door wasn't forced, so it's probably someone from the staff.",
+    "text": "A las 17:30, la corona seguía aquí, pero a las 18:40, nada. La puerta de la reserva (`Reserve`) no fue forzada, así que probablemente sea alguien del personal.",
+    "note": "reel orsay-prologue, beat 3/5 · the line itself · speaker Detective Reyes",
+    "rev": "a86fa889248a"
   },
   {
     "id": "O1-door",
     "field": "subject",
     "source": "THE CROWN",
     "text": "LA CORONA",
-    "note": "reel orsay-prologue, beat 4/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "e9bae01d4061"
-  },
-  {
-    "id": "O1-sick",
-    "field": "name",
-    "source": "Detective Reyes",
-    "text": "Inspector Reyes",
-    "note": "reel orsay-prologue, beat 5/7 · the byline · speaker Detective Reyes",
-    "rev": "43c2841a616c"
-  },
-  {
-    "id": "O1-sick",
-    "field": "text",
-    "source": "Etienne Vasseur, the registrar, ate a late lunch. Food poisoning, right after the first bite. Nobody else was sick.",
-    "text": "Etienne Vasseur, el registrador (`Registrar`), comió tarde. Intoxicación alimentaria, desde el primer bocado. Nadie más enfermó.",
-    "note": "reel orsay-prologue, beat 5/7 · the line itself · speaker Detective Reyes",
-    "rev": "f50bcbaa90eb"
-  },
-  {
-    "id": "O1-sick",
-    "field": "subject",
-    "source": "THE CROWN",
-    "text": "LA CORONA",
-    "note": "reel orsay-prologue, beat 5/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "note": "reel orsay-prologue, beat 3/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "e9bae01d4061"
   },
   {
@@ -172,23 +124,23 @@
     "field": "name",
     "source": "Detective Reyes",
     "text": "Inspector Reyes",
-    "note": "reel orsay-prologue, beat 6/7 · the byline · speaker Detective Reyes",
+    "note": "reel orsay-prologue, beat 4/5 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "O1-log",
     "field": "text",
-    "source": "Every door in the museum reads a badge, going in and going out. `badge_passages` holds every swipe.",
-    "text": "Cada puerta del museo lee las tarjetas, al entrar y al salir. `badge_passages` guarda cada registro.",
-    "note": "reel orsay-prologue, beat 6/7 · the line itself · speaker Detective Reyes",
-    "rev": "29781d1c8ce9"
+    "source": "To confirm that, we can use the `badge_passages` database. It holds everyone's movements from one room to another, by their badges.",
+    "text": "Para confirmarlo, podemos usar la base de datos `badge_passages`. Guarda los movimientos de todos de una sala a otra, por sus tarjetas.",
+    "note": "reel orsay-prologue, beat 4/5 · the line itself · speaker Detective Reyes",
+    "rev": "eab269a04207"
   },
   {
     "id": "O1-log",
     "field": "subject",
     "source": "THE BADGES",
     "text": "LAS TARJETAS",
-    "note": "reel orsay-prologue, beat 6/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "note": "reel orsay-prologue, beat 4/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "ae0092f0db83"
   },
   {
@@ -196,23 +148,23 @@
     "field": "name",
     "source": "Detective Reyes",
     "text": "Inspector Reyes",
-    "note": "reel orsay-prologue, beat 7/7 · the byline · speaker Detective Reyes",
+    "note": "reel orsay-prologue, beat 5/5 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "O1-order",
     "field": "text",
-    "source": "`badge_holders` says whose badge is whose. Find the badge that opened the `Reserve`, then whose badge it was.",
-    "text": "`badge_holders` dice de quién es cada tarjeta. Encuentra la tarjeta que abrió la reserva (`Reserve`) y luego de quién era.",
-    "note": "reel orsay-prologue, beat 7/7 · the line itself · speaker Detective Reyes",
-    "rev": "d7e403765e7f"
+    "source": "`badge_holders` says whose badge is whose. Now, find the badge that opened the `Reserve` and stole the crown.",
+    "text": "`badge_holders` dice de quién es cada tarjeta. Ahora, encuentra la tarjeta que abrió la reserva (`Reserve`) y robó la corona.",
+    "note": "reel orsay-prologue, beat 5/5 · the line itself · speaker Detective Reyes",
+    "rev": "905ffbadc0db"
   },
   {
     "id": "O1-order",
     "field": "subject",
     "source": "THE BADGES",
     "text": "LAS TARJETAS",
-    "note": "reel orsay-prologue, beat 7/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "note": "reel orsay-prologue, beat 5/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "ae0092f0db83"
   }
 ]

@@ -25,19 +25,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "Before the first query: what a turnstile records. And the ticket left in the hall.",
-    "text": "첫 쿼리 전: 개찰구가 기록하는 것. 그리고 건물 현관에 남겨진 승차권.",
-    "note": "dossier \"Rue Ramponeau\" · the dossier's own summary",
-    "rev": "ef692f08a934"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "2 minutes, no typing. Reyes opens the network log.",
-    "text": "2분, 입력은 없다. 레이에스가 교통망 기록을 연다.",
+    "source": "Before the first query: what a turnstile records. And the ticket left in the hall.\n\n2 minutes, no typing. Reyes opens the network log.",
+    "text": "첫 쿼리 전: 개찰구가 기록하는 것. 그리고 건물 현관에 남겨진 승차권.\n\n2분, 입력은 없다. 레이에스가 교통망 기록을 연다.",
     "note": "dossier \"Rue Ramponeau\" · the dossier's own pitchMarkdown",
-    "rev": "6e497133d39e"
+    "rev": "39f0762c9c2c"
   },
   {
     "id": "newsletter",

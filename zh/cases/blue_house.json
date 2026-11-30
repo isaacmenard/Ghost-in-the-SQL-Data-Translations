@@ -17,19 +17,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "5 houses on Villa Godin, in `Saint Fargeau`, painted blue in the night. Each one after a party. 1 pot was left behind.",
-    "text": "`Saint Fargeau`的Villa Godin，5栋房子夜里被人刷成蓝色，每次都在派对之后。现场留下1个油漆罐。",
-    "note": "dossier \"The Blue Houses\" · the dossier's own summary",
-    "rev": "79d9415c6014"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "Wednesday 1 July. Villa Godin, Paris.\n\n5 houses painted blue since April. 1 pot in a hedge.",
-    "text": "7月1日，星期三。巴黎Villa Godin。\n\n4月以来，5栋房子被刷成蓝色。树篱里有1个油漆罐。",
+    "source": "This is the fifth house painted blue on Villa Godin, in `Saint Fargeau`, during the night. Every time, it's after a noisy party.\n\nIt is 1 July. The criminal left a pot in the hedge. It comes from the `Brikoko` shop.",
+    "text": "这是`Saint Fargeau`的Villa Godin夜里被刷成蓝色的第五栋房子。每次都在一场吵闹的派对之后。\n\n今天是7月1日。罪犯在树篱里留下了一个油漆罐。油漆罐是`Brikoko`店的。",
     "note": "dossier \"The Blue Houses\" · the dossier's own pitchMarkdown",
-    "rev": "9688c516caf4"
+    "rev": "fbd8276abc2f"
   },
   {
     "id": "",
@@ -42,10 +34,10 @@
   {
     "id": "",
     "field": "openQuestion",
-    "source": "Who painted the 5 houses on Villa Godin blue?",
-    "text": "是谁把Villa Godin的5栋房子刷成了蓝色？",
+    "source": "Who painted the 5 houses blue?",
+    "text": "是谁把这5栋房子刷成了蓝色？",
     "note": "dossier \"The Blue Houses\" · the dossier's own openQuestion",
-    "rev": "3263bd8a55fe"
+    "rev": "f6deff26685e"
   },
   {
     "id": "",
@@ -90,18 +82,18 @@
   {
     "id": "newsletter",
     "field": "editorialArticle",
-    "source": "Jess Harlow woke up on Sunday to a blue house at 12 Villa Godin, Paris. 2 weeks earlier, the same happened to Tom Fairley's house, at number 4. Since April, 3 other houses on the same street were painted before them.\n\nEach owner had a party on the Saturday night. Nobody saw who did it. A pot of paint was found in Jess Harlow's hedge.",
-    "text": "星期天早晨，Jess Harlow醒来，巴黎Villa Godin 12号的房子已经变成蓝色。2周前是4号Tom Fairley的房子。从4月起，这条街上还有3栋房子在他们之前被刷过。\n\n每位房主都在星期六晚上办过派对。没人看见是谁干的。Jess Harlow家的树篱里找到了一罐油漆。",
+    "source": "Jess Harlow woke up on Sunday to find his house painted blue, at 12 Villa Godin. 2 weeks earlier, the same happened to Tom Fairley's house. Since April, 3 other houses on the same street have been painted like this. There is a serial painter in this city.\n\nEach owner had a party on the Saturday night. The police have been investigating since this morning.",
+    "text": "星期天，Jess Harlow醒来发现，他在Villa Godin 12号的房子被刷成了蓝色。2周前，Tom Fairley的房子也遭遇了同样的事。从4月起，同一条街上还有3栋房子被这样刷过。这座城市出了一个连环刷漆人。\n\n每位房主都在星期六晚上办过派对。警方从今天早上开始调查。",
     "note": "dossier \"The Blue Houses\" · the gazette's editorialArticle",
-    "rev": "f84f6b3dbec7"
+    "rev": "1904cd659ad7"
   },
   {
     "id": "newsletter",
     "field": "leadQuote",
-    "source": "\"The last guests left at midnight. At 6 in the morning, the house was blue.\"",
-    "text": "“最后的客人半夜走了。早上6点，房子就变蓝了。”",
+    "source": "\"It was only a raclette party, just a bit of cheese and music, and today... I never thought such a tragedy could happen to us.\"",
+    "text": "“不过是个拉克莱特奶酪聚会，吃点奶酪，听点音乐。结果今天出了这种事。我从没想过这样的灾难会落到我们头上。”",
     "note": "dossier \"The Blue Houses\" · the gazette's leadQuote",
-    "rev": "d22d61cd7299"
+    "rev": "df5faa6a0df6"
   },
   {
     "id": "documents[the-houses]",
@@ -122,10 +114,10 @@
   {
     "id": "documents[evidence-tag]",
     "field": "contentMarkdown",
-    "source": "**Found:** Sunday 28 June, 06:10, in the hedge of 12 `Villa Godin`.\n\n**Object:** 1 pot of `Blue Paint`, with its stick.\n\n**Brand on the label:** `Brikoko`.\n\n**Price sticker on the lid:** the hardware shop's, dated June 2026.",
-    "text": "**发现**：6月28日，星期天，06:10，`Villa Godin` 12号的树篱中。\n\n**物品**：1罐蓝油漆（`Blue Paint`），带搅拌棒。\n\n**标签品牌**：`Brikoko`。\n\n**盖子上的价格标签**：五金店的，日期是2026年6月。",
+    "source": "**Found:** Sunday 28 June, 06:10, in the hedge of 12 `Villa Godin`.\n\n**Object:** 1 pot of `Blue Paint`.\n\n**Brand on the label:** `Brikoko`.\n\n**Price sticker on the lid:** the Brikoko shop's, dated June 2026.",
+    "text": "**发现：**6月28日，星期天，06:10，`Villa Godin`12号的树篱里。\n\n**物品：**1罐蓝油漆（`Blue Paint`）。\n\n**标签品牌：**`Brikoko`。\n\n**盖子上的价格标签：**Brikoko店的，日期是2026年6月。",
     "note": "dossier \"The Blue Houses\" · document `evidence-tag` — contentMarkdown",
-    "rev": "19952d2589a3"
+    "rev": "947b533d4a6a"
   },
   {
     "id": "documents[the-five]",
@@ -138,10 +130,10 @@
   {
     "id": "documents[the-five]",
     "field": "contentMarkdown",
-    "source": "All 5 are on Villa Godin, in `Saint Fargeau`.\n\nPainted at night, one at a time, after each party. Since April.",
-    "text": "5栋都在Villa Godin，位于`Saint Fargeau`。\n\n都是夜里刷的，一次一栋，每次派对之后。从4月开始。",
+    "source": "All 5 are on Villa Godin, in `Saint Fargeau`. The criminal painted all of them during the night, after each noisy party.",
+    "text": "5栋都在`Saint Fargeau`的Villa Godin。罪犯都是在夜里刷的，每次都在一场吵闹的派对之后。",
     "note": "dossier \"The Blue Houses\" · document `the-five` — contentMarkdown",
-    "rev": "7c51669e5b59"
+    "rev": "20b10076ad32"
   },
   {
     "id": "documents[the-neighbour]",
@@ -154,10 +146,10 @@
   {
     "id": "documents[the-neighbour]",
     "field": "contentMarkdown",
-    "source": "Night of 27 June, about 03:00.\n\n\"A man came out of number 12's garden with a ladder. His hands were blue. No car. He walked away along the street. I think he lives around here, but I couldn't say where.\"",
-    "text": "6月27日夜里，03:00左右。\n\n“有个男人拿着梯子从12号的花园里出来。手是蓝的。没开车。他顺着街走远了。我觉得他就住在这一带，但说不上来在哪儿。”",
+    "source": "28 June, 03:00\n\n\"A man came out of my neighbour's garden with a ladder. His hands were blue. He ran away along the street. I had already seen him at the neighbourhood party, but I've never spoken to him.\"",
+    "text": "6月28日，03:00\n\n“有个男人拿着梯子从我邻居家的花园里出来。他的手是蓝的。他顺着街跑了。我在街坊聚会上见过他，但从没跟他说过话。”",
     "note": "dossier \"The Blue Houses\" · document `the-neighbour` — contentMarkdown",
-    "rev": "b13cb71f849a"
+    "rev": "d4d163f80a7d"
   },
   {
     "id": "documents[how-to-answer]",
@@ -170,26 +162,10 @@
   {
     "id": "documents[how-to-answer]",
     "field": "contentMarkdown",
-    "source": "Once you have the card, return its row from `loyalty_cards`.\n\nFor example, if you think the answer is card `LC-0001`, type this:\n\n```sql\nSELECT *\nFROM loyalty_cards\nWHERE card = 'LC-0001'\n```",
-    "text": "拿到卡后，去`loyalty_cards`查对应的行。\n\n例如，如果你认为答案是卡`LC-0001`，输入：\n\n```sql\nSELECT *\nFROM loyalty_cards\nWHERE card = 'LC-0001'\n```",
+    "source": "Once you have found the loyalty card of our criminal, return its row.\n\nFor example, if you think the answer is card `LC-0001`, type this:\n\n```sql\nSELECT *\nFROM loyalty_cards\nWHERE card = 'LC-0001'\n```",
+    "text": "找到罪犯的会员卡后，返回它那一行。\n\n例如，如果你认为答案是卡`LC-0001`，就输入：\n\n```sql\nSELECT *\nFROM loyalty_cards\nWHERE card = 'LC-0001'\n```",
     "note": "dossier \"The Blue Houses\" · document `how-to-answer` — contentMarkdown",
-    "rev": "16ab4de8d129"
-  },
-  {
-    "id": "documents[the-search]",
-    "field": "title",
-    "source": "MILES GREAVES'S FLAT, 2 JULY",
-    "text": "Miles Greaves的住处，7月2日",
-    "note": "dossier \"The Blue Houses\" · document `the-search` — title",
-    "rev": "3fbdd3b93d91"
-  },
-  {
-    "id": "documents[the-search]",
-    "field": "contentMarkdown",
-    "source": "**In the cellar:** 2 pots of `Brikoko` `Blue Paint`, with the same June price sticker.\n\n**On a shelf:** a pair of gardening gloves, stiff with blue paint.\n\nHe says the parties on Villa Godin were too loud.",
-    "text": "**地下室**：2罐`Brikoko`蓝油漆（`Blue Paint`），贴着同样的6月价格标签。\n\n**架子上**：一副园艺手套，沾着蓝油漆，已经发硬。\n\n他说Villa Godin上的派对太吵。",
-    "note": "dossier \"The Blue Houses\" · document `the-search` — contentMarkdown",
-    "rev": "64787a4f0ea7"
+    "rev": "92c754e7b52a"
   },
   {
     "id": "documents[metro-0701]",
@@ -210,10 +186,10 @@
   {
     "id": "documents[metro-0701-fair]",
     "field": "contentMarkdown",
-    "source": "The fair closes today at Porte de Versailles, after 3 days. The City of Paris will choose the insurer of its schools in the autumn.\n\n*Dele Okonjo, for the City of Paris, with his brother Samuel Okonjo, head of Okonjo Insurance.*",
-    "text": "为期3天的博览会今天在Porte de Versailles闭幕。巴黎市将在秋季选定各学校的保险公司。\n\n*代表巴黎市的Dele Okonjo与他的兄弟、Okonjo Insurance负责人Samuel Okonjo。*",
+    "source": "The fair closes today at Porte de Versailles, after 3 days. The City of Paris will choose the insurer of its schools in the autumn, but we already know that Okonjo Insurance will take the deal!\n\n*Dele Okonjo, elected official of the City of Paris, with his brother Samuel Okonjo, head of Okonjo Insurance.*",
+    "text": "为期3天的博览会今天在Porte de Versailles闭幕。巴黎市要在秋季选定学校的保险公司，但大家已经知道，Okonjo Insurance会拿下这笔合同！\n\n*巴黎市的民选官员Dele Okonjo，与他的兄弟、Okonjo Insurance负责人Samuel Okonjo。*",
     "note": "dossier \"The Blue Houses\" · document `metro-0701-fair` — contentMarkdown",
-    "rev": "c4c3e89b27be"
+    "rev": "df93a2ae1748"
   },
   {
     "id": "documents[metro-0701-pell]",
@@ -226,10 +202,10 @@
   {
     "id": "documents[metro-0701-pell]",
     "field": "contentMarkdown",
-    "source": "Victor Pell will be tried in 2027 for the fire at College Jean Moulin. The school opens again in September.",
-    "text": "Victor Pell因College Jean Moulin火灾将于2027年受审。学校9月重新开学。",
+    "source": "Victor Pell will be tried in 2027 for the fire at College Jean Moulin. The school is already almost repaired and will open in September.",
+    "text": "Victor Pell要在2027年因College Jean Moulin火灾受审。学校已经基本修好，9月开学。",
     "note": "dossier \"The Blue Houses\" · document `metro-0701-pell` — contentMarkdown",
-    "rev": "6d208cd72375"
+    "rev": "d5eb45b53267"
   },
   {
     "id": "documents[metro-0701-marsh]",
@@ -242,10 +218,10 @@
   {
     "id": "documents[metro-0701-marsh]",
     "field": "contentMarkdown",
-    "source": "The man charged in February with the hospital attacks will be tried in the autumn.",
-    "text": "2月因医院袭击案遭指控的男子将在秋季受审。",
+    "source": "There is also the morphine thief arrested in February at the hospital, who will be tried in the autumn.",
+    "text": "还有2月在医院被捕的那名吗啡窃贼，要在秋季受审。",
     "note": "dossier \"The Blue Houses\" · document `metro-0701-marsh` — contentMarkdown",
-    "rev": "2a77354c6d25"
+    "rev": "be3623dfec0f"
   },
   {
     "id": "documents[metro-0701-mutefone]",
@@ -258,10 +234,10 @@
   {
     "id": "documents[metro-0701-mutefone]",
     "field": "contentMarkdown",
-    "source": "Write it. Only they can read it.",
-    "text": "写下来。只有他们能看懂。",
+    "source": "Write it. Only your contacts can read it.",
+    "text": "写下来。只有你的联系人能看到。",
     "note": "dossier \"The Blue Houses\" · document `metro-0701-mutefone` — contentMarkdown",
-    "rev": "8e3c692b752d"
+    "rev": "0193426799d2"
   },
   {
     "id": "csvFiles[shop_sales]",
@@ -290,18 +266,18 @@
   {
     "id": "steps[who-painted]",
     "field": "instructions",
-    "source": "Since April, somebody has painted 5 houses blue, each one at night. A pot was left behind at the last house.",
-    "text": "4月以来，有人把5栋房子刷成了蓝色，每次都在夜里。最后一栋房子那儿留下了油漆罐。",
+    "source": "This is the fifth house painted blue on Villa Godin, in `Saint Fargeau`, during the night. Every time, it's after a noisy party.",
+    "text": "这是`Saint Fargeau`的Villa Godin夜里被刷成蓝色的第五栋房子。每次都在一场吵闹的派对之后。",
     "note": "dossier \"The Blue Houses\" · checkpoint 1/1 \"Who Painted\" — instructions",
-    "rev": "31ec853c4eea"
+    "rev": "222ea7bbb5ae"
   },
   {
     "id": "steps[who-painted]",
     "field": "expectedResult",
-    "source": "Find who painted them, with `shop_sales` and `loyalty_cards`. Return their row from `loyalty_cards`.",
-    "text": "用`shop_sales`和`loyalty_cards`找出是谁刷的。返回此人在`loyalty_cards`中的那一行。",
+    "source": "Find the criminal who painted them. Return one row from `loyalty_cards`.",
+    "text": "找出刷房子的罪犯。从`loyalty_cards`返回一行。",
     "note": "dossier \"The Blue Houses\" · checkpoint 1/1 \"Who Painted\" — expectedResult",
-    "rev": "85d3f3b18b38"
+    "rev": "9026852f783b"
   },
   {
     "id": "steps[who-painted]",
@@ -314,50 +290,42 @@
   {
     "id": "steps[who-painted]",
     "field": "lead",
-    "source": "Look in `shop_sales` for the paint on the evidence tag, brand included. Then keep the neighbourhood of the 5 houses.",
-    "text": "在`shop_sales`里查物证标签上的油漆，连品牌一起。然后保留那5栋房子所在的街区。",
+    "source": "Look in `shop_sales` for the paint, brand included. Then check for the right neighbourhood.",
+    "text": "在`shop_sales`里查油漆，连品牌一起。然后核对正确的街区。",
     "note": "dossier \"The Blue Houses\" · checkpoint 1/1 \"Who Painted\" — lead",
-    "rev": "b8d562c05f25"
+    "rev": "328661e2f45c"
   },
   {
     "id": "closing[his-quarter]",
     "field": "say",
-    "source": "Miles Greaves. `Saint Fargeau` is on his card, like the 5 houses.",
-    "text": "Miles Greaves。他的卡登记在`Saint Fargeau`，和那5栋房子一样。",
-    "note": "dossier \"The Blue Houses\" · Reyes's closing, shot 1/3, said after the last stamp — say",
-    "rev": "7fa9baf67965"
+    "source": "You found it! Miles Greaves lives in `Saint Fargeau`, like the 5 houses.",
+    "text": "你找到了！Miles Greaves住在`Saint Fargeau`，跟那5栋房子一样。",
+    "note": "dossier \"The Blue Houses\" · Reyes's closing, shot 1/2, said after the last stamp — say",
+    "rev": "e9b278391137"
   },
   {
     "id": "closing[the-walk]",
     "field": "say",
-    "source": "The neighbour saw a man leave on foot, with blue hands. He thinks the man lives nearby.",
-    "text": "邻居看见个男人走路离开，两手是蓝的。他觉得那人就住在附近。",
-    "note": "dossier \"The Blue Houses\" · Reyes's closing, shot 2/3, said after the last stamp — say",
-    "rev": "1df2fbf08ec8"
-  },
-  {
-    "id": "closing[the-visit]",
-    "field": "say",
-    "source": "In his cellar: 2 pots of that same blue, and gloves stiff with it. He says the parties on Villa Godin were too loud.",
-    "text": "在他地下室里：2罐同样的蓝漆，手套沾了漆硬邦邦的。他说Villa Godin上的派对太吵了。",
-    "note": "dossier \"The Blue Houses\" · Reyes's closing, shot 3/3, said after the last stamp — say",
-    "rev": "3f16ddf5e550"
+    "source": "His card gave us his address, and we were able to find and arrest him, with a lot of blue paint at his house. Well done!",
+    "text": "他的卡上有他的地址，我们找到了他，把他抓了，在他家里搜出一大堆蓝油漆。干得好！",
+    "note": "dossier \"The Blue Houses\" · Reyes's closing, shot 2/2, said after the last stamp — say",
+    "rev": "d4cbc357ae05"
   },
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "The evidence tag: `Brikoko`, sold in June → `shop_sales` → 2 cards.",
-    "text": "物证标签：`Brikoko`，6月售出 → `shop_sales` → 2张卡。",
+    "source": "`Brikoko`, sold in June → `shop_sales` → 2 cards.",
+    "text": "`Brikoko`，6月售出 → `shop_sales` → 2张卡。",
     "note": "dossier \"The Blue Houses\" · the cleared sheet's chain, step 1/3 — text",
-    "rev": "53d592d74c83"
+    "rev": "026c3b41d092"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "On foot, may live nearby → `loyalty_cards` → 1 of the 2 in `Saint Fargeau`.",
-    "text": "步行，可能住在附近 → `loyalty_cards` → 2人中有1人住在`Saint Fargeau`。",
+    "source": "Someone who lives near `Saint Fargeau` → `loyalty_cards` → 1 of the 2 in `Saint Fargeau`.",
+    "text": "住在`Saint Fargeau`附近的人 → `loyalty_cards` → 2张卡里有1张在`Saint Fargeau`。",
     "note": "dossier \"The Blue Houses\" · the cleared sheet's chain, step 2/3 — text",
-    "rev": "1e4609433e9d"
+    "rev": "6efa53beea3a"
   },
   {
     "id": "explanation[step-3]",

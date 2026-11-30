@@ -22,17 +22,10 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "text": "Before the door log: 3 attacks in one week, and the table that recorded every badge.",
-    "note": "dossier \"Three Back Rooms\" · the dossier's own summary",
-    "rev": "e6d645f9f364"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "text": "1 minute, no typing. Reyes names the 3 attacks and hands over the door log.",
+    "text": "Before the door log: 3 attacks in one week, and the table that recorded every badge.\n\n1 minute, no typing. Reyes names the 3 attacks and hands over the door log.",
     "note": "dossier \"Three Back Rooms\" · the dossier's own pitchMarkdown",
-    "rev": "a66c5b21350d"
+    "rev": "bf84b908ab60"
   },
   {
     "id": "newsletter",

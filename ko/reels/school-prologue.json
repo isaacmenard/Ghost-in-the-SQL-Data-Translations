@@ -42,10 +42,10 @@
   {
     "id": "S1-fire",
     "field": "text",
-    "source": "14 October. The science wing of College Jean Moulin burned down.",
-    "text": "10월 14일. College Jean Moulin 과학관(`Science Wing`)이 불탔다.",
+    "source": "On 14 October, the science wing of College Jean Moulin burned. We're almost sure it was criminal.",
+    "text": "10월 14일, College Jean Moulin 과학관(`Science Wing`)이 불탔다. 방화가 거의 확실해.",
     "note": "reel school-prologue, beat 1/4 · the line itself · speaker Detective Reyes",
-    "rev": "c8512005446e"
+    "rev": "ea56d4fbf212"
   },
   {
     "id": "S1-fire",
@@ -66,10 +66,10 @@
   {
     "id": "S1-unit",
     "field": "text",
-    "source": "We're the crime unit, at La Défense. The city sends us its records.",
-    "text": "우린 라데팡스 강력반이다. 이 도시의 모든 기록이 우리한테 넘어오지.",
+    "source": "We are the Paris detective team at La Défense. That's why we got this case.",
+    "text": "우린 라데팡스의 파리 강력반이다. 그래서 이 사건이 우리한테 왔지.",
     "note": "reel school-prologue, beat 2/4 · the line itself · speaker Detective Reyes",
-    "rev": "55bb10fc0a48"
+    "rev": "a8a37da8ff94"
   },
   {
     "id": "S1-unit",
@@ -90,10 +90,10 @@
   {
     "id": "S1-room",
     "field": "text",
-    "source": "Everything the switchboard passed on to us is a row in that database. A whole year.",
-    "text": "파리 긴급신고센터가 넘겨준 모든 신고는 저 데이터베이스에 한 행씩 기록되어 있지. 꼬박 1년 치다.",
+    "source": "Every time someone calls for an emergency, a row is created in that table. I managed to get a whole year.",
+    "text": "누가 긴급 신고를 할 때마다 저 테이블에 행이 하나 생긴다. 꼬박 1년 치를 손에 넣었다.",
     "note": "reel school-prologue, beat 3/4 · the line itself · speaker Detective Reyes",
-    "rev": "bd38de9404db"
+    "rev": "8ed1533aba2e"
   },
   {
     "id": "S1-room",
@@ -114,10 +114,10 @@
   {
     "id": "S1-handoff",
     "field": "text",
-    "source": "One of those calls came in before the first witness saw the fire. Find it.",
-    "text": "그중 한 통은 첫 목격자가 불길을 보기 전에 걸려 왔다. 찾아라.",
+    "source": "One of those calls about the college was made before the first witness saw the fire start. Let's find who made that call.",
+    "text": "학교에 관한 신고 중 한 통은 첫 목격자가 불이 나는 걸 보기 전에 걸려 왔다. 그 신고를 누가 했는지 찾자.",
     "note": "reel school-prologue, beat 4/4 · the line itself · speaker Detective Reyes",
-    "rev": "f3982930976f"
+    "rev": "8d44eb340b6e"
   },
   {
     "id": "S1-handoff",

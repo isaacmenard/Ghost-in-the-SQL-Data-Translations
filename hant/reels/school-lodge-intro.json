@@ -1,0 +1,106 @@
+[
+  {
+    "id": "",
+    "field": "chapter",
+    "source": "Chapter One",
+    "text": "第一章",
+    "note": "reel school-lodge-intro · the chapter head, top left · chapter: Chapter One",
+    "rev": "3e93ded32801"
+  },
+  {
+    "id": "",
+    "field": "subject",
+    "source": "WHERE IT CAME FROM",
+    "text": "來源",
+    "note": "reel school-lodge-intro · the line beside the chapter head · chapter: Chapter One",
+    "rev": "f44d6298d938"
+  },
+  {
+    "id": "table",
+    "field": "meta",
+    "source": "105 ROWS · 6 COLUMNS",
+    "text": "105列 · 6個欄位",
+    "note": "reel school-lodge-intro · the words around the figures of the keycard_log set piece · chapter: Chapter One",
+    "rev": "abdaf8ecc8a7"
+  },
+  {
+    "id": "table",
+    "field": "more",
+    "source": "… 103 more rows, and 2 more columns",
+    "text": "…還有103列和2個欄位",
+    "note": "reel school-lodge-intro · what the keycard_log sample leaves out · chapter: Chapter One",
+    "rev": "b1474e3da4c8"
+  },
+  {
+    "id": "K1-room",
+    "field": "name",
+    "source": "Detective Reyes",
+    "text": "雷耶斯警探",
+    "note": "reel school-lodge-intro, beat 1/3 · the byline · speaker Detective Reyes",
+    "rev": "43c2841a616c"
+  },
+  {
+    "id": "K1-room",
+    "field": "text",
+    "source": "You found it! The `Lodge`! Let's find who was there at 20:58.",
+    "text": "你找到了！`Lodge`！我們來查出20:58有誰在那裡。",
+    "note": "reel school-lodge-intro, beat 1/3 · the line itself · speaker Detective Reyes",
+    "rev": "f31456ade59d"
+  },
+  {
+    "id": "K1-room",
+    "field": "subject",
+    "source": "WHERE IT CAME FROM",
+    "text": "來源",
+    "note": "reel school-lodge-intro, beat 1/3 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "f44d6298d938"
+  },
+  {
+    "id": "K1-doors",
+    "field": "name",
+    "source": "Detective Reyes",
+    "text": "雷耶斯警探",
+    "note": "reel school-lodge-intro, beat 2/3 · the byline · speaker Detective Reyes",
+    "rev": "43c2841a616c"
+  },
+  {
+    "id": "K1-doors",
+    "field": "text",
+    "source": "There's a badge reader on every door. We will use it to know who made that call from that room.",
+    "text": "每扇門上都有刷卡機。我們將用它來得知是誰從那間房間打了那通電話。",
+    "note": "reel school-lodge-intro, beat 2/3 · the line itself · speaker Detective Reyes",
+    "rev": "80a7c074276a"
+  },
+  {
+    "id": "K1-doors",
+    "field": "subject",
+    "source": "WHERE IT CAME FROM",
+    "text": "來源",
+    "note": "reel school-lodge-intro, beat 2/3 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "f44d6298d938"
+  },
+  {
+    "id": "K1-handoff",
+    "field": "name",
+    "source": "Detective Reyes",
+    "text": "雷耶斯警探",
+    "note": "reel school-lodge-intro, beat 3/3 · the byline · speaker Detective Reyes",
+    "rev": "43c2841a616c"
+  },
+  {
+    "id": "K1-handoff",
+    "field": "text",
+    "source": "Find and tell me who was there. This time, I want a name.",
+    "text": "查出並告訴我誰在那裡。這次，我要一個名字。",
+    "note": "reel school-lodge-intro, beat 3/3 · the line itself · speaker Detective Reyes",
+    "rev": "e537fcf6ca7a"
+  },
+  {
+    "id": "K1-handoff",
+    "field": "subject",
+    "source": "WHAT TO DO NEXT",
+    "text": "下一步",
+    "note": "reel school-lodge-intro, beat 3/3 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "9cdf97745e26"
+  }
+]

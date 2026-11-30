@@ -25,19 +25,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "Before the first query: what a turnstile records. And the ticket left in the hall.",
-    "text": "在第一条查询之前：闸机会记录什么。还有留在门厅里的车票。",
-    "note": "dossier \"Rue Ramponeau\" · the dossier's own summary",
-    "rev": "ef692f08a934"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "2 minutes, no typing. Reyes opens the network log.",
-    "text": "2分钟，不用敲字。雷耶斯翻开线网记录。",
+    "source": "Before the first query: what a turnstile records. And the ticket left in the hall.\n\n2 minutes, no typing. Reyes opens the network log.",
+    "text": "在第一条查询之前：闸机会记录什么。还有留在门厅里的车票。\n\n2分钟，不用敲字。雷耶斯翻开线网记录。",
     "note": "dossier \"Rue Ramponeau\" · the dossier's own pitchMarkdown",
-    "rev": "6e497133d39e"
+    "rev": "39f0762c9c2c"
   },
   {
     "id": "newsletter",

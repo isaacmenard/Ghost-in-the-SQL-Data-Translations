@@ -25,19 +25,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "Between stage 1.2 and stage 1.3. The `Lodge` at 20:58, and every badge swipe of that week.",
-    "text": "Tra la fase 1.2 e la fase 1.3. La guardiola (`Lodge`) alle 20:58 e ogni passaggio di badge di quella settimana.",
-    "note": "dossier \"Who Went In\" · the dossier's own summary",
-    "rev": "201149a19feb"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "30 seconds, no typing. Reyes says what the second stage found and what to find next.",
-    "text": "30 secondi, senza digitare. Reyes dice cosa ha trovato la seconda fase e cosa cercare dopo.",
+    "source": "Between stage 1.2 and stage 1.3. The `Lodge` at 20:58, and every badge swipe of that week.\n\n30 seconds, no typing. Reyes says what the second stage found and what to find next.",
+    "text": "Tra la fase 1.2 e la fase 1.3. La guardiola (`Lodge`) alle 20:58 e ogni passaggio di badge di quella settimana.\n\n30 secondi, senza digitare. Reyes dice cosa ha trovato la seconda fase e cosa cercare dopo.",
     "note": "dossier \"Who Went In\" · the dossier's own pitchMarkdown",
-    "rev": "817b9e5ab226"
+    "rev": "ef622c376ad1"
   },
   {
     "id": "newsletter",

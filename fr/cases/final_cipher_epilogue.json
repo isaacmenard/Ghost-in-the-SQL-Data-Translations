@@ -25,19 +25,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "After the file: 3 false alarms, the van, and the letter K.",
-    "text": "Après l’enquête : 3 fausses alertes, le fourgon et la lettre K.",
-    "note": "dossier \"Tomorrow, 06:50\" · the dossier's own summary",
-    "rev": "a4a7e20f095b"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "1 minute, no typing. Reyes reads the 3 other squares, and says what is left to find.",
-    "text": "1 minute, sans rien taper. Reyes lit les 3 autres cases et dit ce qu’il reste à trouver.",
+    "source": "After the file: 3 false alarms, the van, and the letter K.\n\n1 minute, no typing. Reyes reads the 3 other squares, and says what is left to find.",
+    "text": "Après l’enquête : 3 fausses alertes, le fourgon et la lettre K.\n\n1 minute, sans rien taper. Reyes lit les 3 autres cases et dit ce qu’il reste à trouver.",
     "note": "dossier \"Tomorrow, 06:50\" · the dossier's own pitchMarkdown",
-    "rev": "a9b4398e1524"
+    "rev": "1dd46ee18d98"
   },
   {
     "id": "newsletter",

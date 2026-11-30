@@ -25,19 +25,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "Before the table: 6 robberies, and the table of every bank in Paris.",
-    "text": "查表之前：6起抢劫案，以及巴黎所有银行的数据表。",
-    "note": "dossier \"Six Banks\" · the dossier's own summary",
-    "rev": "597d995fdb57"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "1 minute, no typing. Reyes names the 6 robberies and hands over the bank table.",
-    "text": "1分钟，不用敲字。雷耶斯列出6起抢劫案，递上银行表。",
+    "source": "Before the table: 6 robberies, and the table of every bank in Paris.\n\n1 minute, no typing. Reyes names the 6 robberies and hands over the bank table.",
+    "text": "查表之前：6起抢劫案，以及巴黎所有银行的数据表。\n\n1分钟，不用敲字。雷耶斯列出6起抢劫案，递上银行表。",
     "note": "dossier \"Six Banks\" · the dossier's own pitchMarkdown",
-    "rev": "bde374207a1b"
+    "rev": "c327d8b9da0d"
   },
   {
     "id": "newsletter",

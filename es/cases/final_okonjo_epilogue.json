@@ -25,19 +25,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "After the file: what Dele Okonjo told his brother, and the meeting he set.",
-    "text": "Después del expediente: lo que Dele Okonjo le contó a su hermano y la reunión que concertó.",
-    "note": "dossier \"The Last Meeting\" · the dossier's own summary",
-    "rev": "ae2c9cfa7439"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "1 minute, no typing. Reyes closes the finale.",
-    "text": "1 minuto, sin teclear. Reyes cierra el desenlace.",
+    "source": "After the file: what Dele Okonjo told his brother, and the meeting he set.\n\n1 minute, no typing. Reyes closes the finale.",
+    "text": "Después del expediente: lo que Dele Okonjo le contó a su hermano y la reunión que concertó.\n\n1 minuto, sin teclear. Reyes cierra el desenlace.",
     "note": "dossier \"The Last Meeting\" · the dossier's own pitchMarkdown",
-    "rev": "9621d69cc5e1"
+    "rev": "66ad7becee0f"
   },
   {
     "id": "newsletter",

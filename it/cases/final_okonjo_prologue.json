@@ -25,19 +25,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "Before the tables: the shop on the crew's map, and the claims of Okonjo Insurance.",
-    "text": "Prima delle tabelle: il negozio sulla mappa della banda e i sinistri di Okonjo Insurance.",
-    "note": "dossier \"The Kit\" · the dossier's own summary",
-    "rev": "8603242ceea0"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "1 minute, no typing. Reyes shows where K's kit was ready, and the 2 brothers.",
-    "text": "1 minuto, niente da digitare. Reyes mostra dove era pronto il kit di K e i 2 fratelli.",
+    "source": "Before the tables: the shop on the crew's map, and the claims of Okonjo Insurance.\n\n1 minute, no typing. Reyes shows where K's kit was ready, and the 2 brothers.",
+    "text": "Prima delle tabelle: il negozio sulla mappa della banda e i sinistri di Okonjo Insurance.\n\n1 minuto, niente da digitare. Reyes mostra dove era pronto il kit di K e i 2 fratelli.",
     "note": "dossier \"The Kit\" · the dossier's own pitchMarkdown",
-    "rev": "6dffc7a104d4"
+    "rev": "d96cc8f6271c"
   },
   {
     "id": "newsletter",

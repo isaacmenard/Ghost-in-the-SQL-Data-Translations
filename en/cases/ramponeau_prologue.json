@@ -22,17 +22,10 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "text": "Before the first query: what a turnstile records. And the ticket left in the hall.",
-    "note": "dossier \"Rue Ramponeau\" · the dossier's own summary",
-    "rev": "ef692f08a934"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "text": "2 minutes, no typing. Reyes opens the network log.",
+    "text": "Before the first query: what a turnstile records. And the ticket left in the hall.\n\n2 minutes, no typing. Reyes opens the network log.",
     "note": "dossier \"Rue Ramponeau\" · the dossier's own pitchMarkdown",
-    "rev": "6e497133d39e"
+    "rev": "39f0762c9c2c"
   },
   {
     "id": "newsletter",

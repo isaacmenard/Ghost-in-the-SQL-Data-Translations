@@ -25,19 +25,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "Before the first case: the fire, and the table of every emergency in Paris.",
-    "text": "第一起案件前：火灾，以及记录了巴黎所有紧急事件的数据表。",
-    "note": "dossier \"One Year, One Table\" · the dossier's own summary",
-    "rev": "334b49e62b00"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "30 seconds, no typing. Reyes names the fire and the table.",
-    "text": "30秒，不用碰键盘。雷耶斯点出火灾和那张表。",
+    "source": "Before the first case: the fire, and the table of every emergency in Paris.\n\n30 seconds, no typing. Reyes names the fire and the table.",
+    "text": "第一起案件前：火灾，以及记录了巴黎所有紧急事件的数据表。\n\n30秒，不用碰键盘。雷耶斯点出火灾和那张表。",
     "note": "dossier \"One Year, One Table\" · the dossier's own pitchMarkdown",
-    "rev": "75bf639ce343"
+    "rev": "7f2f234b5493"
   },
   {
     "id": "newsletter",

@@ -25,19 +25,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "Before the table: 6 robberies, and the table of every bank in Paris.",
-    "text": "テーブルを見る前に：6件の強盗事件、そしてパリ全域の銀行テーブル。",
-    "note": "dossier \"Six Banks\" · the dossier's own summary",
-    "rev": "597d995fdb57"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "1 minute, no typing. Reyes names the 6 robberies and hands over the bank table.",
-    "text": "1分、入力なし。レイエスが6件の強盗事件を挙げ、銀行のテーブルを渡す。",
+    "source": "Before the table: 6 robberies, and the table of every bank in Paris.\n\n1 minute, no typing. Reyes names the 6 robberies and hands over the bank table.",
+    "text": "テーブルを見る前に：6件の強盗事件、そしてパリ全域の銀行テーブル。\n\n1分、入力なし。レイエスが6件の強盗事件を挙げ、銀行のテーブルを渡す。",
     "note": "dossier \"Six Banks\" · the dossier's own pitchMarkdown",
-    "rev": "bde374207a1b"
+    "rev": "c327d8b9da0d"
   },
   {
     "id": "newsletter",

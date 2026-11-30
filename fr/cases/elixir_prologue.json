@@ -25,19 +25,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "Before the flower table: a fire, a bottle, and 3 flowers nobody can name.",
-    "text": "Avant la table des fleurs : un incendie, un flacon et 3 fleurs que personne ne sait nommer.",
-    "note": "dossier \"The Last Bottle\" · the dossier's own summary",
-    "rev": "d5fa0f38c9e4"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "1 minute, no typing. Reyes shows what the fire left.",
-    "text": "1 minute, sans rien taper. Reyes montre ce que l’incendie a laissé.",
+    "source": "Before the flower table: a fire, a bottle, and 3 flowers nobody can name.\n\n1 minute, no typing. Reyes shows what the fire left.",
+    "text": "Avant la table des fleurs : un incendie, un flacon et 3 fleurs que personne ne sait nommer.\n\n1 minute, sans rien taper. Reyes montre ce que l’incendie a laissé.",
     "note": "dossier \"The Last Bottle\" · the dossier's own pitchMarkdown",
-    "rev": "405607a64893"
+    "rev": "1134dfa580db"
   },
   {
     "id": "newsletter",

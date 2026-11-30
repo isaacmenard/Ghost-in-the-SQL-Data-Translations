@@ -1,0 +1,74 @@
+[
+  {
+    "id": "",
+    "field": "title",
+    "source": "Fire After Fire",
+    "text": "Пожар за пожаром",
+    "note": "dossier \"Fire After Fire\" · the dossier's own title",
+    "rev": "363a90fa401f"
+  },
+  {
+    "id": "",
+    "field": "arcTitle",
+    "source": "Fontainebleau Forest on Fire Before Christmas",
+    "text": "Лес Фонтенбло в огне перед Рождеством",
+    "note": "dossier \"Fire After Fire\" · the dossier's own arcTitle",
+    "rev": "56d2cc4364a8"
+  },
+  {
+    "id": "",
+    "field": "partLabel",
+    "source": "PROLOGUE",
+    "text": "ПРОЛОГ",
+    "note": "dossier \"Fire After Fire\" · the dossier's own partLabel",
+    "rev": "186d5f51dbfd"
+  },
+  {
+    "id": "",
+    "field": "pitchMarkdown",
+    "source": "Before the tables: the burnt forest, the plan of the forest and its cameras.\n\n1 minute, no typing. Reyes shows the burn, the plan and the car parks.",
+    "text": "До таблиц: сгоревший лес, план леса и его камеры.\n\n1 минута, без набора текста. Рейес показывает выгоревшую зону, план и парковки.",
+    "note": "dossier \"Fire After Fire\" · the dossier's own pitchMarkdown",
+    "rev": "4b236700f89e"
+  },
+  {
+    "id": "newsletter",
+    "field": "date",
+    "source": "NOVEMBER 29, 2026",
+    "text": "29 НОЯБРЯ 2026 Г.",
+    "note": "dossier \"Fire After Fire\" · the gazette's date",
+    "rev": "e7d77cf14480"
+  },
+  {
+    "id": "newsletter",
+    "field": "headline",
+    "source": "Fire After Fire",
+    "text": "Пожар за пожаром",
+    "note": "dossier \"Fire After Fire\" · the gazette's headline",
+    "rev": "363a90fa401f"
+  },
+  {
+    "id": "newsletter",
+    "field": "subheadline",
+    "source": "Fontainebleau",
+    "text": "Фонтенбло",
+    "note": "dossier \"Fire After Fire\" · the gazette's subheadline",
+    "rev": "f26d0e90a3bd"
+  },
+  {
+    "id": "steps[forest-prologue-watched]",
+    "field": "title",
+    "source": "Prologue",
+    "text": "Пролог",
+    "note": "dossier \"Fire After Fire\" · checkpoint 1/1 \"Prologue\" — title",
+    "rev": "eb7f661e0d35"
+  },
+  {
+    "id": "steps[forest-prologue-watched]",
+    "field": "instructions",
+    "source": "Watch the briefing.",
+    "text": "Посмотри инструктаж.",
+    "note": "dossier \"Fire After Fire\" · checkpoint 1/1 \"Prologue\" — instructions",
+    "rev": "addbdc1e1f91"
+  }
+]

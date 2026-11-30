@@ -25,19 +25,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "Before the shop's sales: 5 houses painted blue, and 1 pot.",
-    "text": "Prima delle vendite del negozio: 5 case dipinte di blu, e 1 barattolo.",
-    "note": "dossier \"Blue on Sunday\" · the dossier's own summary",
-    "rev": "6d176f51ddca"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "1 minute, no typing. Reyes shows 2 of the 5 houses, and the pot.",
-    "text": "1 minuto, niente da digitare. Reyes mostra 2 delle 5 case, e il barattolo.",
+    "source": "Before the shop's sales: 5 houses painted blue, and 1 pot.\n\n1 minute, no typing. Reyes shows 2 of the 5 houses, and the pot.",
+    "text": "Prima delle vendite del negozio: 5 case dipinte di blu, e 1 barattolo.\n\n1 minuto, niente da digitare. Reyes mostra 2 delle 5 case, e il barattolo.",
     "note": "dossier \"Blue on Sunday\" · the dossier's own pitchMarkdown",
-    "rev": "31582509e5b6"
+    "rev": "6065bada30b7"
   },
   {
     "id": "newsletter",

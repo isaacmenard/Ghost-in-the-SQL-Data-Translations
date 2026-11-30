@@ -25,19 +25,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "Before the flower table: a fire, a bottle, and 3 flowers nobody can name.",
-    "text": "`flowers`テーブルを調べる前に：火災、1本の小瓶、そして誰にも名前のわからない3つの花。",
-    "note": "dossier \"The Last Bottle\" · the dossier's own summary",
-    "rev": "d5fa0f38c9e4"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "1 minute, no typing. Reyes shows what the fire left.",
-    "text": "1分、入力なし。火災が残したものをレイエスが見せる。",
+    "source": "Before the flower table: a fire, a bottle, and 3 flowers nobody can name.\n\n1 minute, no typing. Reyes shows what the fire left.",
+    "text": "`flowers`テーブルを調べる前に：火災、1本の小瓶、そして誰にも名前のわからない3つの花。\n\n1分、入力なし。火災が残したものをレイエスが見せる。",
     "note": "dossier \"The Last Bottle\" · the dossier's own pitchMarkdown",
-    "rev": "405607a64893"
+    "rev": "1134dfa580db"
   },
   {
     "id": "newsletter",

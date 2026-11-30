@@ -42,10 +42,10 @@
   {
     "id": "S1-fire",
     "field": "text",
-    "source": "14 October. The science wing of College Jean Moulin burned down.",
-    "text": "14. Oktober. Der Naturwissenschaftstrakt (`Science Wing`) des College Jean Moulin ist abgebrannt.",
+    "source": "On 14 October, the science wing of College Jean Moulin burned. We're almost sure it was criminal.",
+    "text": "Am 14. Oktober ist der Naturwissenschaftstrakt (`Science Wing`) des College Jean Moulin abgebrannt. Wir sind uns fast sicher, dass es Brandstiftung war.",
     "note": "reel school-prologue, beat 1/4 · the line itself · speaker Detective Reyes",
-    "rev": "c8512005446e"
+    "rev": "ea56d4fbf212"
   },
   {
     "id": "S1-fire",
@@ -66,10 +66,10 @@
   {
     "id": "S1-unit",
     "field": "text",
-    "source": "We're the crime unit, at La Défense. The city sends us its records.",
-    "text": "Wir sind die Kriminalpolizei in La Défense. Die Stadt schickt uns alles, was sie aufzeichnet.",
+    "source": "We are the Paris detective team at La Défense. That's why we got this case.",
+    "text": "Wir sind die Pariser Kriminalpolizei in La Défense. Deshalb haben wir den Fall bekommen.",
     "note": "reel school-prologue, beat 2/4 · the line itself · speaker Detective Reyes",
-    "rev": "55bb10fc0a48"
+    "rev": "a8a37da8ff94"
   },
   {
     "id": "S1-unit",
@@ -90,10 +90,10 @@
   {
     "id": "S1-room",
     "field": "text",
-    "source": "Everything the switchboard passed on to us is a row in that database. A whole year.",
-    "text": "Alles, was die Pariser Notrufzentrale an uns weitergeleitet hat, ist eine Zeile in dieser Datenbank. Ein ganzes Jahr.",
+    "source": "Every time someone calls for an emergency, a row is created in that table. I managed to get a whole year.",
+    "text": "Jedes Mal, wenn jemand einen Notruf absetzt, entsteht in dieser Tabelle eine Zeile. Ich hab ein ganzes Jahr davon bekommen.",
     "note": "reel school-prologue, beat 3/4 · the line itself · speaker Detective Reyes",
-    "rev": "bd38de9404db"
+    "rev": "8ed1533aba2e"
   },
   {
     "id": "S1-room",
@@ -114,10 +114,10 @@
   {
     "id": "S1-handoff",
     "field": "text",
-    "source": "One of those calls came in before the first witness saw the fire. Find it.",
-    "text": "Einer dieser Anrufe ging ein, bevor der erste Zeuge das Feuer sah. Finde ihn.",
+    "source": "One of those calls about the college was made before the first witness saw the fire start. Let's find who made that call.",
+    "text": "Einer dieser Anrufe wegen des Colleges kam, bevor der erste Zeuge das Feuer ausbrechen sah. Finden wir raus, wer angerufen hat.",
     "note": "reel school-prologue, beat 4/4 · the line itself · speaker Detective Reyes",
-    "rev": "f3982930976f"
+    "rev": "8d44eb340b6e"
   },
   {
     "id": "S1-handoff",

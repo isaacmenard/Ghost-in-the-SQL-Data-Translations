@@ -240,6 +240,22 @@
     "rev": "f79793d9716c"
   },
   {
+    "id": "CASE WHEN … THEN … END",
+    "field": "what",
+    "source": "A new column whose value depends on a condition. The first `WHEN` that holds gives the value. `ELSE` gives it for every other row.",
+    "text": "Una nueva columna cuyo valor depende de una condición. El primer `WHEN` que se cumple asigna el valor. `ELSE` lo asigna a todas las demás filas.",
+    "note": "the SQL reference card, entry `CASE WHEN … THEN … END` · what the clause does, in the player's terms · its example: SELECT column_1, column_2, CASE WHEN column_2 < 15 THEN 'small' ELSE 'big' END A…",
+    "rev": "c7360b2ea0cd"
+  },
+  {
+    "id": "CASE WHEN … THEN … END",
+    "field": "note",
+    "source": "5 rows, 1 new column. `CASE` stops at the first `WHEN` that holds, so write the narrow condition first. With no `ELSE`, a row that matches nothing gets an empty cell.",
+    "text": "5 filas, 1 nueva columna. `CASE` se detiene en el primer `WHEN` que se cumple; escriba primero la condición más restrictiva. Sin `ELSE`, una fila que no coincide con nada recibe una celda vacía.",
+    "note": "the SQL reference card, entry `CASE WHEN … THEN … END` · the caveat under it · its example: SELECT column_1, column_2, CASE WHEN column_2 < 15 THEN 'small' ELSE 'big' END A…",
+    "rev": "30a4d247c127"
+  },
+  {
     "id": "FROM, twice",
     "field": "what",
     "source": "Uses the same table twice, side by side: every row next to every row, itself included. Give each copy a name after `AS`, and write `a.` or `b.` before each column.",

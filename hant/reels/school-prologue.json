@@ -1,0 +1,130 @@
+[
+  {
+    "id": "",
+    "field": "chapter",
+    "source": "Chapter One",
+    "text": "第一章",
+    "note": "reel school-prologue · the chapter head, top left · chapter: Chapter One",
+    "rev": "3e93ded32801"
+  },
+  {
+    "id": "",
+    "field": "subject",
+    "source": "WHAT HAPPENED",
+    "text": "事發經過",
+    "note": "reel school-prologue · the line beside the chapter head · chapter: Chapter One",
+    "rev": "1e3455c3f4b8"
+  },
+  {
+    "id": "table",
+    "field": "meta",
+    "source": "2,400 ROWS · 8 COLUMNS",
+    "text": "2,400列 · 8個欄位",
+    "note": "reel school-prologue · the words around the figures of the dispatch_log set piece · chapter: Chapter One",
+    "rev": "ac30d03e8a8b"
+  },
+  {
+    "id": "table",
+    "field": "more",
+    "source": "… 2,398 more rows, and 3 more columns",
+    "text": "…還有2,398列和3個欄位",
+    "note": "reel school-prologue · what the dispatch_log sample leaves out · chapter: Chapter One",
+    "rev": "0862e0491f53"
+  },
+  {
+    "id": "S1-fire",
+    "field": "name",
+    "source": "Detective Reyes",
+    "text": "雷耶斯警探",
+    "note": "reel school-prologue, beat 1/4 · the byline · speaker Detective Reyes",
+    "rev": "43c2841a616c"
+  },
+  {
+    "id": "S1-fire",
+    "field": "text",
+    "source": "On 14 October, the science wing of College Jean Moulin burned. We're almost sure it was criminal.",
+    "text": "10月14日，College Jean Moulin的理科大樓起火。我們幾乎能確定這是犯罪行為。",
+    "note": "reel school-prologue, beat 1/4 · the line itself · speaker Detective Reyes",
+    "rev": "ea56d4fbf212"
+  },
+  {
+    "id": "S1-fire",
+    "field": "subject",
+    "source": "WHAT HAPPENED",
+    "text": "事發經過",
+    "note": "reel school-prologue, beat 1/4 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "1e3455c3f4b8"
+  },
+  {
+    "id": "S1-unit",
+    "field": "name",
+    "source": "Detective Reyes",
+    "text": "雷耶斯警探",
+    "note": "reel school-prologue, beat 2/4 · the byline · speaker Detective Reyes",
+    "rev": "43c2841a616c"
+  },
+  {
+    "id": "S1-unit",
+    "field": "text",
+    "source": "We are the Paris detective team at La Défense. That's why we got this case.",
+    "text": "我們是La Défense的巴黎警探團隊。這就是為什麼我們接到了這個案件。",
+    "note": "reel school-prologue, beat 2/4 · the line itself · speaker Detective Reyes",
+    "rev": "a8a37da8ff94"
+  },
+  {
+    "id": "S1-unit",
+    "field": "subject",
+    "source": "WHAT HAPPENED",
+    "text": "事發經過",
+    "note": "reel school-prologue, beat 2/4 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "1e3455c3f4b8"
+  },
+  {
+    "id": "S1-room",
+    "field": "name",
+    "source": "Detective Reyes",
+    "text": "雷耶斯警探",
+    "note": "reel school-prologue, beat 3/4 · the byline · speaker Detective Reyes",
+    "rev": "43c2841a616c"
+  },
+  {
+    "id": "S1-room",
+    "field": "text",
+    "source": "Every time someone calls for an emergency, a row is created in that table. I managed to get a whole year.",
+    "text": "每次有人因緊急情況打電話，那張表就會建立一列。我設法拿到了整整一年的份。",
+    "note": "reel school-prologue, beat 3/4 · the line itself · speaker Detective Reyes",
+    "rev": "8ed1533aba2e"
+  },
+  {
+    "id": "S1-room",
+    "field": "subject",
+    "source": "WHAT HAPPENED",
+    "text": "事發經過",
+    "note": "reel school-prologue, beat 3/4 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "1e3455c3f4b8"
+  },
+  {
+    "id": "S1-handoff",
+    "field": "name",
+    "source": "Detective Reyes",
+    "text": "雷耶斯警探",
+    "note": "reel school-prologue, beat 4/4 · the byline · speaker Detective Reyes",
+    "rev": "43c2841a616c"
+  },
+  {
+    "id": "S1-handoff",
+    "field": "text",
+    "source": "One of those calls about the college was made before the first witness saw the fire start. Let's find who made that call.",
+    "text": "那些關於學校的電話中，有一通是在第一位目擊者看到起火前打來的。我們來找出是誰打了那通電話。",
+    "note": "reel school-prologue, beat 4/4 · the line itself · speaker Detective Reyes",
+    "rev": "8d44eb340b6e"
+  },
+  {
+    "id": "S1-handoff",
+    "field": "subject",
+    "source": "WHAT TO DO NEXT",
+    "text": "下一步",
+    "note": "reel school-prologue, beat 4/4 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "9cdf97745e26"
+  }
+]

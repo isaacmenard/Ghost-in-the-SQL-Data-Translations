@@ -42,10 +42,10 @@
   {
     "id": "K1-room",
     "field": "text",
-    "source": "So it was the `Lodge`. Somebody was in it at 20:58.",
-    "text": "Значит, сторожка (`Lodge`). В 20:58 там кто-то был.",
+    "source": "You found it! The `Lodge`! Let's find who was there at 20:58.",
+    "text": "Есть! Сторожка (`Lodge`)! Давай выясним, кто был там в 20:58.",
     "note": "reel school-lodge-intro, beat 1/3 · the line itself · speaker Detective Reyes",
-    "rev": "d20415476d38"
+    "rev": "f31456ade59d"
   },
   {
     "id": "K1-room",
@@ -66,10 +66,10 @@
   {
     "id": "K1-doors",
     "field": "text",
-    "source": "There's a badge reader on every door. The school sent us every swipe since Monday.",
-    "text": "На каждой двери стоит считыватель пропусков. Школа прислала нам данные обо всех проходах с понедельника.",
+    "source": "There's a badge reader on every door. We will use it to know who made that call from that room.",
+    "text": "На каждой двери стоит считыватель пропусков. По нему мы узнаем, кто звонил из этой комнаты.",
     "note": "reel school-lodge-intro, beat 2/3 · the line itself · speaker Detective Reyes",
-    "rev": "9722d8928323"
+    "rev": "80a7c074276a"
   },
   {
     "id": "K1-doors",
@@ -90,10 +90,10 @@
   {
     "id": "K1-handoff",
     "field": "text",
-    "source": "Find who was in there. A name, and the time they went in.",
-    "text": "Найди, кто был внутри. Имя и время входа.",
+    "source": "Find and tell me who was there. This time, I want a name.",
+    "text": "Найди и скажи мне, кто там был. На этот раз мне нужно имя.",
     "note": "reel school-lodge-intro, beat 3/3 · the line itself · speaker Detective Reyes",
-    "rev": "e42900a0a6f2"
+    "rev": "e537fcf6ca7a"
   },
   {
     "id": "K1-handoff",

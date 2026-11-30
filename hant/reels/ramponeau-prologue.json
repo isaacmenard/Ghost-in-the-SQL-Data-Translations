@@ -1,0 +1,154 @@
+[
+  {
+    "id": "",
+    "field": "chapter",
+    "source": "Standalone",
+    "text": "獨立調查",
+    "note": "reel ramponeau-prologue · the chapter head, top left · chapter: Standalone",
+    "rev": "c697bed3453e"
+  },
+  {
+    "id": "",
+    "field": "subject",
+    "source": "RUE RAMPONEAU",
+    "text": "RUE RAMPONEAU",
+    "note": "reel ramponeau-prologue · the line beside the chapter head · chapter: Standalone",
+    "rev": "832ad82ec09a"
+  },
+  {
+    "id": "table",
+    "field": "meta",
+    "source": "5,408 ROWS · 7 COLUMNS",
+    "text": "5,408列 · 7個欄位",
+    "note": "reel ramponeau-prologue · the words around the figures of the validations set piece · chapter: Standalone",
+    "rev": "d8ede74474fc"
+  },
+  {
+    "id": "table",
+    "field": "more",
+    "source": "… 5,404 more rows, and 1 more column",
+    "text": "…還有5,404列和1個欄位",
+    "note": "reel ramponeau-prologue · what the validations sample leaves out · chapter: Standalone",
+    "rev": "1a7dcea5b317"
+  },
+  {
+    "id": "R1-hallway",
+    "field": "name",
+    "source": "Detective Reyes",
+    "text": "雷耶斯警探",
+    "note": "reel ramponeau-prologue, beat 1/5 · the byline · speaker Detective Reyes",
+    "rev": "43c2841a616c"
+  },
+  {
+    "id": "R1-hallway",
+    "field": "text",
+    "source": "Friday night, rue Ramponeau in Paris. A man pushes a woman aged 71 to the floor in her entrance hall to steal her handbag.",
+    "text": "星期五晚上，巴黎rue Ramponeau。一名男子在她的一樓門廳把一位71歲的婦女推倒在地，以偷走她的手提包。",
+    "note": "reel ramponeau-prologue, beat 1/5 · the line itself · speaker Detective Reyes",
+    "rev": "fb639ac0ab15"
+  },
+  {
+    "id": "R1-hallway",
+    "field": "subject",
+    "source": "WHAT HAPPENED",
+    "text": "事發經過",
+    "note": "reel ramponeau-prologue, beat 1/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "1e3455c3f4b8"
+  },
+  {
+    "id": "R2-ticket",
+    "field": "name",
+    "source": "Detective Reyes",
+    "text": "雷耶斯警探",
+    "note": "reel ramponeau-prologue, beat 2/5 · the byline · speaker Detective Reyes",
+    "rev": "43c2841a616c"
+  },
+  {
+    "id": "R2-ticket",
+    "field": "text",
+    "source": "But during the attack, he dropped a very promising piece of evidence on the floor: a metro ticket.",
+    "text": "但在襲擊期間，他把一件非常有希望的證物掉在地板上：一張地鐵車票。",
+    "note": "reel ramponeau-prologue, beat 2/5 · the line itself · speaker Detective Reyes",
+    "rev": "fde04c5f4243"
+  },
+  {
+    "id": "R2-ticket",
+    "field": "subject",
+    "source": "WHAT HAPPENED",
+    "text": "事發經過",
+    "note": "reel ramponeau-prologue, beat 2/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "1e3455c3f4b8"
+  },
+  {
+    "id": "R3-network",
+    "field": "name",
+    "source": "Detective Reyes",
+    "text": "雷耶斯警探",
+    "note": "reel ramponeau-prologue, beat 3/5 · the byline · speaker Detective Reyes",
+    "rev": "43c2841a616c"
+  },
+  {
+    "id": "R3-network",
+    "field": "text",
+    "source": "I managed to get you the records of the metro tickets on all 7 lines.",
+    "text": "我幫你調到了全部7條路線的地鐵票紀錄。",
+    "note": "reel ramponeau-prologue, beat 3/5 · the line itself · speaker Detective Reyes",
+    "rev": "73d91bb1f633"
+  },
+  {
+    "id": "R3-network",
+    "field": "subject",
+    "source": "WHAT THE NETWORK WROTE DOWN",
+    "text": "路網記下的內容",
+    "note": "reel ramponeau-prologue, beat 3/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "cf071dce8c91"
+  },
+  {
+    "id": "R4-book",
+    "field": "name",
+    "source": "Detective Reyes",
+    "text": "雷耶斯警探",
+    "note": "reel ramponeau-prologue, beat 4/5 · the byline · speaker Detective Reyes",
+    "rev": "43c2841a616c"
+  },
+  {
+    "id": "R4-book",
+    "field": "text",
+    "source": "One row each time a ticket goes through a gate.",
+    "text": "車票每通過一次閘門就有一列。",
+    "note": "reel ramponeau-prologue, beat 4/5 · the line itself · speaker Detective Reyes",
+    "rev": "6faf1ba124d7"
+  },
+  {
+    "id": "R4-book",
+    "field": "subject",
+    "source": "WHAT THE NETWORK WROTE DOWN",
+    "text": "路網記下的內容",
+    "note": "reel ramponeau-prologue, beat 4/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "cf071dce8c91"
+  },
+  {
+    "id": "R6-handoff",
+    "field": "name",
+    "source": "Detective Reyes",
+    "text": "雷耶斯警探",
+    "note": "reel ramponeau-prologue, beat 5/5 · the byline · speaker Detective Reyes",
+    "rev": "43c2841a616c"
+  },
+  {
+    "id": "R6-handoff",
+    "field": "text",
+    "source": "From that ticket, find out who the attacker is.",
+    "text": "從那張車票，查出襲擊者是誰。",
+    "note": "reel ramponeau-prologue, beat 5/5 · the line itself · speaker Detective Reyes",
+    "rev": "4820035cb814"
+  },
+  {
+    "id": "R6-handoff",
+    "field": "subject",
+    "source": "WHO YOU ARE LOOKING AT",
+    "text": "你在看的人",
+    "note": "reel ramponeau-prologue, beat 5/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "ffd11392eaf6"
+  }
+]

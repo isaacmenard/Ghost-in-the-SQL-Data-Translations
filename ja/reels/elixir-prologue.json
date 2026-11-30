@@ -42,10 +42,10 @@
   {
     "id": "E1-fire",
     "field": "text",
-    "source": "October 2026, Paris. A fire destroyed the private greenhouses of Odile Vernet, in Auteuil. She was a plant scientist.",
-    "text": "2026年10月、パリ。Auteuilで火事があり、Odile Vernetの私設温室が焼け落ちた。彼女は植物学者だった。",
+    "source": "On 21 October 2026, a fire destroyed the private greenhouses of Odile Vernet and killed her. She was a famous, very talented plant scientist.",
+    "text": "2026年10月21日、火災がOdile Vernetの個人温室を破壊し、彼女を死に至らしめた。彼女は高名で、非常に才能ある植物学者だった。",
     "note": "reel elixir-prologue, beat 1/8 · the line itself · speaker Detective Reyes",
-    "rev": "0d77aff6b5f8"
+    "rev": "5d65827f670c"
   },
   {
     "id": "E1-fire",
@@ -90,10 +90,10 @@
   {
     "id": "E1-elixir",
     "field": "text",
-    "source": "Her work was Elixir V, a medicine. It wasn't ready yet, but it was very promising.",
-    "text": "彼女の研究はElixir Vという薬だった。まだ完成していなかったが、かなり有望だった。",
+    "source": "She worked on Elixir V, a promising medicine, but still in the prototyping phase.",
+    "text": "彼女は有望な薬であるElixir Vに取り組んでいたが、まだ試作段階にあった。",
     "note": "reel elixir-prologue, beat 3/8 · the line itself · speaker Detective Reyes",
-    "rev": "f2d47e4ad04e"
+    "rev": "c493a554cbeb"
   },
   {
     "id": "E1-elixir",
@@ -162,10 +162,10 @@
   {
     "id": "E1-left",
     "field": "text",
-    "source": "What's left: this bottle. A lab tested it for us.",
-    "text": "残ったのはこの瓶だ。検査機関が調べた。",
+    "source": "But scientists weren't able to find how she made it. They found only one intact bottle and some documents. A lab tested the bottle and got some indications of how the Elixir was made.",
+    "text": "だが科学者たちは、彼女がどうやってそれを作ったのかを見つけられなかった。彼らは無傷の瓶1本といくつかの書類だけを見つけた。研究所がその瓶を検査し、そのElixirがどう作られたかに関するいくつかの手がかりを得た。",
     "note": "reel elixir-prologue, beat 6/8 · the line itself · speaker Detective Reyes",
-    "rev": "dbefa7e7ffc2"
+    "rev": "ca9cdaff784e"
   },
   {
     "id": "E1-left",
@@ -186,10 +186,10 @@
   {
     "id": "E1-table",
     "field": "text",
-    "source": "The fire started on the bench where the bottle stood, so it's evidence. Her foundation sent us every flower she tested: `flowers`.",
-    "text": "火元は瓶が置いてあった作業台だ。だからこの瓶は証拠品だ。彼女の財団が、試した花をすべて送ってきた。`flowers`だ。",
+    "source": "Also, her foundation sent us every flower she tested, in the `flowers` database.",
+    "text": "さらに彼女の財団が、彼女が試した花をすべて`flowers`データベースに入れて送ってきた。",
     "note": "reel elixir-prologue, beat 7/8 · the line itself · speaker Detective Reyes",
-    "rev": "02792b8b7385"
+    "rev": "1a8ee6f6b357"
   },
   {
     "id": "E1-table",
@@ -210,10 +210,10 @@
   {
     "id": "E1-order",
     "field": "text",
-    "source": "1 row per flower, with its lab figures. Find the 3 she used. Her work's too important to lose.",
-    "text": "花1つにつき1行、分析値つきだ。彼女が使った3種の花を見つけろ。彼女の研究を失うわけにはいかない。",
+    "source": "Find the 3 flowers she used to make the Elixir. Her work's too important to be lost.",
+    "text": "彼女がそのElixirを作るために使った3種の花を見つけろ。彼女の研究は、失われるには重要すぎる。",
     "note": "reel elixir-prologue, beat 8/8 · the line itself · speaker Detective Reyes",
-    "rev": "831e7ac475af"
+    "rev": "7e8311990864"
   },
   {
     "id": "E1-order",

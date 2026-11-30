@@ -42,10 +42,10 @@
   {
     "id": "E1-fire",
     "field": "text",
-    "source": "October 2026, Paris. A fire destroyed the private greenhouses of Odile Vernet, in Auteuil. She was a plant scientist.",
-    "text": "Octobre 2026, Paris. Un incendie a détruit les serres privées d’Odile Vernet, à Auteuil. Elle était botaniste.",
+    "source": "On 21 October 2026, a fire destroyed the private greenhouses of Odile Vernet and killed her. She was a famous, very talented plant scientist.",
+    "text": "Le 21 octobre 2026, un incendie a détruit les serres privées d’Odile Vernet et l’a tuée. C’était une botaniste célèbre et très talentueuse.",
     "note": "reel elixir-prologue, beat 1/8 · the line itself · speaker Detective Reyes",
-    "rev": "0d77aff6b5f8"
+    "rev": "5d65827f670c"
   },
   {
     "id": "E1-fire",
@@ -90,10 +90,10 @@
   {
     "id": "E1-elixir",
     "field": "text",
-    "source": "Her work was Elixir V, a medicine. It wasn't ready yet, but it was very promising.",
-    "text": "Son travail, c’était l’Elixir V, un médicament. Pas encore prêt, mais très prometteur.",
+    "source": "She worked on Elixir V, a promising medicine, but still in the prototyping phase.",
+    "text": "Elle travaillait sur l’Elixir V, un médicament prometteur, mais encore au stade de prototype.",
     "note": "reel elixir-prologue, beat 3/8 · the line itself · speaker Detective Reyes",
-    "rev": "f2d47e4ad04e"
+    "rev": "c493a554cbeb"
   },
   {
     "id": "E1-elixir",
@@ -162,10 +162,10 @@
   {
     "id": "E1-left",
     "field": "text",
-    "source": "What's left: this bottle. A lab tested it for us.",
-    "text": "Ce qui reste : ce flacon. Un labo l’a analysé pour nous.",
+    "source": "But scientists weren't able to find how she made it. They found only one intact bottle and some documents. A lab tested the bottle and got some indications of how the Elixir was made.",
+    "text": "Mais les scientifiques n’ont pas réussi à trouver comment elle l’avait fabriqué. Ils n’ont trouvé qu’un flacon intact et quelques documents. Un labo a analysé le flacon et a obtenu quelques indications sur la façon dont l’Elixir était fabriqué.",
     "note": "reel elixir-prologue, beat 6/8 · the line itself · speaker Detective Reyes",
-    "rev": "dbefa7e7ffc2"
+    "rev": "ca9cdaff784e"
   },
   {
     "id": "E1-left",
@@ -186,10 +186,10 @@
   {
     "id": "E1-table",
     "field": "text",
-    "source": "The fire started on the bench where the bottle stood, so it's evidence. Her foundation sent us every flower she tested: `flowers`.",
-    "text": "Le feu est parti de l’établi où se trouvait le flacon, alors c’est une pièce à conviction. Sa fondation nous a envoyé chaque fleur qu’elle a testée : `flowers`.",
+    "source": "Also, her foundation sent us every flower she tested, in the `flowers` database.",
+    "text": "Et puis, sa fondation nous a envoyé chaque fleur qu’elle a testée, dans la base de données `flowers`.",
     "note": "reel elixir-prologue, beat 7/8 · the line itself · speaker Detective Reyes",
-    "rev": "02792b8b7385"
+    "rev": "1a8ee6f6b357"
   },
   {
     "id": "E1-table",
@@ -210,10 +210,10 @@
   {
     "id": "E1-order",
     "field": "text",
-    "source": "1 row per flower, with its lab figures. Find the 3 she used. Her work's too important to lose.",
-    "text": "1 ligne par fleur, avec ses mesures de labo. Trouve les 3 fleurs qu’elle a utilisées. Son travail est trop important pour qu’on le perde.",
+    "source": "Find the 3 flowers she used to make the Elixir. Her work's too important to be lost.",
+    "text": "Trouve les 3 fleurs qu’elle a utilisées pour fabriquer l’Elixir. Son travail est trop important pour être perdu.",
     "note": "reel elixir-prologue, beat 8/8 · the line itself · speaker Detective Reyes",
-    "rev": "831e7ac475af"
+    "rev": "7e8311990864"
   },
   {
     "id": "E1-order",

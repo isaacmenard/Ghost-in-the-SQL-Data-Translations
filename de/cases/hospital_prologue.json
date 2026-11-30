@@ -25,19 +25,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "Before the door log: 3 attacks in one week, and the table that recorded every badge.",
-    "text": "Vor dem Türprotokoll: 3 Angriffe in einer Woche und die Tabelle, die jeden Ausweis erfasste.",
-    "note": "dossier \"Three Back Rooms\" · the dossier's own summary",
-    "rev": "e6d645f9f364"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "1 minute, no typing. Reyes names the 3 attacks and hands over the door log.",
-    "text": "1 Minute, ohne Tippen. Reyes nennt die 3 Angriffe und übergibt das Türprotokoll.",
+    "source": "Before the door log: 3 attacks in one week, and the table that recorded every badge.\n\n1 minute, no typing. Reyes names the 3 attacks and hands over the door log.",
+    "text": "Vor dem Türprotokoll: 3 Angriffe in einer Woche und die Tabelle, die jeden Ausweis erfasste.\n\n1 Minute, ohne Tippen. Reyes nennt die 3 Angriffe und übergibt das Türprotokoll.",
     "note": "dossier \"Three Back Rooms\" · the dossier's own pitchMarkdown",
-    "rev": "a66c5b21350d"
+    "rev": "bf84b908ab60"
   },
   {
     "id": "newsletter",

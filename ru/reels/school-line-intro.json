@@ -42,10 +42,10 @@
   {
     "id": "L1-call",
     "field": "text",
-    "source": "LINE 4417. I can't send a police car to a line number.",
-    "text": "LINE 4417. Я не могу отправить машину по номеру линии.",
+    "source": "LINE 4417. Unfortunately, I can't send a police car to a line number. We need something more precise.",
+    "text": "LINE 4417. К сожалению, я не могу отправить патрульную машину на номер линии. Нужно что-то поточнее.",
     "note": "reel school-line-intro, beat 1/3 · the line itself · speaker Detective Reyes",
-    "rev": "c3c6a1fb36fa"
+    "rev": "17ca5d61b84d"
   },
   {
     "id": "L1-call",
@@ -66,10 +66,10 @@
   {
     "id": "L1-register",
     "field": "text",
-    "source": "The telephone company sent us its register. Every line it bills, and the room its telephone is in.",
-    "text": "Телефонная компания прислала нам реестр. В нём каждая линия, по которой она выставляет счета, и помещение, где стоит телефон.",
+    "source": "The telephone company sent us its table. We should be able to match the line number with its subscriber.",
+    "text": "Телефонная компания прислала нам свою таблицу. По ней мы сможем сопоставить номер линии с абонентом.",
     "note": "reel school-line-intro, beat 2/3 · the line itself · speaker Detective Reyes",
-    "rev": "6107ecfad4f1"
+    "rev": "86654de7e8ed"
   },
   {
     "id": "L1-register",
@@ -90,10 +90,10 @@
   {
     "id": "L1-handoff",
     "field": "text",
-    "source": "Match the register to the calls. I want the room each call was made from.",
-    "text": "Сопоставь реестр со звонками. Мне нужно знать, из какого помещения был сделан каждый звонок.",
+    "source": "First, try to make a query that matches the line number with its subscriber. Because these are business numbers, we also have the room.",
+    "text": "Сначала попробуй написать запрос, который сопоставит номер линии с абонентом. Номера служебные, поэтому у нас есть и комната.",
     "note": "reel school-line-intro, beat 3/3 · the line itself · speaker Detective Reyes",
-    "rev": "9f3636987c2a"
+    "rev": "4276ce23cd0e"
   },
   {
     "id": "L1-handoff",

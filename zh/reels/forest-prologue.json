@@ -1,0 +1,170 @@
+[
+  {
+    "id": "",
+    "field": "chapter",
+    "source": "Standalone",
+    "text": "独立案件",
+    "note": "reel forest-prologue · the chapter head, top left · chapter: Standalone",
+    "rev": "c697bed3453e"
+  },
+  {
+    "id": "",
+    "field": "subject",
+    "source": "FONTAINEBLEAU",
+    "text": "枫丹白露",
+    "note": "reel forest-prologue · the line beside the chapter head · chapter: Standalone",
+    "rev": "e89f9f6e6709"
+  },
+  {
+    "id": "table",
+    "field": "meta",
+    "source": "151 ROWS · 10 COLUMNS",
+    "text": "151行·10列",
+    "note": "reel forest-prologue · the words around the figures of the forest_fires set piece · chapter: Standalone",
+    "rev": "f8cc193e4d39"
+  },
+  {
+    "id": "table",
+    "field": "more",
+    "source": "… 149 more rows, and 4 more columns",
+    "text": "…还有149行，以及另外4列",
+    "note": "reel forest-prologue · what the forest_fires sample leaves out · chapter: Standalone",
+    "rev": "8de48b26846c"
+  },
+  {
+    "id": "second",
+    "field": "meta",
+    "source": "40,948 ROWS · 7 COLUMNS",
+    "text": "40,948行·7列",
+    "note": "reel forest-prologue · the second set piece (plate_reads) · chapter: Standalone",
+    "rev": "58f513d42d2f"
+  },
+  {
+    "id": "second",
+    "field": "more",
+    "source": "… 40,946 more rows, and 2 more columns",
+    "text": "…还有40,946行，以及另外2列",
+    "note": "reel forest-prologue · what the second sample leaves out · chapter: Standalone",
+    "rev": "16a0f7494981"
+  },
+  {
+    "id": "F1-burn",
+    "field": "name",
+    "source": "Detective Reyes",
+    "text": "雷耶斯警探",
+    "note": "reel forest-prologue, beat 1/5 · the byline · speaker Detective Reyes",
+    "rev": "43c2841a616c"
+  },
+  {
+    "id": "F1-burn",
+    "field": "text",
+    "source": "Last night, a fire burnt 5 km of a private forest of Christmas trees. It was insured by Okonjo Insurance again.",
+    "text": "昨晚，一场火灾烧毁了5公里的私人圣诞树林。它再次由Okonjo Insurance承保。",
+    "note": "reel forest-prologue, beat 1/5 · the line itself · speaker Detective Reyes",
+    "rev": "29826bbc93a8"
+  },
+  {
+    "id": "F1-burn",
+    "field": "subject",
+    "source": "FONTAINEBLEAU",
+    "text": "枫丹白露",
+    "note": "reel forest-prologue, beat 1/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "e89f9f6e6709"
+  },
+  {
+    "id": "F1-series",
+    "field": "name",
+    "source": "Detective Reyes",
+    "text": "雷耶斯警探",
+    "note": "reel forest-prologue, beat 2/5 · the byline · speaker Detective Reyes",
+    "rev": "43c2841a616c"
+  },
+  {
+    "id": "F1-series",
+    "field": "text",
+    "source": "But it's not the first one. Since May, the forest office has found fire after fire. A lot of them are criminal.",
+    "text": "但这并不是第一起。自5月以来，森林管理处发现了一场又一场火灾。其中许多是犯罪性的。",
+    "note": "reel forest-prologue, beat 2/5 · the line itself · speaker Detective Reyes",
+    "rev": "2821d2d814a1"
+  },
+  {
+    "id": "F1-series",
+    "field": "subject",
+    "source": "FONTAINEBLEAU",
+    "text": "枫丹白露",
+    "note": "reel forest-prologue, beat 2/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "e89f9f6e6709"
+  },
+  {
+    "id": "F1-cells",
+    "field": "name",
+    "source": "Detective Reyes",
+    "text": "雷耶斯警探",
+    "note": "reel forest-prologue, beat 3/5 · the byline · speaker Detective Reyes",
+    "rev": "43c2841a616c"
+  },
+  {
+    "id": "F1-cells",
+    "field": "text",
+    "source": "On this map, you can see which squares of the forest burnt.",
+    "text": "在这张地图上，你可以看到森林的哪些方格被烧毁了。",
+    "note": "reel forest-prologue, beat 3/5 · the line itself · speaker Detective Reyes",
+    "rev": "32f26f3c3067"
+  },
+  {
+    "id": "F1-cells",
+    "field": "subject",
+    "source": "FONTAINEBLEAU",
+    "text": "枫丹白露",
+    "note": "reel forest-prologue, beat 3/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "e89f9f6e6709"
+  },
+  {
+    "id": "F1-plates",
+    "field": "name",
+    "source": "Detective Reyes",
+    "text": "雷耶斯警探",
+    "note": "reel forest-prologue, beat 4/5 · the byline · speaker Detective Reyes",
+    "rev": "43c2841a616c"
+  },
+  {
+    "id": "F1-plates",
+    "field": "text",
+    "source": "We have cameras that read every plate. They are at the car parks and on the main roads.",
+    "text": "我们有读取每张车牌的摄像头。它们在停车场和主干道上。",
+    "note": "reel forest-prologue, beat 4/5 · the line itself · speaker Detective Reyes",
+    "rev": "d9bba47f392a"
+  },
+  {
+    "id": "F1-plates",
+    "field": "subject",
+    "source": "THE CAR PARKS",
+    "text": "停车场",
+    "note": "reel forest-prologue, beat 4/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "971af6aa8a3b"
+  },
+  {
+    "id": "F1-end",
+    "field": "name",
+    "source": "Detective Reyes",
+    "text": "雷耶斯警探",
+    "note": "reel forest-prologue, beat 5/5 · the byline · speaker Detective Reyes",
+    "rev": "43c2841a616c"
+  },
+  {
+    "id": "F1-end",
+    "field": "text",
+    "source": "Find who could have set these criminal fires.",
+    "text": "找出谁可能引发了这些犯罪火灾。",
+    "note": "reel forest-prologue, beat 5/5 · the line itself · speaker Detective Reyes",
+    "rev": "0d152268d589"
+  },
+  {
+    "id": "F1-end",
+    "field": "subject",
+    "source": "THE CAR PARKS",
+    "text": "停车场",
+    "note": "reel forest-prologue, beat 5/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "971af6aa8a3b"
+  }
+]

@@ -22,17 +22,10 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "text": "Before the table: 6 robberies, and the table of every bank in Paris.",
-    "note": "dossier \"Six Banks\" · the dossier's own summary",
-    "rev": "597d995fdb57"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "text": "1 minute, no typing. Reyes names the 6 robberies and hands over the bank table.",
+    "text": "Before the table: 6 robberies, and the table of every bank in Paris.\n\n1 minute, no typing. Reyes names the 6 robberies and hands over the bank table.",
     "note": "dossier \"Six Banks\" · the dossier's own pitchMarkdown",
-    "rev": "bde374207a1b"
+    "rev": "c327d8b9da0d"
   },
   {
     "id": "newsletter",

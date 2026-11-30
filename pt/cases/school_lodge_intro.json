@@ -25,19 +25,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "Between stage 1.2 and stage 1.3. The `Lodge` at 20:58, and every badge swipe of that week.",
-    "text": "Entre a etapa 1.2 e a etapa 1.3. A sala do zelador (`Lodge`) às 20:58 e todas as passagens de crachá daquela semana.",
-    "note": "dossier \"Who Went In\" · the dossier's own summary",
-    "rev": "201149a19feb"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "30 seconds, no typing. Reyes says what the second stage found and what to find next.",
-    "text": "30 segundos, sem tocar no teclado. Reyes diz o que a segunda etapa revelou e o que procurar em seguida.",
+    "source": "Between stage 1.2 and stage 1.3. The `Lodge` at 20:58, and every badge swipe of that week.\n\n30 seconds, no typing. Reyes says what the second stage found and what to find next.",
+    "text": "Entre a etapa 1.2 e a etapa 1.3. A sala do zelador (`Lodge`) às 20:58 e todas as passagens de crachá daquela semana.\n\n30 segundos, sem tocar no teclado. Reyes diz o que a segunda etapa revelou e o que procurar em seguida.",
     "note": "dossier \"Who Went In\" · the dossier's own pitchMarkdown",
-    "rev": "817b9e5ab226"
+    "rev": "ef622c376ad1"
   },
   {
     "id": "newsletter",

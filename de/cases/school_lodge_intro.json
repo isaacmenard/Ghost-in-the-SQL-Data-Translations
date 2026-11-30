@@ -25,19 +25,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "Between stage 1.2 and stage 1.3. The `Lodge` at 20:58, and every badge swipe of that week.",
-    "text": "Zwischen Stufe 1.2 und Stufe 1.3. Die Hausmeisterloge (`Lodge`) um 20:58 und jede Ausweisbuchung dieser Woche.",
-    "note": "dossier \"Who Went In\" · the dossier's own summary",
-    "rev": "201149a19feb"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "30 seconds, no typing. Reyes says what the second stage found and what to find next.",
-    "text": "30 Sekunden, kein Tippen. Reyes sagt, was die zweite Stufe ergab und was als Nächstes zu finden ist.",
+    "source": "Between stage 1.2 and stage 1.3. The `Lodge` at 20:58, and every badge swipe of that week.\n\n30 seconds, no typing. Reyes says what the second stage found and what to find next.",
+    "text": "Zwischen Stufe 1.2 und Stufe 1.3. Die Hausmeisterloge (`Lodge`) um 20:58 und jede Ausweisbuchung dieser Woche.\n\n30 Sekunden, kein Tippen. Reyes sagt, was die zweite Stufe ergab und was als Nächstes zu finden ist.",
     "note": "dossier \"Who Went In\" · the dossier's own pitchMarkdown",
-    "rev": "817b9e5ab226"
+    "rev": "ef622c376ad1"
   },
   {
     "id": "newsletter",

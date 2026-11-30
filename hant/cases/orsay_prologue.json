@@ -1,0 +1,74 @@
+[
+  {
+    "id": "",
+    "field": "title",
+    "source": "An Empty Case",
+    "text": "空展示櫃",
+    "note": "dossier \"An Empty Case\" · the dossier's own title",
+    "rev": "5c4c00447911"
+  },
+  {
+    "id": "",
+    "field": "arcTitle",
+    "source": "The Orsay Crown",
+    "text": "Orsay王冠",
+    "note": "dossier \"An Empty Case\" · the dossier's own arcTitle",
+    "rev": "5403d597b07d"
+  },
+  {
+    "id": "",
+    "field": "partLabel",
+    "source": "PROLOGUE",
+    "text": "序幕",
+    "note": "dossier \"An Empty Case\" · the dossier's own partLabel",
+    "rev": "186d5f51dbfd"
+  },
+  {
+    "id": "",
+    "field": "pitchMarkdown",
+    "source": "Before the badge log: a crown gone from the `Reserve`. Then the table that recorded every badge.\n\n1 minute, no typing. Reyes names the crown, the hours and the door, and hands over the badge log.",
+    "text": "在門禁卡紀錄之前：庫房（`Reserve`）少了一頂王冠。接著是記錄每張門禁卡的資料表。\n\n1分鐘，不按鍵盤。雷耶斯說出王冠、時間和門，並交出門禁卡紀錄。",
+    "note": "dossier \"An Empty Case\" · the dossier's own pitchMarkdown",
+    "rev": "0626dcb47578"
+  },
+  {
+    "id": "newsletter",
+    "field": "date",
+    "source": "NOVEMBER 19, 2026",
+    "text": "2026年11月19日",
+    "note": "dossier \"An Empty Case\" · the gazette's date",
+    "rev": "001ce02fbaf1"
+  },
+  {
+    "id": "newsletter",
+    "field": "headline",
+    "source": "An Empty Case",
+    "text": "空展示櫃",
+    "note": "dossier \"An Empty Case\" · the gazette's headline",
+    "rev": "5c4c00447911"
+  },
+  {
+    "id": "newsletter",
+    "field": "subheadline",
+    "source": "Musee d'Orsay",
+    "text": "Musee d'Orsay",
+    "note": "dossier \"An Empty Case\" · the gazette's subheadline",
+    "rev": "50d93856fa86"
+  },
+  {
+    "id": "steps[orsay-prologue-watched]",
+    "field": "title",
+    "source": "Prologue",
+    "text": "序幕",
+    "note": "dossier \"An Empty Case\" · checkpoint 1/1 \"Prologue\" — title",
+    "rev": "eb7f661e0d35"
+  },
+  {
+    "id": "steps[orsay-prologue-watched]",
+    "field": "instructions",
+    "source": "Watch the briefing.",
+    "text": "看簡報。",
+    "note": "dossier \"An Empty Case\" · checkpoint 1/1 \"Prologue\" — instructions",
+    "rev": "addbdc1e1f91"
+  }
+]

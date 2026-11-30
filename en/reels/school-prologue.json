@@ -37,9 +37,9 @@
   {
     "id": "S1-fire",
     "field": "text",
-    "text": "14 October. The science wing of College Jean Moulin burned down.",
+    "text": "On 14 October, the science wing of College Jean Moulin burned. We're almost sure it was criminal.",
     "note": "reel school-prologue, beat 1/4 · the line itself · speaker Detective Reyes",
-    "rev": "c8512005446e"
+    "rev": "ea56d4fbf212"
   },
   {
     "id": "S1-fire",
@@ -58,9 +58,9 @@
   {
     "id": "S1-unit",
     "field": "text",
-    "text": "We're the crime unit, at La Défense. The city sends us its records.",
+    "text": "We are the Paris detective team at La Défense. That's why we got this case.",
     "note": "reel school-prologue, beat 2/4 · the line itself · speaker Detective Reyes",
-    "rev": "55bb10fc0a48"
+    "rev": "a8a37da8ff94"
   },
   {
     "id": "S1-unit",
@@ -79,9 +79,9 @@
   {
     "id": "S1-room",
     "field": "text",
-    "text": "Everything the switchboard passed on to us is a row in that database. A whole year.",
+    "text": "Every time someone calls for an emergency, a row is created in that table. I managed to get a whole year.",
     "note": "reel school-prologue, beat 3/4 · the line itself · speaker Detective Reyes",
-    "rev": "bd38de9404db"
+    "rev": "8ed1533aba2e"
   },
   {
     "id": "S1-room",
@@ -100,9 +100,9 @@
   {
     "id": "S1-handoff",
     "field": "text",
-    "text": "One of those calls came in before the first witness saw the fire. Find it.",
+    "text": "One of those calls about the college was made before the first witness saw the fire start. Let's find who made that call.",
     "note": "reel school-prologue, beat 4/4 · the line itself · speaker Detective Reyes",
-    "rev": "f3982930976f"
+    "rev": "8d44eb340b6e"
   },
   {
     "id": "S1-handoff",

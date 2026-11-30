@@ -25,19 +25,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "Between stage 1.1 and stage 1.2. The call from LINE 4417, and the register of telephone lines.",
-    "text": "Entre a etapa 1.1 e a etapa 1.2. A chamada da LINE 4417 e o registro de linhas telefônicas.",
-    "note": "dossier \"Where It Came From\" · the dossier's own summary",
-    "rev": "3e00afe70b19"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "30 seconds, no typing. Reyes says what the first stage found and what to find next.",
-    "text": "30 segundos, sem tocar no teclado. Reyes diz o que a primeira etapa revelou e o que procurar em seguida.",
+    "source": "Between stage 1.1 and stage 1.2. The call from LINE 4417, and the register of telephone lines.\n\n30 seconds, no typing. Reyes says what the first stage found and what to find next.",
+    "text": "Entre a etapa 1.1 e a etapa 1.2. A chamada da LINE 4417 e o registro de linhas telefônicas.\n\n30 segundos, sem tocar no teclado. Reyes diz o que a primeira etapa revelou e o que procurar em seguida.",
     "note": "dossier \"Where It Came From\" · the dossier's own pitchMarkdown",
-    "rev": "7ad475fbe78e"
+    "rev": "6a2c991138d8"
   },
   {
     "id": "newsletter",

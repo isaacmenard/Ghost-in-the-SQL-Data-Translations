@@ -25,19 +25,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "Between stage 1.1 and stage 1.2. The call from LINE 4417, and the register of telephone lines.",
-    "text": "第1.1阶段与第1.2阶段之间。来自LINE 4417的电话，以及电话线路登记簿。",
-    "note": "dossier \"Where It Came From\" · the dossier's own summary",
-    "rev": "3e00afe70b19"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "30 seconds, no typing. Reyes says what the first stage found and what to find next.",
-    "text": "30秒，不用碰键盘。雷耶斯说明第1阶段查出了什么，接下来该找什么。",
+    "source": "Between stage 1.1 and stage 1.2. The call from LINE 4417, and the register of telephone lines.\n\n30 seconds, no typing. Reyes says what the first stage found and what to find next.",
+    "text": "第1.1阶段与第1.2阶段之间。来自LINE 4417的电话，以及电话线路登记簿。\n\n30秒，不用碰键盘。雷耶斯说明第1阶段查出了什么，接下来该找什么。",
     "note": "dossier \"Where It Came From\" · the dossier's own pitchMarkdown",
-    "rev": "7ad475fbe78e"
+    "rev": "6a2c991138d8"
   },
   {
     "id": "newsletter",

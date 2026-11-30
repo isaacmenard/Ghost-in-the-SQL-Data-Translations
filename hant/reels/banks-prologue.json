@@ -1,0 +1,178 @@
+[
+  {
+    "id": "",
+    "field": "chapter",
+    "source": "Standalone",
+    "text": "獨立調查",
+    "note": "reel banks-prologue · the chapter head, top left · chapter: Standalone",
+    "rev": "c697bed3453e"
+  },
+  {
+    "id": "",
+    "field": "subject",
+    "source": "6 BANKS",
+    "text": "6家銀行",
+    "note": "reel banks-prologue · the line beside the chapter head · chapter: Standalone",
+    "rev": "3c5002929acd"
+  },
+  {
+    "id": "table",
+    "field": "meta",
+    "source": "100 ROWS · 10 COLUMNS",
+    "text": "100列 · 10個欄位",
+    "note": "reel banks-prologue · the words around the figures of the banks set piece · chapter: Standalone",
+    "rev": "5bdf01e9a41f"
+  },
+  {
+    "id": "table",
+    "field": "more",
+    "source": "… 98 more rows, and 4 more columns",
+    "text": "…還有98列和4個欄位",
+    "note": "reel banks-prologue · what the banks sample leaves out · chapter: Standalone",
+    "rev": "2f3ebe74ad4e"
+  },
+  {
+    "id": "B1-six",
+    "field": "name",
+    "source": "Detective Reyes",
+    "text": "雷耶斯警探",
+    "note": "reel banks-prologue, beat 1/6 · the byline · speaker Detective Reyes",
+    "rev": "43c2841a616c"
+  },
+  {
+    "id": "B1-six",
+    "field": "text",
+    "source": "The police have already reported 6 banks robbed in Paris since June, by the same crew.\nEvery time from a white van. They don't stay more than 4 minutes inside each bank.",
+    "text": "警方已經通報，6月以來同一個集團在巴黎搶了6家銀行。\n每次都是從一輛白色廂型車下手。他們在每家銀行裡待不超過4分鐘。",
+    "note": "reel banks-prologue, beat 1/6 · the line itself · speaker Detective Reyes",
+    "rev": "5df72c501d5f"
+  },
+  {
+    "id": "B1-six",
+    "field": "subject",
+    "source": "6 BANKS",
+    "text": "6家銀行",
+    "note": "reel banks-prologue, beat 1/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "3c5002929acd"
+  },
+  {
+    "id": "B1-map",
+    "field": "name",
+    "source": "Detective Reyes",
+    "text": "雷耶斯警探",
+    "note": "reel banks-prologue, beat 2/6 · the byline · speaker Detective Reyes",
+    "rev": "43c2841a616c"
+  },
+  {
+    "id": "B1-map",
+    "field": "text",
+    "source": "Use `bank_id` to see all the banks in Paris and their data.",
+    "text": "用`bank_id`來看巴黎所有的銀行和它們的資料。",
+    "note": "reel banks-prologue, beat 2/6 · the line itself · speaker Detective Reyes",
+    "rev": "92dcd02a8597"
+  },
+  {
+    "id": "B1-map",
+    "field": "subject",
+    "source": "THE MAP",
+    "text": "地圖",
+    "note": "reel banks-prologue, beat 2/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "330a58d99dfb"
+  },
+  {
+    "id": "B1-zoom",
+    "field": "name",
+    "source": "Detective Reyes",
+    "text": "雷耶斯警探",
+    "note": "reel banks-prologue, beat 3/6 · the byline · speaker Detective Reyes",
+    "rev": "43c2841a616c"
+  },
+  {
+    "id": "B1-zoom",
+    "field": "text",
+    "source": "On the map, the crossed rings are the 6 they robbed.",
+    "text": "地圖上畫了叉的圓圈，就是他們搶過的6家。",
+    "note": "reel banks-prologue, beat 3/6 · the line itself · speaker Detective Reyes",
+    "rev": "e7af8a267211"
+  },
+  {
+    "id": "B1-zoom",
+    "field": "subject",
+    "source": "THE MAP",
+    "text": "地圖",
+    "note": "reel banks-prologue, beat 3/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "330a58d99dfb"
+  },
+  {
+    "id": "B1-group",
+    "field": "name",
+    "source": "Detective Reyes",
+    "text": "雷耶斯警探",
+    "note": "reel banks-prologue, beat 4/6 · the byline · speaker Detective Reyes",
+    "rev": "43c2841a616c"
+  },
+  {
+    "id": "B1-group",
+    "field": "text",
+    "source": "Using `GROUP BY` in SQL, you'll get 1 row per sector, and you'll be able to understand how they proceed to choose their banks.",
+    "text": "在SQL裡用`GROUP BY`，每個區域會拿到1列，你就能看出他們是怎麼挑銀行的。",
+    "note": "reel banks-prologue, beat 4/6 · the line itself · speaker Detective Reyes",
+    "rev": "77a42818363b"
+  },
+  {
+    "id": "B1-group",
+    "field": "subject",
+    "source": "EVERY BANK IN PARIS",
+    "text": "巴黎的所有銀行",
+    "note": "reel banks-prologue, beat 4/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "cf2d40902940"
+  },
+  {
+    "id": "B1-calc",
+    "field": "name",
+    "source": "Detective Reyes",
+    "text": "雷耶斯警探",
+    "note": "reel banks-prologue, beat 5/6 · the byline · speaker Detective Reyes",
+    "rev": "43c2841a616c"
+  },
+  {
+    "id": "B1-calc",
+    "field": "text",
+    "source": "Add `AVG` or `COUNT` to get the average or the number of lines inside a specific group.",
+    "text": "加上`AVG`或`COUNT`，就能拿到特定分組內的平均值或列數。",
+    "note": "reel banks-prologue, beat 5/6 · the line itself · speaker Detective Reyes",
+    "rev": "070e652fa293"
+  },
+  {
+    "id": "B1-calc",
+    "field": "subject",
+    "source": "EVERY BANK IN PARIS",
+    "text": "巴黎的所有銀行",
+    "note": "reel banks-prologue, beat 5/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "cf2d40902940"
+  },
+  {
+    "id": "B1-order",
+    "field": "name",
+    "source": "Detective Reyes",
+    "text": "雷耶斯警探",
+    "note": "reel banks-prologue, beat 6/6 · the byline · speaker Detective Reyes",
+    "rev": "43c2841a616c"
+  },
+  {
+    "id": "B1-order",
+    "field": "text",
+    "source": "Now, find their pattern, and find which bank they'll rob this Friday. Good luck!",
+    "text": "現在，找出他們的犯案手法，查出他們這個星期五要搶哪家銀行。祝你好運！",
+    "note": "reel banks-prologue, beat 6/6 · the line itself · speaker Detective Reyes",
+    "rev": "85c00cfd3eda"
+  },
+  {
+    "id": "B1-order",
+    "field": "subject",
+    "source": "EVERY BANK IN PARIS",
+    "text": "巴黎的所有銀行",
+    "note": "reel banks-prologue, beat 6/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "cf2d40902940"
+  }
+]

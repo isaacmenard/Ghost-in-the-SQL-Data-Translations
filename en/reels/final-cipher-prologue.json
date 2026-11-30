@@ -31,189 +31,147 @@
     "id": "F1-prison",
     "field": "name",
     "text": "Detective Reyes",
-    "note": "reel final-cipher-prologue, beat 1/9 · the byline · speaker Detective Reyes",
+    "note": "reel final-cipher-prologue, beat 1/7 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "F1-prison",
     "field": "text",
-    "text": "\"La Sante\" prison. The 3 men who robbed the banks have been here since 5 December.",
-    "note": "reel final-cipher-prologue, beat 1/9 · the line itself · speaker Detective Reyes",
-    "rev": "6cde3c0655a3"
+    "text": "In \"La Sante\" prison, we got news about the 3 men who robbed the banks. They have been there since 5 December. They won't talk, unfortunately.",
+    "note": "reel final-cipher-prologue, beat 1/7 · the line itself · speaker Detective Reyes",
+    "rev": "3ca05c91ac03"
   },
   {
     "id": "F1-prison",
     "field": "subject",
     "text": "LA SANTE",
-    "note": "reel final-cipher-prologue, beat 1/9 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "6d4fc7829b13"
-  },
-  {
-    "id": "F1-silent",
-    "field": "name",
-    "text": "Detective Reyes",
-    "note": "reel final-cipher-prologue, beat 2/9 · the byline · speaker Detective Reyes",
-    "rev": "43c2841a616c"
-  },
-  {
-    "id": "F1-silent",
-    "field": "text",
-    "text": "They won't talk.",
-    "note": "reel final-cipher-prologue, beat 2/9 · the line itself · speaker Detective Reyes",
-    "rev": "4e6f671106a4"
-  },
-  {
-    "id": "F1-silent",
-    "field": "subject",
-    "text": "LA SANTE",
-    "note": "reel final-cipher-prologue, beat 2/9 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "note": "reel final-cipher-prologue, beat 1/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "6d4fc7829b13"
   },
   {
     "id": "F1-phone",
     "field": "name",
     "text": "Detective Reyes",
-    "note": "reel final-cipher-prologue, beat 3/9 · the byline · speaker Detective Reyes",
+    "note": "reel final-cipher-prologue, beat 2/7 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "F1-phone",
     "field": "text",
-    "text": "But they had a Mutefone hidden in their cell. A guard found it on 6 December.",
-    "note": "reel final-cipher-prologue, beat 3/9 · the line itself · speaker Detective Reyes",
-    "rev": "200421cfb5db"
+    "text": "But they had a Mutefone hidden in their cell. A guard found it on 6 December, which changed everything.",
+    "note": "reel final-cipher-prologue, beat 2/7 · the line itself · speaker Detective Reyes",
+    "rev": "ce51bf1a2ef5"
   },
   {
     "id": "F1-phone",
     "field": "subject",
     "text": "THE CELL",
-    "note": "reel final-cipher-prologue, beat 3/9 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "note": "reel final-cipher-prologue, beat 2/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "c2176dcc201d"
   },
   {
     "id": "F1-left",
     "field": "name",
     "text": "Detective Reyes",
-    "note": "reel final-cipher-prologue, beat 4/9 · the byline · speaker Detective Reyes",
+    "note": "reel final-cipher-prologue, beat 3/7 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "F1-left",
     "field": "text",
-    "text": "We put it back. Now we read everything they send.",
-    "note": "reel final-cipher-prologue, beat 4/9 · the line itself · speaker Detective Reyes",
-    "rev": "7aa38bb3ad5c"
+    "text": "We scanned everything they sent and received, then we put the phone back. Now we read every new message, but it's encrypted.",
+    "note": "reel final-cipher-prologue, beat 3/7 · the line itself · speaker Detective Reyes",
+    "rev": "b1e074efddc1"
   },
   {
     "id": "F1-left",
     "field": "subject",
     "text": "THE CELL",
-    "note": "reel final-cipher-prologue, beat 4/9 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "c2176dcc201d"
-  },
-  {
-    "id": "F1-codes",
-    "field": "name",
-    "text": "Detective Reyes",
-    "note": "reel final-cipher-prologue, beat 5/9 · the byline · speaker Detective Reyes",
-    "rev": "43c2841a616c"
-  },
-  {
-    "id": "F1-codes",
-    "field": "text",
-    "text": "All coded. One number for each letter.",
-    "note": "reel final-cipher-prologue, beat 5/9 · the line itself · speaker Detective Reyes",
-    "rev": "c3feb2030e3a"
-  },
-  {
-    "id": "F1-codes",
-    "field": "subject",
-    "text": "THE CELL",
-    "note": "reel final-cipher-prologue, beat 5/9 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "note": "reel final-cipher-prologue, beat 3/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "c2176dcc201d"
   },
   {
     "id": "F1-leak",
     "field": "name",
     "text": "Detective Reyes",
-    "note": "reel final-cipher-prologue, beat 6/9 · the byline · speaker Detective Reyes",
+    "note": "reel final-cipher-prologue, beat 4/7 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "F1-leak",
     "field": "text",
-    "text": "But this morning, somebody leaked online how those codes work.",
-    "note": "reel final-cipher-prologue, beat 6/9 · the line itself · speaker Detective Reyes",
-    "rev": "fe3c18e88431"
+    "text": "But this morning, somebody leaked online how those codes work! It's still a bit difficult, but I know that you can manage to decrypt them.",
+    "note": "reel final-cipher-prologue, beat 4/7 · the line itself · speaker Detective Reyes",
+    "rev": "f787c3f9e6f1"
   },
   {
     "id": "F1-leak",
     "field": "subject",
     "text": "THE CELL",
-    "note": "reel final-cipher-prologue, beat 6/9 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "note": "reel final-cipher-prologue, beat 4/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "c2176dcc201d"
   },
   {
     "id": "F1-k",
     "field": "name",
     "text": "Detective Reyes",
-    "note": "reel final-cipher-prologue, beat 7/9 · the byline · speaker Detective Reyes",
+    "note": "reel final-cipher-prologue, beat 5/7 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "F1-k",
     "field": "text",
-    "text": "Most of the messages are with one contact.",
-    "note": "reel final-cipher-prologue, beat 7/9 · the line itself · speaker Detective Reyes",
-    "rev": "1ccbab1768b2"
+    "text": "The prison guards have already noticed that they mostly talk to one person.",
+    "note": "reel final-cipher-prologue, beat 5/7 · the line itself · speaker Detective Reyes",
+    "rev": "4eecf143d359"
   },
   {
     "id": "F1-k",
     "field": "subject",
     "text": "THE CELL",
-    "note": "reel final-cipher-prologue, beat 7/9 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "note": "reel final-cipher-prologue, beat 5/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "c2176dcc201d"
   },
   {
     "id": "F1-map",
     "field": "name",
     "text": "Detective Reyes",
-    "note": "reel final-cipher-prologue, beat 8/9 · the byline · speaker Detective Reyes",
+    "note": "reel final-cipher-prologue, beat 6/7 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "F1-map",
     "field": "text",
-    "text": "And a guard found this map in their cell today.",
-    "note": "reel final-cipher-prologue, beat 8/9 · the line itself · speaker Detective Reyes",
-    "rev": "fbc2e2fb924d"
+    "text": "Also, another guard found this map in their cell today.",
+    "note": "reel final-cipher-prologue, beat 6/7 · the line itself · speaker Detective Reyes",
+    "rev": "0311c65bb716"
   },
   {
     "id": "F1-map",
     "field": "subject",
     "text": "THE CELL",
-    "note": "reel final-cipher-prologue, beat 8/9 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "note": "reel final-cipher-prologue, beat 6/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "c2176dcc201d"
   },
   {
     "id": "F1-order",
     "field": "name",
     "text": "Detective Reyes",
-    "note": "reel final-cipher-prologue, beat 9/9 · the byline · speaker Detective Reyes",
+    "note": "reel final-cipher-prologue, beat 7/7 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "F1-order",
     "field": "text",
-    "text": "They're planning something. Find out what.",
-    "note": "reel final-cipher-prologue, beat 9/9 · the line itself · speaker Detective Reyes",
-    "rev": "cffdd647bab8"
+    "text": "They're planning something. Find out what and decrypt their messages.",
+    "note": "reel final-cipher-prologue, beat 7/7 · the line itself · speaker Detective Reyes",
+    "rev": "ed9188118e57"
   },
   {
     "id": "F1-order",
     "field": "subject",
     "text": "THE CELL",
-    "note": "reel final-cipher-prologue, beat 9/9 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "note": "reel final-cipher-prologue, beat 7/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "c2176dcc201d"
   }
 ]

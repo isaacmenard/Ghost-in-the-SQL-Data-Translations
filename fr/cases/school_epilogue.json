@@ -25,19 +25,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "After stage 3. The chain that led to Victor Pell, what he said, and one name.",
-    "text": "Après l’étape 3. La chaîne menant à Victor Pell, ce qu’il a dit et un nom.",
-    "note": "dossier \"Who Paid\" · the dossier's own summary",
-    "rev": "247102bd845a"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "1 minute, no typing. Reyes walks back through the 3 stages, then reads what Victor Pell said.",
-    "text": "1 minute, sans rien taper. Reyes retrace les 3 étapes, puis lit ce qu’a dit Victor Pell.",
+    "source": "After stage 3. The chain that led to Victor Pell, what he said, and one name.\n\n1 minute, no typing. Reyes walks back through the 3 stages, then reads what Victor Pell said.",
+    "text": "Après l’étape 3. La chaîne menant à Victor Pell, ce qu’il a dit et un nom.\n\n1 minute, sans rien taper. Reyes retrace les 3 étapes, puis lit ce qu’a dit Victor Pell.",
     "note": "dossier \"Who Paid\" · the dossier's own pitchMarkdown",
-    "rev": "2231f2f97b77"
+    "rev": "c961bcb87e88"
   },
   {
     "id": "newsletter",

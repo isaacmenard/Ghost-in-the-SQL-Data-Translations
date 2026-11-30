@@ -240,6 +240,22 @@
     "rev": "f79793d9716c"
   },
   {
+    "id": "CASE WHEN … THEN … END",
+    "field": "what",
+    "source": "A new column whose value depends on a condition. The first `WHEN` that holds gives the value. `ELSE` gives it for every other row.",
+    "text": "条件によって値が決まる新しい列。最初に条件を満たした`WHEN`が値を与える。それ以外のすべての行には`ELSE`が値を与える。",
+    "note": "the SQL reference card, entry `CASE WHEN … THEN … END` · what the clause does, in the player's terms · its example: SELECT column_1, column_2, CASE WHEN column_2 < 15 THEN 'small' ELSE 'big' END A…",
+    "rev": "c7360b2ea0cd"
+  },
+  {
+    "id": "CASE WHEN … THEN … END",
+    "field": "note",
+    "source": "5 rows, 1 new column. `CASE` stops at the first `WHEN` that holds, so write the narrow condition first. With no `ELSE`, a row that matches nothing gets an empty cell.",
+    "text": "5行、新しい1列。`CASE`は最初に条件を満たした`WHEN`で止まるため、狭い条件を先に書きます。`ELSE`がない場合、一致するものがない行は空のセルになります。",
+    "note": "the SQL reference card, entry `CASE WHEN … THEN … END` · the caveat under it · its example: SELECT column_1, column_2, CASE WHEN column_2 < 15 THEN 'small' ELSE 'big' END A…",
+    "rev": "30a4d247c127"
+  },
+  {
     "id": "FROM, twice",
     "field": "what",
     "source": "Uses the same table twice, side by side: every row next to every row, itself included. Give each copy a name after `AS`, and write `a.` or `b.` before each column.",

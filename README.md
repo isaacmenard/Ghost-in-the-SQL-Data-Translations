@@ -1,13 +1,13 @@
 # Ghost in the SQL Data: translations
 
-Every line of [Ghost in the SQL Data](https://store.steampowered.com/app/5072550), the detective game you solve by writing real SQL, in the ten languages it ships in. A fix merged here goes into the next update of the game.
+Every line of [Ghost in the SQL Data](https://store.steampowered.com/app/5072550), the detective game you solve by writing real SQL, in the eleven languages it ships in. A fix merged here goes into the next update of the game.
 
 **Spoilers.** These files hold every case, every answer Detective Reyes gives after a stamp, and the ending. Play first.
 
 ## What is here
 
 ```
-en/  fr/  it/  de/  es/  pt/  ja/  ko/  ru/  zh/
+en/  fr/  it/  de/  es/  pt/  ja/  ko/  ru/  zh/  hant/
   ui.json              menus, buttons, the desk
   reference.json       the SQL card
   lessons/<name>.json  the tutorials

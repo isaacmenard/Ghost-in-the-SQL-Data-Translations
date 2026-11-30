@@ -25,19 +25,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "Before the badge log: a crown gone from the `Reserve`. Then the table that recorded every badge.",
-    "text": "Prima del registro dei badge: una corona scomparsa dal deposito (`Reserve`). Poi la tabella che ha registrato ogni badge.",
-    "note": "dossier \"An Empty Case\" · the dossier's own summary",
-    "rev": "3130466f457d"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "1 minute, no typing. Reyes names the crown, the hours and the door, and hands over the badge log.",
-    "text": "1 minuto, niente da digitare. Reyes cita la corona, gli orari e la porta, e consegna il registro dei badge.",
+    "source": "Before the badge log: a crown gone from the `Reserve`. Then the table that recorded every badge.\n\n1 minute, no typing. Reyes names the crown, the hours and the door, and hands over the badge log.",
+    "text": "Prima del registro dei badge: una corona scomparsa dal deposito (`Reserve`). Poi la tabella che ha registrato ogni badge.\n\n1 minuto, niente da digitare. Reyes cita la corona, gli orari e la porta, e consegna il registro dei badge.",
     "note": "dossier \"An Empty Case\" · the dossier's own pitchMarkdown",
-    "rev": "8989ae05d7b5"
+    "rev": "0626dcb47578"
   },
   {
     "id": "newsletter",

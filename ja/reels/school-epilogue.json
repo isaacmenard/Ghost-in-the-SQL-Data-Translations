@@ -58,10 +58,10 @@
   {
     "id": "E1-call",
     "field": "text",
-    "source": "20:58, a call from `LINE 4417`. The first witness saw flames at 21:12. That's 14 minutes after the call.",
-    "text": "20:58、`LINE 4417`からの通報。最初の目撃者が炎を見たのは21:12。通報から14分後だ。",
+    "source": "20:58, a call from `LINE 4417`. The first witness saw the fire start at 21:12. This call was 14 minutes earlier.",
+    "text": "20:58、`LINE 4417`からの通報。最初の目撃者が出火を見たのは21:12だ。この通報は14分早かった。",
     "note": "reel school-epilogue, beat 1/16 · the line itself · speaker Detective Reyes",
-    "rev": "6ceafeedb6f2"
+    "rev": "955f051ecc18"
   },
   {
     "id": "E1-call",
@@ -82,10 +82,10 @@
   {
     "id": "E2-room",
     "field": "text",
-    "source": "From 18:00 to 22:00, `LINE 4417` is the telephone in the `Lodge`. The call was made from there.",
-    "text": "18:00から22:00まで、`LINE 4417`は用務員室（`Lodge`）の電話だ。通報はそこからかけられた。",
+    "source": "You managed to find that from 18:00 to 22:00, `LINE 4417` is the telephone in the `Lodge`. We know that the call was made from there.",
+    "text": "18:00から22:00まで、`LINE 4417`は用務員室（`Lodge`）の電話だと、お前が突き止めた。通報はそこからかけられたとわかっている。",
     "note": "reel school-epilogue, beat 2/16 · the line itself · speaker Detective Reyes",
-    "rev": "3a0138cd1d69"
+    "rev": "947b7b384e27"
   },
   {
     "id": "E2-room",
@@ -106,10 +106,10 @@
   {
     "id": "E3-pell",
     "field": "text",
-    "source": "The last one into the `Lodge` before the call was Victor Pell, the caretaker. 20:44.",
-    "text": "通報の前に用務員室（`Lodge`）へ最後に入ったのは用務員（`Caretaker`）のVictor Pellだ。20:44。",
+    "source": "The last one who entered the `Lodge` before the call was Victor Pell, the caretaker. He entered at 20:44.",
+    "text": "通報の前に最後に用務員室（`Lodge`）へ入ったのは、用務員（`Caretaker`）のVictor Pellだ。入ったのは20:44。",
     "note": "reel school-epilogue, beat 3/16 · the line itself · speaker Detective Reyes",
-    "rev": "b5b214fa1bde"
+    "rev": "7b666968e49b"
   },
   {
     "id": "E3-pell",
@@ -154,10 +154,10 @@
   {
     "id": "E3-said",
     "field": "text",
-    "source": "When we asked him, he said it wasn't him. Only his usual round: the `Gym`, then the `Science Wing`.",
-    "text": "話を聞いた時は、自分じゃないと言っていた。いつもの見回りだけだと。体育館（`Gym`）、それから理科棟（`Science Wing`）だ。",
+    "source": "Then you found Victor Pell, but when we asked him, he said it wasn't him. He only made his usual round: the `Gym`, then the `Science Wing`.",
+    "text": "それでお前はVictor Pellにたどり着いた。だが話を聞くと、自分じゃないと言った。いつもの見回りをしただけだと。体育館（`Gym`）、それから理科棟（`Science Wing`）だ。",
     "note": "reel school-epilogue, beat 5/16 · the line itself · speaker Detective Reyes",
-    "rev": "1988be42fb09"
+    "rev": "11eae525e831"
   },
   {
     "id": "E3-said",
@@ -178,10 +178,10 @@
   {
     "id": "E3-boiler",
     "field": "text",
-    "source": "No badge at the `Gym` that evening. He badged into the `Boiler Room` at 20:35. That's where the white spirit is kept.",
-    "text": "その晩、体育館（`Gym`）でキーカードは通していない。20:35にボイラー室（`Boiler Room`）にキーカードを通している。あそこにはペイントうすめ液が置いてある。",
+    "source": "But he lied. You managed to find that he went into the `Boiler Room` at 20:35. That's exactly where the white spirit is kept.",
+    "text": "だが奴は嘘をついた。20:35にボイラー室（`Boiler Room`）へ入ったと、お前が突き止めた。ホワイトスピリットが置いてあるのは、まさにそこだ。",
     "note": "reel school-epilogue, beat 6/16 · the line itself · speaker Detective Reyes",
-    "rev": "a5ef1cc215ff"
+    "rev": "ee6b41b11b4a"
   },
   {
     "id": "E3-boiler",
@@ -202,10 +202,10 @@
   {
     "id": "E4-confessed",
     "field": "text",
-    "source": "Victor Pell confessed. A man paid him in cash to burn the science wing.",
-    "text": "Victor Pellは自白した。理科棟（`Science Wing`）を燃やすよう、ある男から現金で報酬を受け取っていた。",
+    "source": "And after that proof, Victor Pell confessed. A man paid him in cash to burn the science wing.",
+    "text": "その証拠を突きつけると、Victor Pellは自白した。ある男から現金をもらって、理科棟（`Science Wing`）を燃やしたそうだ。",
     "note": "reel school-epilogue, beat 7/16 · the line itself · speaker Detective Reyes",
-    "rev": "cbde1bba6b52"
+    "rev": "fa82fb009e1f"
   },
   {
     "id": "E4-confessed",
@@ -226,10 +226,10 @@
   {
     "id": "E4-envelope",
     "field": "text",
-    "source": "His words: \"A man came to the lodge on Monday morning. He left an envelope of cash.\"",
-    "text": "奴の言葉だ。「月曜の朝、用務員室（`Lodge`）に男が来た。現金の入った封筒を置いていった」",
+    "source": "He said: \"A man came to the lodge on Monday morning and he left an envelope of cash with a message.\"",
+    "text": "奴はこう言った。「月曜の朝、男が用務員室に来て、現金の入った封筒と手紙を置いていった」",
     "note": "reel school-epilogue, beat 8/16 · the line itself · speaker Detective Reyes",
-    "rev": "1c9e880bdf16"
+    "rev": "69e163ddebbe"
   },
   {
     "id": "E4-envelope",
@@ -250,10 +250,10 @@
   {
     "id": "E4-photos",
     "field": "text",
-    "source": "\"There were photos of my daughter in it too. If I said no, he could hurt her.\"",
-    "text": "「中には娘の写真も入っていた。断れば、あいつが娘に危害を加えるかもしれなかった」",
+    "source": "\"There were photos of my daughter in it. If I refused, who knows what could happen to her?\"",
+    "text": "「中に娘の写真が入っていた。断ったら、娘に何が起きるかわかったもんじゃない」",
     "note": "reel school-epilogue, beat 9/16 · the line itself · speaker Detective Reyes",
-    "rev": "e9e57e1f7f26"
+    "rev": "a73f0f753219"
   },
   {
     "id": "E4-photos",
@@ -274,10 +274,10 @@
   {
     "id": "E4-job",
     "field": "text",
-    "source": "\"Burn the science wing at night, when it's empty. Nobody gets hurt. That was what we agreed.\"",
-    "text": "「誰もいない夜に理科棟（`Science Wing`）を燃やす。誰も怪我はしない。それが約束だった」",
+    "source": "\"Burn the science wing at night, wait for it to be empty. I want nobody to get hurt, just destruction. That was what he wrote.\"",
+    "text": "「夜、誰もいなくなるのを待って理科棟を燃やせ。怪我人は出すな、壊すだけでいい。手紙にはそう書いてあった」",
     "note": "reel school-epilogue, beat 10/16 · the line itself · speaker Detective Reyes",
-    "rev": "246c46224af7"
+    "rev": "4c350ff1635b"
   },
   {
     "id": "E4-job",
@@ -298,10 +298,10 @@
   {
     "id": "E4-spirit",
     "field": "text",
-    "source": "\"20:35. The boiler room. I took the school's white spirit.\"",
-    "text": "「20:35。ボイラー室（`Boiler Room`）だ。学校のペイントうすめ液を持ち出した」",
+    "source": "\"Then I took the school's white spirit, and you know the rest.\"",
+    "text": "「それで学校のホワイトスピリットを持ち出した。あとは知ってのとおりだ」",
     "note": "reel school-epilogue, beat 11/16 · the line itself · speaker Detective Reyes",
-    "rev": "c00b6d7028c5"
+    "rev": "5bde3b0710b6"
   },
   {
     "id": "E4-spirit",
@@ -322,10 +322,10 @@
   {
     "id": "E4-call",
     "field": "text",
-    "source": "\"I started the fire and went back to the lodge. At 20:58 I phoned the emergency line myself.\"",
-    "text": "「火をつけて用務員室（`Lodge`）に戻った。20:58に自分で通報した」",
+    "source": "\"But I realised that if I called the emergency services before anyone saw the fire, the damage would be limited, so I called first. That wasn't part of the deal. Please don't let anyone know that. I want to protect my family.\"",
+    "text": "「でも、誰かが火を見つける前に通報すれば、被害は小さくて済むと気づいた。だから先に通報した。それは約束にはなかった。頼むから、このことは誰にも言わないでくれ。家族を守りたいんだ」",
     "note": "reel school-epilogue, beat 12/16 · the line itself · speaker Detective Reyes",
-    "rev": "79d9e0d4af27"
+    "rev": "b45c59a08342"
   },
   {
     "id": "E4-call",
@@ -346,10 +346,10 @@
   {
     "id": "E4-why",
     "field": "text",
-    "source": "\"I wanted it to burn. Not to kill anyone.\"",
-    "text": "「燃やすつもりだった。誰も殺すつもりはなかった」",
+    "source": "\"I promise, I didn't want to kill anyone.\"",
+    "text": "「本当だ、誰も殺すつもりはなかった」",
     "note": "reel school-epilogue, beat 13/16 · the line itself · speaker Detective Reyes",
-    "rev": "6bca03dfbea5"
+    "rev": "a5324c3f0002"
   },
   {
     "id": "E4-why",
@@ -370,10 +370,10 @@
   {
     "id": "E5-insurer",
     "field": "text",
-    "source": "He doesn't know that man's name. He only knows the money came from Okonjo Insurance.",
-    "text": "奴はその男の名前を知らない。知っているのは、金がOkonjo Insuranceから出たということだけだ。",
+    "source": "He doesn't know the name of the man who sent the letter, but it was signed 'Okonjo'.",
+    "text": "奴は手紙を送った男の名前を知らない。だが署名は「Okonjo」だった。",
     "note": "reel school-epilogue, beat 14/16 · the line itself · speaker Detective Reyes",
-    "rev": "4c139242b27a"
+    "rev": "d429b4bcbe40"
   },
   {
     "id": "E5-insurer",
@@ -418,10 +418,10 @@
   {
     "id": "E7-name",
     "field": "text",
-    "source": "I know that name.",
-    "text": "聞き覚えのある名前だな。",
+    "source": "I know that name...",
+    "text": "聞き覚えのある名前だ……",
     "note": "reel school-epilogue, beat 16/16 · the line itself · speaker Detective Reyes",
-    "rev": "575b1ff75517"
+    "rev": "5532b599e9ec"
   },
   {
     "id": "E7-name",

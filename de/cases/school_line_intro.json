@@ -25,19 +25,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "Between stage 1.1 and stage 1.2. The call from LINE 4417, and the register of telephone lines.",
-    "text": "Zwischen Stufe 1.1 und Stufe 1.2. Der Anruf von `LINE 4417` und das Verzeichnis der Telefonleitungen.",
-    "note": "dossier \"Where It Came From\" · the dossier's own summary",
-    "rev": "3e00afe70b19"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "30 seconds, no typing. Reyes says what the first stage found and what to find next.",
-    "text": "30 Sekunden, kein Tippen. Reyes sagt, was die erste Stufe ergab und was als Nächstes zu finden ist.",
+    "source": "Between stage 1.1 and stage 1.2. The call from LINE 4417, and the register of telephone lines.\n\n30 seconds, no typing. Reyes says what the first stage found and what to find next.",
+    "text": "Zwischen Stufe 1.1 und Stufe 1.2. Der Anruf von `LINE 4417` und das Verzeichnis der Telefonleitungen.\n\n30 Sekunden, kein Tippen. Reyes sagt, was die erste Stufe ergab und was als Nächstes zu finden ist.",
     "note": "dossier \"Where It Came From\" · the dossier's own pitchMarkdown",
-    "rev": "7ad475fbe78e"
+    "rev": "6a2c991138d8"
   },
   {
     "id": "newsletter",

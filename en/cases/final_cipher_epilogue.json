@@ -22,17 +22,10 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "text": "After the file: 3 false alarms, the van, and the letter K.",
-    "note": "dossier \"Tomorrow, 06:50\" · the dossier's own summary",
-    "rev": "a4a7e20f095b"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "text": "1 minute, no typing. Reyes reads the 3 other squares, and says what is left to find.",
+    "text": "After the file: 3 false alarms, the van, and the letter K.\n\n1 minute, no typing. Reyes reads the 3 other squares, and says what is left to find.",
     "note": "dossier \"Tomorrow, 06:50\" · the dossier's own pitchMarkdown",
-    "rev": "a9b4398e1524"
+    "rev": "1dd46ee18d98"
   },
   {
     "id": "newsletter",

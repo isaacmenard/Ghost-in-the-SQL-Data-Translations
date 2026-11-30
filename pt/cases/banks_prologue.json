@@ -25,19 +25,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "Before the table: 6 robberies, and the table of every bank in Paris.",
-    "text": "Antes da tabela: 6 assaltos e a tabela de todos os bancos de Paris.",
-    "note": "dossier \"Six Banks\" · the dossier's own summary",
-    "rev": "597d995fdb57"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "1 minute, no typing. Reyes names the 6 robberies and hands over the bank table.",
-    "text": "1 minuto, sem digitar nada. Reyes cita os 6 assaltos e entrega a tabela dos bancos.",
+    "source": "Before the table: 6 robberies, and the table of every bank in Paris.\n\n1 minute, no typing. Reyes names the 6 robberies and hands over the bank table.",
+    "text": "Antes da tabela: 6 assaltos e a tabela de todos os bancos de Paris.\n\n1 minuto, sem digitar nada. Reyes cita os 6 assaltos e entrega a tabela dos bancos.",
     "note": "dossier \"Six Banks\" · the dossier's own pitchMarkdown",
-    "rev": "bde374207a1b"
+    "rev": "c327d8b9da0d"
   },
   {
     "id": "newsletter",

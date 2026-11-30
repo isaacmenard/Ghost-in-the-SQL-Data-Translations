@@ -17,19 +17,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "The 3 men who robbed the banks are in \"La Sante\" prison. They write to somebody outside, and their telephone can be read now.",
-    "text": "I 3 uomini che hanno rapinato le banche sono nel carcere de «La Santé». Scrivono a qualcuno fuori, e ora il loro telefono si può leggere.",
-    "note": "dossier \"Letters From La Sante\" · the dossier's own summary",
-    "rev": "328401e72f6f"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "Monday 14 December. \"La Sante\" prison, Paris.\n\nThe 3 men who robbed the banks write to somebody outside. Read what they say.",
-    "text": "Lunedì 14 dicembre. Carcere de «La Santé», Parigi.\n\nI 3 uomini che hanno rapinato le banche scrivono a qualcuno fuori. Leggi cosa dicono.",
+    "source": "Monday 14 December. \"La Sante\" prison, Paris.\n\nThe 3 men who robbed the banks are in \"La Sante\" prison. They write messages to somebody outside, and their telephone can be read now.",
+    "text": "Lunedì 14 dicembre. Carcere de «La Santé», Parigi.\n\nI 3 uomini che hanno rapinato le banche sono nel carcere de «La Santé». Scrivono messaggi a qualcuno fuori, e ora il loro telefono si può leggere.",
     "note": "dossier \"Letters From La Sante\" · the dossier's own pitchMarkdown",
-    "rev": "d911f0442e05"
+    "rev": "3f99d06f62b6"
   },
   {
     "id": "",
@@ -50,10 +42,10 @@
   {
     "id": "",
     "field": "verdictText",
-    "source": "False alarms at 3 banks on the van's route, then the Tribunal at 06:50",
-    "text": "Falsi allarmi in 3 banche sul percorso del furgone, poi al Tribunale alle 06:50",
+    "source": "False alarms at 3 banks on the van's route, then the van at the Tribunal at 06:50",
+    "text": "Falsi allarmi in 3 banche sul percorso del furgone, poi il furgone al Tribunale alle 06:50",
     "note": "dossier \"Letters From La Sante\" · the dossier's own verdictText",
-    "rev": "2fdd606a41e9"
+    "rev": "062d52190f8b"
   },
   {
     "id": "newsletter",
@@ -90,18 +82,18 @@
   {
     "id": "newsletter",
     "field": "editorialArticle",
-    "source": "This morning, the way the Mutefone codes its secret messages was posted online. It covers versions 1 to 4. The key of version 2 was posted with it. Anybody can now read a V2.\n\nMutefone says version 5 is safe.",
-    "text": "Stamattina è stato pubblicato online il modo in cui il Mutefone cifra i messaggi segreti. Copre le versioni da 1 a 4. Insieme è stata pubblicata la chiave della versione 2. Ora chiunque può leggere un V2.\n\nMutefone dichiara che la versione 5 è sicura.",
+    "source": "This morning, the way Mutefone codes its secret messages was leaked online. It covers Mutefone versions 1 to 4. The key for version 2 was posted with it. Anybody can now read a V2.",
+    "text": "Stamattina è trapelato online il modo in cui Mutefone codifica i suoi messaggi segreti. Copre le versioni da 1 a 4 di Mutefone. La chiave per la versione 2 è stata pubblicata con esso. Chiunque ora può leggere un V2.",
     "note": "dossier \"Letters From La Sante\" · the gazette's editorialArticle",
-    "rev": "0ae3937ad882"
+    "rev": "b5ea77651a0d"
   },
   {
     "id": "newsletter",
     "field": "leadQuote",
-    "source": "\"Version 6 is out today. This time, nobody reads it.\"",
-    "text": "«La versione 6 esce oggi. Questa volta non lo legge nessuno.»",
+    "source": "\"Version 6 is out today. This time, nobody reads it. Buy the security update NOW.\"",
+    "text": "«La versione 6 esce oggi. Questa volta non lo legge nessuno. Compra l’aggiornamento di sicurezza ORA.»",
     "note": "dossier \"Letters From La Sante\" · the gazette's leadQuote",
-    "rev": "bdc164a2c386"
+    "rev": "6a67a2304426"
   },
   {
     "id": "documents[metro-1214]",
@@ -122,10 +114,10 @@
   {
     "id": "documents[metro-1214-vigie]",
     "field": "contentMarkdown",
-    "source": "Vigie Assurances is about to become the biggest insurer in Paris. This autumn it won a run of contracts for the City's buildings. Okonjo Insurance, the biggest for years, is in serious trouble. It could go bankrupt.",
-    "text": "Vigie Assurances sta per diventare la principale compagnia assicurativa di Parigi. Questo autunno ha ottenuto una serie di contratti per gli edifici della Città. Okonjo Insurance, la più grande da anni, si trova in grave difficoltà. Rischia il fallimento.",
+    "source": "Vigie Assurances is about to become the biggest insurer in Paris. This autumn, it won a run of contracts for the City's buildings. Indeed, Okonjo Insurance, the biggest for years, is in serious trouble!",
+    "text": "Vigie Assurances sta per diventare la principale compagnia assicurativa di Parigi. Questo autunno ha ottenuto una serie di contratti per gli edifici della Città. In effetti, Okonjo Insurance, la più grande da anni, si trova in grave difficoltà!",
     "note": "dossier \"Letters From La Sante\" · document `metro-1214-vigie` — contentMarkdown",
-    "rev": "3710aa8ed622"
+    "rev": "83f0957573e4"
   },
   {
     "id": "documents[metro-1214-night]",
@@ -154,10 +146,10 @@
   {
     "id": "documents[metro-1214-mutefone]",
     "field": "contentMarkdown",
-    "source": "This time, nobody reads it.",
-    "text": "Questa volta non lo legge nessuno.",
+    "source": "This time, nobody reads it. We said: \"AI, make no mistake.\"",
+    "text": "Questa volta non lo legge nessuno. Abbiamo detto: «IA, non commettere errori.»",
     "note": "dossier \"Letters From La Sante\" · document `metro-1214-mutefone` — contentMarkdown",
-    "rev": "f0a511690398"
+    "rev": "39b13f32ce55"
   },
   {
     "id": "documents[guard-report]",
@@ -170,10 +162,10 @@
   {
     "id": "documents[guard-report]",
     "field": "contentMarkdown",
-    "source": "**\"La Sante\" prison, 13 December.** The 3 men came in on 5 December. They are held in wing D. Their cells are `D214`, `D215` and `D216`. They do not speak to us. On Tuesday 15 December, a van takes them to the Tribunal for their hearing.\n\n**They have a telephone.** It was hidden in cell `D216`, a Mutefone V2. We found it on 6 December and put it back. That way, we read what they send. Every message on it is coded. The messages are in `mutefone_codes`.",
-    "text": "**Carcere «La Sante», 13 dicembre.** I 3 uomini sono arrivati il 5 dicembre. Sono detenuti nel braccio D. Le loro celle sono `D214`, `D215` e `D216`. Non parlano con noi. Martedì 15 dicembre un furgone li porterà al Tribunale per l’udienza.\n\n**Hanno un telefono.** Era nascosto nella cella `D216`, un Mutefone V2. L’abbiamo trovato il 6 dicembre e rimesso al suo posto. In questo modo leggiamo quello che inviano. Ogni messaggio sul telefono è cifrato. I messaggi sono in `mutefone_codes`.",
+    "source": "**\"La Sante\" prison, 13 December.** The 3 men came in on 5 December. They are held in wing D, from cells `D214` to `D216`. Unfortunately, they do not speak to us.\n\nOn Tuesday 15 December, a van takes them to the Tribunal for their hearing.\n\n**They have a telephone.** It was hidden in cell `D216`, a Mutefone V2. We found it on 6 December and put it back to listen to it discreetly. That way, we read what they send. But every message on it is encrypted.",
+    "text": "**Carcere de «La Santé», 13 dicembre.** I 3 uomini sono arrivati il 5 dicembre. Sono detenuti nel braccio D, dalle celle `D214` alla `D216`. Purtroppo, non parlano con noi.\n\nMartedì 15 dicembre un furgone li porta al Tribunale per l’udienza.\n\n**Hanno un telefono.** Era nascosto nella cella `D216`, un Mutefone V2. L’abbiamo trovato il 6 dicembre e rimesso a posto per ascoltarlo con discrezione. In questo modo leggiamo quello che inviano. Ma ogni messaggio su di esso è cifrato.",
     "note": "dossier \"Letters From La Sante\" · document `guard-report` — contentMarkdown",
-    "rev": "f239c15e2283"
+    "rev": "ca7dce27e7a3"
   },
   {
     "id": "documents[the-leak]",
@@ -186,10 +178,10 @@
   {
     "id": "documents[the-leak]",
     "field": "contentMarkdown",
-    "source": "**Mutefone says nobody can read its messages. here is how it codes them, v1 to v4.**\n\nevery letter and every number becomes a code from 10 to 99. a space is `/`, and `/` has its own code. the codes go out in the order of the message.\n\nthe key of v2 is posted with this, as `leaked_key`. 1 code = 1 letter.\n\nnow anybody can read a V2 (and they called that secret lol)",
-    "text": "**Mutefone dice che nessuno può leggere i suoi messaggi. ecco come li codifica, da v1 a v4.**\n\nOgni lettera e ogni numero diventa un codice da 10 a 99. Uno spazio diventa `/`, e anche `/` ha un codice. I codici escono nell’ordine del messaggio.\n\nla chiave di v2 è pubblicata insieme, come `leaked_key`. 1 codice = 1 lettera.\n\nora chiunque può leggere una V2 (e lo chiamavano segreto lol)",
+    "source": "**Mutefone says nobody can read its messages. Here is how it codes them, v1 to v4.**\n\nEvery letter and every number becomes a code from 10 to 99. A space is `/`, and `/` has its own code. The codes go out in the order of the message.\n\nThe key for V2 is posted with this, as `leaked_key`. 1 code = 1 letter.\nNow anybody can read a V2 (and they called that secret lol)",
+    "text": "**Mutefone dice che nessuno può leggere i suoi messaggi. Ecco come li codifica, da v1 a v4.**\n\nOgni lettera e ogni numero diventa un codice da 10 a 99. Lo spazio diventa `/`, e `/` ha un proprio codice. I codici escono nell’ordine del messaggio.\n\nLa chiave della V2 è pubblicata insieme, come `leaked_key`. 1 codice = 1 lettera.\nOra chiunque può leggere una V2 (e lo chiamavano segreto lol)",
     "note": "dossier \"Letters From La Sante\" · document `the-leak` — contentMarkdown",
-    "rev": "340fc2f34d0d"
+    "rev": "8186c0be8ecd"
   },
   {
     "id": "documents[the-notice]",
@@ -202,10 +194,10 @@
   {
     "id": "documents[the-notice]",
     "field": "contentMarkdown",
-    "source": "**What you say stays between you.**\n\n### Secret messages\n\nYour Mutefone codes every message before it leaves, and reads it back when it arrives. Nobody else can read it, not even us.",
-    "text": "**Quello che vi dite resta tra voi.**\n\n### Messaggi segreti\n\nIl tuo Mutefone codifica ogni messaggio prima che parta, e lo rilegge all’arrivo. Nessun altro può leggerlo, nemmeno noi.",
+    "source": "**What you say stays between you.**\n\n### Secret messages\n\nYour Mutefone codes every message before it is sent and decrypts it when it arrives. Nobody else can read it, not even us.",
+    "text": "**Quello che vi dite resta tra voi.**\n\n### Messaggi segreti\n\nIl tuo Mutefone codifica ogni messaggio prima che parta e lo decifra all’arrivo. Nessun altro può leggerlo, nemmeno noi.",
     "note": "dossier \"Letters From La Sante\" · document `the-notice` — contentMarkdown",
-    "rev": "ada8ec1ce64e"
+    "rev": "6955e1469959"
   },
   {
     "id": "documents[one-code-per-row]",
@@ -218,10 +210,10 @@
   {
     "id": "documents[one-code-per-row]",
     "field": "contentMarkdown",
-    "source": "`GROUP_CONCAT(column_1, '' ORDER BY at_time)` puts the values of a group side by side, in the order of `at_time`.\n\nIn `demo`, on 14 March, `Alpha` is at 23:40 and `Beta` at 02:05. It gives `BetaAlpha`.",
-    "text": "`GROUP_CONCAT(column_1, '' ORDER BY at_time)` affianca i valori di un gruppo, nell’ordine di `at_time`.\n\nIn `demo`, il 14 marzo, `Alpha` è alle 23:40 e `Beta` alle 02:05. Dà `BetaAlpha`.",
+    "source": "`GROUP_CONCAT(column_1, '' ORDER BY at_time)` puts the values of a group side by side, in the order of `at_time`.",
+    "text": "`GROUP_CONCAT(column_1, '' ORDER BY at_time)` affianca i valori di un gruppo, nell’ordine di `at_time`.",
     "note": "dossier \"Letters From La Sante\" · document `one-code-per-row` — contentMarkdown",
-    "rev": "c506a89abdfa"
+    "rev": "23ea7e366d61"
   },
   {
     "id": "documents[paris-map]",
@@ -242,10 +234,10 @@
   {
     "id": "documents[found-today]",
     "field": "contentMarkdown",
-    "source": "This map was found today in one of the cells.",
-    "text": "Questa mappa è stata trovata oggi in una delle celle.",
+    "source": "This map was found today in one of the cells. We confiscated it.",
+    "text": "Questa mappa è stata trovata oggi in una delle celle. L’abbiamo confiscata.",
     "note": "dossier \"Letters From La Sante\" · document `found-today` — contentMarkdown",
-    "rev": "9ceb9e8e8657"
+    "rev": "405de54b2029"
   },
   {
     "id": "documents[the-robberies]",
@@ -298,10 +290,10 @@
   {
     "id": "steps[the-grid]",
     "field": "expectedResult",
-    "source": "Read the messages in plain text. Keep only the contact the crew planned its robberies with. Return 1 row per message, with its `sent_on`, `contact`, `direction` and `message`.",
-    "text": "Leggi i messaggi in chiaro. Tieni solo il contatto con cui la banda ha pianificato le rapine. Restituisci 1 riga per messaggio, con `sent_on`, `contact`, `direction` e `message`.",
+    "source": "Read the messages in plain text. Keep only the contact the crew planned its robberies with.",
+    "text": "Leggi i messaggi in chiaro. Tieni solo il contatto con cui la banda ha preparato le rapine.",
     "note": "dossier \"Letters From La Sante\" · checkpoint 1/2 \"The Grid\" — expectedResult",
-    "rev": "8d926b7f912a"
+    "rev": "765fe1583e2a"
   },
   {
     "id": "steps[the-grid]",
@@ -314,18 +306,18 @@
   {
     "id": "steps[the-grid]",
     "field": "afterText",
-    "source": "K. The evening before each robbery: first the kit, then a meeting.",
-    "text": "K. La sera prima di ogni rapina: prima l’attrezzatura, poi un incontro.",
+    "source": "Hmm. Who is this K? But I understand how he writes his messages: first, he gets the kit, then goes to the meeting.",
+    "text": "Hmm. Chi è questo K? Ma capisco come scrive i suoi messaggi: prima prende il materiale, poi va all'incontro.",
     "note": "dossier \"Letters From La Sante\" · checkpoint 1/2 \"The Grid\" — afterText",
-    "rev": "89a0dd9a8019"
+    "rev": "45acf08b1103"
   },
   {
     "id": "steps[the-grid]",
     "field": "lead",
-    "source": "Join `leaked_key` to the crew's Mutefone to read it. Then keep only the messages of their boss.",
-    "text": "Collega `leaked_key` al Mutefone della banda per leggerlo. Poi tieni solo i messaggi del loro capo.",
+    "source": "Use `JOIN` with `leaked_key` on the messages. Keep only the messages of their boss, probably the one who sent the most messages.",
+    "text": "Usa `JOIN` con `leaked_key` sui messaggi. Tieni solo i messaggi del loro capo: probabilmente quello che ne ha inviati di più.",
     "note": "dossier \"Letters From La Sante\" · checkpoint 1/2 \"The Grid\" — lead",
-    "rev": "20ef8992ba2c"
+    "rev": "617b131b4216"
   },
   {
     "id": "steps[tomorrow]",
@@ -338,10 +330,10 @@
   {
     "id": "steps[tomorrow]",
     "field": "instructions",
-    "source": "Today is Monday 14 December. The crew's map is on the board. K's messages are in `mutefone_codes`, read with `leaked_key`.",
-    "text": "Oggi è lunedì 14 dicembre. La mappa della banda è sulla bacheca. I messaggi di K sono in `mutefone_codes`, letti con `leaked_key`.",
+    "source": "Today is Monday 14 December. Use the crew's map on the board.",
+    "text": "Oggi è lunedì 14 dicembre. Usa la mappa della banda sulla bacheca.",
     "note": "dossier \"Letters From La Sante\" · checkpoint 2/2 \"Tomorrow\" — instructions",
-    "rev": "9264156c1432"
+    "rev": "e35ee8cdc7d8"
   },
   {
     "id": "steps[tomorrow]",
@@ -362,18 +354,18 @@
   {
     "id": "steps[tomorrow]",
     "field": "afterText",
-    "source": "3 false alarms on the van's route, 5 minutes apart. Then the van at the Tribunal.",
-    "text": "3 falsi allarmi sul tragitto del furgone, a 5 minuti di distanza. Poi il furgone al Tribunale.",
+    "source": "His next plan: 3 false alarms on the van's route, 5 minutes apart. Then the van at the Tribunal. He is probably planning to free them.",
+    "text": "Il suo prossimo piano: 3 falsi allarmi sul tragitto del furgone, a 5 minuti di distanza. Poi il furgone al Tribunale. Sta probabilmente pianificando di liberarli.",
     "note": "dossier \"Letters From La Sante\" · checkpoint 2/2 \"Tomorrow\" — afterText",
-    "rev": "cf4aaeb808d0"
+    "rev": "228d0ad8463e"
   },
   {
     "id": "steps[tomorrow]",
     "field": "lead",
-    "source": "Read what K sent after the crew gave him the hearing day. Many meeting plans. I am afraid one is for the van tomorrow.",
-    "text": "La banda gli ha dato il giorno dell’udienza. Leggi cosa ha inviato K dopo. Molti piani per incontrarsi. Temo che uno sia per il furgone di domani.",
+    "source": "K has a special way to send his messages: always a code, then a date, then a time. Give me his plans for tomorrow.",
+    "text": "K ha un modo particolare di inviare i messaggi: sempre un codice, poi una data, poi un'ora. Dammi i suoi piani per domani.",
     "note": "dossier \"Letters From La Sante\" · checkpoint 2/2 \"Tomorrow\" — lead",
-    "rev": "cd45823a5ebe"
+    "rev": "201a84bdfadb"
   },
   {
     "id": "explanation[step-1]",

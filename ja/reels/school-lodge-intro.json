@@ -42,10 +42,10 @@
   {
     "id": "K1-room",
     "field": "text",
-    "source": "So it was the `Lodge`. Somebody was in it at 20:58.",
-    "text": "用務員室（`Lodge`）か。20:58に誰かがいた。",
+    "source": "You found it! The `Lodge`! Let's find who was there at 20:58.",
+    "text": "見つけたな！　用務員室（`Lodge`）だ！　20:58にそこにいた者を探すぞ。",
     "note": "reel school-lodge-intro, beat 1/3 · the line itself · speaker Detective Reyes",
-    "rev": "d20415476d38"
+    "rev": "f31456ade59d"
   },
   {
     "id": "K1-room",
@@ -66,10 +66,10 @@
   {
     "id": "K1-doors",
     "field": "text",
-    "source": "There's a badge reader on every door. The school sent us every swipe since Monday.",
-    "text": "どの扉にもカードリーダーがある。学校が月曜からの記録をすべて寄こした。",
+    "source": "There's a badge reader on every door. We will use it to know who made that call from that room.",
+    "text": "どの扉にもカードリーダーがある。それを使って、あの部屋から通報したのが誰かを割り出す。",
     "note": "reel school-lodge-intro, beat 2/3 · the line itself · speaker Detective Reyes",
-    "rev": "9722d8928323"
+    "rev": "80a7c074276a"
   },
   {
     "id": "K1-doors",
@@ -90,10 +90,10 @@
   {
     "id": "K1-handoff",
     "field": "text",
-    "source": "Find who was in there. A name, and the time they went in.",
-    "text": "中にいた者を探せ。名前と入った時刻だ。",
+    "source": "Find and tell me who was there. This time, I want a name.",
+    "text": "そこにいた者を見つけて、報告しろ。今度は名前が欲しい。",
     "note": "reel school-lodge-intro, beat 3/3 · the line itself · speaker Detective Reyes",
-    "rev": "e42900a0a6f2"
+    "rev": "e537fcf6ca7a"
   },
   {
     "id": "K1-handoff",

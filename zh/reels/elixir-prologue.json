@@ -42,10 +42,10 @@
   {
     "id": "E1-fire",
     "field": "text",
-    "source": "October 2026, Paris. A fire destroyed the private greenhouses of Odile Vernet, in Auteuil. She was a plant scientist.",
-    "text": "2026年10月，巴黎。一场大火烧毁了Odile Vernet在Auteuil的私人温室。她是植物学家。",
+    "source": "On 21 October 2026, a fire destroyed the private greenhouses of Odile Vernet and killed her. She was a famous, very talented plant scientist.",
+    "text": "2026年10月21日，一场大火烧毁了Odile Vernet的私人温室并导致她死亡。她是一位著名、极有才华的植物学家。",
     "note": "reel elixir-prologue, beat 1/8 · the line itself · speaker Detective Reyes",
-    "rev": "0d77aff6b5f8"
+    "rev": "5d65827f670c"
   },
   {
     "id": "E1-fire",
@@ -90,10 +90,10 @@
   {
     "id": "E1-elixir",
     "field": "text",
-    "source": "Her work was Elixir V, a medicine. It wasn't ready yet, but it was very promising.",
-    "text": "她的研究是Elixir V，一种药。还没研制好，但前景很好。",
+    "source": "She worked on Elixir V, a promising medicine, but still in the prototyping phase.",
+    "text": "她在研制Elixir V，一种很有前景的药，但仍处于原型阶段。",
     "note": "reel elixir-prologue, beat 3/8 · the line itself · speaker Detective Reyes",
-    "rev": "f2d47e4ad04e"
+    "rev": "c493a554cbeb"
   },
   {
     "id": "E1-elixir",
@@ -162,10 +162,10 @@
   {
     "id": "E1-left",
     "field": "text",
-    "source": "What's left: this bottle. A lab tested it for us.",
-    "text": "就剩下这只瓶子了。实验室帮我们化验过。",
+    "source": "But scientists weren't able to find how she made it. They found only one intact bottle and some documents. A lab tested the bottle and got some indications of how the Elixir was made.",
+    "text": "但科学家没能找出她是怎样制作它的。他们只找到一只完好的瓶子和几份文件。一家实验室化验了瓶子，得到关于Elixir是怎样制作的一些线索。",
     "note": "reel elixir-prologue, beat 6/8 · the line itself · speaker Detective Reyes",
-    "rev": "dbefa7e7ffc2"
+    "rev": "ca9cdaff784e"
   },
   {
     "id": "E1-left",
@@ -186,10 +186,10 @@
   {
     "id": "E1-table",
     "field": "text",
-    "source": "The fire started on the bench where the bottle stood, so it's evidence. Her foundation sent us every flower she tested: `flowers`.",
-    "text": "火是从放瓶子的工作台上烧起来的，所以它是物证。她的基金会把她试过的花都送来了：`flowers`。",
+    "source": "Also, her foundation sent us every flower she tested, in the `flowers` database.",
+    "text": "她的基金会还把她测试过的每一种花都发送给了我们，在`flowers`数据库中。",
     "note": "reel elixir-prologue, beat 7/8 · the line itself · speaker Detective Reyes",
-    "rev": "02792b8b7385"
+    "rev": "1a8ee6f6b357"
   },
   {
     "id": "E1-table",
@@ -210,10 +210,10 @@
   {
     "id": "E1-order",
     "field": "text",
-    "source": "1 row per flower, with its lab figures. Find the 3 she used. Her work's too important to lose.",
-    "text": "一种花一行，带化验数据。找出她用的那3种花。她的研究太重要了，不能就这么没了。",
+    "source": "Find the 3 flowers she used to make the Elixir. Her work's too important to be lost.",
+    "text": "找出她用来制作Elixir的3种花。她的工作太重要了，不能遗失。",
     "note": "reel elixir-prologue, beat 8/8 · the line itself · speaker Detective Reyes",
-    "rev": "831e7ac475af"
+    "rev": "7e8311990864"
   },
   {
     "id": "E1-order",

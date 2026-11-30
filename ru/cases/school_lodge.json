@@ -9,19 +9,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "The call on `LINE 4417` at 20:58 was made from the `Lodge`, the caretaker's room. The school keeps a record of every badge read at every door.",
-    "text": "В 20:58 по `LINE 4417` звонили из сторожки (`Lodge`), комнаты смотрителя. Школа записывает каждое считывание пропуска у каждой двери.",
-    "note": "dossier \"ORDER BY\" · the dossier's own summary",
-    "rev": "8ed045306d17"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "Somebody called from the `Lodge` telephone at 20:58. That was 14 minutes before the first witness saw the fire.\n\nThe school sent its badge record: every door, up to the night of the fire.",
-    "text": "Кто-то позвонил с телефона в сторожке (`Lodge`) в 20:58. Это было за 14 минут до того, как первый свидетель увидел огонь.\n\nШкола прислала журнал пропусков: все двери, вплоть до вечера пожара.",
+    "source": "The call on `LINE 4417` at 20:58 was made from the `Lodge`, the caretaker's room. The school keeps a record of every badge read at every door.\n\nSomebody called from the `Lodge` telephone at 20:58. That was 14 minutes before the first witness saw the fire.\n\nThe school sent its badge record: every door, up to the night of the fire.",
+    "text": "В 20:58 по `LINE 4417` звонили из сторожки (`Lodge`), комнаты смотрителя. Школа записывает каждое считывание пропуска у каждой двери.\n\nКто-то позвонил с телефона в сторожке (`Lodge`) в 20:58. Это было за 14 минут до того, как первый свидетель увидел огонь.\n\nШкола прислала журнал пропусков: все двери, вплоть до вечера пожара.",
     "note": "dossier \"ORDER BY\" · the dossier's own pitchMarkdown",
-    "rev": "c9be856080b0"
+    "rev": "32ae80f274af"
   },
   {
     "id": "",
@@ -34,10 +26,10 @@
   {
     "id": "",
     "field": "openQuestion",
-    "source": "Who called from the `Lodge` at 20:58, and where did they go before calling?",
-    "text": "Кто звонил из сторожки (`Lodge`) в 20:58, и куда этот человек ходил до звонка?",
+    "source": "Now we need to find who called from the `Lodge`, and where he went before calling.",
+    "text": "Теперь нужно найти, кто звонил из сторожки (`Lodge`) и куда он ходил перед звонком.",
     "note": "dossier \"ORDER BY\" · the dossier's own openQuestion",
-    "rev": "43b3b7a68ef0"
+    "rev": "f3bd25c0ba2e"
   },
   {
     "id": "newsletter",
@@ -106,18 +98,18 @@
   {
     "id": "steps[last-out]",
     "field": "instructions",
-    "source": "First the `Main Gate`, then the `Lodge`. Every door in `keycard_log` reads a badge going in. The `Main Gate` also reads it going out.",
-    "text": "Сначала главный вход (`Main Gate`), потом сторожка (`Lodge`). Каждая дверь в `keycard_log` считывает пропуск на входе. `Main Gate` также считывает его на выходе.",
+    "source": "We have every employee's badge logs: when someone goes in through a door, a row shows up in `keycard_log`. Everyone must pass through the `Main Gate` to enter and exit.",
+    "text": "У нас есть журналы пропусков всех сотрудников: когда кто-то проходит через дверь, в `keycard_log` появляется строка. Все обязаны входить и выходить через главный вход (`Main Gate`).",
     "note": "dossier \"ORDER BY\" · checkpoint 1/3 \"The *Last* Out\" — instructions",
-    "rev": "63b21ff587ac"
+    "rev": "9a679bf4cc51"
   },
   {
     "id": "steps[last-out]",
     "field": "expectedResult",
-    "source": "Whoever made the call was inside at 20:58. The last person to leave is the obvious suspect. Who left last on `2025-10-14`, through `Main Gate`? `ORDER BY at_time DESC` sorts from the latest to the earliest, and `LIMIT 1` keeps only the first row. Return one row: the name, the door and the time.",
-    "text": "Звонивший был в школе в 20:58. Тот, кто вышел последним, становится очевидным подозреваемым. Кто вышел последним `2025-10-14` через главный вход (`Main Gate`)? `ORDER BY at_time DESC` сортирует от самых поздних записей к самым ранним, а `LIMIT 1` оставляет только первую строку. Выведи одну строку: имя, дверь и время.",
+    "source": "At 20:58 the school is supposed to be closed; only a few employees should still be inside. Let's try to find the last person who left the school. On `2025-10-14`, through the `Main Gate`, use `ORDER BY at_time DESC` to order rows from last to first. Use `LIMIT 1` to return only the first row of the table.",
+    "text": "В 20:58 школа должна быть закрыта, внутри должны были оставаться лишь несколько сотрудников. Попробуем найти, кто вышел из школы последним. Возьми `2025-10-14` и главный вход (`Main Gate`). Используй `ORDER BY at_time DESC`, чтобы упорядочить строки от последней к первой. `ORDER BY` значит «упорядочить по», `DESC` значит «по убыванию». Используй `LIMIT 1`, чтобы вывести только первую строку таблицы. `LIMIT` значит «ограничить».",
     "note": "dossier \"ORDER BY\" · checkpoint 1/3 \"The *Last* Out\" — expectedResult",
-    "rev": "77fd838ef8c5"
+    "rev": "38121548359f"
   },
   {
     "id": "steps[last-out]",
@@ -130,10 +122,10 @@
   {
     "id": "steps[last-out]",
     "field": "afterText",
-    "source": "Ruth Abasi, 21:19, 7 minutes after the flames were seen. Nobody went through the `Main Gate` after her. Now the `Lodge`, and who was in it at 20:58.",
-    "text": "Ruth Abasi, 21:19, через 7 минут после того, как увидели пламя. После неё через главный вход (`Main Gate`) никто не выходил. Теперь проверим сторожку (`Lodge`): кто был в ней в 20:58?",
+    "source": "Ruth Abasi, 21:19. She left 7 minutes after the flames were seen, and that's the last person who went through the `Main Gate`. Now let's check who was in the `Lodge` at 20:58.",
+    "text": "Ruth Abasi, 21:19. Она вышла через 7 минут после того, как увидели пламя, и через главный вход (`Main Gate`) она прошла последней. Теперь проверим, кто был в сторожке (`Lodge`) в 20:58.",
     "note": "dossier \"ORDER BY\" · checkpoint 1/3 \"The *Last* Out\" — afterText",
-    "rev": "7d9cadcc84b8"
+    "rev": "feef7990b77a"
   },
   {
     "id": "steps[before-the-call]",
@@ -146,18 +138,18 @@
   {
     "id": "steps[before-the-call]",
     "field": "instructions",
-    "source": "The 20:58 call was made from the `Lodge`. Its door reads every badge going in. The last one in before 20:58 was in the room.",
-    "text": "Звонок в 20:58 был сделан из сторожки (`Lodge`). Её дверь считывает каждый пропуск на входе. Последний вошедший до 20:58 находился в комнате.",
+    "source": "Now find the last person who entered the `Lodge` before that call at 20:58.",
+    "text": "Теперь найди последнего, кто вошёл в сторожку (`Lodge`) перед звонком в 20:58.",
     "note": "dossier \"ORDER BY\" · checkpoint 2/3 \"Before the *Call*\" — instructions",
-    "rev": "3a23d7b7e2d5"
+    "rev": "95e7557b3ba0"
   },
   {
     "id": "steps[before-the-call]",
     "field": "expectedResult",
-    "source": "Search `keycard_log` again. Who made that call? Return one row: that person's name and the time they went in.",
-    "text": "Снова обратись к `keycard_log`. Кто сделал этот звонок? Выведи одну строку: имя этого человека и время, когда он вошёл.",
+    "source": "Return only one row: who entered and when.",
+    "text": "Выведи только одну строку: кто вошёл и когда.",
     "note": "dossier \"ORDER BY\" · checkpoint 2/3 \"Before the *Call*\" — expectedResult",
-    "rev": "83dec77a3c1b"
+    "rev": "bbeabcd047b1"
   },
   {
     "id": "steps[before-the-call]",
@@ -170,18 +162,18 @@
   {
     "id": "steps[before-the-call]",
     "field": "afterText",
-    "source": "Victor Pell, 20:44. 14 minutes before the call. Bring him to the station and take his statement.",
-    "text": "Victor Pell, 20:44. За 14 минут до звонка. Доставь его в участок и возьми у него показания.",
+    "source": "You found a suspect! Victor Pell. Let's bring him in to take his statement.",
+    "text": "Есть подозреваемый! Victor Pell. Доставим его в участок и возьмём показания.",
     "note": "dossier \"ORDER BY\" · checkpoint 2/3 \"Before the *Call*\" — afterText",
-    "rev": "ce12d7dfe641"
+    "rev": "25e15243e16e"
   },
   {
     "id": "steps[before-the-call]",
     "field": "lead",
-    "source": "Check the doors in `keycard_log`. Somebody was in the `Lodge` when the call was made.",
-    "text": "Проверь двери в `keycard_log`. Кто-то был в сторожке (`Lodge`) во время звонка.",
+    "source": "With `keycard_log`, find who called from inside the `Lodge`, just before the call.",
+    "text": "С помощью `keycard_log` найди, кто был в сторожке (`Lodge`) прямо перед звонком и позвонил оттуда.",
     "note": "dossier \"ORDER BY\" · checkpoint 2/3 \"Before the *Call*\" — lead",
-    "rev": "5978f2878cd8"
+    "rev": "10f01c0f3370"
   },
   {
     "id": "steps[the-statement]",
@@ -194,18 +186,18 @@
   {
     "id": "steps[the-statement]",
     "field": "instructions",
-    "source": "Firefighters: the fire was started with white spirit, a paint thinner, probably from the `Boiler Room`.",
-    "text": "Пожарные: пожар устроили с помощью уайт-спирита, растворителя для краски, скорее всего, из котельной (`Boiler Room`).",
+    "source": "We have a suspect. Firefighters said that the fire was started with some kind of white spirit, and the head teacher said that they keep it in the `Boiler Room`. When we asked Victor Pell where he was before the fire, he said he only went to the `Gym`, then the `Science Wing`.",
+    "text": "У нас есть подозреваемый. Пожарные сказали, что пожар устроили с помощью какого-то уайт-спирита. По словам директора школы, его хранят в котельной (`Boiler Room`). Когда мы спросили Victor Pell, где он был перед пожаром, он ответил, что ходил только в спортзал (`Gym`), а потом в научное крыло (`Science Wing`).",
     "note": "dossier \"ORDER BY\" · checkpoint 3/3 \"His *Statement*\" — instructions",
-    "rev": "0ffb296efc8a"
+    "rev": "23a8e3714ce2"
   },
   {
     "id": "steps[the-statement]",
     "field": "expectedResult",
-    "source": "Victor Pell's statement: that evening he went only to the `Gym`, then the `Science Wing`. Did he take the white spirit? Return the row from `keycard_log` that answers it: name, door, day and time.",
-    "text": "Показания Victor Pell: в тот вечер он заходил только в спортзал (`Gym`), затем в научное крыло (`Science Wing`). Взял ли он уайт-спирит? Выведи строку из `keycard_log`, которая даст ответ: имя, дверь, день и время.",
+    "source": "I don't think Victor Pell is telling the truth. Can you try to find a row that contradicts his statement?",
+    "text": "Не думаю, что Victor Pell говорит правду. Попробуешь найти строку, которая противоречит его показаниям?",
     "note": "dossier \"ORDER BY\" · checkpoint 3/3 \"His *Statement*\" — expectedResult",
-    "rev": "94c196346f18"
+    "rev": "df0bb04f8cb6"
   },
   {
     "id": "steps[the-statement]",
@@ -218,34 +210,34 @@
   {
     "id": "steps[the-statement]",
     "field": "afterText",
-    "source": "The `Boiler Room` at 20:35. He named only the `Gym` and the `Science Wing`. He lied about where he went. Bring him back to the station.",
-    "text": "Котельная (`Boiler Room`) в 20:35. Он назвал только спортзал (`Gym`) и научное крыло (`Science Wing`). Он солгал о том, куда ходил. Доставь его обратно в участок.",
+    "source": "He said the `Gym` and the `Science Wing`, but he went to the `Boiler Room` at 20:35. We were right, he lied. Let's bring him back to the station. Good job!",
+    "text": "Он назвал спортзал (`Gym`) и научное крыло (`Science Wing`), но в 20:35 зашёл в котельную (`Boiler Room`). Мы были правы, он солгал. Доставим его обратно в участок. Отличная работа!",
     "note": "dossier \"ORDER BY\" · checkpoint 3/3 \"His *Statement*\" — afterText",
-    "rev": "40701a04287f"
+    "rev": "ad0fc8335802"
   },
   {
     "id": "steps[the-statement]",
     "field": "lead",
-    "source": "Check all of Victor Pell's movements on the day of the fire, in `keycard_log`. One of them does not match his statement.",
-    "text": "Проверь в `keycard_log` все передвижения Victor Pell за день пожара. Одно из них не сходится с его показаниями.",
+    "source": "Check all of Victor Pell's logs that evening. There is something weird.",
+    "text": "Проверь все записи Victor Pell за тот вечер. Там есть что-то странное.",
     "note": "dossier \"ORDER BY\" · checkpoint 3/3 \"His *Statement*\" — lead",
-    "rev": "d40e3b709c44"
+    "rev": "13004df57f82"
   },
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "Flames at 21:12 → `dispatch_log` → one school fire call before it: 20:58, `LINE 4417`.",
-    "text": "Пламя в 21:12 → `dispatch_log` → один звонок о пожаре в школе до этого: 20:58, `LINE 4417`.",
+    "source": "Flames at 21:12 → `dispatch_log` → 20:58, `LINE 4417`.",
+    "text": "Пламя в 21:12 → `dispatch_log` → 20:58, `LINE 4417`.",
     "note": "dossier \"ORDER BY\" · the cleared sheet's chain, step 1/4 — text",
-    "rev": "d2913b0af757"
+    "rev": "ccece4311896"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "20:58 is between 18:00 and 22:00 → `line_register` → then `LINE 4417` is the `Lodge`.",
-    "text": "20:58 между 18:00 и 22:00 → `line_register` → в это время `LINE 4417` — это сторожка (`Lodge`).",
+    "source": "20:58 is between 18:00 and 22:00 → `line_register` → then `LINE 4417` is in the `Lodge`.",
+    "text": "20:58 между 18:00 и 22:00 → `line_register` → значит, `LINE 4417` в сторожке (`Lodge`).",
     "note": "dossier \"ORDER BY\" · the cleared sheet's chain, step 2/4 — text",
-    "rev": "c148cb65f478"
+    "rev": "9aff61b4b51e"
   },
   {
     "id": "explanation[step-3]",
@@ -258,9 +250,9 @@
   {
     "id": "explanation[step-4]",
     "field": "text",
-    "source": "In his statement: the `Gym` and the `Science Wing`. The school's white spirit is in the `Boiler Room` → `keycard_log` → Victor Pell, `Boiler Room`, 20:35.",
-    "text": "В его показаниях: спортзал (`Gym`) и научное крыло (`Science Wing`). Школьный уайт-спирит находится в котельной (`Boiler Room`) → `keycard_log` → Victor Pell, `Boiler Room`, 20:35.",
+    "source": "Victor Pell lied: he went to the `Boiler Room`, where the white spirit is kept → `keycard_log` → Victor Pell, `Boiler Room`, 20:35.",
+    "text": "Victor Pell солгал: он ходил в котельную (`Boiler Room`), где хранится уайт-спирит → `keycard_log` → Victor Pell, `Boiler Room`, 20:35.",
     "note": "dossier \"ORDER BY\" · the cleared sheet's chain, step 4/4 — text",
-    "rev": "b22b274e778d"
+    "rev": "15d061871080"
   }
 ]

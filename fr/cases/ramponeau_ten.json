@@ -9,19 +9,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "A used ticket on the floor of a hall, with no name on it. Two months of turnstiles.",
-    "text": "Un ticket usagé sur le sol d’un hall, sans aucun nom dessus. Deux mois de portiques.",
-    "note": "dossier \"The Ticket With No Name\" · the dossier's own summary",
-    "rev": "3e7a1dbda5e4"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "Friday 30 October, 23:15. Madame Ilse Kessler, 71, is pushed down in the hall of her building, rue Ramponeau. Broken hip. Her door is 250 m from Belleville station.\n\nOn the tiles beside her: a paper travel card, `'C-88291'`. 10 trips, 9 left. There is no name on it.\n\nTwo months of turnstiles and the operator's register of cards.",
-    "text": "Vendredi 30 octobre, 23:15. Madame Ilse Kessler, 71 ans, est jetée au sol dans le hall de son immeuble, rue Ramponeau. Fracture de la hanche. Sa porte est à 250 m de la station Belleville.\n\nSur le carrelage à côté d’elle : une carte de transport en papier, `'C-88291'`. 10 trajets, 9 restants. Aucun nom dessus.\n\nDeux mois de portiques et le registre des cartes de l’exploitant.",
+    "source": "On Friday 30 October at 23:15, Madame Ilse Kessler was violently pushed to the floor in the hall of her building. It happened on rue Ramponeau, next to Belleville subway station.\n\nWe found a metro ticket on the floor. It is a ticket for 10 trips, so there is no name on it. It is the ticket `'C-88291'`.",
+    "text": "Le vendredi 30 octobre à 23:15, Madame Ilse Kessler a été violemment poussée au sol dans le hall de son immeuble. Cela s’est passé rue Ramponeau, à côté de la station de métro Belleville.\n\nNous avons trouvé un ticket de métro au sol. C’est un ticket pour 10 trajets, il n’y a donc aucun nom dessus. C’est le ticket `'C-88291'`.",
     "note": "dossier \"The Ticket With No Name\" · the dossier's own pitchMarkdown",
-    "rev": "7a0ee5af3412"
+    "rev": "57fff0b9f7ed"
   },
   {
     "id": "",
@@ -34,18 +26,18 @@
   {
     "id": "",
     "field": "openQuestion",
-    "source": "Who bought the ticket with no name, and where can we arrest him?",
-    "text": "Qui a acheté le ticket sans nom, et où peut-on arrêter cet homme ?",
+    "source": "Who is the owner of this ticket, and where can we arrest him?",
+    "text": "Qui est le propriétaire de ce ticket, et où peut-on arrêter cet homme ?",
     "note": "dossier \"The Ticket With No Name\" · the dossier's own openQuestion",
-    "rev": "fe2f2be34680"
+    "rev": "8ce811da24ea"
   },
   {
     "id": "",
     "field": "verdictText",
-    "source": "Marcel Hautin, arrested at Place de Clichy",
-    "text": "Marcel Hautin, arrêté à Place de Clichy",
+    "source": "Marcel Hautin, just arrested at Place de Clichy",
+    "text": "Marcel Hautin, tout juste arrêté à Place de Clichy",
     "note": "dossier \"The Ticket With No Name\" · the dossier's own verdictText",
-    "rev": "ef73a32f3b51"
+    "rev": "af30f39a0783"
   },
   {
     "id": "newsletter",
@@ -82,18 +74,18 @@
   {
     "id": "newsletter",
     "field": "editorialArticle",
-    "source": "The card found in the rue Ramponeau is a paper card for 10 trips. It was paid for in cash. There is no name on it. Police have 5,408 turnstile passages on 7 lines. They have no name at all.",
-    "text": "La carte retrouvée rue Ramponeau est une carte en papier de 10 trajets. Elle a été payée en espèces. Aucun nom dessus. La police dispose de 5 408 passages aux portiques sur 7 lignes. Elle n’a pas le moindre nom.",
+    "source": "The ticket found in the rue Ramponeau is a paper ticket for 10 trips. Despite the rumours, the police cannot find the attacker's name with it.",
+    "text": "Le ticket retrouvé rue Ramponeau est un ticket en papier de 10 trajets. Malgré les rumeurs, la police ne peut pas trouver le nom de l’agresseur avec.",
     "note": "dossier \"The Ticket With No Name\" · the gazette's editorialArticle",
-    "rev": "426845737721"
+    "rev": "0b5469b20696"
   },
   {
     "id": "newsletter",
     "field": "leadQuote",
-    "source": "The card gives no name. It can still tell us where to find him.",
-    "text": "La carte ne donne aucun nom. Elle peut quand même nous dire où trouver cet homme.",
+    "source": "The police: \"We will see what we can do with it.\"",
+    "text": "La police : « Nous verrons ce que nous pouvons en faire. »",
     "note": "dossier \"The Ticket With No Name\" · the gazette's leadQuote",
-    "rev": "8ae2686a4209"
+    "rev": "46e9b609c4ae"
   },
   {
     "id": "documents[the-ticket]",
@@ -114,10 +106,10 @@
   {
     "id": "documents[the-empty-cell]",
     "field": "contentMarkdown",
-    "source": "A `navigo_annual` pass has its holder's name in `holder_last` and `holder_first`. For a `book_of_10` or a `single_ticket`, both are empty. Paid in cash or by card, nobody gives a name.\n\nWhat the register does keep is the payment. All the cards one person buys at once share the same `payment_id`.",
-    "text": "Un forfait `navigo_annual` porte le nom de son titulaire dans `holder_last` et `holder_first`. Pour un `book_of_10` ou un `single_ticket`, les deux sont vides. En espèces ou par carte bancaire, personne ne donne de nom.\n\nCe que le registre conserve, c’est le paiement. Toutes les cartes qu’une personne achète en une fois partagent le même `payment_id`.",
+    "source": "A `navigo_annual` pass has its holder's name in `holder_last` and `holder_first`. For a `book_of_10` or a `single_ticket`, both are empty, because these tickets carry no name.\n\nBut the register keeps the payment. All the tickets one person buys at once share the same `payment_id`.",
+    "text": "Un forfait `navigo_annual` porte le nom de son titulaire dans `holder_last` et `holder_first`. Pour un `book_of_10` ou un `single_ticket`, les deux sont vides, car ces tickets ne portent aucun nom.\n\nMais le registre conserve le paiement. Tous les tickets qu’une personne achète en une fois partagent le même `payment_id`.",
     "note": "dossier \"The Ticket With No Name\" · document `the-empty-cell` — contentMarkdown",
-    "rev": "8f7cdf71372e"
+    "rev": "0a0228264499"
   },
   {
     "id": "documents[network-plan]",
@@ -146,10 +138,10 @@
   {
     "id": "documents[the-machine]",
     "field": "contentMarkdown",
-    "source": "**07:12.** One customer. 10 paper cards for 10 trips, paid in cash. Payment `V-88410`.",
-    "text": "**07:12.** Un seul client. 10 cartes en papier de 10 trajets, payées en espèces. Paiement `V-88410`.",
+    "source": "**07:12.** One customer bought 10 paper tickets for 10 trips at once, paid in cash. The payment id is `V-88410`.",
+    "text": "**07:12.** Un client a acheté 10 tickets en papier de 10 trajets en une fois, payés en espèces. L’identifiant de paiement est `V-88410`.",
     "note": "dossier \"The Ticket With No Name\"",
-    "rev": "1a89523d00f5"
+    "rev": "1e02444c07fb"
   },
   {
     "id": "documents[the-gazette]",
@@ -162,10 +154,10 @@
   {
     "id": "documents[the-gazette]",
     "field": "contentMarkdown",
-    "source": "*To be printed in tomorrow's paper, 4 November.*\n\n**DO YOU KNOW THIS MAN?**\n\nFilmed at a ticket machine at Gare du Nord, 07:12, Monday 28 September. Police ask anyone who knows him to call 01 45 00 17 17.",
-    "text": "*À paraître dans le journal de demain, 4 novembre.*\n\n**RECONNAISSEZ-VOUS CET HOMME ?**\n\nFilmé à un distributeur de tickets à la gare du Nord, 07:12, lundi 28 septembre. La police invite toute personne le reconnaissant à composer le 01 45 00 17 17.",
+    "source": "*To be printed in tomorrow's paper, 4 November.*\n\n**DO YOU KNOW THIS MAN?**\n\nFilmed at a ticket machine at Gare du Nord, 07:12, Monday 28 September. The police ask anyone who saw or knows him to call 01 45 00 17 17.",
+    "text": "*À paraître dans le journal de demain, 4 novembre.*\n\n**CONNAISSEZ-VOUS CET HOMME ?**\n\nFilmé à un distributeur de tickets à la gare du Nord, 07:12, lundi 28 septembre. La police invite toute personne qui l’a vu ou le connaît à composer le 01 45 00 17 17.",
     "note": "dossier \"The Ticket With No Name\" · document `the-gazette` — contentMarkdown",
-    "rev": "035e7679c39a"
+    "rev": "928990723d9d"
   },
   {
     "id": "documents[the-hotline]",
@@ -178,10 +170,10 @@
   {
     "id": "documents[the-hotline]",
     "field": "contentMarkdown",
-    "source": "3 NOVEMBER · 18:02 · BUSINESS LINE · NOT TRACED\n\n**OPERATOR:** Police. Take your time. I'm listening.\n\n**CALLER:** *(a woman, very low)* The man in tomorrow morning's paper. I know him.\n\n**OPERATOR:** All right. How do you know him?\n\n**CALLER:** We sell papers. A kiosk, in the metro. In the corridor between two lines. People who change lines walk past us. People who come in or go out never pass us. The gates are further on.\n\n**OPERATOR:** And you see him there?\n\n**CALLER:** Every morning. 07:15, about. Off one train, onto the other, and gone. He pays in coins. Always coins.\n\n**CALLER:** And he looks at me. Too long. I look away first.\n\n**OPERATOR:** That sounds frightening. You're safe on this line. Nobody hears this call but me. And where are you now, madame?\n\n**CALLER:** Next to the kiosk. It's at...\n\n**A MAN:** *(behind her, shouting)* Hang up. Hang up now. That man can find us.\n\n*LINE DEAD · 18:03*",
-    "text": "3 NOVEMBRE · 18:02 · LIGNE PROFESSIONNELLE · NON LOCALISÉE\n\n**OPÉRATEUR :** Police. Prenez votre temps. Je vous écoute.\n\n**L’APPELANTE :** *(une femme, voix très basse)* L’homme dans le journal de demain matin. Je le connais.\n\n**OPÉRATEUR :** D’accord. D’où le connaissez-vous ?\n\n**L’APPELANTE :** On vend des journaux. Un kiosque, dans le métro. Dans le couloir entre deux lignes. Les gens qui changent de ligne passent devant nous. Ceux qui entrent ou qui sortent, jamais. Les portiques sont plus loin.\n\n**OPÉRATEUR :** Et vous le voyez là-bas ?\n\n**L’APPELANTE :** Tous les matins. 07:15, environ. Il descend d’un train, prend l’autre, et il est parti. Il paie en pièces. Toujours en pièces.\n\n**L’APPELANTE :** Et il me regarde. Trop longtemps. C’est moi qui détourne les yeux en premier.\n\n**OPÉRATEUR :** Je comprends votre peur. Vous ne risquez rien sur cette ligne. Personne d’autre que moi n’entend cet appel. Où êtes-vous en ce moment, madame ?\n\n**L’APPELANTE :** À côté du kiosque. C’est à...\n\n**UN HOMME :** *(derrière elle, en criant)* Raccroche. Raccroche tout de suite. Cet homme peut nous retrouver.\n\n*LIGNE COUPÉE · 18:03*",
+    "source": "3 NOVEMBER · 18:02 · BUSINESS LINE · NOT TRACED\n\n**OPERATOR:** Police. Take your time. I'm listening.\n\n**CALLER:** *(a woman, very low)* The man in tomorrow morning's paper. I know him.\n\n**OPERATOR:** All right. Tell me more. How do you know him?\n\n**CALLER:** We sell papers in a kiosk, in the metro. It is in the corridor between two lines. People who change lines walk past us. But people who come in or go out never pass us, because the gates are further on.\n\n**OPERATOR:** And you see him there?\n\n**CALLER:** Yes, every morning around 07:15. He always pays in coins.\n\n**CALLER:** And the way he looks at me. Too long. I always feel like I'm not in the right place. I always look away first.\n\n**OPERATOR:** All right. Can you tell me where you are now, madame?\n\n**CALLER:** Next to the kiosk. It's at...\n\n**A MAN:** *(behind her, shouting)* Hang up. Hang up now. That man is dangerous. He can find us.\n\n*LINE DEAD · 18:03*",
+    "text": "3 NOVEMBRE · 18:02 · LIGNE PROFESSIONNELLE · NON LOCALISÉE\n\n**OPÉRATEUR :** Police. Prenez votre temps. Je vous écoute.\n\n**L’APPELANTE :** *(une femme, voix très basse)* L’homme dans le journal de demain matin. Je le connais.\n\n**OPÉRATEUR :** D’accord. Dites-m’en plus. Comment le connaissez-vous ?\n\n**L’APPELANTE :** On vend des journaux dans un kiosque, dans le métro. C’est dans le couloir entre deux lignes. Les gens qui changent de ligne passent devant nous. Mais ceux qui entrent ou qui sortent ne passent jamais devant nous, parce que les portiques sont plus loin.\n\n**OPÉRATEUR :** Et vous le voyez là-bas ?\n\n**L’APPELANTE :** Oui, tous les matins vers 07:15. Il paie toujours en pièces.\n\n**L’APPELANTE :** Et sa façon de me regarder. Trop longtemps. J’ai toujours l’impression de ne pas être à ma place. C’est toujours moi qui détourne les yeux en premier.\n\n**OPÉRATEUR :** D’accord. Pouvez-vous me dire où vous êtes en ce moment, madame ?\n\n**L’APPELANTE :** À côté du kiosque. C’est à...\n\n**UN HOMME :** *(derrière elle, en criant)* Raccroche. Raccroche tout de suite. Cet homme est dangereux. Il peut nous retrouver.\n\n*LIGNE COUPÉE · 18:03*",
     "note": "dossier \"The Ticket With No Name\" · document `the-hotline` — contentMarkdown",
-    "rev": "09019be8299b"
+    "rev": "617cc9a9152f"
   },
   {
     "id": "documents[her-statement]",
@@ -194,10 +186,10 @@
   {
     "id": "documents[her-statement]",
     "field": "contentMarkdown",
-    "source": "\"That's the man in your photo. The long coat, the white hair.\n\nWhen he pushed me, a ticket fell out of his coat pocket onto the tiles. He took my handbag: my keys, my purse, my library card.\"",
-    "text": "« C’est l’homme de votre photo. Le long manteau, les cheveux blancs.\n\nQuand il m’a poussée, un ticket est tombé de la poche de son manteau, sur le carrelage. Il a pris mon sac : mes clés, mon porte-monnaie, ma carte de bibliothèque. »",
+    "source": "\"Yes, that's the man in your photo. The long coat, the white hair, exactly him.\"",
+    "text": "« Oui, c’est l’homme de votre photo. Le long manteau, les cheveux blancs, exactement lui. »",
     "note": "dossier \"The Ticket With No Name\" · document `her-statement` — contentMarkdown",
-    "rev": "4bcdaa69f08d"
+    "rev": "b50392e7e5de"
   },
   {
     "id": "documents[how-to-answer]",
@@ -210,10 +202,10 @@
   {
     "id": "documents[how-to-answer]",
     "field": "contentMarkdown",
-    "source": "You can type the answer yourself. Put it in single quotes and name the column:\n\n`SELECT 'Chatelet' AS kiosk`\n\nRun it, then press Verify.",
-    "text": "Tu peux taper la réponse toi-même. Mets-la entre apostrophes et nomme la colonne :\n\n`SELECT 'Chatelet' AS kiosk`\n\nExécute, puis appuie sur Vérifier.",
+    "source": "You can type the answer yourself. Put it in single quotes and name the column like this:\n\n`SELECT 'Chatelet' AS kiosk`",
+    "text": "Tu peux taper la réponse toi-même. Mets-la entre apostrophes et nomme la colonne comme ceci :\n\n`SELECT 'Chatelet' AS kiosk`",
     "note": "dossier \"The Ticket With No Name\" · document `how-to-answer` — contentMarkdown",
-    "rev": "fcfa4f2638d7"
+    "rev": "f00330c4b12e"
   },
   {
     "id": "documents[the-arrest]",
@@ -234,10 +226,10 @@
   {
     "id": "documents[the-report]",
     "field": "contentMarkdown",
-    "source": "**07:14, `Place de Clichy`, by the kiosk.** 2 officers waiting. Marcel Hautin, 58, walks past. No resistance.\n\n**Why we arrested him.** The cards of payment `V-88410`. Every morning: in on the `M2`, out on the `M13`. On the map, the 2 lines meet only at `Place de Clichy`. The card from her building's hall, `C-88291`, on 30 October: in at `Saint-Lazare` 22:40. Out at `Belleville` 23:02.\n\n**In his coat pocket:** 5 paper cards for 10 trips, from payment `V-88410`. `C-88003`, `C-88176`, `C-88903` and `C-90417` were never used. `C-87830` has 5 trips left. In `supports` it still has 10, because our records end on 30 October. He began using it after 30 October.\n\n**In his wallet:** a library card in the name of Ilse Kessler. It was in the handbag taken from her.\n\n**15:30, photo line-up, at her hospital bed.** 5 photos. Madame Ilse Kessler points straight at number 3, Marcel Hautin.",
-    "text": "**07:14, `Place de Clichy`, près du kiosque.** 2 agents en attente. Marcel Hautin, 58 ans, passe devant. Aucune résistance.\n\n**Motif de l’interpellation.** Les cartes du paiement `V-88410`. Chaque matin : entrée sur la `M2`, sortie sur la `M13`. Sur le plan, les 2 lignes ne se croisent qu’à `Place de Clichy`. La carte trouvée dans le hall de son immeuble, `C-88291`, le 30 octobre : entrée à `Saint-Lazare` à 22:40. Sortie à `Belleville` à 23:02.\n\n**Dans la poche de son manteau :** 5 cartes en papier de 10 trajets, du paiement `V-88410`. `C-88003`, `C-88176`, `C-88903` et `C-90417` n’ont jamais servi. Il reste 5 trajets sur `C-87830`. Dans `supports`, elle en a encore 10, parce que nos relevés s’arrêtent le 30 octobre. Il a commencé à s’en servir après le 30 octobre.\n\n**Dans son portefeuille :** une carte de bibliothèque au nom d’Ilse Kessler. Elle était dans le sac qu’on lui a pris.\n\n**15:30, présentation sur photos, à son lit d’hôpital.** 5 photos. Madame Ilse Kessler désigne tout de suite le numéro 3 : Marcel Hautin.",
+    "source": "**07:14, `Place de Clichy`, by the kiosk.** 2 officers waited for Marcel Hautin. He offered no resistance.\n\n**In his coat pocket:** 5 paper tickets for 10 trips, from payment `V-88410`. `C-88003`, `C-88176`, `C-88903` and `C-90417` were never used. `C-87830` has 5 trips left. In `supports` it still has 10, because our records end on 30 October. He began using it after that.\n\n**In his wallet:** a library card in the name of Ilse Kessler. It was in the handbag taken from her.",
+    "text": "**07:14, `Place de Clichy`, près du kiosque.** 2 policiers attendaient Marcel Hautin. Il n’a opposé aucune résistance.\n\n**Dans la poche de son manteau :** 5 tickets en papier de 10 trajets, du paiement `V-88410`. `C-88003`, `C-88176`, `C-88903` et `C-90417` n’ont jamais servi. Il reste 5 trajets sur `C-87830`. Dans `supports`, il en a encore 10, parce que nos relevés s’arrêtent le 30 octobre. Il a commencé à s’en servir après cela.\n\n**Dans son portefeuille :** une carte de bibliothèque au nom d’Ilse Kessler. Elle était dans le sac à main qu’on lui a pris.",
     "note": "dossier \"The Ticket With No Name\" · document `the-report` — contentMarkdown",
-    "rev": "f59aebf6cbd9"
+    "rev": "ba5f4c315bc1"
   },
   {
     "id": "documents[metro-1104]",
@@ -258,10 +250,10 @@
   {
     "id": "documents[metro-1104-wanted]",
     "field": "contentMarkdown",
-    "source": "Filmed at a ticket machine at Gare du Nord, 07:12, Monday 28 September. On Friday night, a woman of 71 was pushed over in her hall, rue Ramponeau.\n\nPolice ask anyone who knows him to call 01 45 00 17 17.",
-    "text": "Filmé à un distributeur de tickets à la gare du Nord, 07:12, lundi 28 septembre. Vendredi soir, une femme de 71 ans a été poussée au sol dans son hall, rue Ramponeau.\n\nLa police invite toute personne le reconnaissant à composer le 01 45 00 17 17.",
+    "source": "Filmed at a ticket machine at Gare du Nord, 07:12 on Monday 28 September.\n\nPolice ask anyone who knows him to call 01 45 00 17 17.",
+    "text": "Filmé à un distributeur de tickets à la gare du Nord, 07:12, lundi 28 septembre.\n\nLa police invite toute personne le connaissant à composer le 01 45 00 17 17.",
     "note": "dossier \"The Ticket With No Name\" · document `metro-1104-wanted` — contentMarkdown",
-    "rev": "4dbb27433a2f"
+    "rev": "895f2ab11b0e"
   },
   {
     "id": "documents[metro-1104-godin]",
@@ -274,10 +266,10 @@
   {
     "id": "documents[metro-1104-godin]",
     "field": "contentMarkdown",
-    "source": "No house on Villa Godin has been painted blue since June.",
-    "text": "Aucune maison de la Villa Godin n’a été peinte en bleu depuis juin.",
+    "source": "No house on Villa Godin has been painted blue since June. A huge party is planned next week to celebrate that!",
+    "text": "Aucune maison de la Villa Godin n’a été peinte en bleu depuis juin. Une grande fête est prévue la semaine prochaine pour célébrer cela !",
     "note": "dossier \"The Ticket With No Name\" · document `metro-1104-godin` — contentMarkdown",
-    "rev": "c3d3cfc6fcfe"
+    "rev": "ae06d8db8819"
   },
   {
     "id": "documents[metro-1104-m13]",
@@ -306,10 +298,10 @@
   {
     "id": "documents[metro-1104-mutefone]",
     "field": "contentMarkdown",
-    "source": "Say it in code. Only your contact can read it.",
-    "text": "Parle en code. Seul ton contact peut le lire.",
+    "source": "Say it in code. Only your contact can read it. We guarantee it.",
+    "text": "Dis-le en code. Seul ton contact peut le lire. Nous le garantissons.",
     "note": "dossier \"The Ticket With No Name\" · document `metro-1104-mutefone` — contentMarkdown",
-    "rev": "78c277bf5bf7"
+    "rev": "3f75317f0e15"
   },
   {
     "id": "csvFiles[supports]",
@@ -338,18 +330,18 @@
   {
     "id": "steps[the-ten-bought-together]",
     "field": "instructions",
-    "source": "The card on the floor of her building's hall carries no name. Whoever bought it may have bought other cards in the same payment.",
-    "text": "La carte trouvée dans le hall de son immeuble ne porte aucun nom. La personne qui l’a achetée a peut-être acheté d’autres cartes lors du même paiement.",
+    "source": "The ticket found on the floor of her building's hall carries no name. First, check how this ticket was acquired.",
+    "text": "Le ticket trouvé au sol dans le hall de son immeuble ne porte aucun nom. Vérifie d’abord comment ce ticket a été obtenu.",
     "note": "dossier \"The Ticket With No Name\" · checkpoint 1/2 \"The Same Payment\" — instructions",
-    "rev": "0fe1efa74eea"
+    "rev": "c87f4fc5de34"
   },
   {
     "id": "steps[the-ten-bought-together]",
     "field": "expectedResult",
-    "source": "Show every card in `supports` that has the same `payment_id` as the card `'C-88291'`.",
-    "text": "Montre chaque carte de `supports` qui a le même `payment_id` que la carte `'C-88291'`.",
+    "source": "Show every ticket in `supports` that the attacker owns, and when it was bought. We should be able to get a picture of him from the cameras, depending on where it was bought.",
+    "text": "Montre chaque ticket de `supports` que possède l’agresseur, et quand il a été acheté. On devrait pouvoir obtenir une photo de lui grâce aux caméras, selon l’endroit où il a été acheté.",
     "note": "dossier \"The Ticket With No Name\" · checkpoint 1/2 \"The Same Payment\" — expectedResult",
-    "rev": "43f34dc955f0"
+    "rev": "ced9aee9589e"
   },
   {
     "id": "steps[the-ten-bought-together]",
@@ -362,26 +354,26 @@
   {
     "id": "steps[the-ten-bought-together]",
     "field": "afterText",
-    "source": "10 cards, one payment, 07:12 at Gare du Nord. There's a camera over the ticket machines. That's the buyer. A face with no name.",
-    "text": "10 cartes, un paiement, 07:12 à la gare du Nord. Il y a une caméra au-dessus des distributeurs. C’est l’acheteur. Un visage et pas de nom.",
+    "source": "Perfect. We managed to get an image of him when he bought the tickets. We have a face, but no name for now.",
+    "text": "Parfait. On a réussi à avoir une image de lui quand il a acheté les tickets. On a un visage, mais pas de nom pour l’instant.",
     "note": "dossier \"The Ticket With No Name\" · checkpoint 1/2 \"The Same Payment\" — afterText",
-    "rev": "094c74ca98ff"
+    "rev": "dd76bb5b7615"
   },
   {
     "id": "steps[the-ten-bought-together]",
     "field": "afterTextNext",
-    "source": "His photo goes in tomorrow's Paris Crime Newsletter. One call already came in this evening. A business line, and we can't trace where it came from.",
-    "text": "Sa photo paraît demain dans la Gazette criminelle de Paris. Un appel est déjà arrivé ce soir. Une ligne professionnelle, et impossible de savoir d’où vient l’appel.",
+    "source": "Unfortunately, my director found the photo before me. He chose to publish his face in tomorrow's Paris Crime Newsletter, to look for evidence. Fortunately, we already got a call from a kiosk. But we didn't manage to trace where it came from.",
+    "text": "Malheureusement, mon directeur a trouvé la photo avant moi. Il a choisi de publier son visage dans la Gazette criminelle de Paris de demain, pour chercher des preuves. Heureusement, on a déjà reçu un appel depuis un kiosque. Mais on n’a pas réussi à retracer d’où il venait.",
     "note": "dossier \"The Ticket With No Name\" · checkpoint 1/2 \"The Same Payment\" — afterTextNext",
-    "rev": "d6bbb89191c3"
+    "rev": "e2eab8f9f2c9"
   },
   {
     "id": "steps[the-ten-bought-together]",
     "field": "lead",
-    "source": "Look up `'C-88291'` in `supports`. You need its `payment_id` next.",
-    "text": "Cherche `'C-88291'` dans `supports`. Son `payment_id` te servira ensuite.",
+    "source": "Use the `payment_id` of `'C-88291'`. Then you might be able to do something with it.",
+    "text": "Utilise le `payment_id` de `'C-88291'`. Ensuite, tu pourras peut-être en faire quelque chose.",
     "note": "dossier \"The Ticket With No Name\" · checkpoint 1/2 \"The Same Payment\" — lead",
-    "rev": "bd214fc941a7"
+    "rev": "2eeddfd83f92"
   },
   {
     "id": "steps[her-kiosk]",
@@ -394,18 +386,18 @@
   {
     "id": "steps[her-kiosk]",
     "field": "instructions",
-    "source": "The caller's kiosk is in a corridor between two lines, with no gate. The buyer walks past it every morning, about 07:15. Find the station.",
-    "text": "Le kiosque de l’appelante se trouve dans un couloir entre deux lignes, sans portique. L’acheteur passe devant tous les matins, vers 07:15. Trouve la station.",
+    "source": "The woman who called works in a kiosk in a corridor between two lines. The buyer walks past it every morning, about 07:15.",
+    "text": "La femme qui a appelé travaille dans un kiosque, dans un couloir entre deux lignes. L’acheteur passe devant tous les matins, vers 07:15.",
     "note": "dossier \"The Ticket With No Name\" · checkpoint 2/2 \"The Kiosk\" — instructions",
-    "rev": "4fe4f3829f01"
+    "rev": "473f89d61b8e"
   },
   {
     "id": "steps[her-kiosk]",
     "field": "expectedResult",
-    "source": "One row, one column: `kiosk`. It holds the station name as it appears on the map.",
-    "text": "Une ligne, une colonne : `kiosk`. Elle contient le nom de la station tel qu’il figure sur le plan.",
+    "source": "Find the metro station of the kiosk where the attacker passes every morning.",
+    "text": "Trouve la station de métro du kiosque devant lequel l’agresseur passe tous les matins.",
     "note": "dossier \"The Ticket With No Name\" · checkpoint 2/2 \"The Kiosk\" — expectedResult",
-    "rev": "00c1a78a4765"
+    "rev": "1229397900a3"
   },
   {
     "id": "steps[her-kiosk]",
@@ -418,10 +410,10 @@
   {
     "id": "steps[her-kiosk]",
     "field": "lead",
-    "source": "Check every column of his morning rows in `validations`. Then use the map to find the station where the kiosk is.",
-    "text": "Vérifie toutes les colonnes de ses lignes du matin dans `validations`. Regarde ensuite le plan pour trouver la station où se trouve le kiosque.",
+    "source": "The stations are on the map. You won't be able to find any log, because he doesn't enter or exit at the kiosk's station. But look at the line connections.",
+    "text": "Les stations sont sur le plan. Tu ne trouveras aucun relevé, parce qu’il n’entre ni ne sort à la station du kiosque. Mais regarde les correspondances.",
     "note": "dossier \"The Ticket With No Name\" · checkpoint 2/2 \"The Kiosk\" — lead",
-    "rev": "3097881a2f0c"
+    "rev": "82db55dee0ac"
   },
   {
     "id": "closing[the-crossing]",
@@ -442,10 +434,10 @@
   {
     "id": "closing[the-arrest]",
     "field": "say",
-    "source": "2 officers waited by the kiosk. He walked past at 07:14. They arrested him.",
-    "text": "2 agents attendaient près du kiosque. Il est passé devant à 07:14. Ils l’ont arrêté.",
+    "source": "2 officers waited by the kiosk, and he did walk past at 07:14. They arrested him.",
+    "text": "2 agents attendaient près du kiosque, et il est bien passé devant à 07:14. Ils l’ont arrêté.",
     "note": "dossier \"The Ticket With No Name\" · Reyes's closing, shot 3/6, said after the last stamp — say",
-    "rev": "6b0b9510a21d"
+    "rev": "e1da858f8e5f"
   },
   {
     "id": "closing[the-paper]",
@@ -458,18 +450,18 @@
   {
     "id": "closing[the-report]",
     "field": "say",
-    "source": "5 cards from that payment in his coat, and her library card. Madame Ilse Kessler saw 5 photos and pointed at his photo.",
-    "text": "5 cartes de ce paiement dans son manteau, et la carte de bibliothèque de la victime. Madame Ilse Kessler a vu 5 photos et a désigné la photo du suspect.",
+    "source": "5 tickets from that payment in his coat, and the library card of Madame Ilse Kessler.",
+    "text": "5 tickets de ce paiement dans son manteau, et la carte de bibliothèque de Madame Ilse Kessler.",
     "note": "dossier \"The Ticket With No Name\" · Reyes's closing, shot 5/6, said after the last stamp — say",
-    "rev": "fd5e0c15fb8d"
+    "rev": "0c284a5ac54f"
   },
   {
     "id": "closing[his-papers]",
     "field": "say",
-    "source": "His papers say Marcel Hautin. It's the face from the camera, and the man Madame Ilse Kessler saw.",
-    "text": "Ses papiers indiquent Marcel Hautin. C’est le visage capté par la caméra, et l’homme que Madame Ilse Kessler a vu.",
+    "source": "Congrats, Detective. You found the right man!",
+    "text": "Félicitations, inspecteur. Tu as trouvé le bon homme !",
     "note": "dossier \"The Ticket With No Name\" · Reyes's closing, shot 6/6, said after the last stamp — say",
-    "rev": "0035269231bf"
+    "rev": "8257e587ee50"
   },
   {
     "id": "explanation[step-1]",
@@ -490,9 +482,9 @@
   {
     "id": "explanation[step-3]",
     "field": "text",
-    "source": "Kiosk at `Place de Clichy` → arrest at 07:14 → photo line-up: Madame Ilse Kessler picks Marcel Hautin.",
-    "text": "Kiosque de `Place de Clichy` → arrestation à 07:14 → présentation sur photos : Madame Ilse Kessler désigne Marcel Hautin.",
+    "source": "Kiosk at `Place de Clichy` → arrest at 07:14.",
+    "text": "Kiosque de `Place de Clichy` → arrestation à 07:14.",
     "note": "dossier \"The Ticket With No Name\" · the cleared sheet's chain, step 3/3 — text",
-    "rev": "87f1febd1b46"
+    "rev": "ef5a49b8cd91"
   }
 ]

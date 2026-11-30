@@ -17,19 +17,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "A fire killed Odile Vernet, a plant scientist, in her Paris greenhouses. Her Elixir V was 3 flowers, and nobody knows which.",
-    "text": "火災により、植物学者Odile Vernetがパリの温室で死亡した。彼女のElixir Vは3つの花でできていたが、どの花かは誰も知らない。",
-    "note": "dossier \"Elixir V\" · the dossier's own summary",
-    "rev": "7efad4c6c4de"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "Monday 23 November 2026. Paris, Auteuil.\n\nOdile Vernet, a plant scientist, made 1 extract, Elixir V, from 3 flowers. It was a medicine, not ready yet, and very promising. On 21 October a fire destroyed her private greenhouses. She died in it, trying to save her work. It started on the bench where her last bottle stood, so the police have the file.\n\n1 bottle is left. Find its 3 flowers.",
-    "text": "2026年11月23日月曜日。パリ、Auteuil。\n\n植物学者Odile Vernetは、3つの花から1つの抽出液、Elixir Vを作った。まだ未完成だが、非常に有望な薬だった。10月21日、火災が彼女の私設温室を焼き尽くした。彼女は研究を守ろうとして、その火災で死亡した。火元は彼女の最後の小瓶が置かれていた作業台で、そのため警察が事件を扱っている。\n\n小瓶が1本残っている。その3つの花を見つけろ。",
+    "source": "An unexpected fire killed Odile Vernet on 21 October, in her Paris greenhouse. She was a famous plant scientist. She worked on a very promising medicine, a prototype named Elixir V, composed of 3 flowers. But nobody knows which.\n\nFind its 3 flowers, based on the remaining documents that were saved.",
+    "text": "10月21日、パリにある彼女の温室で、不慮の火災がOdile Vernetの命を奪った。彼女は著名な植物学者だった。彼女は非常に有望な薬、3種類の花からなるElixir Vという試作品に取り組んでいた。だが、どれかは誰も知らない。\n\n救われた残りの文書をもとに、その3種類の花を見つけろ。",
     "note": "dossier \"Elixir V\" · the dossier's own pitchMarkdown",
-    "rev": "7ff9565dad40"
+    "rev": "2479a2d41ee5"
   },
   {
     "id": "",
@@ -50,10 +42,10 @@
   {
     "id": "",
     "field": "verdictText",
-    "source": "German Chamomile, Lemon Balm, True Lavender",
-    "text": "German Chamomile, Lemon Balm, True Lavender",
+    "source": "Lemon Balm, German Chamomile, True Lavender",
+    "text": "Lemon Balm, German Chamomile, True Lavender",
     "note": "dossier \"Elixir V\" · the dossier's own verdictText",
-    "rev": "8ce53b96d600"
+    "rev": "9fc3c925c3e6"
   },
   {
     "id": "newsletter",
@@ -90,18 +82,18 @@
   {
     "id": "newsletter",
     "field": "editorialArticle",
-    "source": "On 21 October a fire destroyed Odile Vernet's private greenhouses in Auteuil, in Paris. She died in the fire, trying to save her work. The fire started on the bench where her last bottle stood. Her lab and every plant she had grown were lost. 2 pages of her notebook were found, burnt.\n\nShe had made 1 extract, Elixir V, from 3 flowers. It was a medicine, not ready yet, and very promising. The foundation that paid for her work wants to make it again. 1 bottle is left.",
-    "text": "10月21日、火災がパリ、AuteuilにあるOdile Vernetの私設温室を焼き尽くした。彼女は研究を守ろうとして、その火災で死亡した。火元は彼女の最後の小瓶が置かれていた作業台だった。研究室と、彼女が育てた植物はすべて失われた。彼女のノートが2ページ、焼けた状態で見つかった。\n\n彼女は3つの花から1つの抽出液、Elixir Vを作った。まだ未完成だが、非常に有望な薬だった。研究費を出資していた財団は、その再現を目指している。小瓶が1本残っている。",
+    "source": "On 21 October a fire destroyed Odile Vernet's private greenhouses in Auteuil, in Paris. She died in the fire while trying to save her work.\n\nShe had made 1 extract, Elixir V, from 3 flowers. Now talented scientists are working hard to find how to reproduce Elixir V.",
+    "text": "10月21日、火災がパリ、AuteuilにあるOdile Vernetの私設温室を焼き尽くした。彼女は研究を守ろうとして、火災の中で死亡した。\n\n彼女は3種類の花から1つの抽出液、Elixir Vを作っていた。現在、優秀な科学者たちがElixir Vの再現方法を見つけようと懸命に取り組んでいる。",
     "note": "dossier \"Elixir V\" · the gazette's editorialArticle",
-    "rev": "21d4d5b54953"
+    "rev": "bea782847246"
   },
   {
     "id": "newsletter",
     "field": "leadQuote",
-    "source": "\"She never wrote the 3 names down. We have 1 bottle and 2 burnt pages,\" says the director of her foundation.",
-    "text": "「彼女は3つの名前を一度も書き残さなかった。手元にあるのは瓶1本と、焼けたページ2枚だ」と、彼女の財団の代表は言う。",
+    "source": "\"We didn't find any documentation left of how she did it. We have 1 bottle and 2 burnt pages,\" says the director of her foundation.",
+    "text": "「彼女がどうやってそれを行ったのか、我々には残された記録が一切見つけられなかった。手元にあるのは小瓶1本と焼けたページ2枚だ」と彼女の財団の代表は語る。",
     "note": "dossier \"Elixir V\" · the gazette's leadQuote",
-    "rev": "c2b01de6748b"
+    "rev": "ac7ff97c6c9d"
   },
   {
     "id": "documents[the-bottle]",
@@ -130,10 +122,10 @@
   {
     "id": "documents[odile-notebook]",
     "field": "contentMarkdown",
-    "source": "**5 July 2025, 14:00.** Elixir V, my only batch.\n\n2 `fresh` flowers and 1 `dried` flower, in equal parts.\n\nThis week I picked all 3 in my greenhouse while they were in bloom. The third one took 2 days to dry.\n\nThis batch meets my 3 limits.",
-    "text": "**2025年7月5日、14:00。** Elixir V、私の唯一のロット。\n\n生（`fresh`）の花2つと乾燥（`dried`）の花1つ、同量。\n\n3つとも今週、私の温室で開花中に摘んだ。3つ目は乾くのに2日かかった。\n\nこのロットは私の3つの基準を満たす。",
+    "source": "**5 July 2025, 14:00.** Elixir V, the first version of the prototype Elixir V. It's composed of 2 `fresh` flowers and 1 `dried` flower, in equal parts. The first fresh flower is from the mint family, `Lamiaceae`.\n\nThis week I picked all 3 in my greenhouse while they were in bloom. The third one took 2 days to dry.",
+    "text": "**2025年7月5日、14:00。** Elixir V、試作品Elixir Vの最初の版。`fresh`の花2つと`dried`の花1つ、同量で構成される。最初の生花はシソ科（`Lamiaceae`）のもの。\n\n今週、開花中に私の温室で3つとも摘んだ。3つ目は乾燥に2日かかった。",
     "note": "dossier \"Elixir V\" · document `odile-notebook` — contentMarkdown",
-    "rev": "10b0b156e277"
+    "rev": "41f808e1a2e5"
   },
   {
     "id": "documents[lab-report]",
@@ -146,10 +138,10 @@
   {
     "id": "documents[lab-report]",
     "field": "contentMarkdown",
-    "source": "An independent lab tested the bottle. The batch had to meet Odile Vernet's limits. The limits are on 3 figures, `A`, `K` and `F`, from the 3 flowers.\n\n**In the formulas.** 1 and 2 are the fresh flowers, 3 is the dried one. `D` is `dpph_ic50`. `N` is `nfkb_ic50`. `P` is `phenols_100g`. `h₃` is the `moisture` of flower 3.\n\n**Why (1−h₃).** The figures of the dried flower are for its dry weight, without water. In the mix, only (1−h₃) of its weight is that dry part.\n\n**The limits.** A batch passes only if all 3 hold. `F` must be 17 or more, and 21 or less. `K` is rounded to 2 places, then compared: `ROUND(K, 2) = 29`. In `F`, use `K` as it is, not rounded.\n\n**The tests.** `A` comes from the DPPH test. `K` comes from the NF-κB test. `F` counts the phenols. `abts_ic50` is another test, and the limits do not use it.",
-    "text": "独立した分析機関が瓶を調べた。ロットはOdile Vernetの基準を満たす必要があった。基準は3つの数値、`A`、`K`、`F`で、3つの花から計算する。\n\n**式の中では。** 1と2が生の花、3が乾燥した花。`D`は`dpph_ic50`。`N`は`nfkb_ic50`。`P`は`phenols_100g`。`h₃`は花3の`moisture`。\n\n**なぜ(1−h₃)なのか。** 乾燥した花の数値は、水を含まない乾燥重量に対するものだ。混合の中では、重さのうち(1−h₃)だけがその乾燥部分だ。\n\n**基準。** 3つとも満たしたロットだけが通る。`F`は17以上、21以下でなければならない。`K`は小数点以下2桁に丸めてから比べる：`ROUND(K, 2) = 29`。`F`の中では、`K`を丸めずにそのまま使え。\n\n**検査。** `A`はDPPH検査から出る。`K`はNF-κB検査から出る。`F`はフェノール類の量を見る。`abts_ic50`は別の検査で、基準には使わない。",
+    "source": "An independent lab tested the bottle that was left. The combination of flowers had to meet Odile Vernet's rules and limits. The limits are on 3 figures, `A`, `K` and `F`, from the 3 flowers.\n\n**In the formulas.** 1 and 2 are the fresh flowers, 3 is the dried one. `D` is `dpph_ic50`. `N` is `nfkb_ic50`. `P` is `phenols_100g`. `h₃` is the `moisture` of flower 3.\n\n**Why (1−h₃).** The figures of the dried flower are for its dry weight, without water. In the mix, only (1−h₃) of its weight is that dry part.\n\n**The limits.** A batch passes only if all 3 hold. `F` must be 17 or more, and 21 or less.\n\n**The tests.** `A` comes from the DPPH test. `K` comes from the NF-κB test. `F` counts the phenols. `abts_ic50` is another test, and the limits do not use it.",
+    "text": "独立した研究所が残された小瓶を検査した。花の組み合わせはOdile Vernetの規則と基準を満たす必要があった。基準は3種類の花からの`A`、`K`、`F`の3つの数値に関するものだ。\n\n**計算式の中では。** 1と2が生花、3が乾燥させた花。`D`は`dpph_ic50`。`N`は`nfkb_ic50`。`P`は`phenols_100g`。`h₃`は花3の`moisture`。\n\n**なぜ(1−h₃)。** 乾燥した花の数値は、水分を含まない乾燥重量に対するものだ。混合物の中では、その重量の(1−h₃)だけがその乾燥部分である。\n\n**基準。** 3つすべてが成立する場合にのみロットは合格する。`F`は17以上、21以下でなければならない。\n\n**検査。** `A`はDPPH検査から得られる。`K`はNF-κB検査から得られる。`F`はフェノールの数を数える。`abts_ic50`は別の検査であり、基準には使用しない。",
     "note": "dossier \"Elixir V\" · document `lab-report` — contentMarkdown",
-    "rev": "bd2d99a85bc4"
+    "rev": "2dad567e4d86"
   },
   {
     "id": "documents[the-formulas]",
@@ -178,10 +170,10 @@
   {
     "id": "documents[three-times]",
     "field": "contentMarkdown",
-    "source": "`FROM flowers AS a, flowers AS b, flowers AS c`\n\nEach flower is paired with every flower, itself included. Keep `a` and `b` `'fresh'`, `c` `'dried'`. Each mix is then on 2 rows: `a` then `b`, and `b` then `a`. When only 1 mix is left, end with `LIMIT 1`.",
-    "text": "`FROM flowers AS a, flowers AS b, flowers AS c`\n\nそれぞれの花が、すべての花と組み合わされる。自分自身も含めてだ。`a`と`b`は生（`'fresh'`）、`c`は乾燥（`'dried'`）に絞れ。そうすれば各混合は2行になる。`a`のあとに`b`、`b`のあとに`a`だ。混合が1つだけ残ったら、`LIMIT 1`で終えろ。",
+    "source": "`FROM flowers AS a, flowers AS b, flowers AS c`\n\nEach flower is paired with every flower, itself included. Keep `a` and `b` `'fresh'`, `c` `'dried'`. `a` is her first fresh flower.",
+    "text": "`FROM flowers AS a, flowers AS b, flowers AS c`\n\nそれぞれの花が、自身を含めたすべての花と組み合わされる。`a`と`b`を`'fresh'`に、`c`を`'dried'`に保て。`a`は彼女の最初の生花だ。",
     "note": "dossier \"Elixir V\" · document `three-times` — contentMarkdown",
-    "rev": "0c2545f9bbef"
+    "rev": "bfdf15c063e8"
   },
   {
     "id": "documents[how-to-answer]",
@@ -194,10 +186,10 @@
   {
     "id": "documents[how-to-answer]",
     "field": "contentMarkdown",
-    "source": "Once you have found the 3 flowers, type their names yourself. Put each one in single quotes, and name its column:\n\n```sql\nSELECT 'Flower name' AS flower_a,\n  'Flower name' AS flower_b,\n  'Flower name' AS flower_c\n```\n\n`flower_a` and `flower_b` are the 2 fresh flowers, in either order. `flower_c` is the dried one. Run it, then press Verify.",
-    "text": "3つの花を見つけたら、名前は自分で入力しろ。1つずつ一重引用符で囲み、列に名前を付けろ：\n\n```sql\nSELECT 'Flower name' AS flower_a,\n  'Flower name' AS flower_b,\n  'Flower name' AS flower_c\n```\n\n`flower_a`と`flower_b`は2つの生の花で、順番は問わない。`flower_c`は乾燥した花だ。実行して、「検証」を押せ。",
+    "source": "Once you have found the 3 flowers, type their names yourself. Put each one in single quotes, and name its column:\n\n```sql\nSELECT 'Flower name' AS flower_a,\n  'Flower name' AS flower_b,\n  'Flower name' AS flower_c\n```",
+    "text": "3種類の花を見つけたら、それらの名前は自分で入力しろ。1つずつ一重引用符で囲み、その列に名前を付けろ：\n\n```sql\nSELECT 'Flower name' AS flower_a,\n  'Flower name' AS flower_b,\n  'Flower name' AS flower_c\n```",
     "note": "dossier \"Elixir V\" · document `how-to-answer` — contentMarkdown",
-    "rev": "f3a1d035a982"
+    "rev": "3b737796a635"
   },
   {
     "id": "documents[metro-1123]",
@@ -218,10 +210,10 @@
   {
     "id": "documents[metro-1123-auteuil]",
     "field": "contentMarkdown",
-    "source": "The cause of the fire in Odile Vernet's greenhouses is still unknown. Okonjo Insurance is handling the claim.",
-    "text": "Odile Vernetの温室での火災は、出火原因がいまだ分かっていない。Okonjo Insuranceが保険金請求を処理している。",
+    "source": "The cause of the fire in Odile Vernet's greenhouses is still unknown. One of her coworkers said: \"She always respected the security protocols. Even if one mistake can happen, she can't be the origin of the fire.\" Again, Okonjo Insurance is handling the claim.",
+    "text": "Odile Vernetの温室での火災は、出火原因がいまだ分かっていない。彼女の同僚の1人は次のように語った。「彼女は常に安全手順を守っていた。1つのミスが起きることはあり得ても、彼女が出火元であるはずがない」。今回もまた、Okonjo Insuranceが保険金請求を処理している。",
     "note": "dossier \"Elixir V\" · document `metro-1123-auteuil` — contentMarkdown",
-    "rev": "8c52c07d522a"
+    "rev": "a2f9b8ba849d"
   },
   {
     "id": "documents[metro-1123-hautin]",
@@ -234,10 +226,10 @@
   {
     "id": "documents[metro-1123-hautin]",
     "field": "contentMarkdown",
-    "source": "The man arrested on 4 November will be tried in the spring for the attack.",
-    "text": "11月4日に逮捕された男は、襲撃の件で春に裁判を受ける。",
+    "source": "The man arrested on 4 November will be tried in the spring for the attack on Ilse Kessler.",
+    "text": "11月4日に逮捕された男は、Ilse Kesslerへの襲撃の件で春に裁判を受ける。",
     "note": "dossier \"Elixir V\" · document `metro-1123-hautin` — contentMarkdown",
-    "rev": "d3dacb000d06"
+    "rev": "7a66078718b8"
   },
   {
     "id": "documents[metro-1123-orsay]",
@@ -250,10 +242,10 @@
   {
     "id": "documents[metro-1123-orsay]",
     "field": "contentMarkdown",
-    "source": "The crown was stolen on 19 November. A man has been charged. The museum says nothing more.",
-    "text": "王冠は11月19日に盗まれた。男が起訴された。博物館はそれ以上何も語っていない。",
+    "source": "The crown stolen on 19 November was found a few days later and is now on display again in the museum, with better security protocols.",
+    "text": "11月19日に盗まれた王冠は数日後に発見され、より良い警備手順とともに、現在は博物館に再び展示されている。",
     "note": "dossier \"Elixir V\" · document `metro-1123-orsay` — contentMarkdown",
-    "rev": "7ad1e53b5c71"
+    "rev": "08515e073eed"
   },
   {
     "id": "documents[metro-1123-mutefone]",
@@ -266,10 +258,10 @@
   {
     "id": "documents[metro-1123-mutefone]",
     "field": "contentMarkdown",
-    "source": "Nobody else reads it. Not even us.",
-    "text": "他の誰にも読まれない。我々でさえも。",
+    "source": "Nobody else reads it. Not even us! Secrecy is the real quality!",
+    "text": "他の誰もそれを読まない。我々でさえも！ 秘密こそが真の品質だ！",
     "note": "dossier \"Elixir V\" · document `metro-1123-mutefone` — contentMarkdown",
-    "rev": "0eaee87e1abc"
+    "rev": "2f6d43adc609"
   },
   {
     "id": "csvFiles[flowers]",
@@ -290,18 +282,18 @@
   {
     "id": "steps[the-elixir]",
     "field": "instructions",
-    "source": "Odile Vernet made 1 batch of Elixir V from 3 flowers, and it met her limits. The lab report and her notebook say the rest.",
-    "text": "Odile Vernetは3つの花からElixir Vを1ロット作り、そのロットは彼女の基準を満たした。残りは分析報告書と彼女のノートにある。",
+    "source": "Odile Vernet made 1 bottle of Elixir V from 3 flowers. The lab report and her notebook provide some information about how she made it.",
+    "text": "Odile Vernetは3種類の花から小瓶1本のElixir Vを作った。研究所の報告書と彼女のノートは、彼女がどうやってそれを作ったかについていくらかの情報を提供している。",
     "note": "dossier \"Elixir V\" · checkpoint 1/1 \"The Elixir\" — instructions",
-    "rev": "75f09054e299"
+    "rev": "7e43d1062c5f"
   },
   {
     "id": "steps[the-elixir]",
     "field": "expectedResult",
-    "source": "First, search `flowers` and find her mix. Then give me only the 3 names, in 1 row: `flower_a`, `flower_b` and `flower_c`.",
-    "text": "まず`flowers`を調べて、彼女の調合を見つけろ。次に、3つの名前だけを1行で出せ：`flower_a`、`flower_b`、`flower_c`。",
+    "source": "First, search `flowers` and find her mix. Then give me only the 3 flowers' names.",
+    "text": "まず`flowers`を調べて、彼女の調合を見つけろ。次に、その3種類の花の名前だけを私によこせ。",
     "note": "dossier \"Elixir V\" · checkpoint 1/1 \"The Elixir\" — expectedResult",
-    "rev": "6073c70594b2"
+    "rev": "20ea0976e7aa"
   },
   {
     "id": "steps[the-elixir]",
@@ -314,18 +306,18 @@
   {
     "id": "steps[the-elixir]",
     "field": "lead",
-    "source": "Start with the lab report, formulas and limits. More than 1 mix meets them. Then check each flower's `season`. 2 rows remain: one mix, in 2 orders. Keep 1.",
-    "text": "分析報告書、計算式、基準から始めろ。満たす調合は1つだけではない。次に、それぞれの花の`season`を確認しろ。残るは2行。1つの調合で、2通りの順序だ。1つ残せ。",
+    "source": "You can start with the lab report, formulas and limits, then apply each rule until you have only one solution left.",
+    "text": "研究所の報告書、計算式、基準から始めることができ、それから解が1つだけ残るまで各規則を適用できる。",
     "note": "dossier \"Elixir V\" · checkpoint 1/1 \"The Elixir\" — lead",
-    "rev": "5828167f6309"
+    "rev": "5d9cc459cd4b"
   },
   {
     "id": "closing[the-key]",
     "field": "say",
-    "source": "The bottle met the limits: 3 flowers, 2 `fresh` and 1 `dried`.",
-    "text": "あの小瓶は基準を満たした。花3種、生（`fresh`）が2つ、乾燥（`dried`）が1つだ。",
+    "source": "You found it! Your solution met the limits!",
+    "text": "見つけたな！お前の解法は制限を満たした！",
     "note": "dossier \"Elixir V\" · Reyes's closing, shot 1/3, said after the last stamp — say",
-    "rev": "855b7fa867f4"
+    "rev": "61d74bf4cb7a"
   },
   {
     "id": "closing[july]",
@@ -338,25 +330,25 @@
   {
     "id": "closing[the-three]",
     "field": "say",
-    "source": "`German Chamomile`, `Lemon Balm`, `True Lavender`. The foundation can make Elixir V again.",
-    "text": "`German Chamomile`、`Lemon Balm`、`True Lavender`。これで財団は再びElixir Vを作れる。",
+    "source": "`Lemon Balm`, `German Chamomile`, `True Lavender`. Thanks to you, the foundation can make Elixir V again. Congrats, Scientific Detective!",
+    "text": "`Lemon Balm`、`German Chamomile`、`True Lavender`。お前のおかげで、財団は再びElixir Vを作れる。おめでとう、科学捜査官！",
     "note": "dossier \"Elixir V\" · Reyes's closing, shot 3/3, said after the last stamp — say",
-    "rev": "789de22a3843"
+    "rev": "2bffc799fd99"
   },
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "The limits → `flowers`, 3 at a time → the mixes that meet them.",
-    "text": "基準 → `flowers`、3つずつ → 基準を満たす調合。",
+    "source": "The rules → `flowers`, 3 at a time → the mixes that meet them.",
+    "text": "規則 → `flowers`、3つずつ → それらを満たす調合。",
     "note": "dossier \"Elixir V\" · the cleared sheet's chain, step 1/2 — text",
-    "rev": "e67390d41016"
+    "rev": "39132c3c00f5"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "Made 5 July → `flowers.season` → 1 mix: `German Chamomile`, `Lemon Balm`, `True Lavender`.",
-    "text": "7月5日調合 → `flowers.season` → 調合1種: `German Chamomile`、`Lemon Balm`、`True Lavender`。",
+    "source": "Made 5 July → `flowers.season` → first fresh flower `Lamiaceae` → 1 mix: `Lemon Balm`, `German Chamomile`, `True Lavender`.",
+    "text": "7月5日製造 → `flowers.season` → 最初の生花`Lamiaceae` → 1つの調合: `Lemon Balm`、`German Chamomile`、`True Lavender`。",
     "note": "dossier \"Elixir V\" · the cleared sheet's chain, step 2/2 — text",
-    "rev": "e1d0806ed1bc"
+    "rev": "ab7b7edffd8d"
   }
 ]

@@ -58,10 +58,10 @@
   {
     "id": "E1-call",
     "field": "text",
-    "source": "20:58, a call from `LINE 4417`. The first witness saw flames at 21:12. That's 14 minutes after the call.",
-    "text": "20:58, una chiamata da `LINE 4417`. Il primo testimone ha visto le fiamme alle 21:12. 14 minuti dopo la chiamata.",
+    "source": "20:58, a call from `LINE 4417`. The first witness saw the fire start at 21:12. This call was 14 minutes earlier.",
+    "text": "20:58, una chiamata da `LINE 4417`. Il primo testimone ha visto scoppiare l’incendio alle 21:12. Questa chiamata è di 14 minuti prima.",
     "note": "reel school-epilogue, beat 1/16 · the line itself · speaker Detective Reyes",
-    "rev": "6ceafeedb6f2"
+    "rev": "955f051ecc18"
   },
   {
     "id": "E1-call",
@@ -82,10 +82,10 @@
   {
     "id": "E2-room",
     "field": "text",
-    "source": "From 18:00 to 22:00, `LINE 4417` is the telephone in the `Lodge`. The call was made from there.",
-    "text": "Dalle 18:00 alle 22:00, `LINE 4417` è il telefono della `Lodge`. La chiamata è partita da lì.",
+    "source": "You managed to find that from 18:00 to 22:00, `LINE 4417` is the telephone in the `Lodge`. We know that the call was made from there.",
+    "text": "Hai scoperto che dalle 18:00 alle 22:00 `LINE 4417` è il telefono della guardiola (`Lodge`). Sappiamo che la chiamata è partita da lì.",
     "note": "reel school-epilogue, beat 2/16 · the line itself · speaker Detective Reyes",
-    "rev": "3a0138cd1d69"
+    "rev": "947b7b384e27"
   },
   {
     "id": "E2-room",
@@ -106,10 +106,10 @@
   {
     "id": "E3-pell",
     "field": "text",
-    "source": "The last one into the `Lodge` before the call was Victor Pell, the caretaker. 20:44.",
-    "text": "L’ultimo a entrare nella `Lodge` prima della chiamata è stato Victor Pell, il custode (`Caretaker`). 20:44.",
+    "source": "The last one who entered the `Lodge` before the call was Victor Pell, the caretaker. He entered at 20:44.",
+    "text": "L’ultimo a entrare nella guardiola (`Lodge`) prima della chiamata è stato Victor Pell, il custode (`Caretaker`). È entrato alle 20:44.",
     "note": "reel school-epilogue, beat 3/16 · the line itself · speaker Detective Reyes",
-    "rev": "b5b214fa1bde"
+    "rev": "7b666968e49b"
   },
   {
     "id": "E3-pell",
@@ -154,10 +154,10 @@
   {
     "id": "E3-said",
     "field": "text",
-    "source": "When we asked him, he said it wasn't him. Only his usual round: the `Gym`, then the `Science Wing`.",
-    "text": "Quando lo abbiamo interrogato, ha detto che non era stato lui. Solo il suo solito giro: la `Gym`, poi la `Science Wing`.",
+    "source": "Then you found Victor Pell, but when we asked him, he said it wasn't him. He only made his usual round: the `Gym`, then the `Science Wing`.",
+    "text": "Poi hai trovato Victor Pell, ma quando l’abbiamo interrogato ha detto che non era stato lui. Aveva solo fatto il suo solito giro: la palestra (`Gym`), poi l’ala scientifica (`Science Wing`).",
     "note": "reel school-epilogue, beat 5/16 · the line itself · speaker Detective Reyes",
-    "rev": "1988be42fb09"
+    "rev": "11eae525e831"
   },
   {
     "id": "E3-said",
@@ -178,10 +178,10 @@
   {
     "id": "E3-boiler",
     "field": "text",
-    "source": "No badge at the `Gym` that evening. He badged into the `Boiler Room` at 20:35. That's where the white spirit is kept.",
-    "text": "Niente badge alla `Gym` quella sera. Ha passato il badge al `Boiler Room` alle 20:35. È lì che tengono l’acquaragia.",
+    "source": "But he lied. You managed to find that he went into the `Boiler Room` at 20:35. That's exactly where the white spirit is kept.",
+    "text": "Ma ha mentito. Hai scoperto che alle 20:35 è entrato nel locale caldaia (`Boiler Room`). È proprio lì che tengono l’acquaragia.",
     "note": "reel school-epilogue, beat 6/16 · the line itself · speaker Detective Reyes",
-    "rev": "a5ef1cc215ff"
+    "rev": "ee6b41b11b4a"
   },
   {
     "id": "E3-boiler",
@@ -202,10 +202,10 @@
   {
     "id": "E4-confessed",
     "field": "text",
-    "source": "Victor Pell confessed. A man paid him in cash to burn the science wing.",
-    "text": "Victor Pell ha confessato. Un uomo l’ha pagato in contanti per dare fuoco all’ala scientifica (`Science Wing`).",
+    "source": "And after that proof, Victor Pell confessed. A man paid him in cash to burn the science wing.",
+    "text": "E dopo quella prova, Victor Pell ha confessato. Un uomo l’ha pagato in contanti per dare fuoco all’ala scientifica (`Science Wing`).",
     "note": "reel school-epilogue, beat 7/16 · the line itself · speaker Detective Reyes",
-    "rev": "cbde1bba6b52"
+    "rev": "fa82fb009e1f"
   },
   {
     "id": "E4-confessed",
@@ -226,10 +226,10 @@
   {
     "id": "E4-envelope",
     "field": "text",
-    "source": "His words: \"A man came to the lodge on Monday morning. He left an envelope of cash.\"",
-    "text": "Le sue parole: «Un uomo è venuto in guardiola (`Lodge`) lunedì mattina. Ha lasciato una busta di contanti.»",
+    "source": "He said: \"A man came to the lodge on Monday morning and he left an envelope of cash with a message.\"",
+    "text": "Ha detto: «Un uomo è venuto in guardiola (`Lodge`) lunedì mattina e ha lasciato una busta di contanti con un messaggio.»",
     "note": "reel school-epilogue, beat 8/16 · the line itself · speaker Detective Reyes",
-    "rev": "1c9e880bdf16"
+    "rev": "69e163ddebbe"
   },
   {
     "id": "E4-envelope",
@@ -250,10 +250,10 @@
   {
     "id": "E4-photos",
     "field": "text",
-    "source": "\"There were photos of my daughter in it too. If I said no, he could hurt her.\"",
-    "text": "«Dentro c’erano anche le foto di mia figlia. Se dicevo di no, poteva farle del male.»",
+    "source": "\"There were photos of my daughter in it. If I refused, who knows what could happen to her?\"",
+    "text": "«Dentro c’erano delle foto di mia figlia. Se avessi rifiutato, chissà cosa le sarebbe successo?»",
     "note": "reel school-epilogue, beat 9/16 · the line itself · speaker Detective Reyes",
-    "rev": "e9e57e1f7f26"
+    "rev": "a73f0f753219"
   },
   {
     "id": "E4-photos",
@@ -274,10 +274,10 @@
   {
     "id": "E4-job",
     "field": "text",
-    "source": "\"Burn the science wing at night, when it's empty. Nobody gets hurt. That was what we agreed.\"",
-    "text": "«Bruciare l’ala scientifica (`Science Wing`) di notte, quando è vuota. Nessun ferito. Questo era l’accordo.»",
+    "source": "\"Burn the science wing at night, wait for it to be empty. I want nobody to get hurt, just destruction. That was what he wrote.\"",
+    "text": "«Brucia l’ala scientifica (`Science Wing`) di notte, aspetta che sia vuota. Non voglio feriti, solo distruzione. Questo c’era scritto.»",
     "note": "reel school-epilogue, beat 10/16 · the line itself · speaker Detective Reyes",
-    "rev": "246c46224af7"
+    "rev": "4c350ff1635b"
   },
   {
     "id": "E4-job",
@@ -298,10 +298,10 @@
   {
     "id": "E4-spirit",
     "field": "text",
-    "source": "\"20:35. The boiler room. I took the school's white spirit.\"",
-    "text": "«20:35. Il locale caldaia. Ho preso l’acquaragia della scuola.»",
+    "source": "\"Then I took the school's white spirit, and you know the rest.\"",
+    "text": "«Poi ho preso l’acquaragia della scuola, e il resto lo sapete.»",
     "note": "reel school-epilogue, beat 11/16 · the line itself · speaker Detective Reyes",
-    "rev": "c00b6d7028c5"
+    "rev": "5bde3b0710b6"
   },
   {
     "id": "E4-spirit",
@@ -322,10 +322,10 @@
   {
     "id": "E4-call",
     "field": "text",
-    "source": "\"I started the fire and went back to the lodge. At 20:58 I phoned the emergency line myself.\"",
-    "text": "«Ho appiccato il fuoco e sono tornato in guardiola (`Lodge`). Alle 20:58 ho chiamato i soccorsi io stesso.»",
+    "source": "\"But I realised that if I called the emergency services before anyone saw the fire, the damage would be limited, so I called first. That wasn't part of the deal. Please don't let anyone know that. I want to protect my family.\"",
+    "text": "«Ma ho capito che se chiamavo i soccorsi prima che qualcuno vedesse l’incendio, i danni sarebbero stati limitati. Così ho chiamato per primo. Questo non era nei patti. Vi prego, non fatelo sapere a nessuno. Voglio proteggere la mia famiglia.»",
     "note": "reel school-epilogue, beat 12/16 · the line itself · speaker Detective Reyes",
-    "rev": "79d9e0d4af27"
+    "rev": "b45c59a08342"
   },
   {
     "id": "E4-call",
@@ -346,10 +346,10 @@
   {
     "id": "E4-why",
     "field": "text",
-    "source": "\"I wanted it to burn. Not to kill anyone.\"",
-    "text": "«Volevo che bruciasse. Non volevo uccidere nessuno.»",
+    "source": "\"I promise, I didn't want to kill anyone.\"",
+    "text": "«Lo giuro, non volevo uccidere nessuno.»",
     "note": "reel school-epilogue, beat 13/16 · the line itself · speaker Detective Reyes",
-    "rev": "6bca03dfbea5"
+    "rev": "a5324c3f0002"
   },
   {
     "id": "E4-why",
@@ -370,10 +370,10 @@
   {
     "id": "E5-insurer",
     "field": "text",
-    "source": "He doesn't know that man's name. He only knows the money came from Okonjo Insurance.",
-    "text": "Non sa il nome di quell’uomo. Sa solo che i soldi venivano da Okonjo Insurance.",
+    "source": "He doesn't know the name of the man who sent the letter, but it was signed 'Okonjo'.",
+    "text": "Non sa il nome dell’uomo che ha mandato la lettera, ma era firmata «Okonjo».",
     "note": "reel school-epilogue, beat 14/16 · the line itself · speaker Detective Reyes",
-    "rev": "4c139242b27a"
+    "rev": "d429b4bcbe40"
   },
   {
     "id": "E5-insurer",
@@ -418,10 +418,10 @@
   {
     "id": "E7-name",
     "field": "text",
-    "source": "I know that name.",
-    "text": "Conosco quel nome.",
+    "source": "I know that name...",
+    "text": "Quel nome lo conosco...",
     "note": "reel school-epilogue, beat 16/16 · the line itself · speaker Detective Reyes",
-    "rev": "575b1ff75517"
+    "rev": "5532b599e9ec"
   },
   {
     "id": "E7-name",

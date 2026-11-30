@@ -36,47 +36,23 @@
     "field": "name",
     "source": "Detective Reyes",
     "text": "Detetive Reyes",
-    "note": "reel final-cipher-prologue, beat 1/9 · the byline · speaker Detective Reyes",
+    "note": "reel final-cipher-prologue, beat 1/7 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "F1-prison",
     "field": "text",
-    "source": "\"La Sante\" prison. The 3 men who robbed the banks have been here since 5 December.",
-    "text": "Prisão “La Santé”. Os 3 homens que assaltaram os bancos estão aqui desde 5 de dezembro.",
-    "note": "reel final-cipher-prologue, beat 1/9 · the line itself · speaker Detective Reyes",
-    "rev": "6cde3c0655a3"
+    "source": "In \"La Sante\" prison, we got news about the 3 men who robbed the banks. They have been there since 5 December. They won't talk, unfortunately.",
+    "text": "Na prisão “La Sante”, recebemos notícias sobre os 3 homens que assaltaram os bancos. Eles estão lá desde 5 de dezembro. Eles não querem falar, infelizmente.",
+    "note": "reel final-cipher-prologue, beat 1/7 · the line itself · speaker Detective Reyes",
+    "rev": "3ca05c91ac03"
   },
   {
     "id": "F1-prison",
     "field": "subject",
     "source": "LA SANTE",
     "text": "LA SANTÉ",
-    "note": "reel final-cipher-prologue, beat 1/9 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "6d4fc7829b13"
-  },
-  {
-    "id": "F1-silent",
-    "field": "name",
-    "source": "Detective Reyes",
-    "text": "Detetive Reyes",
-    "note": "reel final-cipher-prologue, beat 2/9 · the byline · speaker Detective Reyes",
-    "rev": "43c2841a616c"
-  },
-  {
-    "id": "F1-silent",
-    "field": "text",
-    "source": "They won't talk.",
-    "text": "Eles não vão falar.",
-    "note": "reel final-cipher-prologue, beat 2/9 · the line itself · speaker Detective Reyes",
-    "rev": "4e6f671106a4"
-  },
-  {
-    "id": "F1-silent",
-    "field": "subject",
-    "source": "LA SANTE",
-    "text": "LA SANTÉ",
-    "note": "reel final-cipher-prologue, beat 2/9 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "note": "reel final-cipher-prologue, beat 1/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "6d4fc7829b13"
   },
   {
@@ -84,23 +60,23 @@
     "field": "name",
     "source": "Detective Reyes",
     "text": "Detetive Reyes",
-    "note": "reel final-cipher-prologue, beat 3/9 · the byline · speaker Detective Reyes",
+    "note": "reel final-cipher-prologue, beat 2/7 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "F1-phone",
     "field": "text",
-    "source": "But they had a Mutefone hidden in their cell. A guard found it on 6 December.",
-    "text": "Mas tinham um Mutefone escondido na cela. Um guarda achou no dia 6 de dezembro.",
-    "note": "reel final-cipher-prologue, beat 3/9 · the line itself · speaker Detective Reyes",
-    "rev": "200421cfb5db"
+    "source": "But they had a Mutefone hidden in their cell. A guard found it on 6 December, which changed everything.",
+    "text": "Mas eles tinham um Mutefone escondido na cela deles. Um guarda o encontrou em 6 de dezembro, o que mudou tudo.",
+    "note": "reel final-cipher-prologue, beat 2/7 · the line itself · speaker Detective Reyes",
+    "rev": "ce51bf1a2ef5"
   },
   {
     "id": "F1-phone",
     "field": "subject",
     "source": "THE CELL",
     "text": "A CELA",
-    "note": "reel final-cipher-prologue, beat 3/9 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "note": "reel final-cipher-prologue, beat 2/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "c2176dcc201d"
   },
   {
@@ -108,47 +84,23 @@
     "field": "name",
     "source": "Detective Reyes",
     "text": "Detetive Reyes",
-    "note": "reel final-cipher-prologue, beat 4/9 · the byline · speaker Detective Reyes",
+    "note": "reel final-cipher-prologue, beat 3/7 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "F1-left",
     "field": "text",
-    "source": "We put it back. Now we read everything they send.",
-    "text": "Colocamos de volta. Agora lemos tudo o que eles mandam.",
-    "note": "reel final-cipher-prologue, beat 4/9 · the line itself · speaker Detective Reyes",
-    "rev": "7aa38bb3ad5c"
+    "source": "We scanned everything they sent and received, then we put the phone back. Now we read every new message, but it's encrypted.",
+    "text": "Escaneamos tudo o que eles enviaram e receberam, depois colocamos o telefone de volta. Agora lemos cada nova mensagem, mas ela está criptografada.",
+    "note": "reel final-cipher-prologue, beat 3/7 · the line itself · speaker Detective Reyes",
+    "rev": "b1e074efddc1"
   },
   {
     "id": "F1-left",
     "field": "subject",
     "source": "THE CELL",
     "text": "A CELA",
-    "note": "reel final-cipher-prologue, beat 4/9 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "c2176dcc201d"
-  },
-  {
-    "id": "F1-codes",
-    "field": "name",
-    "source": "Detective Reyes",
-    "text": "Detetive Reyes",
-    "note": "reel final-cipher-prologue, beat 5/9 · the byline · speaker Detective Reyes",
-    "rev": "43c2841a616c"
-  },
-  {
-    "id": "F1-codes",
-    "field": "text",
-    "source": "All coded. One number for each letter.",
-    "text": "Tudo codificado. Um número para cada letra.",
-    "note": "reel final-cipher-prologue, beat 5/9 · the line itself · speaker Detective Reyes",
-    "rev": "c3feb2030e3a"
-  },
-  {
-    "id": "F1-codes",
-    "field": "subject",
-    "source": "THE CELL",
-    "text": "A CELA",
-    "note": "reel final-cipher-prologue, beat 5/9 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "note": "reel final-cipher-prologue, beat 3/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "c2176dcc201d"
   },
   {
@@ -156,23 +108,23 @@
     "field": "name",
     "source": "Detective Reyes",
     "text": "Detetive Reyes",
-    "note": "reel final-cipher-prologue, beat 6/9 · the byline · speaker Detective Reyes",
+    "note": "reel final-cipher-prologue, beat 4/7 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "F1-leak",
     "field": "text",
-    "source": "But this morning, somebody leaked online how those codes work.",
-    "text": "Mas hoje de manhã alguém vazou na internet como esses códigos funcionam.",
-    "note": "reel final-cipher-prologue, beat 6/9 · the line itself · speaker Detective Reyes",
-    "rev": "fe3c18e88431"
+    "source": "But this morning, somebody leaked online how those codes work! It's still a bit difficult, but I know that you can manage to decrypt them.",
+    "text": "Mas hoje de manhã, alguém vazou na internet como esses códigos funcionam! Ainda é um pouco difícil, mas eu sei que você consegue decifrá-los.",
+    "note": "reel final-cipher-prologue, beat 4/7 · the line itself · speaker Detective Reyes",
+    "rev": "f787c3f9e6f1"
   },
   {
     "id": "F1-leak",
     "field": "subject",
     "source": "THE CELL",
     "text": "A CELA",
-    "note": "reel final-cipher-prologue, beat 6/9 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "note": "reel final-cipher-prologue, beat 4/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "c2176dcc201d"
   },
   {
@@ -180,23 +132,23 @@
     "field": "name",
     "source": "Detective Reyes",
     "text": "Detetive Reyes",
-    "note": "reel final-cipher-prologue, beat 7/9 · the byline · speaker Detective Reyes",
+    "note": "reel final-cipher-prologue, beat 5/7 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "F1-k",
     "field": "text",
-    "source": "Most of the messages are with one contact.",
-    "text": "A maioria das mensagens é com um contato só.",
-    "note": "reel final-cipher-prologue, beat 7/9 · the line itself · speaker Detective Reyes",
-    "rev": "1ccbab1768b2"
+    "source": "The prison guards have already noticed that they mostly talk to one person.",
+    "text": "Os guardas da prisão já notaram que eles conversam principalmente com uma pessoa.",
+    "note": "reel final-cipher-prologue, beat 5/7 · the line itself · speaker Detective Reyes",
+    "rev": "4eecf143d359"
   },
   {
     "id": "F1-k",
     "field": "subject",
     "source": "THE CELL",
     "text": "A CELA",
-    "note": "reel final-cipher-prologue, beat 7/9 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "note": "reel final-cipher-prologue, beat 5/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "c2176dcc201d"
   },
   {
@@ -204,23 +156,23 @@
     "field": "name",
     "source": "Detective Reyes",
     "text": "Detetive Reyes",
-    "note": "reel final-cipher-prologue, beat 8/9 · the byline · speaker Detective Reyes",
+    "note": "reel final-cipher-prologue, beat 6/7 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "F1-map",
     "field": "text",
-    "source": "And a guard found this map in their cell today.",
-    "text": "E hoje um guarda achou esse mapa na cela deles.",
-    "note": "reel final-cipher-prologue, beat 8/9 · the line itself · speaker Detective Reyes",
-    "rev": "fbc2e2fb924d"
+    "source": "Also, another guard found this map in their cell today.",
+    "text": "Outro guarda encontrou este mapa na cela deles hoje.",
+    "note": "reel final-cipher-prologue, beat 6/7 · the line itself · speaker Detective Reyes",
+    "rev": "0311c65bb716"
   },
   {
     "id": "F1-map",
     "field": "subject",
     "source": "THE CELL",
     "text": "A CELA",
-    "note": "reel final-cipher-prologue, beat 8/9 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "note": "reel final-cipher-prologue, beat 6/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "c2176dcc201d"
   },
   {
@@ -228,23 +180,23 @@
     "field": "name",
     "source": "Detective Reyes",
     "text": "Detetive Reyes",
-    "note": "reel final-cipher-prologue, beat 9/9 · the byline · speaker Detective Reyes",
+    "note": "reel final-cipher-prologue, beat 7/7 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "F1-order",
     "field": "text",
-    "source": "They're planning something. Find out what.",
-    "text": "Eles estão armando alguma coisa. Descobre o que é.",
-    "note": "reel final-cipher-prologue, beat 9/9 · the line itself · speaker Detective Reyes",
-    "rev": "cffdd647bab8"
+    "source": "They're planning something. Find out what and decrypt their messages.",
+    "text": "Eles estão armando alguma coisa. Descobre o que é e decifra as mensagens.",
+    "note": "reel final-cipher-prologue, beat 7/7 · the line itself · speaker Detective Reyes",
+    "rev": "ed9188118e57"
   },
   {
     "id": "F1-order",
     "field": "subject",
     "source": "THE CELL",
     "text": "A CELA",
-    "note": "reel final-cipher-prologue, beat 9/9 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "note": "reel final-cipher-prologue, beat 7/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "c2176dcc201d"
   }
 ]

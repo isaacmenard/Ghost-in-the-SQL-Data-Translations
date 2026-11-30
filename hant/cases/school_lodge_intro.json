@@ -1,0 +1,74 @@
+[
+  {
+    "id": "",
+    "field": "title",
+    "source": "Who Went In",
+    "text": "誰進去了",
+    "note": "dossier \"Who Went In\" · the dossier's own title",
+    "rev": "3f79cb279a15"
+  },
+  {
+    "id": "",
+    "field": "arcTitle",
+    "source": "The School Fire",
+    "text": "學校火災",
+    "note": "dossier \"Who Went In\" · the dossier's own arcTitle",
+    "rev": "03c1ee9badba"
+  },
+  {
+    "id": "",
+    "field": "partLabel",
+    "source": "INTERLUDE",
+    "text": "插曲",
+    "note": "dossier \"Who Went In\" · the dossier's own partLabel",
+    "rev": "8044a8fb6c29"
+  },
+  {
+    "id": "",
+    "field": "pitchMarkdown",
+    "source": "Between stage 1.2 and stage 1.3. The `Lodge` at 20:58, and every badge swipe of that week.\n\n30 seconds, no typing. Reyes says what the second stage found and what to find next.",
+    "text": "在階段1.2與階段1.3之間。20:58的`Lodge`，以及該週的每一次刷卡記錄。\n\n30秒，不要碰鍵盤。雷耶斯說明第二階段查到了什麼，以及接下來要查什麼。",
+    "note": "dossier \"Who Went In\" · the dossier's own pitchMarkdown",
+    "rev": "ef622c376ad1"
+  },
+  {
+    "id": "newsletter",
+    "field": "date",
+    "source": "OCTOBER 17, 2025",
+    "text": "2025年10月17日",
+    "note": "dossier \"Who Went In\" · the gazette's date",
+    "rev": "1f35b463209b"
+  },
+  {
+    "id": "newsletter",
+    "field": "headline",
+    "source": "Who Went In",
+    "text": "誰進去了",
+    "note": "dossier \"Who Went In\" · the gazette's headline",
+    "rev": "3f79cb279a15"
+  },
+  {
+    "id": "newsletter",
+    "field": "subheadline",
+    "source": "Paris Emergency Switchboard",
+    "text": "巴黎緊急報案中心",
+    "note": "dossier \"Who Went In\" · the gazette's subheadline",
+    "rev": "1008cf6d0d18"
+  },
+  {
+    "id": "steps[lodge-intro-watched]",
+    "field": "title",
+    "source": "Interlude",
+    "text": "插曲",
+    "note": "dossier \"Who Went In\" · checkpoint 1/1 \"Interlude\" — title",
+    "rev": "135741f5dc74"
+  },
+  {
+    "id": "steps[lodge-intro-watched]",
+    "field": "instructions",
+    "source": "Watch the briefing.",
+    "text": "看簡報。",
+    "note": "dossier \"Who Went In\" · checkpoint 1/1 \"Interlude\" — instructions",
+    "rev": "addbdc1e1f91"
+  }
+]

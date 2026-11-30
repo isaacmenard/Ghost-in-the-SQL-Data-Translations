@@ -17,19 +17,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "The 3 men who robbed the banks are in \"La Sante\" prison. They write to somebody outside, and their telephone can be read now.",
-    "text": "銀行を襲った男3人は「ラ・サンテ」刑務所にいる。今も外の誰かと連絡を取り合っているが、その電話は今や読める。",
-    "note": "dossier \"Letters From La Sante\" · the dossier's own summary",
-    "rev": "328401e72f6f"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "Monday 14 December. \"La Sante\" prison, Paris.\n\nThe 3 men who robbed the banks write to somebody outside. Read what they say.",
-    "text": "12月14日月曜日。パリ、「ラ・サンテ」刑務所。\n\n銀行を襲った男3人は今も外の誰かと連絡を取り合っている。何を話しているか読め。",
+    "source": "Monday 14 December. \"La Sante\" prison, Paris.\n\nThe 3 men who robbed the banks are in \"La Sante\" prison. They write messages to somebody outside, and their telephone can be read now.",
+    "text": "12月14日月曜日。「ラ・サンテ」刑務所、パリ。\n\n銀行を襲った男3人は「ラ・サンテ」刑務所にいる。彼らは外の誰かにメッセージを書いており、彼らの電話は今や読める。",
     "note": "dossier \"Letters From La Sante\" · the dossier's own pitchMarkdown",
-    "rev": "d911f0442e05"
+    "rev": "3f99d06f62b6"
   },
   {
     "id": "",
@@ -50,10 +42,10 @@
   {
     "id": "",
     "field": "verdictText",
-    "source": "False alarms at 3 banks on the van's route, then the Tribunal at 06:50",
-    "text": "護送車のルート上にある銀行3行で誤警報、その後06:50に裁判所",
+    "source": "False alarms at 3 banks on the van's route, then the van at the Tribunal at 06:50",
+    "text": "護送車のルート上にある銀行3行で誤警報、その後06:50に裁判所に護送車",
     "note": "dossier \"Letters From La Sante\" · the dossier's own verdictText",
-    "rev": "2fdd606a41e9"
+    "rev": "062d52190f8b"
   },
   {
     "id": "newsletter",
@@ -90,18 +82,18 @@
   {
     "id": "newsletter",
     "field": "editorialArticle",
-    "source": "This morning, the way the Mutefone codes its secret messages was posted online. It covers versions 1 to 4. The key of version 2 was posted with it. Anybody can now read a V2.\n\nMutefone says version 5 is safe.",
-    "text": "今朝、Mutefoneが秘密メッセージを暗号化する仕組みがネット上に公開された。バージョン1から4までが対象だ。バージョン2のキーも併せて公開された。これで誰でもV2を読める。\n\nMutefone側はバージョン5なら安全だと主張している。",
+    "source": "This morning, the way Mutefone codes its secret messages was leaked online. It covers Mutefone versions 1 to 4. The key for version 2 was posted with it. Anybody can now read a V2.",
+    "text": "今朝、Mutefoneが秘密メッセージを暗号化する仕組みがネット上に流出した。Mutefoneのバージョン1から4までが対象だ。バージョン2のキーも併せて投稿された。これで誰でもV2を確認できる。",
     "note": "dossier \"Letters From La Sante\" · the gazette's editorialArticle",
-    "rev": "0ae3937ad882"
+    "rev": "b5ea77651a0d"
   },
   {
     "id": "newsletter",
     "field": "leadQuote",
-    "source": "\"Version 6 is out today. This time, nobody reads it.\"",
-    "text": "「バージョン6が本日発売。今度こそ誰にも読ませない。」",
+    "source": "\"Version 6 is out today. This time, nobody reads it. Buy the security update NOW.\"",
+    "text": "「バージョン6が本日登場。今度こそ誰も読めない。セキュリティアップデートを今すぐ購入せよ。」",
     "note": "dossier \"Letters From La Sante\" · the gazette's leadQuote",
-    "rev": "bdc164a2c386"
+    "rev": "6a67a2304426"
   },
   {
     "id": "documents[metro-1214]",
@@ -122,10 +114,10 @@
   {
     "id": "documents[metro-1214-vigie]",
     "field": "contentMarkdown",
-    "source": "Vigie Assurances is about to become the biggest insurer in Paris. This autumn it won a run of contracts for the City's buildings. Okonjo Insurance, the biggest for years, is in serious trouble. It could go bankrupt.",
-    "text": "Vigie Assurancesはパリ最大の保険会社になろうとしている。この秋、市の建物に関する契約を立て続けに獲得した。長年最大手だったOkonjo Insuranceは深刻な苦境に立たされており、破産のおそれがある。",
+    "source": "Vigie Assurances is about to become the biggest insurer in Paris. This autumn, it won a run of contracts for the City's buildings. Indeed, Okonjo Insurance, the biggest for years, is in serious trouble!",
+    "text": "Vigie Assurancesはパリ最大の保険会社になろうとしている。この秋、市の建物に関する契約を立て続けに獲得した。実に、長年最大手だったOkonjo Insuranceは深刻な苦境に立たされている！",
     "note": "dossier \"Letters From La Sante\" · document `metro-1214-vigie` — contentMarkdown",
-    "rev": "3710aa8ed622"
+    "rev": "83f0957573e4"
   },
   {
     "id": "documents[metro-1214-night]",
@@ -154,10 +146,10 @@
   {
     "id": "documents[metro-1214-mutefone]",
     "field": "contentMarkdown",
-    "source": "This time, nobody reads it.",
-    "text": "今度こそ、誰にも読ませない。",
+    "source": "This time, nobody reads it. We said: \"AI, make no mistake.\"",
+    "text": "今度こそ誰も読めない。我々は言った。「AI、過ちを犯すな。」",
     "note": "dossier \"Letters From La Sante\" · document `metro-1214-mutefone` — contentMarkdown",
-    "rev": "f0a511690398"
+    "rev": "39b13f32ce55"
   },
   {
     "id": "documents[guard-report]",
@@ -170,10 +162,10 @@
   {
     "id": "documents[guard-report]",
     "field": "contentMarkdown",
-    "source": "**\"La Sante\" prison, 13 December.** The 3 men came in on 5 December. They are held in wing D. Their cells are `D214`, `D215` and `D216`. They do not speak to us. On Tuesday 15 December, a van takes them to the Tribunal for their hearing.\n\n**They have a telephone.** It was hidden in cell `D216`, a Mutefone V2. We found it on 6 December and put it back. That way, we read what they send. Every message on it is coded. The messages are in `mutefone_codes`.",
-    "text": "**「ラ・サンテ」刑務所、12月13日。** 男3人は12月5日に収監された。3人はD棟に収容されている。独房は`D214`、`D215`、`D216`だ。3人は一切口を割らない。12月15日火曜日、審問のため護送車で裁判所へ移送される。\n\n**電話を所持している。** 独房`D216`にMutefone V2が隠されていた。12月6日にこれを発見し、元の場所に戻した。そうやって送信内容を確認している。メッセージはすべて暗号化されている。通信内容は`mutefone_codes`に入っている。",
+    "source": "**\"La Sante\" prison, 13 December.** The 3 men came in on 5 December. They are held in wing D, from cells `D214` to `D216`. Unfortunately, they do not speak to us.\n\nOn Tuesday 15 December, a van takes them to the Tribunal for their hearing.\n\n**They have a telephone.** It was hidden in cell `D216`, a Mutefone V2. We found it on 6 December and put it back to listen to it discreetly. That way, we read what they send. But every message on it is encrypted.",
+    "text": "**「ラ・サンテ」刑務所、12月13日。** 男3人は12月5日に収容された。D棟の独房`D214`から`D216`に入っている。あいにく我々には一切口を割らない。\n\n12月15日火曜日、審問のため護送車で裁判所へ移送される。\n\n**電話を所持している。** 独房`D216`にMutefone V2が隠されていた。12月6日にこれを発見し、密かに傍受するため元の場所に戻した。そうやって送信内容を確認している。だが、そこにあるメッセージはすべて暗号化されている。",
     "note": "dossier \"Letters From La Sante\" · document `guard-report` — contentMarkdown",
-    "rev": "f239c15e2283"
+    "rev": "ca7dce27e7a3"
   },
   {
     "id": "documents[the-leak]",
@@ -186,10 +178,10 @@
   {
     "id": "documents[the-leak]",
     "field": "contentMarkdown",
-    "source": "**Mutefone says nobody can read its messages. here is how it codes them, v1 to v4.**\n\nevery letter and every number becomes a code from 10 to 99. a space is `/`, and `/` has its own code. the codes go out in the order of the message.\n\nthe key of v2 is posted with this, as `leaked_key`. 1 code = 1 letter.\n\nnow anybody can read a V2 (and they called that secret lol)",
-    "text": "**Mutefoneは誰もメッセージを読めないと言っている。暗号化の仕組みはこうだ。v1からv4。**\n\nすべての文字と数字は10から99のコードになる。空白は`/`になり、`/`にもコードがある。コードはメッセージの順序通りに送信される。\n\nv2のキーも一緒に公開した。`leaked_key`だ。1コードにつき1文字。\n\nこれがあれば、誰でもV2を読める（あれで秘密のつもりらしい笑）。",
+    "source": "**Mutefone says nobody can read its messages. Here is how it codes them, v1 to v4.**\n\nEvery letter and every number becomes a code from 10 to 99. A space is `/`, and `/` has its own code. The codes go out in the order of the message.\n\nThe key for V2 is posted with this, as `leaked_key`. 1 code = 1 letter.\nNow anybody can read a V2 (and they called that secret lol)",
+    "text": "**Mutefoneは誰もメッセージを確認できないと言っている。暗号化の仕組みはこうだ。v1からv4。**\n\nすべての文字と数字は10から99のコードになる。空白は`/`で、`/`にも固有のコードがある。コードはメッセージの順序通りに送信される。\n\nV2のキーも`leaked_key`として一緒に投稿された。1コード＝1文字。\nこれで誰でもV2を確認できる（あれで秘密のつもりらしい笑）。",
     "note": "dossier \"Letters From La Sante\" · document `the-leak` — contentMarkdown",
-    "rev": "340fc2f34d0d"
+    "rev": "8186c0be8ecd"
   },
   {
     "id": "documents[the-notice]",
@@ -202,10 +194,10 @@
   {
     "id": "documents[the-notice]",
     "field": "contentMarkdown",
-    "source": "**What you say stays between you.**\n\n### Secret messages\n\nYour Mutefone codes every message before it leaves, and reads it back when it arrives. Nobody else can read it, not even us.",
-    "text": "**交わした言葉は、2人だけのもの。**\n\n### 暗号メッセージ\n\nMutefoneは送信前にすべてのメッセージを暗号化し、受信時に復号する。我々を含め、他の誰にも読むことはできない。",
+    "source": "**What you say stays between you.**\n\n### Secret messages\n\nYour Mutefone codes every message before it is sent and decrypts it when it arrives. Nobody else can read it, not even us.",
+    "text": "**交わした言葉は、2人だけのもの。**\n\n### 秘密メッセージ\n\nMutefoneは送信前にすべてのメッセージを暗号化し、到着時に復号する。我々を含め、他の誰にも確認できない。",
     "note": "dossier \"Letters From La Sante\" · document `the-notice` — contentMarkdown",
-    "rev": "ada8ec1ce64e"
+    "rev": "6955e1469959"
   },
   {
     "id": "documents[one-code-per-row]",
@@ -218,10 +210,10 @@
   {
     "id": "documents[one-code-per-row]",
     "field": "contentMarkdown",
-    "source": "`GROUP_CONCAT(column_1, '' ORDER BY at_time)` puts the values of a group side by side, in the order of `at_time`.\n\nIn `demo`, on 14 March, `Alpha` is at 23:40 and `Beta` at 02:05. It gives `BetaAlpha`.",
-    "text": "`GROUP_CONCAT(column_1, '' ORDER BY at_time)`は、グループの値を`at_time`の順で横に並べる。\n\n`demo`では、3月14日に23:40の`Alpha`と02:05の`Beta`がある。`BetaAlpha`が得られる。",
+    "source": "`GROUP_CONCAT(column_1, '' ORDER BY at_time)` puts the values of a group side by side, in the order of `at_time`.",
+    "text": "`GROUP_CONCAT(column_1, '' ORDER BY at_time)`は、グループの値を`at_time`の順で横に並べる。",
     "note": "dossier \"Letters From La Sante\" · document `one-code-per-row` — contentMarkdown",
-    "rev": "c506a89abdfa"
+    "rev": "23ea7e366d61"
   },
   {
     "id": "documents[paris-map]",
@@ -242,10 +234,10 @@
   {
     "id": "documents[found-today]",
     "field": "contentMarkdown",
-    "source": "This map was found today in one of the cells.",
-    "text": "この地図は本日、ある独房から発見された。",
+    "source": "This map was found today in one of the cells. We confiscated it.",
+    "text": "この地図は本日、ある独房から発見された。押収済みだ。",
     "note": "dossier \"Letters From La Sante\" · document `found-today` — contentMarkdown",
-    "rev": "9ceb9e8e8657"
+    "rev": "405de54b2029"
   },
   {
     "id": "documents[the-robberies]",
@@ -298,10 +290,10 @@
   {
     "id": "steps[the-grid]",
     "field": "expectedResult",
-    "source": "Read the messages in plain text. Keep only the contact the crew planned its robberies with. Return 1 row per message, with its `sent_on`, `contact`, `direction` and `message`.",
-    "text": "メッセージを平文で確認しろ。一味が強盗を計画した連絡先のみを残せ。メッセージごとに1行、その`sent_on`、`contact`、`direction`、`message`を返せ。",
+    "source": "Read the messages in plain text. Keep only the contact the crew planned its robberies with.",
+    "text": "メッセージを平文で確認しろ。一味が強盗を計画した連絡先のみを残せ。",
     "note": "dossier \"Letters From La Sante\" · checkpoint 1/2 \"The Grid\" — expectedResult",
-    "rev": "8d926b7f912a"
+    "rev": "765fe1583e2a"
   },
   {
     "id": "steps[the-grid]",
@@ -314,18 +306,18 @@
   {
     "id": "steps[the-grid]",
     "field": "afterText",
-    "source": "K. The evening before each robbery: first the kit, then a meeting.",
-    "text": "K。強盗の前夜は毎回、まず道具、それから密会だ。",
+    "source": "Hmm. Who is this K? But I understand how he writes his messages: first, he gets the kit, then goes to the meeting.",
+    "text": "ふむ。このKは何者だ？だが彼がどのようにメッセージを書いているかは分かった：まず道具を手に入れ、それから合流場所に向かう。",
     "note": "dossier \"Letters From La Sante\" · checkpoint 1/2 \"The Grid\" — afterText",
-    "rev": "89a0dd9a8019"
+    "rev": "45acf08b1103"
   },
   {
     "id": "steps[the-grid]",
     "field": "lead",
-    "source": "Join `leaked_key` to the crew's Mutefone to read it. Then keep only the messages of their boss.",
-    "text": "`leaked_key`を一味のMutefoneに結合して読め。それからボスのメッセージだけを残せ。",
+    "source": "Use `JOIN` with `leaked_key` on the messages. Keep only the messages of their boss, probably the one who sent the most messages.",
+    "text": "メッセージに`leaked_key`を`JOIN`しろ。ボスのメッセージだけを残せ。最も多くメッセージを送った人物のはずだ。",
     "note": "dossier \"Letters From La Sante\" · checkpoint 1/2 \"The Grid\" — lead",
-    "rev": "20ef8992ba2c"
+    "rev": "617b131b4216"
   },
   {
     "id": "steps[tomorrow]",
@@ -338,10 +330,10 @@
   {
     "id": "steps[tomorrow]",
     "field": "instructions",
-    "source": "Today is Monday 14 December. The crew's map is on the board. K's messages are in `mutefone_codes`, read with `leaked_key`.",
-    "text": "今日は12月14日月曜日だ。一味の地図はボードにある。Kのメッセージは`mutefone_codes`に入っており、`leaked_key`で確認する。",
+    "source": "Today is Monday 14 December. Use the crew's map on the board.",
+    "text": "今日は12月14日月曜日だ。ホワイトボードにある一味の地図を使え。",
     "note": "dossier \"Letters From La Sante\" · checkpoint 2/2 \"Tomorrow\" — instructions",
-    "rev": "9264156c1432"
+    "rev": "e35ee8cdc7d8"
   },
   {
     "id": "steps[tomorrow]",
@@ -362,18 +354,18 @@
   {
     "id": "steps[tomorrow]",
     "field": "afterText",
-    "source": "3 false alarms on the van's route, 5 minutes apart. Then the van at the Tribunal.",
-    "text": "護送車のルート上に5分間隔で3件の誤報。それから護送車が裁判所に着く。",
+    "source": "His next plan: 3 false alarms on the van's route, 5 minutes apart. Then the van at the Tribunal. He is probably planning to free them.",
+    "text": "奴の次の計画だ。護送車のルート上に5分間隔で3件の誤報。それから護送車が裁判所に着く。奴らを脱走させる気だろう。",
     "note": "dossier \"Letters From La Sante\" · checkpoint 2/2 \"Tomorrow\" — afterText",
-    "rev": "cf4aaeb808d0"
+    "rev": "228d0ad8463e"
   },
   {
     "id": "steps[tomorrow]",
     "field": "lead",
-    "source": "Read what K sent after the crew gave him the hearing day. Many meeting plans. I am afraid one is for the van tomorrow.",
-    "text": "一味が審理の日を伝えた。その後にKが送ったものを読め。会合の計画が多い。そのうち1つは明日の護送車を狙っているはずだ。",
+    "source": "K has a special way to send his messages: always a code, then a date, then a time. Give me his plans for tomorrow.",
+    "text": "Kのメッセージには特徴がある。常にコード、日付、時刻の順だ。明日の計画を割り出せ。",
     "note": "dossier \"Letters From La Sante\" · checkpoint 2/2 \"Tomorrow\" — lead",
-    "rev": "cd45823a5ebe"
+    "rev": "201a84bdfadb"
   },
   {
     "id": "explanation[step-1]",

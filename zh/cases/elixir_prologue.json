@@ -25,19 +25,11 @@
   },
   {
     "id": "",
-    "field": "summary",
-    "source": "Before the flower table: a fire, a bottle, and 3 flowers nobody can name.",
-    "text": "花表之前：一场火，一个瓶子，3种没人叫得出名字的花。",
-    "note": "dossier \"The Last Bottle\" · the dossier's own summary",
-    "rev": "d5fa0f38c9e4"
-  },
-  {
-    "id": "",
     "field": "pitchMarkdown",
-    "source": "1 minute, no typing. Reyes shows what the fire left.",
-    "text": "1分钟，不用敲字。雷耶斯给你看大火留下了什么。",
+    "source": "Before the flower table: a fire, a bottle, and 3 flowers nobody can name.\n\n1 minute, no typing. Reyes shows what the fire left.",
+    "text": "花表之前：一场火，一个瓶子，3种没人叫得出名字的花。\n\n1分钟，不用敲字。雷耶斯给你看大火留下了什么。",
     "note": "dossier \"The Last Bottle\" · the dossier's own pitchMarkdown",
-    "rev": "405607a64893"
+    "rev": "1134dfa580db"
   },
   {
     "id": "newsletter",
