@@ -10,10 +10,10 @@
   {
     "id": "",
     "field": "subject",
-    "source": "WHERE IT CAME FROM",
-    "text": "來源",
+    "source": "Where it came from",
+    "text": "電話從哪裡打來",
     "note": "reel school-lodge-intro · the line beside the chapter head · chapter: Chapter One",
-    "rev": "f44d6298d938"
+    "rev": "8246c8b3652e"
   },
   {
     "id": "table",
@@ -43,17 +43,17 @@
     "id": "K1-room",
     "field": "text",
     "source": "You found it! The `Lodge`! Let's find who was there at 20:58.",
-    "text": "你找到了！`Lodge`！我們來查出20:58有誰在那裡。",
+    "text": "你找到了！工友室`Lodge`！我們來查出20:58有誰在那裡。",
     "note": "reel school-lodge-intro, beat 1/3 · the line itself · speaker Detective Reyes",
     "rev": "f31456ade59d"
   },
   {
     "id": "K1-room",
     "field": "subject",
-    "source": "WHERE IT CAME FROM",
-    "text": "來源",
+    "source": "Where it came from",
+    "text": "電話從哪裡打來",
     "note": "reel school-lodge-intro, beat 1/3 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "f44d6298d938"
+    "rev": "8246c8b3652e"
   },
   {
     "id": "K1-doors",
@@ -67,17 +67,17 @@
     "id": "K1-doors",
     "field": "text",
     "source": "There's a badge reader on every door. We will use it to know who made that call from that room.",
-    "text": "每扇門上都有刷卡機。我們將用它來得知是誰從那間房間打了那通電話。",
+    "text": "每扇門上都有讀卡機。用它就能查出是誰在那個房間打了那通電話。",
     "note": "reel school-lodge-intro, beat 2/3 · the line itself · speaker Detective Reyes",
     "rev": "80a7c074276a"
   },
   {
     "id": "K1-doors",
     "field": "subject",
-    "source": "WHERE IT CAME FROM",
-    "text": "來源",
+    "source": "Where it came from",
+    "text": "電話從哪裡打來",
     "note": "reel school-lodge-intro, beat 2/3 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "f44d6298d938"
+    "rev": "8246c8b3652e"
   },
   {
     "id": "K1-handoff",
@@ -91,16 +91,16 @@
     "id": "K1-handoff",
     "field": "text",
     "source": "Find and tell me who was there. This time, I want a name.",
-    "text": "查出並告訴我誰在那裡。這次，我要一個名字。",
+    "text": "查出誰在那裡，告訴我。這次，我要一個名字。",
     "note": "reel school-lodge-intro, beat 3/3 · the line itself · speaker Detective Reyes",
     "rev": "e537fcf6ca7a"
   },
   {
     "id": "K1-handoff",
     "field": "subject",
-    "source": "WHAT TO DO NEXT",
+    "source": "What to do next",
     "text": "下一步",
     "note": "reel school-lodge-intro, beat 3/3 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "9cdf97745e26"
+    "rev": "6164ad73de30"
   }
 ]

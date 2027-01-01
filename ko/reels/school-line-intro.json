@@ -10,10 +10,10 @@
   {
     "id": "",
     "field": "subject",
-    "source": "WHAT WE HAVE",
+    "source": "What we have",
     "text": "확보한 기록",
     "note": "reel school-line-intro · the line beside the chapter head · chapter: Chapter One",
-    "rev": "1e4db91a6818"
+    "rev": "aa53d9029495"
   },
   {
     "id": "table",
@@ -27,7 +27,7 @@
     "id": "table",
     "field": "more",
     "source": "… 28 more rows, and 2 more columns",
-    "text": "… 28개 행, 2개 열 더 있음",
+    "text": "… 28행, 2열 더 있음",
     "note": "reel school-line-intro · what the line_register sample leaves out · chapter: Chapter One",
     "rev": "ae0be294d435"
   },
@@ -50,10 +50,10 @@
   {
     "id": "L1-call",
     "field": "subject",
-    "source": "WHAT WE HAVE",
+    "source": "What we have",
     "text": "확보한 기록",
     "note": "reel school-line-intro, beat 1/3 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "1e4db91a6818"
+    "rev": "aa53d9029495"
   },
   {
     "id": "L1-register",
@@ -74,10 +74,10 @@
   {
     "id": "L1-register",
     "field": "subject",
-    "source": "WHAT WE HAVE",
+    "source": "What we have",
     "text": "확보한 기록",
     "note": "reel school-line-intro, beat 2/3 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "1e4db91a6818"
+    "rev": "aa53d9029495"
   },
   {
     "id": "L1-handoff",
@@ -91,16 +91,16 @@
     "id": "L1-handoff",
     "field": "text",
     "source": "First, try to make a query that matches the line number with its subscriber. Because these are business numbers, we also have the room.",
-    "text": "먼저 회선 번호와 가입자를 맞추는 질의를 짜 봐. 업무용 번호라서 방도 나와 있다.",
+    "text": "먼저 회선 번호와 가입자를 맞추는 쿼리를 짜 봐. 업무용 번호라서 방도 나와 있다.",
     "note": "reel school-line-intro, beat 3/3 · the line itself · speaker Detective Reyes",
     "rev": "4276ce23cd0e"
   },
   {
     "id": "L1-handoff",
     "field": "subject",
-    "source": "WHAT TO DO NEXT",
+    "source": "What to do next",
     "text": "다음 단계",
     "note": "reel school-line-intro, beat 3/3 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "9cdf97745e26"
+    "rev": "6164ad73de30"
   }
 ]

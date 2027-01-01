@@ -3,17 +3,17 @@
     "id": "",
     "field": "chapter",
     "source": "Standalone",
-    "text": "獨立調查",
+    "text": "獨立案件",
     "note": "reel ramponeau-prologue · the chapter head, top left · chapter: Standalone",
     "rev": "c697bed3453e"
   },
   {
     "id": "",
     "field": "subject",
-    "source": "RUE RAMPONEAU",
-    "text": "RUE RAMPONEAU",
+    "source": "Rue Ramponeau",
+    "text": "Rue Ramponeau",
     "note": "reel ramponeau-prologue · the line beside the chapter head · chapter: Standalone",
-    "rev": "832ad82ec09a"
+    "rev": "78edc567b1ae"
   },
   {
     "id": "table",
@@ -43,7 +43,7 @@
     "id": "R1-hallway",
     "field": "text",
     "source": "Friday night, rue Ramponeau in Paris. A man pushes a woman aged 71 to the floor in her entrance hall to steal her handbag.",
-    "text": "星期五晚上，巴黎rue Ramponeau。一名男子在她的一樓門廳把一位71歲的婦女推倒在地，以偷走她的手提包。",
+    "text": "星期五晚上，巴黎rue Ramponeau。一名男子在一樓門廳把一位71歲的婦女推倒在地，搶走她的手提包。",
     "note": "reel ramponeau-prologue, beat 1/5 · the line itself · speaker Detective Reyes",
     "rev": "fb639ac0ab15"
   },
@@ -67,7 +67,7 @@
     "id": "R2-ticket",
     "field": "text",
     "source": "But during the attack, he dropped a very promising piece of evidence on the floor: a metro ticket.",
-    "text": "但在襲擊期間，他把一件非常有希望的證物掉在地板上：一張地鐵車票。",
+    "text": "但他動手的時候，在地上掉了一件很有用的證物：一張地鐵車票。",
     "note": "reel ramponeau-prologue, beat 2/5 · the line itself · speaker Detective Reyes",
     "rev": "fde04c5f4243"
   },
@@ -91,7 +91,7 @@
     "id": "R3-network",
     "field": "text",
     "source": "I managed to get you the records of the metro tickets on all 7 lines.",
-    "text": "我幫你調到了全部7條路線的地鐵票紀錄。",
+    "text": "我幫你調到了全部7條路線的地鐵車票紀錄。",
     "note": "reel ramponeau-prologue, beat 3/5 · the line itself · speaker Detective Reyes",
     "rev": "73d91bb1f633"
   },
@@ -147,7 +147,7 @@
     "id": "R6-handoff",
     "field": "subject",
     "source": "WHO YOU ARE LOOKING AT",
-    "text": "你在看的人",
+    "text": "你要查的人",
     "note": "reel ramponeau-prologue, beat 5/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "ffd11392eaf6"
   }

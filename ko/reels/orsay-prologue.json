@@ -10,10 +10,10 @@
   {
     "id": "",
     "field": "subject",
-    "source": "THE CROWN",
+    "source": "The crown",
     "text": "왕관",
     "note": "reel orsay-prologue · the line beside the chapter head · chapter: Standalone",
-    "rev": "e9bae01d4061"
+    "rev": "66c7bcde4374"
   },
   {
     "id": "table",
@@ -27,7 +27,7 @@
     "id": "table",
     "field": "more",
     "source": "… 3,327 more rows",
-    "text": "… 외 3,327행",
+    "text": "… 3,327행 더 있음",
     "note": "reel orsay-prologue · what the badge_passages sample leaves out · chapter: Standalone",
     "rev": "52baca33965b"
   },
@@ -43,7 +43,7 @@
     "id": "second",
     "field": "more",
     "source": "… 222 more rows",
-    "text": "… 외 222행",
+    "text": "… 222행 더 있음",
     "note": "reel orsay-prologue · what the second sample leaves out · chapter: Standalone",
     "rev": "76c2546c978b"
   },
@@ -59,17 +59,17 @@
     "id": "O1-crown",
     "field": "text",
     "source": "This evening at the Musee d'Orsay, a big exhibition opens at 20:00, with a famous crown on show.",
-    "text": "오늘 저녁 Musee d'Orsay에서 20:00에 대형 전시가 열리고, 유명한 왕관이 전시된다.",
+    "text": "오늘 저녁 20:00, Musee d'Orsay에서 대형 전시가 열린다. 유명한 왕관이 나온다.",
     "note": "reel orsay-prologue, beat 1/5 · the line itself · speaker Detective Reyes",
     "rev": "79e920075cba"
   },
   {
     "id": "O1-crown",
     "field": "subject",
-    "source": "THE CROWN",
+    "source": "The crown",
     "text": "왕관",
     "note": "reel orsay-prologue, beat 1/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "e9bae01d4061"
+    "rev": "66c7bcde4374"
   },
   {
     "id": "O1-locked",
@@ -83,17 +83,17 @@
     "id": "O1-locked",
     "field": "text",
     "source": "But they called us at 18:50, because someone stole it.",
-    "text": "하지만 누군가 그것을 훔쳤기 때문에 그들은 18:50에 우리에게 전화했다.",
+    "text": "그런데 18:50에 우리한테 전화가 왔다. 누가 왕관을 훔쳐 갔다는 거다.",
     "note": "reel orsay-prologue, beat 2/5 · the line itself · speaker Detective Reyes",
     "rev": "8a8bb0d40928"
   },
   {
     "id": "O1-locked",
     "field": "subject",
-    "source": "THE CROWN",
+    "source": "The crown",
     "text": "왕관",
     "note": "reel orsay-prologue, beat 2/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "e9bae01d4061"
+    "rev": "66c7bcde4374"
   },
   {
     "id": "O1-door",
@@ -107,17 +107,17 @@
     "id": "O1-door",
     "field": "text",
     "source": "At 17:30, the crown was still here, but at 18:40, nothing. The `Reserve` door wasn't forced, so it's probably someone from the staff.",
-    "text": "17:30에는 왕관이 아직 여기 있었지만, 18:40에는 아무것도 없었다. `Reserve` 문은 강제로 열리지 않았으니, 아마 직원 중 한 명일 것이다.",
+    "text": "17:30엔 왕관이 있었는데 18:40엔 없었다. 수장고(`Reserve`) 문에 억지로 연 흔적은 없다. 아마 직원 짓일 거다.",
     "note": "reel orsay-prologue, beat 3/5 · the line itself · speaker Detective Reyes",
     "rev": "a86fa889248a"
   },
   {
     "id": "O1-door",
     "field": "subject",
-    "source": "THE CROWN",
+    "source": "The crown",
     "text": "왕관",
     "note": "reel orsay-prologue, beat 3/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "e9bae01d4061"
+    "rev": "66c7bcde4374"
   },
   {
     "id": "O1-log",
@@ -130,18 +130,18 @@
   {
     "id": "O1-log",
     "field": "text",
-    "source": "To confirm that, we can use the `badge_passages` database. It holds everyone's movements from one room to another, by their badges.",
-    "text": "그것을 확인하기 위해, 우리는 `badge_passages` 데이터베이스를 사용할 수 있다. 배지를 통한 방과 방 사이의 모든 사람의 이동이 들어 있다.",
+    "source": "To confirm that, we can use the `badge_passages` table. It holds everyone's movements from one room to another, by their badges.",
+    "text": "확인하려면 `badge_passages` 테이블을 보면 된다. 누가 어느 방에서 어느 방으로 갔는지 출입증으로 전부 남아 있다.",
     "note": "reel orsay-prologue, beat 4/5 · the line itself · speaker Detective Reyes",
-    "rev": "eab269a04207"
+    "rev": "f0ee50c1f917"
   },
   {
     "id": "O1-log",
     "field": "subject",
-    "source": "THE BADGES",
-    "text": "배지",
+    "source": "The badges",
+    "text": "출입증",
     "note": "reel orsay-prologue, beat 4/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "ae0092f0db83"
+    "rev": "31806a16d01d"
   },
   {
     "id": "O1-order",
@@ -155,16 +155,16 @@
     "id": "O1-order",
     "field": "text",
     "source": "`badge_holders` says whose badge is whose. Now, find the badge that opened the `Reserve` and stole the crown.",
-    "text": "`badge_holders`에 누구 배지가 누구 것인지 나와 있다. 이제 `Reserve`를 열고 왕관을 훔쳐 간 배지를 찾아라.",
+    "text": "`badge_holders`에 어느 출입증이 누구 것인지 나와 있다. 이제 수장고(`Reserve`)를 열고 왕관을 훔쳐 간 출입증을 찾아라.",
     "note": "reel orsay-prologue, beat 5/5 · the line itself · speaker Detective Reyes",
     "rev": "905ffbadc0db"
   },
   {
     "id": "O1-order",
     "field": "subject",
-    "source": "THE BADGES",
-    "text": "배지",
+    "source": "The badges",
+    "text": "출입증",
     "note": "reel orsay-prologue, beat 5/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "ae0092f0db83"
+    "rev": "31806a16d01d"
   }
 ]

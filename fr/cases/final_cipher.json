@@ -19,7 +19,7 @@
     "id": "",
     "field": "pitchMarkdown",
     "source": "Monday 14 December. \"La Sante\" prison, Paris.\n\nThe 3 men who robbed the banks are in \"La Sante\" prison. They write messages to somebody outside, and their telephone can be read now.",
-    "text": "Lundi 14 décembre. Prison de « La Santé », Paris.\n\nLes 3 hommes qui ont braqué les banques sont à la prison de « La Santé ». Ils écrivent des messages à quelqu’un dehors, et leur téléphone peut être lu maintenant.",
+    "text": "Lundi 14 décembre. Prison de la Santé, Paris.\n\nLes 3 hommes qui ont braqué les banques sont à la prison de la Santé. Ils écrivent des messages à quelqu’un dehors, et on peut maintenant lire leur téléphone.",
     "note": "dossier \"Letters From La Sante\" · the dossier's own pitchMarkdown",
     "rev": "3f99d06f62b6"
   },
@@ -83,7 +83,7 @@
     "id": "newsletter",
     "field": "editorialArticle",
     "source": "This morning, the way Mutefone codes its secret messages was leaked online. It covers Mutefone versions 1 to 4. The key for version 2 was posted with it. Anybody can now read a V2.",
-    "text": "Ce matin, la façon dont Mutefone code ses messages secrets a fuité en ligne. Elle couvre les versions 1 à 4 de Mutefone. La clé pour la version 2 a été postée avec. N’importe qui peut maintenant lire un V2.",
+    "text": "Ce matin, la façon dont Mutefone code ses messages secrets a fuité en ligne. Elle couvre les versions 1 à 4 de Mutefone. La clé pour la version 2 a été publiée en même temps. N’importe qui peut maintenant lire un V2.",
     "note": "dossier \"Letters From La Sante\" · the gazette's editorialArticle",
     "rev": "b5ea77651a0d"
   },
@@ -91,7 +91,7 @@
     "id": "newsletter",
     "field": "leadQuote",
     "source": "\"Version 6 is out today. This time, nobody reads it. Buy the security update NOW.\"",
-    "text": "« La version 6 sort aujourd’hui. Cette fois, personne ne le lit. Achetez la mise à jour de sécurité MAINTENANT. »",
+    "text": "« La version 6 sort aujourd’hui. Cette fois, personne ne pourra la lire. Achetez la mise à jour de sécurité MAINTENANT. »",
     "note": "dossier \"Letters From La Sante\" · the gazette's leadQuote",
     "rev": "6a67a2304426"
   },
@@ -115,7 +115,7 @@
     "id": "documents[metro-1214-vigie]",
     "field": "contentMarkdown",
     "source": "Vigie Assurances is about to become the biggest insurer in Paris. This autumn, it won a run of contracts for the City's buildings. Indeed, Okonjo Insurance, the biggest for years, is in serious trouble!",
-    "text": "Vigie Assurances est sur le point de devenir le plus grand assureur de Paris. Cet automne, elle a remporté une série de contrats pour les bâtiments de la Ville. En effet, Okonjo Insurance, le plus grand depuis des années, est en grande difficulté !",
+    "text": "Vigie Assurances est sur le point de devenir le plus grand assureur de Paris. Cet automne, elle a remporté une série de contrats pour les bâtiments de la Ville. Okonjo Insurance, le plus grand depuis des années, est en grande difficulté !",
     "note": "dossier \"Letters From La Sante\" · document `metro-1214-vigie` — contentMarkdown",
     "rev": "83f0957573e4"
   },
@@ -147,7 +147,7 @@
     "id": "documents[metro-1214-mutefone]",
     "field": "contentMarkdown",
     "source": "This time, nobody reads it. We said: \"AI, make no mistake.\"",
-    "text": "Cette fois, personne ne le lit. On a dit : « IA, ne fais pas d’erreur. »",
+    "text": "Cette fois, personne ne pourra le lire. On a dit : « IA, ne fais pas d’erreur. »",
     "note": "dossier \"Letters From La Sante\" · document `metro-1214-mutefone` — contentMarkdown",
     "rev": "39b13f32ce55"
   },
@@ -163,7 +163,7 @@
     "id": "documents[guard-report]",
     "field": "contentMarkdown",
     "source": "**\"La Sante\" prison, 13 December.** The 3 men came in on 5 December. They are held in wing D, from cells `D214` to `D216`. Unfortunately, they do not speak to us.\n\nOn Tuesday 15 December, a van takes them to the Tribunal for their hearing.\n\n**They have a telephone.** It was hidden in cell `D216`, a Mutefone V2. We found it on 6 December and put it back to listen to it discreetly. That way, we read what they send. But every message on it is encrypted.",
-    "text": "**Prison de « La Santé », 13 décembre.** Les 3 hommes sont arrivés le 5 décembre. Ils sont détenus dans l’aile D, des cellules `D214` à `D216`. Malheureusement, ils ne nous parlent pas.\n\nMardi 15 décembre, un fourgon les emmène au Tribunal pour leur audience.\n\n**Ils ont un téléphone.** Il était caché dans la cellule `D216`, un Mutefone V2. Nous l’avons trouvé le 6 décembre et remis en place pour l’écouter discrètement. De cette façon, nous lisons ce qu’ils envoient. Mais chaque message dessus est chiffré.",
+    "text": "**Prison de la Santé, 13 décembre.** Les 3 hommes sont arrivés le 5 décembre. Ils sont détenus dans l’aile D, des cellules `D214` à `D216`. Malheureusement, ils ne nous parlent pas.\n\nMardi 15 décembre, un fourgon les emmène au Tribunal pour leur audience.\n\n**Ils ont un téléphone.** Il était caché dans la cellule `D216`, un Mutefone V2. Nous l’avons trouvé le 6 décembre et remis en place pour l’écouter discrètement. De cette façon, nous lisons ce qu’ils envoient. Mais tous les messages y sont chiffrés.",
     "note": "dossier \"Letters From La Sante\" · document `guard-report` — contentMarkdown",
     "rev": "ca7dce27e7a3"
   },
@@ -171,7 +171,7 @@
     "id": "documents[the-leak]",
     "field": "title",
     "source": "POSTED ONLINE, MONDAY 14 DECEMBER",
-    "text": "Mis en ligne, lundi 14 décembre",
+    "text": "MIS EN LIGNE, LUNDI 14 DÉCEMBRE",
     "note": "dossier \"Letters From La Sante\" · document `the-leak` — title",
     "rev": "afe6f77a30f2"
   },
@@ -179,7 +179,7 @@
     "id": "documents[the-leak]",
     "field": "contentMarkdown",
     "source": "**Mutefone says nobody can read its messages. Here is how it codes them, v1 to v4.**\n\nEvery letter and every number becomes a code from 10 to 99. A space is `/`, and `/` has its own code. The codes go out in the order of the message.\n\nThe key for V2 is posted with this, as `leaked_key`. 1 code = 1 letter.\nNow anybody can read a V2 (and they called that secret lol)",
-    "text": "**Mutefone dit que personne ne peut lire ses messages. Voici comment il les code, v1 à v4.**\n\nChaque lettre et chaque chiffre devient un code de 10 à 99. Un espace est `/`, et `/` a son propre code. Les codes sortent dans l’ordre du message.\n\nLa clé pour la V2 est postée avec ceci, en tant que `leaked_key`. 1 code = 1 lettre.\nMaintenant, n’importe qui peut lire un V2 (et ils appelaient ça secret lol)",
+    "text": "**Mutefone dit que personne ne peut lire ses messages. Voici comment il les code, v1 à v4.**\n\nChaque lettre et chaque chiffre devient un code de 10 à 99. Un espace est `/`, et `/` a son propre code. Les codes sortent dans l’ordre du message.\n\nLa clé pour la V2 est jointe, sous le nom `leaked_key`. 1 code = 1 lettre.\nMaintenant, n’importe qui peut lire un V2 (et ils appelaient ça secret lol)",
     "note": "dossier \"Letters From La Sante\" · document `the-leak` — contentMarkdown",
     "rev": "8186c0be8ecd"
   },
@@ -219,7 +219,7 @@
     "id": "documents[paris-map]",
     "field": "title",
     "source": "THE CREW'S MAP",
-    "text": "La carte de la bande",
+    "text": "LA CARTE DE LA BANDE",
     "note": "dossier \"Letters From La Sante\" · document `paris-map` — title",
     "rev": "3543463c381b"
   },
@@ -227,7 +227,7 @@
     "id": "documents[found-today]",
     "field": "title",
     "source": "FOUND TODAY",
-    "text": "Trouvé aujourd’hui",
+    "text": "TROUVÉ AUJOURD’HUI",
     "note": "dossier \"Letters From La Sante\" · document `found-today` — title",
     "rev": "779f0df7e653"
   },
@@ -243,7 +243,7 @@
     "id": "documents[the-robberies]",
     "field": "title",
     "source": "THE CREW'S 7 BANKS",
-    "text": "Les 7 banques de la bande",
+    "text": "LES 7 BANQUES DE LA BANDE",
     "note": "dossier \"Letters From La Sante\" · document `the-robberies` — title",
     "rev": "861c39fdeecc"
   },
@@ -283,7 +283,7 @@
     "id": "steps[the-grid]",
     "field": "instructions",
     "source": "Every message on the telephone is in `mutefone_codes`, one row per code. `leaked_key` turns each code into its letter.",
-    "text": "Chaque message du téléphone est dans `mutefone_codes`, une ligne par code. `leaked_key` transforme chaque code en sa lettre.",
+    "text": "Chaque message du téléphone est dans `mutefone_codes`, une ligne par code. `leaked_key` transforme chaque code en lettre.",
     "note": "dossier \"Letters From La Sante\" · checkpoint 1/2 \"The Grid\" — instructions",
     "rev": "21cb5cbc46ef"
   },
@@ -339,7 +339,7 @@
     "id": "steps[tomorrow]",
     "field": "expectedResult",
     "source": "Keep only the messages where K sets tomorrow's plan. Return their `message`, 1 row each, from the earliest hour to the latest.",
-    "text": "Garde uniquement les messages où K fixe le plan de demain. Renvoie leur `message`, 1 ligne par message, de l’heure la plus matinale à la plus tardive.",
+    "text": "Garde uniquement les messages où K fixe le plan de demain. Renvoie leur `message`, 1 ligne par message, du plus tôt au plus tard.",
     "note": "dossier \"Letters From La Sante\" · checkpoint 2/2 \"Tomorrow\" — expectedResult",
     "rev": "425bafdc9703"
   },
@@ -363,24 +363,24 @@
     "id": "steps[tomorrow]",
     "field": "lead",
     "source": "K has a special way to send his messages: always a code, then a date, then a time. Give me his plans for tomorrow.",
-    "text": "K a une façon spéciale d’envoyer ses messages : toujours un code, puis une date, puis une heure. Donne-moi ses projets pour demain.",
+    "text": "K a une façon spéciale d’envoyer ses messages : toujours un code, puis une date, puis une heure. Donne-moi ses plans pour demain.",
     "note": "dossier \"Letters From La Sante\" · checkpoint 2/2 \"Tomorrow\" — lead",
     "rev": "201a84bdfadb"
   },
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "`mutefone_codes` → `JOIN leaked_key` → K's squares on the map match the robbed banks. Each one the evening before.",
-    "text": "`mutefone_codes` → `JOIN leaked_key` → les cases de K sur la carte correspondent aux banques braquées. Chacune la veille au soir.",
+    "source": "A `JOIN` of `mutefone_codes` with `leaked_key` gives K's messages in plain text. His squares on the map are the robbed banks. Each date is the evening before the robbery.",
+    "text": "Un `JOIN` de `mutefone_codes` avec `leaked_key` donne les messages de K en clair. Ses cases sur la carte sont les banques braquées. Chaque date est la veille au soir du braquage.",
     "note": "dossier \"Letters From La Sante\" · the cleared sheet's chain, step 1/2 — text",
-    "rev": "efc37096a694"
+    "rev": "8675f65d82ea"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "After `TRIBUNAL/20261215`, K's messages dated `20261215` → the van's route. `C4` to `C1`, 06:35 to 06:50.",
-    "text": "Après `TRIBUNAL/20261215`, les messages de K datés `20261215` → le trajet du fourgon. De `C4` à `C1`, de 06:35 à 06:50.",
+    "source": "`TRIBUNAL/20261215` gives the day. K's messages dated `20261215` give the van's route. It goes from `C4` at 06:35 to `C1` at 06:50.",
+    "text": "`TRIBUNAL/20261215` donne le jour. Les messages de K datés `20261215` donnent le trajet du fourgon. Il va de `C4` à 06:35 à `C1` à 06:50.",
     "note": "dossier \"Letters From La Sante\" · the cleared sheet's chain, step 2/2 — text",
-    "rev": "51a72232db13"
+    "rev": "6bc2c5f065fd"
   }
 ]

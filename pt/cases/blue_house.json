@@ -3,7 +3,7 @@
     "id": "",
     "field": "title",
     "source": "The Blue Houses",
-    "text": "As Casas Azuis",
+    "text": "As casas azuis",
     "note": "dossier \"The Blue Houses\" · the dossier's own title",
     "rev": "d31d5f782c22"
   },
@@ -11,7 +11,7 @@
     "id": "",
     "field": "arcTitle",
     "source": "The Blue Houses",
-    "text": "As Casas Azuis",
+    "text": "As casas azuis",
     "note": "dossier \"The Blue Houses\" · the dossier's own arcTitle",
     "rev": "d31d5f782c22"
   },
@@ -187,7 +187,7 @@
     "id": "documents[metro-0701-fair]",
     "field": "contentMarkdown",
     "source": "The fair closes today at Porte de Versailles, after 3 days. The City of Paris will choose the insurer of its schools in the autumn, but we already know that Okonjo Insurance will take the deal!\n\n*Dele Okonjo, elected official of the City of Paris, with his brother Samuel Okonjo, head of Okonjo Insurance.*",
-    "text": "A feira termina hoje na Porte de Versailles, depois de 3 dias. A prefeitura de Paris vai escolher a seguradora das escolas no outono, mas já se sabe que a Okonjo Insurance vai levar o contrato!\n\n*Dele Okonjo, vereador de Paris, com o irmão Samuel Okonjo, diretor da Okonjo Insurance.*",
+    "text": "A feira termina hoje na Porte de Versailles, depois de 3 dias. A Prefeitura de Paris vai escolher a seguradora das escolas no outono, mas já se sabe que a Okonjo Insurance vai levar o contrato!\n\n*Dele Okonjo, vereador de Paris, com o irmão Samuel Okonjo, diretor da Okonjo Insurance.*",
     "note": "dossier \"The Blue Houses\" · document `metro-0701-fair` — contentMarkdown",
     "rev": "df93a2ae1748"
   },
@@ -298,10 +298,10 @@
   {
     "id": "closing[his-quarter]",
     "field": "say",
-    "source": "You found it! Miles Greaves lives in `Saint Fargeau`, like the 5 houses.",
-    "text": "Você achou! Miles Greaves mora em `Saint Fargeau`, como as 5 casas.",
+    "source": "Miles Greaves lives in `Saint Fargeau`, like the 5 houses.",
+    "text": "Miles Greaves mora em `Saint Fargeau`, como as 5 casas.",
     "note": "dossier \"The Blue Houses\" · Reyes's closing, shot 1/2, said after the last stamp — say",
-    "rev": "e9b278391137"
+    "rev": "6b90a4e85244"
   },
   {
     "id": "closing[the-walk]",
@@ -314,25 +314,25 @@
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "`Brikoko`, sold in June → `shop_sales` → 2 cards.",
-    "text": "`Brikoko`, vendida em junho → `shop_sales` → 2 cartões.",
+    "source": "In `shop_sales`, 2 cards bought `Brikoko` paint in June.",
+    "text": "Em `shop_sales`, 2 cartões foram usados para comprar tinta `Brikoko` em junho.",
     "note": "dossier \"The Blue Houses\" · the cleared sheet's chain, step 1/3 — text",
-    "rev": "026c3b41d092"
+    "rev": "74a9cdde3b66"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "Someone who lives near `Saint Fargeau` → `loyalty_cards` → 1 of the 2 in `Saint Fargeau`.",
-    "text": "Alguém que mora perto de `Saint Fargeau` → `loyalty_cards` → 1 dos 2 em `Saint Fargeau`.",
+    "source": "In `loyalty_cards`, 1 of the 2 holders lives in `Saint Fargeau`.",
+    "text": "Em `loyalty_cards`, 1 dos 2 titulares mora em `Saint Fargeau`.",
     "note": "dossier \"The Blue Houses\" · the cleared sheet's chain, step 2/3 — text",
-    "rev": "6efa53beea3a"
+    "rev": "542c8358ab16"
   },
   {
     "id": "explanation[step-3]",
     "field": "text",
-    "source": "`LC-0147` → Miles Greaves.",
-    "text": "`LC-0147` → Miles Greaves.",
+    "source": "`LC-0147` is the card of Miles Greaves.",
+    "text": "`LC-0147` é o cartão de Miles Greaves.",
     "note": "dossier \"The Blue Houses\" · the cleared sheet's chain, step 3/3 — text",
-    "rev": "dd7131b4b05d"
+    "rev": "3b2fd9461eff"
   }
 ]

@@ -19,7 +19,7 @@
     "id": "V1-desk",
     "field": "say",
     "source": "Welcome to your desk. Let me show you how things work.",
-    "text": "お前の机へようこそ。ここのやり方を見せてやる。",
+    "text": "ここがお前の机だ。ここのやり方を見せてやる。",
     "note": "lesson dev-orientation, beat 1/5 · speaker Detective Reyes · goal: Your desk.",
     "rev": "682f50ab77f3"
   },

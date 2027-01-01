@@ -3,7 +3,7 @@
     "id": "",
     "field": "title",
     "source": "The Last Bottle",
-    "text": "O Último Frasco",
+    "text": "O último frasco",
     "note": "dossier \"The Last Bottle\" · the dossier's own title",
     "rev": "95ad42b04c9f"
   },
@@ -43,7 +43,7 @@
     "id": "newsletter",
     "field": "headline",
     "source": "The Last Bottle",
-    "text": "O Último Frasco",
+    "text": "O último frasco",
     "note": "dossier \"The Last Bottle\" · the gazette's headline",
     "rev": "95ad42b04c9f"
   },

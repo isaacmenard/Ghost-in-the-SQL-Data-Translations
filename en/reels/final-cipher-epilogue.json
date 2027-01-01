@@ -9,9 +9,9 @@
   {
     "id": "",
     "field": "subject",
-    "text": "THE MAP",
+    "text": "The map",
     "note": "reel final-cipher-epilogue · the line beside the chapter head · chapter: Standalone",
-    "rev": "330a58d99dfb"
+    "rev": "dc711bb38f50"
   },
   {
     "id": "table",
@@ -44,9 +44,9 @@
   {
     "id": "E1-route",
     "field": "subject",
-    "text": "THE MAP",
+    "text": "The map",
     "note": "reel final-cipher-epilogue, beat 1/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "330a58d99dfb"
+    "rev": "dc711bb38f50"
   },
   {
     "id": "E1-chaos",
@@ -65,9 +65,9 @@
   {
     "id": "E1-chaos",
     "field": "subject",
-    "text": "THE MAP",
+    "text": "The map",
     "note": "reel final-cipher-epilogue, beat 2/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "330a58d99dfb"
+    "rev": "dc711bb38f50"
   },
   {
     "id": "E1-warn",
@@ -86,9 +86,9 @@
   {
     "id": "E1-warn",
     "field": "subject",
-    "text": "THE MAP",
+    "text": "The map",
     "note": "reel final-cipher-epilogue, beat 3/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "330a58d99dfb"
+    "rev": "dc711bb38f50"
   },
   {
     "id": "E1-letter",

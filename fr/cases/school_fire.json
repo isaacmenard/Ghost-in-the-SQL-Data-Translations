@@ -11,7 +11,7 @@
     "id": "",
     "field": "pitchMarkdown",
     "source": "This evening, a school burnt. The firefighters said it was a criminal fire. This is why we were assigned to solve this case. We just received the emergency calls made in Paris over a year. Some teacher said that the call had been registered before anyone saw the first flame.\n\nThe fire started in the science wing of Jean Moulin College. Fortunately, nobody was hurt.",
-    "text": "Ce soir, un collège a brûlé. Les pompiers parlent d’un incendie criminel. C’est pour cela qu’on nous a confié cette enquête. On vient de recevoir les appels d’urgence passés à Paris sur une année. Selon un enseignant, un appel a été enregistré avant que quiconque voie la première flamme.\n\nL’incendie s’est déclaré dans l’aile des sciences (`Science Wing`) du collège Jean Moulin. Heureusement, personne n’a été blessé.",
+    "text": "Ce soir, un collège a brûlé. Les pompiers parlent d’un incendie criminel. C’est pour ça qu’on nous a confié cette enquête. On vient de recevoir les appels d’urgence passés à Paris sur une année. Selon un enseignant, un appel a été enregistré alors que personne n’avait encore vu la première flamme.\n\nL’incendie s’est déclaré dans l’aile des sciences (`Science Wing`) du collège Jean Moulin. Heureusement, personne n’a été blessé.",
     "note": "dossier \"Intro\" · the dossier's own pitchMarkdown",
     "rev": "e06619bfc6f0"
   },
@@ -75,7 +75,7 @@
     "id": "newsletter",
     "field": "leadQuote",
     "source": "\"One call reached us 14 minutes before anyone on the street saw a flame.\"",
-    "text": "« Un appel nous est parvenu 14 minutes avant que quiconque dans la rue voie une flamme. »",
+    "text": "« Un appel nous est parvenu 14 minutes avant la première flamme vue depuis la rue. »",
     "note": "dossier \"Intro\" · the gazette's leadQuote",
     "rev": "2a67c4aa556e"
   },
@@ -83,7 +83,7 @@
     "id": "csvFiles[dispatch_log]",
     "field": "description",
     "source": "A year at the Paris Emergency Switchboard: every call, sighting, alarm panel, patrol and fire engine in Paris, with the day and the hour it was written down.",
-    "text": "Une année au standard des urgences de Paris : chaque appel, témoignage, boîtier, patrouille et camion de pompiers traités à Paris, avec le jour et l’heure de consignation.",
+    "text": "Une année au standard des urgences de Paris : chaque appel, témoignage, boîtier d’alarme, patrouille et camion de pompiers traités à Paris, avec le jour et l’heure de consignation.",
     "note": "dossier \"Intro\" · the `dispatch_log` table — description",
     "rev": "1d81c8a3f444"
   },
@@ -155,7 +155,7 @@
     "id": "steps[the-night]",
     "field": "expectedShapeNote",
     "source": "16 rows: everything logged that day.",
-    "text": "16 lignes : tout ce qui a été consigné ce jour.",
+    "text": "16 lignes : tout ce qui a été consigné ce jour-là.",
     "note": "dossier \"Intro\" · checkpoint 2/3 \"The *Night*\" — expectedShapeNote",
     "rev": "08103ab5882e"
   },
@@ -171,7 +171,7 @@
     "id": "steps[too-early]",
     "field": "instructions",
     "source": "A witness saw the fire explode and start for no reason, like a chemical reaction made on purpose. The witness reported it at 21:12. One call about the fire was made before that witness.",
-    "text": "Un témoin a vu le feu exploser et prendre sans raison, comme une réaction chimique provoquée exprès. Le témoin l’a signalé à 21:12. Un appel sur l’incendie a été passé avant celui de ce témoin.",
+    "text": "Un témoin a vu le feu exploser et prendre sans raison, comme une réaction chimique provoquée exprès. Le témoin l’a signalé à 21:12. Un appel sur l’incendie a été passé avant ce signalement.",
     "note": "dossier \"Intro\" · checkpoint 3/3 \"Too *Early*\" — instructions",
     "rev": "1d8c8801c7c3"
   },
@@ -195,16 +195,16 @@
     "id": "steps[too-early]",
     "field": "afterText",
     "source": "20:58, exactly 14 minutes before the first witness saw the fire start...",
-    "text": "20:58, exactement 14 minutes avant que le premier témoin voie le feu prendre...",
+    "text": "20:58, exactement 14 minutes avant le premier témoin de l’incendie...",
     "note": "dossier \"Intro\" · checkpoint 3/3 \"Too *Early*\" — afterText",
     "rev": "74fda853c455"
   },
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "Flames at 21:12 → `dispatch_log` → the row at 20:58, `LINE 4417`.",
-    "text": "Flammes à 21:12 → `dispatch_log` → la ligne de 20:58, `LINE 4417`.",
+    "source": "The witness reported the flames at 21:12. In `dispatch_log`, 1 call about this fire came earlier: at 20:58, from `LINE 4417`.",
+    "text": "Le témoin a signalé les flammes à 21:12. Dans `dispatch_log`, 1 appel pour cet incendie est arrivé avant : à 20:58, depuis `LINE 4417`.",
     "note": "dossier \"Intro\" · the cleared sheet's chain, step 1/1 — text",
-    "rev": "39537ad7fdfc"
+    "rev": "17a222c08a6c"
   }
 ]

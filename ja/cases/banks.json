@@ -19,23 +19,23 @@
     "id": "",
     "field": "pitchMarkdown",
     "source": "Since June, 6 banks have already been robbed, always by the same 3 men. We know that they will continue, but we want to know where.\n\nMonday 30 November in Paris.\n\nYour mission is to find the 7th bank before they attack it. We will be able to prepare a police team and trap them.",
-    "text": "6月以降、すでに6軒の銀行が強盗に遭っており、常に同じ3人の男によるものだ。私たちは奴らが続けることを知っているが、どこなのかを知りたい。\n\n11月30日月曜日、パリ。\n\nお前の任務は、奴らが襲撃する前に7軒目の銀行を見つけることだ。私たちは警察チームを準備して奴らを罠にかけることができるだろう。",
+    "text": "6月以降、すでに6軒の銀行が強盗に遭った。毎回、同じ3人の男だ。奴らがまたやるのは確実だ。問題は、次がどこかだ。\n\n11月30日月曜日、パリ。\n\nお前の任務は、奴らが襲う前に7軒目の銀行を見つけることだ。そうすれば警官を配置して、奴らを罠にかけられる。",
     "note": "dossier \"The Next Bank\" · the dossier's own pitchMarkdown",
     "rev": "a37fe8270583"
   },
   {
     "id": "",
     "field": "rulesMarkdown",
-    "source": "2 databases and 1 map.\n\n`banks` is every bank in Paris, 100 rows, one per bank. `bank_id` is the id printed beside each bank on the map. `kind` is `Vault` for a bank with a vault. It is `ATM only` for a bank with cash machines only. `vault_cash` is the cash in the vault. For a robbed bank, it is the cash on the day of the robbery. It is empty for an `ATM only` bank. `status` is `Robbed` for the 6 banks the crew robbed, and `Open` for the 94 others.\n\n`score_requests` is the log of Okonjo Insurance's partner website, from 1 May to 29 November. It has 1 row each time somebody opened a bank's security sheet. Each row gives the day, the hour, the `login`, its `company` and the `bank_id`.",
-    "text": "データベース2つと地図1枚。\n\n`banks`はパリのすべての銀行であり、100行、銀行1軒につき1行だ。`bank_id`は地図上の各銀行の横に印刷されたIDだ。`kind`は金庫室のある銀行については`Vault`だ。現金自動預払機のみの銀行については`ATM only`だ。`vault_cash`は金庫室の現金だ。強盗に遭った銀行については、強盗の日の現金だ。`ATM only`の銀行については空だ。`status`は一味が強盗に入った6軒の銀行については`Robbed`、他の94軒については`Open`だ。\n\n`score_requests`は5月1日から11月29日までの、Okonjo Insuranceの提携ウェブサイトのログだ。誰かが銀行のセキュリティシートを開くたびに1行ある。各行は日、時間、`login`、その`company`、そして`bank_id`を与える。",
+    "source": "2 tables and 1 map.\n\n`banks` is every bank in Paris, 100 rows, one per bank. `bank_id` is the id printed beside each bank on the map. `kind` is `Vault` for a bank with a vault. It is `ATM only` for a bank with cash machines only. `vault_cash` is the cash in the vault. For a robbed bank, it is the cash on the day of the robbery. It is empty for an `ATM only` bank. `status` is `Robbed` for the 6 banks the crew robbed, and `Open` for the 94 others.\n\n`score_requests` is the log of Okonjo Insurance's partner website, from 1 May to 29 November. It has 1 row each time somebody opened a bank's security sheet. Each row gives the day, the hour, the `login`, its `company` and the `bank_id`.",
+    "text": "テーブル2つと地図1枚。\n\n`banks`はパリのすべての銀行。100行で、銀行1軒につき1行だ。`bank_id`は、地図で各銀行の横に印刷されたID。`kind`は、金庫室のある銀行なら`Vault`、ATMだけの銀行なら`ATM only`だ。`vault_cash`は金庫室の現金。強盗に遭った銀行では、強盗当日の現金だ。`ATM only`の銀行では空になっている。`status`は、一味が襲った6軒が`Robbed`、残りの94軒が`Open`だ。\n\n`score_requests`は、Okonjo Insuranceの提携サイトの5月1日から11月29日までのログだ。誰かが銀行のセキュリティシートを開くたびに1行増える。各行には日付、時刻、`login`、その`company`、`bank_id`が入っている。",
     "note": "dossier \"The Next Bank\" · the dossier's own rulesMarkdown",
-    "rev": "90069ab6a9e4"
+    "rev": "15b221e87ea6"
   },
   {
     "id": "",
     "field": "openQuestion",
     "source": "Which bank will the crew rob next?",
-    "text": "犯人グループが次に襲う銀行はどこか。",
+    "text": "一味が次に襲う銀行はどこか？",
     "note": "dossier \"The Next Bank\" · the dossier's own openQuestion",
     "rev": "f7a521078976"
   },
@@ -75,7 +75,7 @@
     "id": "newsletter",
     "field": "subheadline",
     "source": "Same Crew, Same Van, 4 Minutes Inside",
-    "text": "同じ一味、同じバン、内部に4分",
+    "text": "同じ一味、同じバン、犯行は4分間",
     "note": "dossier \"The Next Bank\" · the gazette's subheadline",
     "rev": "ee9c2f09ca2e"
   },
@@ -83,7 +83,7 @@
     "id": "newsletter",
     "field": "editorialArticle",
     "source": "3 men robbed Municipale Ternes on Friday morning. They were inside for 4 minutes and left in a white van. The police say it is the same crew as the 5 robberies before it.\n\nThe crew has taken 713,150 euros since June. Our sources say they rob the banks with the most cash.",
-    "text": "男3人が金曜日の朝にMunicipale Ternesで強盗を働いた。奴らは4分間中にいて、白いバンで立ち去った。警察は、それより前の5件の強盗と同じ一味だと言っている。\n\nその一味は6月以降に713,150ユーロを奪った。私たちの情報筋は、奴らが最も現金のある銀行を襲っていると言っている。",
+    "text": "金曜日の朝、男3人がMunicipale Ternesで強盗を働いた。中にいたのは4分間で、白いバンで逃走した。警察は、これまでの5件の強盗と同じ一味とみている。\n\n一味は6月以降、713,150ユーロを奪った。関係者によれば、現金の最も多い銀行を狙っているという。",
     "note": "dossier \"The Next Bank\" · the gazette's editorialArticle",
     "rev": "76e0a1b30c16"
   },
@@ -115,7 +115,7 @@
     "id": "documents[score-sheet]",
     "field": "contentMarkdown",
     "source": "**From the Paris police, every bank in Paris will get a score** from 0 to 100 points at most.\n\n**Guards:** 10 points for each guard on site in opening hours, up to 30 points.\n\n**Police:** 30 points if the police arrived in under 5 minutes at the last alarm test. 1 point less for each minute over 5.\n\n**Cameras:** 2 points for each camera that works, up to 20.\n\n**Time lock:** 20 points if the vault opens only at set hours. A bank with cash machines only has no vault, so no time lock.\n\n**Score Level:** 0 to 34 is `LOW`. 35 to 69 is `MEDIUM`. 70 to 100 is `SAFE`.\n\nThe scores are calculated every year. The sheet goes to the bank and to its insurer, and every insurer can consult it at any time.",
-    "text": "**パリ警察から、パリのすべての銀行はスコアを得る** 最大で0から100点まで。\n\n**警備員：** 営業時間中に現場にいる警備員1人につき10点、最大30点まで。\n\n**警察：** 直近の警報テストで警察が5分未満で到着した場合30点。5分を超過した1分につき1点減点。\n\n**カメラ：** 作動するカメラ1台につき2点、最大20点まで。\n\n**時限錠：** 金庫室が決まった時間にのみ開く場合20点。現金自動預払機のみの銀行には金庫室がないため、時限錠もない。\n\n**スコアレベル：** 0から34は`LOW`。35から69は`MEDIUM`。70から100は`SAFE`。\n\nスコアは毎年計算される。シートは銀行とその保険会社へ行き、すべての保険会社がいつでもそれを参照できる。",
+    "text": "**パリ警察が、パリの全銀行にスコアを付ける。** 0点から最大100点まで。\n\n**警備員：** 営業時間中に店内にいる警備員1人につき10点、最大30点まで。\n\n**警察：** 直近の警報テストで警察が5分未満で到着した場合30点。5分を超過した1分につき1点減点。\n\n**カメラ：** 作動するカメラ1台につき2点、最大20点まで。\n\n**時限錠：** 金庫室が決まった時間にのみ開く場合20点。ATMのみの銀行には金庫室がないため、時限錠もない。\n\n**スコアレベル：** 0から34は`LOW`。35から69は`MEDIUM`。70から100は`SAFE`。\n\nスコアは毎年計算される。シートは銀行とその保険会社に送られ、保険会社ならどこでも、いつでも閲覧できる。",
     "note": "dossier \"The Next Bank\" · document `score-sheet` — contentMarkdown",
     "rev": "158cac1a72d4"
   },
@@ -147,7 +147,7 @@
     "id": "documents[one-insurer]",
     "field": "contentMarkdown",
     "source": "From the arrest file, Friday 4 December.\n\n**09:12, Civique Mozart.** A white van stops outside and indeed, 3 masked men walk into the bank. Officers are already inside: the crew is arrested.\n\n**The website.** Before each robbery, the sheets were opened at night. Here, the last night was 9 days before. Each time, a different login opened them. We can see that it was from Okonjo Insurance, or from Vigie Assurances, which shares some policies. We suspect some stolen identification, and they will fix their security problems ASAP.\n\n**Interview.** But when we asked about Okonjo Insurance, all 3 men stopped talking. We are pretty sure that Okonjo Insurance has something to do with those robberies.\n\n| bank | status | insurer |\n| --- | --- | --- |\n| `Rivage Passy` | `Robbed` | `Okonjo Insurance` |\n| `Municipale Vaugirard` | `Robbed` | `Okonjo Insurance` |\n| `Vernier Batignolles` | `Robbed` | `Okonjo Insurance` |\n| `Orme Lecourbe` | `Robbed` | `Okonjo Insurance` |\n| `Civique Auteuil` | `Robbed` | `Okonjo Insurance` |\n| `Municipale Ternes` | `Robbed` | `Okonjo Insurance` |\n| `Civique Mozart` | `Open` | `Okonjo Insurance` |",
-    "text": "逮捕調書より、12月4日金曜日。\n\n**09:12、Civique Mozart。** 白いバンが外に止まり、実に、覆面の男3人が銀行に入っていく。警官がすでに中にいる：一味は逮捕される。\n\n**ウェブサイト。** 各強盗の前に、シートは夜間に開かれていた。ここでは、直近の夜は9日前だった。毎回、異なるログインがそれを開いた。それがOkonjo Insuranceから、あるいは一部の保険契約を共有するVigie Assurancesからのものであることが私たちには確認できる。私たちはいくらかの盗まれた認証情報を疑っており、彼らはセキュリティの問題を早急に修正するだろう。\n\n**取調べ。** しかし私たちがOkonjo Insuranceについて尋ねたとき、3人の男全員が話すのをやめた。私たちはOkonjo Insuranceがそれらの強盗と何か関係があるとかなり確信している。\n\n| bank | status | insurer |\n| --- | --- | --- |\n| `Rivage Passy` | `Robbed` | `Okonjo Insurance` |\n| `Municipale Vaugirard` | `Robbed` | `Okonjo Insurance` |\n| `Vernier Batignolles` | `Robbed` | `Okonjo Insurance` |\n| `Orme Lecourbe` | `Robbed` | `Okonjo Insurance` |\n| `Civique Auteuil` | `Robbed` | `Okonjo Insurance` |\n| `Municipale Ternes` | `Robbed` | `Okonjo Insurance` |\n| `Civique Mozart` | `Open` | `Okonjo Insurance` |",
+    "text": "逮捕調書より、12月4日金曜日。\n\n**09:12、Civique Mozart。** 白いバンが外に止まり、覆面の男3人が銀行に入る。中にはすでに警官がいた。一味は逮捕される。\n\n**ウェブサイト。** どの強盗の前にも、シートが夜間に開かれていた。今回は、最後の夜が9日前だった。開いたログインは毎回違う。アクセス元はOkonjo Insuranceか、一部の契約を共同で引き受けるVigie Assurancesだった。認証情報が盗まれた疑いがあり、両社は早急にセキュリティの問題を直すという。\n\n**取調べ。** だが、Okonjo Insuranceについて尋ねると、3人とも黙り込んだ。Okonjo Insuranceが一連の強盗に関わっているのは、まず間違いない。\n\n| bank | status | insurer |\n| --- | --- | --- |\n| `Rivage Passy` | `Robbed` | `Okonjo Insurance` |\n| `Municipale Vaugirard` | `Robbed` | `Okonjo Insurance` |\n| `Vernier Batignolles` | `Robbed` | `Okonjo Insurance` |\n| `Orme Lecourbe` | `Robbed` | `Okonjo Insurance` |\n| `Civique Auteuil` | `Robbed` | `Okonjo Insurance` |\n| `Municipale Ternes` | `Robbed` | `Okonjo Insurance` |\n| `Civique Mozart` | `Open` | `Okonjo Insurance` |",
     "note": "dossier \"The Next Bank\" · document `one-insurer` — contentMarkdown",
     "rev": "c08c40267708"
   },
@@ -163,7 +163,7 @@
     "id": "documents[how-to-answer]",
     "field": "contentMarkdown",
     "source": "Once you have the bank, return 1 row: its `bank`, `bank_id`, `insurer`, `security_level` and `vault_cash`.\n\n`security_level` is not a column of `banks`. You can make it from `security_score`, with the levels on the police sheet document. Use `CASE` to proceed: the SQL card shows how to do it.",
-    "text": "銀行を特定したら、1行を返せ：その`bank`、`bank_id`、`insurer`、`security_level`、そして`vault_cash`だ。\n\n`security_level`は`banks`の列ではない。警察のシートの文書にあるレベルを使って、`security_score`からそれを作ることができる。進めるには`CASE`を使え：SQLカードがそのやり方を示している。",
+    "text": "銀行を特定したら、1行を返せ。その`bank`、`bank_id`、`insurer`、`security_level`、`vault_cash`だ。\n\n`security_level`は`banks`の列ではない。警察のシートにあるレベルを使って、`security_score`から作れる。`CASE`を使え。やり方はSQLの手引きに載っている。",
     "note": "dossier \"The Next Bank\" · document `how-to-answer` — contentMarkdown",
     "rev": "c14b5fe906b3"
   },
@@ -171,7 +171,7 @@
     "id": "csvFiles[banks]",
     "field": "description",
     "source": "The 100 banks of Paris, the 6 robbed ones included. One row per bank: its `bank_id` on the map, its sector, its `kind`, its insurer, its `security_score` and the cash in its vault.",
-    "text": "パリの100軒の銀行、強盗に遭った6軒を含む。銀行1軒につき1行：地図上のその`bank_id`、そのセクター、その`kind`、その保険会社、その`security_score`、そしてその金庫室の現金。",
+    "text": "パリの100軒の銀行。強盗に遭った6軒を含む。銀行1軒につき1行：地図上の`bank_id`、公営か民営か、`kind`、保険会社、`security_score`、金庫室の現金。",
     "note": "dossier \"The Next Bank\" · the `banks` table — description",
     "rev": "311acea15901"
   },
@@ -179,7 +179,7 @@
     "id": "csvFiles[score_requests]",
     "field": "description",
     "source": "Okonjo Insurance's partner website, 1 May to 29 November. One row each time a bank's security sheet was opened: when, by which `login`, for which `company`, and which `bank_id`.",
-    "text": "オコンジョ保険会社の提携サイト、5月1日から11月29日。銀行のセキュリティシートが開かれるたびに1行：いつ、どの`login`で、どの`company`向けに、どの`bank_id`か。",
+    "text": "Okonjo Insuranceの提携サイト、5月1日から11月29日。銀行のセキュリティシートが開かれるたびに1行：いつ、どの`login`で、どの`company`の、どの`bank_id`か。",
     "note": "dossier \"The Next Bank\" · the `score_requests` table — description",
     "rev": "389affc29b4a"
   },
@@ -195,7 +195,7 @@
     "id": "steps[the-next-bank]",
     "field": "instructions",
     "source": "Since June, 6 banks have already been robbed, always by the same 3 men. We know that they will continue, but we want to know where.",
-    "text": "6月以降、すでに6軒の銀行が強盗に遭っており、常に同じ3人の男によるものだ。私たちは奴らが続けることを知っているが、どこなのかを知りたい。",
+    "text": "6月以降、すでに6軒の銀行が強盗に遭った。毎回、同じ3人の男だ。奴らがまたやるのは確実だ。問題は、次がどこかだ。",
     "note": "dossier \"The Next Bank\" · checkpoint 1/1 \"The Next Bank\" — instructions",
     "rev": "468d5f6a12e9"
   },
@@ -211,7 +211,7 @@
     "id": "steps[the-next-bank]",
     "field": "expectedShapeNote",
     "source": "1 row. The next bank, its id, its insurer, its security level and its cash.",
-    "text": "1行。次の銀行、そのID、その保険会社、そのセキュリティレベルと現金。",
+    "text": "1行。次の銀行、そのID、保険会社、セキュリティレベル、現金。",
     "note": "dossier \"The Next Bank\" · checkpoint 1/1 \"The Next Bank\" — expectedShapeNote",
     "rev": "6126d07fbf83"
   },
@@ -219,7 +219,7 @@
     "id": "steps[the-next-bank]",
     "field": "lead",
     "source": "Count the sheets opened in `score_requests` each day, and visualise it as a line: something is weird.",
-    "text": "`score_requests`で日ごとに開かれたシートを数え、それを線として可視化しろ：何かおかしい。",
+    "text": "`score_requests`で、開かれたシートを日ごとに数え、折れ線グラフにしてみろ。おかしな点がある。",
     "note": "dossier \"The Next Bank\" · checkpoint 1/1 \"The Next Bank\" — lead",
     "rev": "96ab261467dd"
   },
@@ -227,7 +227,7 @@
     "id": "closing[the-van]",
     "field": "say",
     "source": "Friday 4 December: indeed, the white van stopped outside Civique Mozart. All 3 masked men walked in, but this time, our officers were already there.",
-    "text": "12月4日金曜日：確かに、白いバンがCivique Mozartの外に止まった。覆面の男3人全員が入ってきたが、今回は、うちの警官がすでにそこにいた。",
+    "text": "12月4日金曜日。確かに、白いバンがCivique Mozartの外に止まった。覆面の男が3人とも入ってきたが、今回は、うちの警官が先に中にいた。",
     "note": "dossier \"The Next Bank\" · Reyes's closing, shot 1/3, said after the last stamp — say",
     "rev": "ebc1c124df0f"
   },
@@ -243,32 +243,32 @@
     "id": "closing[the-silence]",
     "field": "say",
     "source": "The most interesting part is that when we asked about Okonjo Insurance, the 3 men all stopped talking.",
-    "text": "一番興味深い部分は、俺たちがOkonjo Insuranceについて尋ねたとき、3人の男全員が話すのをやめたことだ。",
+    "text": "面白いのは、Okonjo Insuranceのことを聞いた途端、3人とも黙り込んだことだ。",
     "note": "dossier \"The Next Bank\" · Reyes's closing, shot 3/3, said after the last stamp — say",
     "rev": "fa2fb4b21fac"
   },
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "The 6 `Robbed` banks → `GROUP BY` → all `Vault`, all `Okonjo Insurance`, all `LOW`, all 110,000 or more.",
-    "text": "6軒の`Robbed`の銀行 → `GROUP BY` → すべて`Vault`、すべて`Okonjo Insurance`、すべて`LOW`、すべて110,000以上。",
+    "source": "A `GROUP BY` on the 6 `Robbed` banks shows what they share. All are `Vault`, `LOW` and insured by `Okonjo Insurance`. All hold 110,000 or more.",
+    "text": "`Robbed`の銀行6軒に`GROUP BY`を使うと、共通点がわかる。すべて`Vault`で`LOW`、保険会社は`Okonjo Insurance`。どの銀行にも110,000以上ある。",
     "note": "dossier \"The Next Bank\" · the cleared sheet's chain, step 1/3 — text",
-    "rev": "c6cc7d4b2c30"
+    "rev": "afc3b47229f1"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "`score_requests` → sheets per day, as a line → 7 bursts at night. Each one ends 9 days before a robbery. The 7th: 23 to 25 November.",
-    "text": "`score_requests` → 1日あたりのシート数（折れ線） → 夜間に7回の集中アクセス。それぞれ強盗の9日前に終了。7回目：11月23日から25日。",
+    "source": "In `score_requests`, the sheets opened per day show 7 bursts at night. Each one ends 9 days before a robbery. The 7th goes from 23 to 25 November.",
+    "text": "`score_requests`で1日に開かれたシートの数を見ると、夜間の集中アクセスが7回ある。どれも強盗の9日前に終わる。7回目は11月23日から25日まで。",
     "note": "dossier \"The Next Bank\" · the cleared sheet's chain, step 2/3 — text",
-    "rev": "3e2cf387b5ff"
+    "rev": "bc374107a204"
   },
   {
     "id": "explanation[step-3]",
     "field": "text",
-    "source": "The 4 banks opened in that last burst → the only one like the 6 with a low security score → `Civique Mozart`.",
-    "text": "その最後のバーストで開かれた4軒の銀行 → 低いセキュリティスコアを持つその6軒に類似した唯一のもの → `Civique Mozart`。",
+    "source": "The last burst covers the sheets of 4 banks. Only `Civique Mozart` has a low security score, like the 6 robbed banks.",
+    "text": "最後の集中アクセスで開かれたのは、4軒の銀行のシート。襲われた6軒と同じくセキュリティスコアが低いのは、`Civique Mozart`だけ。",
     "note": "dossier \"The Next Bank\" · the cleared sheet's chain, step 3/3 — text",
-    "rev": "c30b29eacb72"
+    "rev": "ffb3564a29ff"
   }
 ]

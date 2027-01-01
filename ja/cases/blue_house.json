@@ -187,7 +187,7 @@
     "id": "documents[metro-0701-fair]",
     "field": "contentMarkdown",
     "source": "The fair closes today at Porte de Versailles, after 3 days. The City of Paris will choose the insurer of its schools in the autumn, but we already know that Okonjo Insurance will take the deal!\n\n*Dele Okonjo, elected official of the City of Paris, with his brother Samuel Okonjo, head of Okonjo Insurance.*",
-    "text": "Porte de Versaillesの見本市は、3日間の会期を終えて本日閉幕する。パリ市は秋に市立学校の保険会社を選ぶ。だが、契約を取るのはOkonjo Insuranceだと、すでにわかっている！\n\n*パリ市議会議員Dele Okonjoと、その兄弟でOkonjo Insurance代表のSamuel Okonjo。*",
+    "text": "Porte de Versaillesの見本市は、3日間の会期を終えて本日閉幕する。パリ市は秋に市立学校の保険会社を選ぶ。だが、契約を取るのはOkonjo Insuranceだと、すでにわかっている！\n\n*パリ市議会議員Dele Okonjoと、兄でOkonjo Insurance代表のSamuel Okonjo。*",
     "note": "dossier \"The Blue Houses\" · document `metro-0701-fair` — contentMarkdown",
     "rev": "df93a2ae1748"
   },
@@ -298,10 +298,10 @@
   {
     "id": "closing[his-quarter]",
     "field": "say",
-    "source": "You found it! Miles Greaves lives in `Saint Fargeau`, like the 5 houses.",
-    "text": "見つけたな！　Miles Greavesは`Saint Fargeau`に住んでいる。5軒の家と同じだ。",
+    "source": "Miles Greaves lives in `Saint Fargeau`, like the 5 houses.",
+    "text": "Miles Greavesは`Saint Fargeau`に住んでいる。5軒の家と同じだ。",
     "note": "dossier \"The Blue Houses\" · Reyes's closing, shot 1/2, said after the last stamp — say",
-    "rev": "e9b278391137"
+    "rev": "6b90a4e85244"
   },
   {
     "id": "closing[the-walk]",
@@ -314,25 +314,25 @@
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "`Brikoko`, sold in June → `shop_sales` → 2 cards.",
-    "text": "`Brikoko`、6月に販売 → `shop_sales` → カード2枚。",
+    "source": "In `shop_sales`, 2 cards bought `Brikoko` paint in June.",
+    "text": "`shop_sales`では、6月に`Brikoko`の塗料を買ったカードは2枚。",
     "note": "dossier \"The Blue Houses\" · the cleared sheet's chain, step 1/3 — text",
-    "rev": "026c3b41d092"
+    "rev": "74a9cdde3b66"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "Someone who lives near `Saint Fargeau` → `loyalty_cards` → 1 of the 2 in `Saint Fargeau`.",
-    "text": "`Saint Fargeau`の近くに住む人物 → `loyalty_cards` → 2枚のうち1枚が`Saint Fargeau`。",
+    "source": "In `loyalty_cards`, 1 of the 2 holders lives in `Saint Fargeau`.",
+    "text": "`loyalty_cards`によると、持ち主2人のうち1人が`Saint Fargeau`に住んでいる。",
     "note": "dossier \"The Blue Houses\" · the cleared sheet's chain, step 2/3 — text",
-    "rev": "6efa53beea3a"
+    "rev": "542c8358ab16"
   },
   {
     "id": "explanation[step-3]",
     "field": "text",
-    "source": "`LC-0147` → Miles Greaves.",
-    "text": "`LC-0147` → Miles Greaves",
+    "source": "`LC-0147` is the card of Miles Greaves.",
+    "text": "`LC-0147`はMiles Greavesのカード。",
     "note": "dossier \"The Blue Houses\" · the cleared sheet's chain, step 3/3 — text",
-    "rev": "dd7131b4b05d"
+    "rev": "3b2fd9461eff"
   }
 ]

@@ -10,10 +10,10 @@
   {
     "id": "",
     "field": "subject",
-    "source": "FONTAINEBLEAU",
-    "text": "FONTAINEBLEAU",
+    "source": "Fontainebleau",
+    "text": "Fontainebleau",
     "note": "reel forest-prologue · the line beside the chapter head · chapter: Standalone",
-    "rev": "e89f9f6e6709"
+    "rev": "f26d0e90a3bd"
   },
   {
     "id": "table",
@@ -27,7 +27,7 @@
     "id": "table",
     "field": "more",
     "source": "… 149 more rows, and 4 more columns",
-    "text": "… 149 filas más, y 4 columnas más",
+    "text": "… 149 filas más y 4 columnas más",
     "note": "reel forest-prologue · what the forest_fires sample leaves out · chapter: Standalone",
     "rev": "8de48b26846c"
   },
@@ -43,7 +43,7 @@
     "id": "second",
     "field": "more",
     "source": "… 40,946 more rows, and 2 more columns",
-    "text": "… 40 946 filas más, y 2 columnas más",
+    "text": "… 40 946 filas más y 2 columnas más",
     "note": "reel forest-prologue · what the second sample leaves out · chapter: Standalone",
     "rev": "16a0f7494981"
   },
@@ -59,17 +59,17 @@
     "id": "F1-burn",
     "field": "text",
     "source": "Last night, a fire burnt 5 km of a private forest of Christmas trees. It was insured by Okonjo Insurance again.",
-    "text": "Anoche, un fuego quemó 5 km de un bosque privado de árboles de Navidad. Estaba asegurado por Okonjo Insurance de nuevo.",
+    "text": "Anoche, un fuego quemó 5 km de un bosque privado de árboles de Navidad. Una vez más, lo aseguraba Okonjo Insurance.",
     "note": "reel forest-prologue, beat 1/5 · the line itself · speaker Detective Reyes",
     "rev": "29826bbc93a8"
   },
   {
     "id": "F1-burn",
     "field": "subject",
-    "source": "FONTAINEBLEAU",
-    "text": "FONTAINEBLEAU",
+    "source": "Fontainebleau",
+    "text": "Fontainebleau",
     "note": "reel forest-prologue, beat 1/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "e89f9f6e6709"
+    "rev": "f26d0e90a3bd"
   },
   {
     "id": "F1-series",
@@ -83,17 +83,17 @@
     "id": "F1-series",
     "field": "text",
     "source": "But it's not the first one. Since May, the forest office has found fire after fire. A lot of them are criminal.",
-    "text": "Pero no es el primero. Desde mayo, la oficina forestal ha encontrado fuego tras fuego. Muchos de ellos son criminales.",
+    "text": "Pero no es el primero. Desde mayo, la oficina forestal ha encontrado fuego tras fuego. Muchos son provocados.",
     "note": "reel forest-prologue, beat 2/5 · the line itself · speaker Detective Reyes",
     "rev": "2821d2d814a1"
   },
   {
     "id": "F1-series",
     "field": "subject",
-    "source": "FONTAINEBLEAU",
-    "text": "FONTAINEBLEAU",
+    "source": "Fontainebleau",
+    "text": "Fontainebleau",
     "note": "reel forest-prologue, beat 2/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "e89f9f6e6709"
+    "rev": "f26d0e90a3bd"
   },
   {
     "id": "F1-cells",
@@ -107,17 +107,17 @@
     "id": "F1-cells",
     "field": "text",
     "source": "On this map, you can see which squares of the forest burnt.",
-    "text": "En este mapa, puedes ver qué cuadrículas del bosque ardieron.",
+    "text": "En este mapa, puedes ver qué casillas del bosque ardieron.",
     "note": "reel forest-prologue, beat 3/5 · the line itself · speaker Detective Reyes",
     "rev": "32f26f3c3067"
   },
   {
     "id": "F1-cells",
     "field": "subject",
-    "source": "FONTAINEBLEAU",
-    "text": "FONTAINEBLEAU",
+    "source": "Fontainebleau",
+    "text": "Fontainebleau",
     "note": "reel forest-prologue, beat 3/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "e89f9f6e6709"
+    "rev": "f26d0e90a3bd"
   },
   {
     "id": "F1-plates",
@@ -138,10 +138,10 @@
   {
     "id": "F1-plates",
     "field": "subject",
-    "source": "THE CAR PARKS",
-    "text": "LOS APARCAMIENTOS",
+    "source": "The car parks",
+    "text": "Los aparcamientos",
     "note": "reel forest-prologue, beat 4/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "971af6aa8a3b"
+    "rev": "3954f3d85872"
   },
   {
     "id": "F1-end",
@@ -155,16 +155,16 @@
     "id": "F1-end",
     "field": "text",
     "source": "Find who could have set these criminal fires.",
-    "text": "Averigua quién pudo haber provocado estos incendios criminales.",
+    "text": "Averigua quién pudo haber provocado estos incendios.",
     "note": "reel forest-prologue, beat 5/5 · the line itself · speaker Detective Reyes",
     "rev": "0d152268d589"
   },
   {
     "id": "F1-end",
     "field": "subject",
-    "source": "THE CAR PARKS",
-    "text": "LOS APARCAMIENTOS",
+    "source": "The car parks",
+    "text": "Los aparcamientos",
     "note": "reel forest-prologue, beat 5/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "971af6aa8a3b"
+    "rev": "3954f3d85872"
   }
 ]

@@ -10,10 +10,10 @@
   {
     "id": "",
     "field": "subject",
-    "source": "THE CROWN",
-    "text": "DIE KRONE",
+    "source": "The crown",
+    "text": "Die Krone",
     "note": "reel orsay-prologue · the line beside the chapter head · chapter: Standalone",
-    "rev": "e9bae01d4061"
+    "rev": "66c7bcde4374"
   },
   {
     "id": "table",
@@ -59,17 +59,17 @@
     "id": "O1-crown",
     "field": "text",
     "source": "This evening at the Musee d'Orsay, a big exhibition opens at 20:00, with a famous crown on show.",
-    "text": "Heute Abend eröffnet im Musée d'Orsay um 20:00 eine große Ausstellung, mit einer berühmten Krone ausgestellt.",
+    "text": "Heute Abend eröffnet im Musée d'Orsay um 20:00 eine große Ausstellung, in der eine berühmte Krone gezeigt wird.",
     "note": "reel orsay-prologue, beat 1/5 · the line itself · speaker Detective Reyes",
     "rev": "79e920075cba"
   },
   {
     "id": "O1-crown",
     "field": "subject",
-    "source": "THE CROWN",
-    "text": "DIE KRONE",
+    "source": "The crown",
+    "text": "Die Krone",
     "note": "reel orsay-prologue, beat 1/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "e9bae01d4061"
+    "rev": "66c7bcde4374"
   },
   {
     "id": "O1-locked",
@@ -90,10 +90,10 @@
   {
     "id": "O1-locked",
     "field": "subject",
-    "source": "THE CROWN",
-    "text": "DIE KRONE",
+    "source": "The crown",
+    "text": "Die Krone",
     "note": "reel orsay-prologue, beat 2/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "e9bae01d4061"
+    "rev": "66c7bcde4374"
   },
   {
     "id": "O1-door",
@@ -107,17 +107,17 @@
     "id": "O1-door",
     "field": "text",
     "source": "At 17:30, the crown was still here, but at 18:40, nothing. The `Reserve` door wasn't forced, so it's probably someone from the staff.",
-    "text": "Um 17:30 war die Krone noch hier, aber um 18:40 nichts. Die Tür zum Depot (`Reserve`) wurde nicht aufgebrochen, also ist es wahrscheinlich jemand vom Personal.",
+    "text": "Um 17:30 war die Krone noch da, um 18:40 war sie weg. Die Tür zum Depot (`Reserve`) wurde nicht aufgebrochen, also ist es wahrscheinlich jemand vom Personal.",
     "note": "reel orsay-prologue, beat 3/5 · the line itself · speaker Detective Reyes",
     "rev": "a86fa889248a"
   },
   {
     "id": "O1-door",
     "field": "subject",
-    "source": "THE CROWN",
-    "text": "DIE KRONE",
+    "source": "The crown",
+    "text": "Die Krone",
     "note": "reel orsay-prologue, beat 3/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "e9bae01d4061"
+    "rev": "66c7bcde4374"
   },
   {
     "id": "O1-log",
@@ -130,18 +130,18 @@
   {
     "id": "O1-log",
     "field": "text",
-    "source": "To confirm that, we can use the `badge_passages` database. It holds everyone's movements from one room to another, by their badges.",
-    "text": "Um das zu bestätigen, können wir die Datenbank `badge_passages` nutzen. Sie enthält die Bewegungen von jedem von einem Raum in einen anderen, durch ihre Ausweise.",
+    "source": "To confirm that, we can use the `badge_passages` table. It holds everyone's movements from one room to another, by their badges.",
+    "text": "Um das zu bestätigen, können wir die Tabelle `badge_passages` nutzen. Darin steht, wer mit seinem Ausweis von welchem Raum in welchen gegangen ist.",
     "note": "reel orsay-prologue, beat 4/5 · the line itself · speaker Detective Reyes",
-    "rev": "eab269a04207"
+    "rev": "f0ee50c1f917"
   },
   {
     "id": "O1-log",
     "field": "subject",
-    "source": "THE BADGES",
-    "text": "DIE AUSWEISE",
+    "source": "The badges",
+    "text": "Die Ausweise",
     "note": "reel orsay-prologue, beat 4/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "ae0092f0db83"
+    "rev": "31806a16d01d"
   },
   {
     "id": "O1-order",
@@ -162,9 +162,9 @@
   {
     "id": "O1-order",
     "field": "subject",
-    "source": "THE BADGES",
-    "text": "DIE AUSWEISE",
+    "source": "The badges",
+    "text": "Die Ausweise",
     "note": "reel orsay-prologue, beat 5/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "ae0092f0db83"
+    "rev": "31806a16d01d"
   }
 ]

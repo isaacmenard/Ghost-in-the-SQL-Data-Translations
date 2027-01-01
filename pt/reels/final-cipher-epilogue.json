@@ -10,10 +10,10 @@
   {
     "id": "",
     "field": "subject",
-    "source": "THE MAP",
-    "text": "O MAPA",
+    "source": "The map",
+    "text": "O mapa",
     "note": "reel final-cipher-epilogue · the line beside the chapter head · chapter: Standalone",
-    "rev": "330a58d99dfb"
+    "rev": "dc711bb38f50"
   },
   {
     "id": "table",
@@ -43,17 +43,17 @@
     "id": "E1-route",
     "field": "text",
     "source": "There are 3 banks on the van's route; they really like money! But this time they don't want to steal anything, just to make the Paris police panic.",
-    "text": "Há 3 bancos no trajeto do furgão; eles realmente gostam de dinheiro! Mas desta vez eles não querem roubar nada, apenas fazer a polícia de Paris entrar em pânico.",
+    "text": "Tem 3 bancos no trajeto do furgão. Eles gostam mesmo de dinheiro! Mas desta vez eles não querem roubar nada, só fazer a polícia de Paris entrar em pânico.",
     "note": "reel final-cipher-epilogue, beat 1/5 · the line itself · speaker Detective Reyes",
     "rev": "1d7e4f86f07c"
   },
   {
     "id": "E1-route",
     "field": "subject",
-    "source": "THE MAP",
-    "text": "O MAPA",
+    "source": "The map",
+    "text": "O mapa",
     "note": "reel final-cipher-epilogue, beat 1/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "330a58d99dfb"
+    "rev": "dc711bb38f50"
   },
   {
     "id": "E1-chaos",
@@ -74,10 +74,10 @@
   {
     "id": "E1-chaos",
     "field": "subject",
-    "source": "THE MAP",
-    "text": "O MAPA",
+    "source": "The map",
+    "text": "O mapa",
     "note": "reel final-cipher-epilogue, beat 2/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "330a58d99dfb"
+    "rev": "dc711bb38f50"
   },
   {
     "id": "E1-warn",
@@ -98,10 +98,10 @@
   {
     "id": "E1-warn",
     "field": "subject",
-    "source": "THE MAP",
-    "text": "O MAPA",
+    "source": "The map",
+    "text": "O mapa",
     "note": "reel final-cipher-epilogue, beat 3/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "330a58d99dfb"
+    "rev": "dc711bb38f50"
   },
   {
     "id": "E1-letter",

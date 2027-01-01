@@ -10,10 +10,10 @@
   {
     "id": "",
     "field": "subject",
-    "source": "THE MAP",
+    "source": "The map",
     "text": "지도",
     "note": "reel final-cipher-epilogue · the line beside the chapter head · chapter: Standalone",
-    "rev": "330a58d99dfb"
+    "rev": "dc711bb38f50"
   },
   {
     "id": "table",
@@ -27,7 +27,7 @@
     "id": "table",
     "field": "more",
     "source": "… 481 more rows",
-    "text": "… 나머지 481개 행",
+    "text": "… 481행 더 있음",
     "note": "reel final-cipher-epilogue · what the mutefone_codes sample leaves out · chapter: Standalone",
     "rev": "77b8bc70e671"
   },
@@ -43,17 +43,17 @@
     "id": "E1-route",
     "field": "text",
     "source": "There are 3 banks on the van's route; they really like money! But this time they don't want to steal anything, just to make the Paris police panic.",
-    "text": "호송차의 경로에는 은행 3곳이 있다; 그들은 정말 돈을 좋아한다! 하지만 이번에 그들은 아무것도 훔치고 싶어 하지 않으며, 단지 파리 경찰을 공황에 빠뜨리려는 것뿐이다.",
+    "text": "호송차가 지나는 길에 은행이 3곳 있다. 돈을 어지간히 좋아하는 놈들이야! 하지만 이번엔 훔치려는 게 아니다. 파리 경찰을 혼란에 빠뜨리려는 거다.",
     "note": "reel final-cipher-epilogue, beat 1/5 · the line itself · speaker Detective Reyes",
     "rev": "1d7e4f86f07c"
   },
   {
     "id": "E1-route",
     "field": "subject",
-    "source": "THE MAP",
+    "source": "The map",
     "text": "지도",
     "note": "reel final-cipher-epilogue, beat 1/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "330a58d99dfb"
+    "rev": "dc711bb38f50"
   },
   {
     "id": "E1-chaos",
@@ -67,17 +67,17 @@
     "id": "E1-chaos",
     "field": "text",
     "source": "Because of that, the van is able to reach the Tribunal alone.",
-    "text": "그것 때문에, 호송차는 홀로 법원에 도착할 수 있다.",
+    "text": "그 틈에 호송차는 호위 없이 법원에 도착한다.",
     "note": "reel final-cipher-epilogue, beat 2/5 · the line itself · speaker Detective Reyes",
     "rev": "a3cf81c5f20f"
   },
   {
     "id": "E1-chaos",
     "field": "subject",
-    "source": "THE MAP",
+    "source": "The map",
     "text": "지도",
     "note": "reel final-cipher-epilogue, beat 2/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "330a58d99dfb"
+    "rev": "dc711bb38f50"
   },
   {
     "id": "E1-warn",
@@ -91,17 +91,17 @@
     "id": "E1-warn",
     "field": "text",
     "source": "But not this time. I'm warning the banks and the police right now! Congrats, Detective!",
-    "text": "하지만 이번에는 아니다. 나는 지금 당장 은행들과 경찰에 경고한다! 축하한다, 형사!",
+    "text": "하지만 이번엔 안 된다. 은행과 경찰에 지금 바로 알리겠다! 축하한다, 형사!",
     "note": "reel final-cipher-epilogue, beat 3/5 · the line itself · speaker Detective Reyes",
     "rev": "f8dd2eef686d"
   },
   {
     "id": "E1-warn",
     "field": "subject",
-    "source": "THE MAP",
+    "source": "The map",
     "text": "지도",
     "note": "reel final-cipher-epilogue, beat 3/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "330a58d99dfb"
+    "rev": "dc711bb38f50"
   },
   {
     "id": "E1-letter",
@@ -115,7 +115,7 @@
     "id": "E1-letter",
     "field": "text",
     "source": "Also, we still have only this name: K.",
-    "text": "그리고 아직 우리에게 있는 이름은 K뿐이다.",
+    "text": "그리고 아직 이름은 하나뿐이다. K.",
     "note": "reel final-cipher-epilogue, beat 4/5 · the line itself · speaker Detective Reyes",
     "rev": "fa5f17b41144"
   },
@@ -139,7 +139,7 @@
     "id": "E1-name",
     "field": "text",
     "source": "Our next step is to find out who K is. Good luck!",
-    "text": "우리의 다음 단계는 K가 누구인지 알아내는 것이다. 행운을 빈다!",
+    "text": "이제 K가 누구인지 알아낼 차례다. 행운을 빈다!",
     "note": "reel final-cipher-epilogue, beat 5/5 · the line itself · speaker Detective Reyes",
     "rev": "9653e4b48327"
   },

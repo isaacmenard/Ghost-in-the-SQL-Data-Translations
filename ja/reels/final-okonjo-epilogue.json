@@ -10,10 +10,10 @@
   {
     "id": "",
     "field": "subject",
-    "source": "THE BROTHER",
+    "source": "The brother",
     "text": "兄弟",
     "note": "reel final-okonjo-epilogue · the line beside the chapter head · chapter: Standalone",
-    "rev": "ff6486dc2687"
+    "rev": "70b0d8831128"
   },
   {
     "id": "table",
@@ -27,7 +27,7 @@
     "id": "table",
     "field": "more",
     "source": "… 360 more rows",
-    "text": "…他360行",
+    "text": "…残り360行",
     "note": "reel final-okonjo-epilogue · what the fair_badges sample leaves out · chapter: Standalone",
     "rev": "e9d04aa74e4b"
   },
@@ -36,55 +36,55 @@
     "field": "name",
     "source": "Detective Reyes",
     "text": "レイエス刑事",
-    "note": "reel final-okonjo-epilogue, beat 1/7 · the byline · speaker Detective Reyes",
+    "note": "reel final-okonjo-epilogue, beat 1/11 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "X1-lie",
     "field": "text",
     "source": "Samuel and Dele are brothers. We thought Dele had made up with him; it was just a trap for Samuel.",
-    "text": "SamuelとDeleは兄弟だ。Deleは彼と和解したと我々は思っていた；それはSamuelに対する罠に過ぎなかった。",
-    "note": "reel final-okonjo-epilogue, beat 1/7 · the line itself · speaker Detective Reyes",
+    "text": "SamuelとDeleは兄弟だ。俺たちは、Deleが兄と仲直りしたものと思っていた。だが、Samuelを陥れる罠だった。",
+    "note": "reel final-okonjo-epilogue, beat 1/11 · the line itself · speaker Detective Reyes",
     "rev": "5b19b8b975a4"
   },
   {
     "id": "X1-lie",
     "field": "subject",
-    "source": "THE BROTHER",
+    "source": "The brother",
     "text": "兄弟",
-    "note": "reel final-okonjo-epilogue, beat 1/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "ff6486dc2687"
+    "note": "reel final-okonjo-epilogue, beat 1/11 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "70b0d8831128"
   },
   {
     "id": "X1-same-day",
     "field": "name",
     "source": "Detective Reyes",
     "text": "レイエス刑事",
-    "note": "reel final-okonjo-epilogue, beat 2/7 · the byline · speaker Detective Reyes",
+    "note": "reel final-okonjo-epilogue, beat 2/11 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "X1-same-day",
     "field": "text",
     "source": "On 22 October, Dele told Vigie his brother suspected nothing.",
-    "text": "10月22日、DeleはVigieに、彼の兄弟は何も疑っていないと伝えた。",
-    "note": "reel final-okonjo-epilogue, beat 2/7 · the line itself · speaker Detective Reyes",
+    "text": "10月22日、DeleはVigieに、兄は何も疑っていないと伝えた。",
+    "note": "reel final-okonjo-epilogue, beat 2/11 · the line itself · speaker Detective Reyes",
     "rev": "f19188c586c4"
   },
   {
     "id": "X1-same-day",
     "field": "subject",
-    "source": "THE BROTHER",
+    "source": "The brother",
     "text": "兄弟",
-    "note": "reel final-okonjo-epilogue, beat 2/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "ff6486dc2687"
+    "note": "reel final-okonjo-epilogue, beat 2/11 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "70b0d8831128"
   },
   {
     "id": "X1-why",
     "field": "name",
     "source": "Detective Reyes",
     "text": "レイエス刑事",
-    "note": "reel final-okonjo-epilogue, beat 3/7 · the byline · speaker Detective Reyes",
+    "note": "reel final-okonjo-epilogue, beat 3/11 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
@@ -92,111 +92,207 @@
     "field": "text",
     "source": "Vigie paid him for every claim. He works in the office that picks the City's insurer.",
     "text": "Vigieは請求のたびに奴へ金を支払った。奴は市の保険会社を選定する部署にいる。",
-    "note": "reel final-okonjo-epilogue, beat 3/7 · the line itself · speaker Detective Reyes",
+    "note": "reel final-okonjo-epilogue, beat 3/11 · the line itself · speaker Detective Reyes",
     "rev": "8d51cf97c8d2"
   },
   {
     "id": "X1-why",
     "field": "subject",
-    "source": "THE BROTHER",
+    "source": "The brother",
     "text": "兄弟",
-    "note": "reel final-okonjo-epilogue, beat 3/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "ff6486dc2687"
+    "note": "reel final-okonjo-epilogue, beat 3/11 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "70b0d8831128"
   },
   {
     "id": "X1-name",
     "field": "name",
     "source": "Detective Reyes",
     "text": "レイエス刑事",
-    "note": "reel final-okonjo-epilogue, beat 4/7 · the byline · speaker Detective Reyes",
+    "note": "reel final-okonjo-epilogue, beat 4/11 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "X1-name",
     "field": "text",
     "source": "At the fair, Vigie gave Dele a second name: Kevin Germon.",
-    "text": "見本市で、VigieはDeleに2つ目の名前を与えた：Kevin Germon。",
-    "note": "reel final-okonjo-epilogue, beat 4/7 · the line itself · speaker Detective Reyes",
+    "text": "見本市で、VigieはDeleにKevin Germonという2つ目の名前を与えた。",
+    "note": "reel final-okonjo-epilogue, beat 4/11 · the line itself · speaker Detective Reyes",
     "rev": "5949a942bd01"
   },
   {
     "id": "X1-name",
     "field": "subject",
-    "source": "THE SECOND NAME",
-    "text": "二つ目の名前",
-    "note": "reel final-okonjo-epilogue, beat 4/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "9d6e052efd66"
+    "source": "The second name",
+    "text": "2つ目の名前",
+    "note": "reel final-okonjo-epilogue, beat 4/11 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "c21d1bf5bebd"
   },
   {
     "id": "X1-arrest",
     "field": "name",
     "source": "Detective Reyes",
     "text": "レイエス刑事",
-    "note": "reel final-okonjo-epilogue, beat 5/7 · the byline · speaker Detective Reyes",
+    "note": "reel final-okonjo-epilogue, beat 5/11 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "X1-arrest",
     "field": "text",
     "source": "The man who gave him the badge was Bertrand Lacombe, from Vigie.",
-    "text": "彼にバッジを渡した男は、VigieのBertrand Lacombeだった。",
-    "note": "reel final-okonjo-epilogue, beat 5/7 · the line itself · speaker Detective Reyes",
+    "text": "Deleにバッジを渡した男は、VigieのBertrand Lacombeだった。",
+    "note": "reel final-okonjo-epilogue, beat 5/11 · the line itself · speaker Detective Reyes",
     "rev": "ff8dda572398"
   },
   {
     "id": "X1-arrest",
     "field": "subject",
-    "source": "THE LAST MEETING",
-    "text": "最後の接触",
-    "note": "reel final-okonjo-epilogue, beat 5/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "be3bffcb82c2"
+    "source": "The last meeting",
+    "text": "最後の会合",
+    "note": "reel final-okonjo-epilogue, beat 5/11 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "c7092ef74fd8"
   },
   {
     "id": "X1-confess",
     "field": "name",
     "source": "Detective Reyes",
     "text": "レイエス刑事",
-    "note": "reel final-okonjo-epilogue, beat 6/7 · the byline · speaker Detective Reyes",
+    "note": "reel final-okonjo-epilogue, beat 6/11 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "X1-confess",
     "field": "text",
     "source": "When we arrested him, he admitted it. He paid to make Okonjo Insurance fail.",
-    "text": "我々が彼を逮捕した時、彼はそれを認めた。彼はOkonjo Insuranceを破綻させるために金を払っていた。",
-    "note": "reel final-okonjo-epilogue, beat 6/7 · the line itself · speaker Detective Reyes",
+    "text": "逮捕したら、奴は認めた。Okonjo Insuranceを潰すために金を払っていたんだ。",
+    "note": "reel final-okonjo-epilogue, beat 6/11 · the line itself · speaker Detective Reyes",
     "rev": "eb6ac2fe4bd5"
   },
   {
     "id": "X1-confess",
     "field": "subject",
-    "source": "THE LAST MEETING",
-    "text": "最後の接触",
-    "note": "reel final-okonjo-epilogue, beat 6/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "be3bffcb82c2"
+    "source": "The last meeting",
+    "text": "最後の会合",
+    "note": "reel final-okonjo-epilogue, beat 6/11 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "c7092ef74fd8"
   },
   {
     "id": "X1-end",
     "field": "name",
     "source": "Detective Reyes",
     "text": "レイエス刑事",
-    "note": "reel final-okonjo-epilogue, beat 7/7 · the byline · speaker Detective Reyes",
+    "note": "reel final-okonjo-epilogue, beat 7/11 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "X1-end",
     "field": "text",
     "source": "Congrats, Detective. You have dismantled an entire criminal network!",
-    "text": "おめでとう、探偵。お前は犯罪ネットワークを丸ごと解体した！",
-    "note": "reel final-okonjo-epilogue, beat 7/7 · the line itself · speaker Detective Reyes",
+    "text": "おめでとう、刑事。お前は犯罪組織を丸ごと潰したんだ！",
+    "note": "reel final-okonjo-epilogue, beat 7/11 · the line itself · speaker Detective Reyes",
     "rev": "9f467d98c50a"
   },
   {
     "id": "X1-end",
     "field": "subject",
-    "source": "THE LAST MEETING",
-    "text": "最後の接触",
-    "note": "reel final-okonjo-epilogue, beat 7/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "be3bffcb82c2"
+    "source": "The last meeting",
+    "text": "最後の会合",
+    "note": "reel final-okonjo-epilogue, beat 7/11 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "c7092ef74fd8"
+  },
+  {
+    "id": "X1-camille",
+    "field": "name",
+    "source": "Camille",
+    "text": "カミーユ",
+    "note": "reel final-okonjo-epilogue, beat 8/11 · the byline · speaker Camille",
+    "rev": "d64757106605"
+  },
+  {
+    "id": "X1-camille",
+    "field": "text",
+    "source": "Whoa, whoa, whoa, Reyes! A whole network? You're out of excuses now. Send me your rookie.",
+    "text": "ちょっとちょっと、レイエス！組織丸ごと？もう言い訳はなしよ。そっちの新人、こっちによこして。",
+    "note": "reel final-okonjo-epilogue, beat 8/11 · the line itself · speaker Camille",
+    "rev": "eb947abd333b"
+  },
+  {
+    "id": "X1-camille",
+    "field": "subject",
+    "source": "The last meeting",
+    "text": "最後の会合",
+    "note": "reel final-okonjo-epilogue, beat 8/11 · overrides the reel's subject on this beat · speaker Camille",
+    "rev": "c7092ef74fd8"
+  },
+  {
+    "id": "X1-invite",
+    "field": "name",
+    "source": "Camille",
+    "text": "カミーユ",
+    "note": "reel final-okonjo-epilogue, beat 9/11 · the byline · speaker Camille",
+    "rev": "d64757106605"
+  },
+  {
+    "id": "X1-invite",
+    "field": "text",
+    "source": "You, come see me in cold cases! And Reyes, give your mother a kiss from me!",
+    "text": "新人さん、未解決事件班に会いに来て！それとレイエス、お母さんによろしくね！",
+    "note": "reel final-okonjo-epilogue, beat 9/11 · the line itself · speaker Camille",
+    "rev": "dfc268704509"
+  },
+  {
+    "id": "X1-invite",
+    "field": "subject",
+    "source": "The last meeting",
+    "text": "最後の会合",
+    "note": "reel final-okonjo-epilogue, beat 9/11 · overrides the reel's subject on this beat · speaker Camille",
+    "rev": "c7092ef74fd8"
+  },
+  {
+    "id": "X1-tch",
+    "field": "name",
+    "source": "Detective Reyes",
+    "text": "レイエス刑事",
+    "note": "reel final-okonjo-epilogue, beat 10/11 · the byline · speaker Detective Reyes",
+    "rev": "43c2841a616c"
+  },
+  {
+    "id": "X1-tch",
+    "field": "text",
+    "source": "Tch, Camille...",
+    "text": "チッ、カミーユ…",
+    "note": "reel final-okonjo-epilogue, beat 10/11 · the line itself · speaker Detective Reyes",
+    "rev": "0d7b64cd3f90"
+  },
+  {
+    "id": "X1-tch",
+    "field": "subject",
+    "source": "The last meeting",
+    "text": "最後の会合",
+    "note": "reel final-okonjo-epilogue, beat 10/11 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "c7092ef74fd8"
+  },
+  {
+    "id": "X1-go",
+    "field": "name",
+    "source": "Detective Reyes",
+    "text": "レイエス刑事",
+    "note": "reel final-okonjo-epilogue, beat 11/11 · the byline · speaker Detective Reyes",
+    "rev": "43c2841a616c"
+  },
+  {
+    "id": "X1-go",
+    "field": "text",
+    "source": "Go on. You've settled in.",
+    "text": "行ってこい。もう慣れたな。",
+    "note": "reel final-okonjo-epilogue, beat 11/11 · the line itself · speaker Detective Reyes",
+    "rev": "9ef8181d9635"
+  },
+  {
+    "id": "X1-go",
+    "field": "subject",
+    "source": "The last meeting",
+    "text": "最後の会合",
+    "note": "reel final-okonjo-epilogue, beat 11/11 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "c7092ef74fd8"
   }
 ]

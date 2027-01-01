@@ -11,7 +11,7 @@
     "id": "",
     "field": "pitchMarkdown",
     "source": "The call on `LINE 4417` at 20:58 was made from the `Lodge`, the caretaker's room. The school keeps a record of every badge read at every door.\n\nSomebody called from the `Lodge` telephone at 20:58. That was 14 minutes before the first witness saw the fire.\n\nThe school sent its badge record: every door, up to the night of the fire.",
-    "text": "Der Anruf auf `LINE 4417` um 20:58 kam aus der Hausmeisterloge (`Lodge`). Die Schule protokolliert jeden Ausweis an jeder Tür.\n\nJemand rief um 20:58 vom Telefon in der Hausmeisterloge (`Lodge`) an. Das war 14 Minuten, bevor der erste Zeuge das Feuer sah.\n\nDie Schule übermittelte ihr Ausweisprotokoll: jede Tür, bis zur Brandnacht.",
+    "text": "Der Anruf von `LINE 4417` um 20:58 kam aus der Hausmeisterloge (`Lodge`). Die Schule protokolliert jeden Ausweis an jeder Tür.\n\nJemand rief um 20:58 vom Telefon in der Hausmeisterloge (`Lodge`) an. Das war 14 Minuten, bevor der erste Zeuge das Feuer sah.\n\nDie Schule übermittelte ihr Ausweisprotokoll: jede Tür, bis zur Brandnacht.",
     "note": "dossier \"ORDER BY\" · the dossier's own pitchMarkdown",
     "rev": "32ae80f274af"
   },
@@ -67,7 +67,7 @@
     "id": "newsletter",
     "field": "editorialArticle",
     "source": "The first call about the school fire came from the caretaker's lodge. No witness had seen the fire yet. In the evening, that line is the lodge telephone, not the `Main Office` one.\n\nThe school keeps a record of every badge read at every door. Detectives are checking every badge read on the evening of the 14th.",
-    "text": "Der erste Anruf wegen des Schulbrands kam aus der Hausmeisterloge (`Lodge`). Kein Zeuge hatte das Feuer bisher gesehen. Am Abend ist diese Leitung das Telefon der Hausmeisterloge, nicht das des Sekretariats (`Main Office`).\n\nDie Schule führt Protokoll über jeden Ausweis an jeder Tür. Die Ermittler prüfen jeden gelesenen Ausweis am Abend des 14.",
+    "text": "Der erste Anruf wegen des Schulbrands kam aus der Hausmeisterloge (`Lodge`). Bis dahin hatte noch kein Zeuge das Feuer gesehen. Am Abend ist diese Leitung das Telefon der Hausmeisterloge, nicht das des Sekretariats (`Main Office`).\n\nDie Schule führt Protokoll über jeden Ausweis an jeder Tür. Die Ermittler prüfen jeden Ausweisscan vom Abend des 14.",
     "note": "dossier \"ORDER BY\" · the gazette's editorialArticle",
     "rev": "ab246ab2972a"
   },
@@ -83,7 +83,7 @@
     "id": "csvFiles[keycard_log]",
     "field": "description",
     "source": "College Jean Moulin's own badge log: every badge, every door, on Monday 13 and Tuesday 14 October, up to the night of the fire. Doors: `Main Gate`, `Lodge`, `Science Wing`, `Library`, `Gym`, `Staff Room`, `Boiler Room`.",
-    "text": "Das eigene Ausweisprotokoll des College Jean Moulin: jeder Ausweis, jede Tür, am Montag, 13. und Dienstag, 14. Oktober, bis zum Abend des Brandes. Türen: `Main Gate`, `Lodge`, `Science Wing`, `Library`, `Gym`, `Staff Room`, `Boiler Room`.",
+    "text": "Das eigene Ausweisprotokoll des College Jean Moulin: jeder Ausweis, jede Tür, am Montag, 13., und Dienstag, 14. Oktober, bis zum Abend des Brandes. Türen: `Main Gate`, `Lodge`, `Science Wing`, `Library`, `Gym`, `Staff Room`, `Boiler Room`.",
     "note": "dossier \"ORDER BY\" · the `keycard_log` table — description",
     "rev": "c86c1e8a3e9e"
   },
@@ -91,7 +91,7 @@
     "id": "steps[last-out]",
     "field": "title",
     "source": "The *Last* Out",
-    "text": "Als *Letzter* hinaus",
+    "text": "*Zuletzt* hinaus",
     "note": "dossier \"ORDER BY\" · checkpoint 1/3 \"The *Last* Out\" — title",
     "rev": "ed2dfaf0e1d9"
   },
@@ -99,7 +99,7 @@
     "id": "steps[last-out]",
     "field": "instructions",
     "source": "We have every employee's badge logs: when someone goes in through a door, a row shows up in `keycard_log`. Everyone must pass through the `Main Gate` to enter and exit.",
-    "text": "Wir haben die Ausweisbuchungen aller Angestellten: Geht jemand durch eine Tür hinein, erscheint eine Zeile in `keycard_log`. Alle müssen beim Kommen und Gehen durch den Haupteingang (`Main Gate`).",
+    "text": "Wir haben die Ausweisscans aller Angestellten: Geht jemand durch eine Tür hinein, erscheint eine Zeile in `keycard_log`. Alle müssen beim Kommen und Gehen durch den Haupteingang (`Main Gate`).",
     "note": "dossier \"ORDER BY\" · checkpoint 1/3 \"The *Last* Out\" — instructions",
     "rev": "9a679bf4cc51"
   },
@@ -187,7 +187,7 @@
     "id": "steps[the-statement]",
     "field": "instructions",
     "source": "We have a suspect. Firefighters said that the fire was started with some kind of white spirit, and the head teacher said that they keep it in the `Boiler Room`. When we asked Victor Pell where he was before the fire, he said he only went to the `Gym`, then the `Science Wing`.",
-    "text": "Wir haben einen Verdächtigen. Laut Feuerwehr wurde das Feuer mit einer Art Testbenzin gelegt. Die Schulleitung bewahrt es im Heizungsraum (`Boiler Room`) auf. Wir haben Victor Pell gefragt, wo er vor dem Brand war. Er sagte, er sei nur in der Turnhalle (`Gym`) gewesen, dann im Naturwissenschaftstrakt (`Science Wing`).",
+    "text": "Wir haben einen Verdächtigen. Laut Feuerwehr wurde das Feuer mit einer Art Testbenzin gelegt. Die Schulleitung sagt, es wird im Heizungsraum (`Boiler Room`) aufbewahrt. Wir haben Victor Pell gefragt, wo er vor dem Brand war. Er sagte, er sei nur in der Turnhalle (`Gym`) gewesen, dann im Naturwissenschaftstrakt (`Science Wing`).",
     "note": "dossier \"ORDER BY\" · checkpoint 3/3 \"His *Statement*\" — instructions",
     "rev": "23a8e3714ce2"
   },
@@ -210,10 +210,10 @@
   {
     "id": "steps[the-statement]",
     "field": "afterText",
-    "source": "He said the `Gym` and the `Science Wing`, but he went to the `Boiler Room` at 20:35. We were right, he lied. Let's bring him back to the station. Good job!",
-    "text": "Er hat die Turnhalle (`Gym`) und den Naturwissenschaftstrakt (`Science Wing`) genannt, aber um 20:35 ging er in den Heizungsraum (`Boiler Room`). Wir hatten recht, er hat gelogen. Bringen wir ihn zurück aufs Revier. Gute Arbeit!",
+    "source": "He said the `Gym` and the `Science Wing`, but he went to the `Boiler Room` at 20:35. We were right, he lied. Let's bring him back to the station.",
+    "text": "Er hat die Turnhalle (`Gym`) und den Naturwissenschaftstrakt (`Science Wing`) genannt, aber um 20:35 ging er in den Heizungsraum (`Boiler Room`). Wir hatten recht, er hat gelogen. Bringen wir ihn zurück aufs Revier.",
     "note": "dossier \"ORDER BY\" · checkpoint 3/3 \"His *Statement*\" — afterText",
-    "rev": "ad0fc8335802"
+    "rev": "5156be490fca"
   },
   {
     "id": "steps[the-statement]",
@@ -226,33 +226,33 @@
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "Flames at 21:12 → `dispatch_log` → 20:58, `LINE 4417`.",
-    "text": "Flammen um 21:12 → `dispatch_log` → 20:58, `LINE 4417`.",
+    "source": "The witness reported the flames at 21:12. In `dispatch_log`, 1 call about this fire came earlier: at 20:58, from `LINE 4417`.",
+    "text": "Der Zeuge meldete die Flammen um 21:12. In `dispatch_log` ging 1 Anruf wegen dieses Feuers früher ein: um 20:58, von `LINE 4417`.",
     "note": "dossier \"ORDER BY\" · the cleared sheet's chain, step 1/4 — text",
-    "rev": "ccece4311896"
+    "rev": "17a222c08a6c"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "20:58 is between 18:00 and 22:00 → `line_register` → then `LINE 4417` is in the `Lodge`.",
-    "text": "20:58 liegt zwischen 18:00 und 22:00 → `line_register` → also ist `LINE 4417` in der Hausmeisterloge (`Lodge`).",
+    "source": "20:58 is between 18:00 and 22:00. In `line_register`, `LINE 4417` is in the `Lodge` at those hours.",
+    "text": "20:58 liegt zwischen 18:00 und 22:00. Laut `line_register` ist `LINE 4417` zu dieser Zeit in der Hausmeisterloge (`Lodge`).",
     "note": "dossier \"ORDER BY\" · the cleared sheet's chain, step 2/4 — text",
-    "rev": "9aff61b4b51e"
+    "rev": "59d42e12c4bb"
   },
   {
     "id": "explanation[step-3]",
     "field": "text",
-    "source": "The last swipe at the `Lodge` door before 20:58 → `keycard_log` → Victor Pell, 20:44.",
-    "text": "Die letzte Ausweisbuchung an der Tür der `Lodge` vor 20:58 → `keycard_log` → Victor Pell, 20:44.",
+    "source": "In `keycard_log`, the last swipe at the `Lodge` door before 20:58 is Victor Pell's, at 20:44.",
+    "text": "In `keycard_log` stammt der letzte Ausweisscan an der Tür der Hausmeisterloge (`Lodge`) vor 20:58 von Victor Pell, um 20:44.",
     "note": "dossier \"ORDER BY\" · the cleared sheet's chain, step 3/4 — text",
-    "rev": "79b0e6af473f"
+    "rev": "9065d4236a50"
   },
   {
     "id": "explanation[step-4]",
     "field": "text",
-    "source": "Victor Pell lied: he went to the `Boiler Room`, where the white spirit is kept → `keycard_log` → Victor Pell, `Boiler Room`, 20:35.",
-    "text": "Victor Pell hat gelogen: Er war im Heizungsraum (`Boiler Room`), wo das Testbenzin lagert → `keycard_log` → Victor Pell, `Boiler Room`, 20:35.",
+    "source": "Victor Pell lied. The white spirit is kept in the `Boiler Room`. In `keycard_log`, he went in there at 20:35.",
+    "text": "Victor Pell hat gelogen. Das Testbenzin lagert im Heizungsraum (`Boiler Room`). Laut `keycard_log` ging er dort um 20:35 hinein.",
     "note": "dossier \"ORDER BY\" · the cleared sheet's chain, step 4/4 — text",
-    "rev": "15d061871080"
+    "rev": "283359dc187b"
   }
 ]

@@ -11,7 +11,7 @@
     "id": "",
     "field": "arcTitle",
     "source": "The Finale",
-    "text": "終局",
+    "text": "完結篇",
     "note": "dossier \"Letters From La Sante\" · the dossier's own arcTitle",
     "rev": "b460ffb71d8b"
   },
@@ -19,7 +19,7 @@
     "id": "",
     "field": "pitchMarkdown",
     "source": "Monday 14 December. \"La Sante\" prison, Paris.\n\nThe 3 men who robbed the banks are in \"La Sante\" prison. They write messages to somebody outside, and their telephone can be read now.",
-    "text": "12月14日星期一。巴黎「La Sante」監獄。\n\n搶銀行的3名男子關在「La Sante」監獄裡。他們發訊息給外面的人，現在可以看他們的手機了。",
+    "text": "12月14日星期一。巴黎「La Sante」監獄。\n\n搶銀行的3名男子關在「La Sante」監獄裡。他們傳訊息給外面的人，現在可以看他們的手機了。",
     "note": "dossier \"Letters From La Sante\" · the dossier's own pitchMarkdown",
     "rev": "3f99d06f62b6"
   },
@@ -35,7 +35,7 @@
     "id": "",
     "field": "openQuestion",
     "source": "What has K planned for the van tomorrow, and when?",
-    "text": "K替明天的押運車安排了什麼計畫，何時？",
+    "text": "K替明天的押運車安排了什麼計畫？什麼時候？",
     "note": "dossier \"Letters From La Sante\" · the dossier's own openQuestion",
     "rev": "f338e3cb3a8d"
   },
@@ -67,7 +67,7 @@
     "id": "newsletter",
     "field": "headline",
     "source": "The Telephone Nobody Could Read Can Now Be Read",
-    "text": "無人能讀的電話如今可以讀了",
+    "text": "沒人讀得懂的手機，如今解開了",
     "note": "dossier \"Letters From La Sante\" · the gazette's headline",
     "rev": "27989caa59f8"
   },
@@ -155,7 +155,7 @@
     "id": "documents[guard-report]",
     "field": "title",
     "source": "FROM THE HEAD GUARD, WING D",
-    "text": "來自D棟主任警衛",
+    "text": "來自D區獄警主管",
     "note": "dossier \"Letters From La Sante\" · document `guard-report` — title",
     "rev": "4677a9a97ed6"
   },
@@ -163,7 +163,7 @@
     "id": "documents[guard-report]",
     "field": "contentMarkdown",
     "source": "**\"La Sante\" prison, 13 December.** The 3 men came in on 5 December. They are held in wing D, from cells `D214` to `D216`. Unfortunately, they do not speak to us.\n\nOn Tuesday 15 December, a van takes them to the Tribunal for their hearing.\n\n**They have a telephone.** It was hidden in cell `D216`, a Mutefone V2. We found it on 6 December and put it back to listen to it discreetly. That way, we read what they send. But every message on it is encrypted.",
-    "text": "**「La Sante」監獄，12月13日。**這3名男子在12月5日入獄。他們關在D區，牢房是`D214`到`D216`。不幸的是，他們不對我們說話。\n\n12月15日星期二，一輛押運車會把他們送到法院開庭。\n\n**他們有一支手機。**藏在牢房`D216`裡，是一支Mutefone V2。我們在12月6日找到它，放回原處暗中監聽。這樣我們就能看他們發了什麼。但上面的每則訊息都經過加密。",
+    "text": "**「La Sante」監獄，12月13日。**這3名男子在12月5日入獄。他們關在D區，牢房是`D214`到`D216`。可惜，他們什麼都不肯說。\n\n12月15日星期二，一輛押運車會把他們送到法院開庭。\n\n**他們有一支手機。**藏在牢房`D216`裡，是一支Mutefone V2。我們在12月6日找到它，放回原處暗中監聽。這樣我們就能看他們傳了什麼。但上面的每則訊息都經過加密。",
     "note": "dossier \"Letters From La Sante\" · document `guard-report` — contentMarkdown",
     "rev": "ca7dce27e7a3"
   },
@@ -211,7 +211,7 @@
     "id": "documents[one-code-per-row]",
     "field": "contentMarkdown",
     "source": "`GROUP_CONCAT(column_1, '' ORDER BY at_time)` puts the values of a group side by side, in the order of `at_time`.",
-    "text": "`GROUP_CONCAT(column_1, '' ORDER BY at_time)`將同一個群組的值排在一起，依照`at_time`排序。",
+    "text": "`GROUP_CONCAT(column_1, '' ORDER BY at_time)`將同一個分組的值排在一起，依照`at_time`排序。",
     "note": "dossier \"Letters From La Sante\" · document `one-code-per-row` — contentMarkdown",
     "rev": "23ea7e366d61"
   },
@@ -219,7 +219,7 @@
     "id": "documents[paris-map]",
     "field": "title",
     "source": "THE CREW'S MAP",
-    "text": "同夥的地圖",
+    "text": "這夥人的地圖",
     "note": "dossier \"Letters From La Sante\" · document `paris-map` — title",
     "rev": "3543463c381b"
   },
@@ -243,7 +243,7 @@
     "id": "documents[the-robberies]",
     "field": "title",
     "source": "THE CREW'S 7 BANKS",
-    "text": "同夥的7家銀行",
+    "text": "這夥人的7家銀行",
     "note": "dossier \"Letters From La Sante\" · document `the-robberies` — title",
     "rev": "861c39fdeecc"
   },
@@ -259,7 +259,7 @@
     "id": "csvFiles[mutefone_codes]",
     "field": "description",
     "source": "Every message of the crew's telephone, one row per code: the message, the day, the contact, `In` or `Out`, the place of the code in the message, and the code, `num`.",
-    "text": "同夥電話的每則訊息，每個代碼一列：訊息、日期、聯絡人、`In`或`Out`、代碼在訊息中的位置，以及代碼`num`。",
+    "text": "這夥人手機裡的每則訊息，每個代碼一列：訊息、日期、聯絡人、`In`或`Out`、代碼在訊息中的位置，以及代碼`num`。",
     "note": "dossier \"Letters From La Sante\" · the `mutefone_codes` table — description",
     "rev": "424652450dc3"
   },
@@ -267,7 +267,7 @@
     "id": "csvFiles[leaked_key]",
     "field": "description",
     "source": "The Mutefone V2 key, leaked online this morning: each code, `num`, and the `symbol` it stands for.",
-    "text": "今晨在網路上流出的Mutefone V2金鑰：每個代碼`num`，以及其代表的符號`symbol`。",
+    "text": "今晨在網路上流出的Mutefone V2金鑰：每個代碼`num`，以及它代表的符號`symbol`。",
     "note": "dossier \"Letters From La Sante\" · the `leaked_key` table — description",
     "rev": "54e8d4b5dd45"
   },
@@ -291,7 +291,7 @@
     "id": "steps[the-grid]",
     "field": "expectedResult",
     "source": "Read the messages in plain text. Keep only the contact the crew planned its robberies with.",
-    "text": "查閱明文訊息。只保留這夥人一起策劃搶案的聯絡人。",
+    "text": "查閱明文訊息。只保留跟這夥人一起策劃搶案的那個聯絡人。",
     "note": "dossier \"Letters From La Sante\" · checkpoint 1/2 \"The Grid\" — expectedResult",
     "rev": "765fe1583e2a"
   },
@@ -299,7 +299,7 @@
     "id": "steps[the-grid]",
     "field": "expectedShapeNote",
     "source": "1 row per message with that contact, in plain text.",
-    "text": "與該聯絡人的每則訊息一列，顯示明文。",
+    "text": "跟那個聯絡人的每則訊息一列，顯示明文。",
     "note": "dossier \"Letters From La Sante\" · checkpoint 1/2 \"The Grid\" — expectedShapeNote",
     "rev": "36df766ce96d"
   },
@@ -307,7 +307,7 @@
     "id": "steps[the-grid]",
     "field": "afterText",
     "source": "Hmm. Who is this K? But I understand how he writes his messages: first, he gets the kit, then goes to the meeting.",
-    "text": "嗯。這個K是誰？但我看懂他是怎麼寫訊息的：首先，他拿到裝備，然後去碰面。",
+    "text": "嗯。這個K是誰？但我看懂他是怎麼寫訊息的：先拿到裝備，再去碰面。",
     "note": "dossier \"Letters From La Sante\" · checkpoint 1/2 \"The Grid\" — afterText",
     "rev": "45acf08b1103"
   },
@@ -355,7 +355,7 @@
     "id": "steps[tomorrow]",
     "field": "afterText",
     "source": "His next plan: 3 false alarms on the van's route, 5 minutes apart. Then the van at the Tribunal. He is probably planning to free them.",
-    "text": "他的下一個計畫：在廂型車的路線上發出3次假警報，間隔5分鐘。然後廂型車抵達法院。他很可能是打算釋放他們。",
+    "text": "他的下一個計畫：在押運車的路線上發出3次假警報，間隔5分鐘。然後押運車抵達法院。他八成是要把他們救出來。",
     "note": "dossier \"Letters From La Sante\" · checkpoint 2/2 \"Tomorrow\" — afterText",
     "rev": "228d0ad8463e"
   },
@@ -370,17 +370,17 @@
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "`mutefone_codes` → `JOIN leaked_key` → K's squares on the map match the robbed banks. Each one the evening before.",
-    "text": "`mutefone_codes` → `JOIN leaked_key` → K在地圖上的方格對應被搶的銀行。每起搶案都是前一天傍晚。",
+    "source": "A `JOIN` of `mutefone_codes` with `leaked_key` gives K's messages in plain text. His squares on the map are the robbed banks. Each date is the evening before the robbery.",
+    "text": "用`JOIN`把`mutefone_codes`和`leaked_key`連起來，就能讀到K的訊息原文。他在地圖上的方格就是被搶的銀行。每個日期都是搶案前一天的傍晚。",
     "note": "dossier \"Letters From La Sante\" · the cleared sheet's chain, step 1/2 — text",
-    "rev": "efc37096a694"
+    "rev": "8675f65d82ea"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "After `TRIBUNAL/20261215`, K's messages dated `20261215` → the van's route. `C4` to `C1`, 06:35 to 06:50.",
-    "text": "在`TRIBUNAL/20261215`之後，K日期標記為`20261215`的訊息 → 押運車路線。從`C4`到`C1`，06:35到06:50。",
+    "source": "`TRIBUNAL/20261215` gives the day. K's messages dated `20261215` give the van's route. It goes from `C4` at 06:35 to `C1` at 06:50.",
+    "text": "`TRIBUNAL/20261215`給出了日期。K日期標記為`20261215`的訊息給出了押運車的路線。從06:35的`C4`到06:50的`C1`。",
     "note": "dossier \"Letters From La Sante\" · the cleared sheet's chain, step 2/2 — text",
-    "rev": "51a72232db13"
+    "rev": "6bc2c5f065fd"
   }
 ]

@@ -10,10 +10,10 @@
   {
     "id": "",
     "field": "subject",
-    "source": "HOW IT WAS FOUND",
-    "text": "调查经过",
+    "source": "How it was found",
+    "text": "查明经过",
     "note": "reel school-epilogue · the line beside the chapter head · chapter: Chapter One",
-    "rev": "a7eec5c84683"
+    "rev": "2f422afa2340"
   },
   {
     "id": "table",
@@ -66,10 +66,10 @@
   {
     "id": "E1-call",
     "field": "subject",
-    "source": "HOW IT WAS FOUND",
-    "text": "调查经过",
+    "source": "How it was found",
+    "text": "查明经过",
     "note": "reel school-epilogue, beat 1/16 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "a7eec5c84683"
+    "rev": "2f422afa2340"
   },
   {
     "id": "E2-room",
@@ -90,10 +90,10 @@
   {
     "id": "E2-room",
     "field": "subject",
-    "source": "HOW IT WAS FOUND",
-    "text": "调查经过",
+    "source": "How it was found",
+    "text": "查明经过",
     "note": "reel school-epilogue, beat 2/16 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "a7eec5c84683"
+    "rev": "2f422afa2340"
   },
   {
     "id": "E3-pell",
@@ -114,10 +114,10 @@
   {
     "id": "E3-pell",
     "field": "subject",
-    "source": "HOW IT WAS FOUND",
-    "text": "调查经过",
+    "source": "How it was found",
+    "text": "查明经过",
     "note": "reel school-epilogue, beat 3/16 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "a7eec5c84683"
+    "rev": "2f422afa2340"
   },
   {
     "id": "E3-abasi",
@@ -138,10 +138,10 @@
   {
     "id": "E3-abasi",
     "field": "subject",
-    "source": "HOW IT WAS FOUND",
-    "text": "调查经过",
+    "source": "How it was found",
+    "text": "查明经过",
     "note": "reel school-epilogue, beat 4/16 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "a7eec5c84683"
+    "rev": "2f422afa2340"
   },
   {
     "id": "E3-said",
@@ -162,10 +162,10 @@
   {
     "id": "E3-said",
     "field": "subject",
-    "source": "HOW IT WAS FOUND",
-    "text": "调查经过",
+    "source": "How it was found",
+    "text": "查明经过",
     "note": "reel school-epilogue, beat 5/16 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "a7eec5c84683"
+    "rev": "2f422afa2340"
   },
   {
     "id": "E3-boiler",
@@ -186,10 +186,10 @@
   {
     "id": "E3-boiler",
     "field": "subject",
-    "source": "HOW IT WAS FOUND",
-    "text": "调查经过",
+    "source": "How it was found",
+    "text": "查明经过",
     "note": "reel school-epilogue, beat 6/16 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "a7eec5c84683"
+    "rev": "2f422afa2340"
   },
   {
     "id": "E4-confessed",
@@ -210,10 +210,10 @@
   {
     "id": "E4-confessed",
     "field": "subject",
-    "source": "WHAT HE SAID",
+    "source": "What he said",
     "text": "他的供词",
     "note": "reel school-epilogue, beat 7/16 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "199d9af22e6c"
+    "rev": "a5f18b497e3c"
   },
   {
     "id": "E4-envelope",
@@ -234,10 +234,10 @@
   {
     "id": "E4-envelope",
     "field": "subject",
-    "source": "WHAT HE SAID",
+    "source": "What he said",
     "text": "他的供词",
     "note": "reel school-epilogue, beat 8/16 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "199d9af22e6c"
+    "rev": "a5f18b497e3c"
   },
   {
     "id": "E4-photos",
@@ -258,10 +258,10 @@
   {
     "id": "E4-photos",
     "field": "subject",
-    "source": "WHAT HE SAID",
+    "source": "What he said",
     "text": "他的供词",
     "note": "reel school-epilogue, beat 9/16 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "199d9af22e6c"
+    "rev": "a5f18b497e3c"
   },
   {
     "id": "E4-job",
@@ -282,10 +282,10 @@
   {
     "id": "E4-job",
     "field": "subject",
-    "source": "WHAT HE SAID",
+    "source": "What he said",
     "text": "他的供词",
     "note": "reel school-epilogue, beat 10/16 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "199d9af22e6c"
+    "rev": "a5f18b497e3c"
   },
   {
     "id": "E4-spirit",
@@ -306,10 +306,10 @@
   {
     "id": "E4-spirit",
     "field": "subject",
-    "source": "WHAT HE SAID",
+    "source": "What he said",
     "text": "他的供词",
     "note": "reel school-epilogue, beat 11/16 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "199d9af22e6c"
+    "rev": "a5f18b497e3c"
   },
   {
     "id": "E4-call",
@@ -330,10 +330,10 @@
   {
     "id": "E4-call",
     "field": "subject",
-    "source": "WHAT HE SAID",
+    "source": "What he said",
     "text": "他的供词",
     "note": "reel school-epilogue, beat 12/16 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "199d9af22e6c"
+    "rev": "a5f18b497e3c"
   },
   {
     "id": "E4-why",
@@ -354,10 +354,10 @@
   {
     "id": "E4-why",
     "field": "subject",
-    "source": "WHAT HE SAID",
+    "source": "What he said",
     "text": "他的供词",
     "note": "reel school-epilogue, beat 13/16 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "199d9af22e6c"
+    "rev": "a5f18b497e3c"
   },
   {
     "id": "E5-insurer",
@@ -371,17 +371,17 @@
     "id": "E5-insurer",
     "field": "text",
     "source": "He doesn't know the name of the man who sent the letter, but it was signed 'Okonjo'.",
-    "text": "他不知道寄信的那个男人叫什么，但信上的署名是“Okonjo”。",
+    "text": "他不知道送信的那个男人叫什么，但信上的署名是“Okonjo”。",
     "note": "reel school-epilogue, beat 14/16 · the line itself · speaker Detective Reyes",
     "rev": "d429b4bcbe40"
   },
   {
     "id": "E5-insurer",
     "field": "subject",
-    "source": "WHAT HE SAID",
+    "source": "What he said",
     "text": "他的供词",
     "note": "reel school-epilogue, beat 14/16 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "199d9af22e6c"
+    "rev": "a5f18b497e3c"
   },
   {
     "id": "E6-okonjo",
@@ -402,10 +402,10 @@
   {
     "id": "E6-okonjo",
     "field": "subject",
-    "source": "WHAT HE SAID",
+    "source": "What he said",
     "text": "他的供词",
     "note": "reel school-epilogue, beat 15/16 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "199d9af22e6c"
+    "rev": "a5f18b497e3c"
   },
   {
     "id": "E7-name",
@@ -426,9 +426,9 @@
   {
     "id": "E7-name",
     "field": "subject",
-    "source": "WHAT HE SAID",
+    "source": "What he said",
     "text": "他的供词",
     "note": "reel school-epilogue, beat 16/16 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "199d9af22e6c"
+    "rev": "a5f18b497e3c"
   }
 ]

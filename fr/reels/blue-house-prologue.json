@@ -10,10 +10,10 @@
   {
     "id": "",
     "field": "subject",
-    "source": "2 BLUE HOUSES",
-    "text": "2 MAISONS BLEUES",
+    "source": "2 blue houses",
+    "text": "2 maisons bleues",
     "note": "reel blue-house-prologue · the line beside the chapter head · chapter: Standalone",
-    "rev": "edf0d3d3ba12"
+    "rev": "fd0b5676ca56"
   },
   {
     "id": "table",
@@ -66,10 +66,10 @@
   {
     "id": "B1-houses",
     "field": "subject",
-    "source": "2 BLUE HOUSES",
-    "text": "2 MAISONS BLEUES",
+    "source": "2 blue houses",
+    "text": "2 maisons bleues",
     "note": "reel blue-house-prologue, beat 1/4 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "edf0d3d3ba12"
+    "rev": "fd0b5676ca56"
   },
   {
     "id": "B1-pot",
@@ -83,17 +83,17 @@
     "id": "B1-pot",
     "field": "text",
     "source": "Whoever did it left this pot in a hedge. It's `Blue Paint` from the brand `Brikoko`.",
-    "text": "Celui qui a fait ça a laissé ce pot dans une haie. C’est `Blue Paint` de la marque `Brikoko`.",
+    "text": "Celui qui a fait ça a laissé ce pot dans une haie. C’est de la peinture bleue (`Blue Paint`) de la marque `Brikoko`.",
     "note": "reel blue-house-prologue, beat 2/4 · the line itself · speaker Detective Reyes",
     "rev": "1b45794009d3"
   },
   {
     "id": "B1-pot",
     "field": "subject",
-    "source": "2 BLUE HOUSES",
-    "text": "2 MAISONS BLEUES",
+    "source": "2 blue houses",
+    "text": "2 maisons bleues",
     "note": "reel blue-house-prologue, beat 2/4 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "edf0d3d3ba12"
+    "rev": "fd0b5676ca56"
   },
   {
     "id": "B1-shop",
@@ -106,18 +106,18 @@
   {
     "id": "B1-shop",
     "field": "text",
-    "source": "Near those houses, only 1 hardware shop sells `Brikoko`. We were able to get its sales database: `shop_sales`.",
-    "text": "Près de ces maisons, 1 seule quincaillerie vend `Brikoko`. On a pu récupérer sa base des ventes : `shop_sales`.",
+    "source": "Near those houses, only 1 hardware shop sells `Brikoko`. We were able to get its sales table: `shop_sales`.",
+    "text": "Près de ces maisons, 1 seule quincaillerie vend `Brikoko`. On a pu récupérer sa table des ventes : `shop_sales`.",
     "note": "reel blue-house-prologue, beat 3/4 · the line itself · speaker Detective Reyes",
-    "rev": "9897d2ddda38"
+    "rev": "a654e942cef3"
   },
   {
     "id": "B1-shop",
     "field": "subject",
-    "source": "THE SHOP",
-    "text": "LE MAGASIN",
+    "source": "The shop",
+    "text": "Le magasin",
     "note": "reel blue-house-prologue, beat 3/4 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "2dfbc3eef4a6"
+    "rev": "5db831d18935"
   },
   {
     "id": "B1-cards",
@@ -130,17 +130,17 @@
   {
     "id": "B1-cards",
     "field": "text",
-    "source": "Because there is a big promotion, most customers pay with a loyalty card. You can find each card in the card database, `loyalty_cards`.",
-    "text": "Parce qu’il y a une grosse promotion, la plupart des clients paient avec une carte de fidélité. Tu peux trouver chaque carte dans la base de données de cartes, `loyalty_cards`.",
+    "source": "Because there is a big promotion, most customers pay with a loyalty card. You can find each card in the card table, `loyalty_cards`.",
+    "text": "Parce qu’il y a une grosse promotion, la plupart des clients paient avec une carte de fidélité. Tu peux trouver chaque carte dans la table des cartes, `loyalty_cards`.",
     "note": "reel blue-house-prologue, beat 4/4 · the line itself · speaker Detective Reyes",
-    "rev": "655f5af96d9f"
+    "rev": "b5049a0dbcd4"
   },
   {
     "id": "B1-cards",
     "field": "subject",
-    "source": "THE SHOP",
-    "text": "LE MAGASIN",
+    "source": "The shop",
+    "text": "Le magasin",
     "note": "reel blue-house-prologue, beat 4/4 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "2dfbc3eef4a6"
+    "rev": "5db831d18935"
   }
 ]

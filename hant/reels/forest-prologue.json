@@ -3,17 +3,17 @@
     "id": "",
     "field": "chapter",
     "source": "Standalone",
-    "text": "獨立調查",
+    "text": "獨立案件",
     "note": "reel forest-prologue · the chapter head, top left · chapter: Standalone",
     "rev": "c697bed3453e"
   },
   {
     "id": "",
     "field": "subject",
-    "source": "FONTAINEBLEAU",
-    "text": "FONTAINEBLEAU",
+    "source": "Fontainebleau",
+    "text": "Fontainebleau",
     "note": "reel forest-prologue · the line beside the chapter head · chapter: Standalone",
-    "rev": "e89f9f6e6709"
+    "rev": "f26d0e90a3bd"
   },
   {
     "id": "table",
@@ -27,7 +27,7 @@
     "id": "table",
     "field": "more",
     "source": "… 149 more rows, and 4 more columns",
-    "text": "… 還有149列和4個欄位",
+    "text": "…還有149列和4個欄位",
     "note": "reel forest-prologue · what the forest_fires sample leaves out · chapter: Standalone",
     "rev": "8de48b26846c"
   },
@@ -43,7 +43,7 @@
     "id": "second",
     "field": "more",
     "source": "… 40,946 more rows, and 2 more columns",
-    "text": "… 還有40,946列和2個欄位",
+    "text": "…還有40,946列和2個欄位",
     "note": "reel forest-prologue · what the second sample leaves out · chapter: Standalone",
     "rev": "16a0f7494981"
   },
@@ -59,17 +59,17 @@
     "id": "F1-burn",
     "field": "text",
     "source": "Last night, a fire burnt 5 km of a private forest of Christmas trees. It was insured by Okonjo Insurance again.",
-    "text": "昨晚，一場火燒掉了5公里的聖誕樹私人林地。它再次由Okonjo Insurance承保。",
+    "text": "昨晚，一場火燒掉了5公里的私人聖誕樹林。又是Okonjo Insurance承保的。",
     "note": "reel forest-prologue, beat 1/5 · the line itself · speaker Detective Reyes",
     "rev": "29826bbc93a8"
   },
   {
     "id": "F1-burn",
     "field": "subject",
-    "source": "FONTAINEBLEAU",
-    "text": "FONTAINEBLEAU",
+    "source": "Fontainebleau",
+    "text": "Fontainebleau",
     "note": "reel forest-prologue, beat 1/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "e89f9f6e6709"
+    "rev": "f26d0e90a3bd"
   },
   {
     "id": "F1-series",
@@ -90,10 +90,10 @@
   {
     "id": "F1-series",
     "field": "subject",
-    "source": "FONTAINEBLEAU",
-    "text": "FONTAINEBLEAU",
+    "source": "Fontainebleau",
+    "text": "Fontainebleau",
     "note": "reel forest-prologue, beat 2/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "e89f9f6e6709"
+    "rev": "f26d0e90a3bd"
   },
   {
     "id": "F1-cells",
@@ -114,10 +114,10 @@
   {
     "id": "F1-cells",
     "field": "subject",
-    "source": "FONTAINEBLEAU",
-    "text": "FONTAINEBLEAU",
+    "source": "Fontainebleau",
+    "text": "Fontainebleau",
     "note": "reel forest-prologue, beat 3/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "e89f9f6e6709"
+    "rev": "f26d0e90a3bd"
   },
   {
     "id": "F1-plates",
@@ -131,17 +131,17 @@
     "id": "F1-plates",
     "field": "text",
     "source": "We have cameras that read every plate. They are at the car parks and on the main roads.",
-    "text": "我們有能讀取每張車牌的攝影機。它們在停車場和主要道路上。",
+    "text": "我們有能辨識所有車牌的攝影機。它們在停車場和主要道路上。",
     "note": "reel forest-prologue, beat 4/5 · the line itself · speaker Detective Reyes",
     "rev": "d9bba47f392a"
   },
   {
     "id": "F1-plates",
     "field": "subject",
-    "source": "THE CAR PARKS",
+    "source": "The car parks",
     "text": "停車場",
     "note": "reel forest-prologue, beat 4/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "971af6aa8a3b"
+    "rev": "3954f3d85872"
   },
   {
     "id": "F1-end",
@@ -162,9 +162,9 @@
   {
     "id": "F1-end",
     "field": "subject",
-    "source": "THE CAR PARKS",
+    "source": "The car parks",
     "text": "停車場",
     "note": "reel forest-prologue, beat 5/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "971af6aa8a3b"
+    "rev": "3954f3d85872"
   }
 ]

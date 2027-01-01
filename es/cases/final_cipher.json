@@ -27,7 +27,7 @@
     "id": "",
     "field": "rulesMarkdown",
     "source": "2 tables, 1 map and 1 telephone.\n\n`mutefone_codes` holds every message of the crew's telephone, coded, one row per code. `leaked_key` is the V2 key leaked online this morning. It turns a code into a letter.",
-    "text": "2 tablas, 1 mapa y 1 teléfono.\n\n`mutefone_codes` contiene cada mensaje del teléfono de la banda, codificado, 1 fila por código. `leaked_key` es la clave de la V2 filtrada en internet esta mañana. Convierte cada código en una letra.",
+    "text": "2 tablas, 1 mapa y 1 teléfono.\n\n`mutefone_codes` contiene cada mensaje del teléfono de la banda, codificado, una fila por código. `leaked_key` es la clave de la V2 filtrada en internet esta mañana. Convierte cada código en una letra.",
     "note": "dossier \"Letters From La Sante\" · the dossier's own rulesMarkdown",
     "rev": "6de2bd2fa1ec"
   },
@@ -83,7 +83,7 @@
     "id": "newsletter",
     "field": "editorialArticle",
     "source": "This morning, the way Mutefone codes its secret messages was leaked online. It covers Mutefone versions 1 to 4. The key for version 2 was posted with it. Anybody can now read a V2.",
-    "text": "Esta mañana se filtró en internet cómo codifica Mutefone sus mensajes secretos. Abarca las versiones 1 a 4 de Mutefone. La clave de la versión 2 se publicó con ello. Ahora cualquiera puede leer un V2.",
+    "text": "Esta mañana se filtró en internet cómo codifica Mutefone sus mensajes secretos. Abarca las versiones 1 a 4 de Mutefone. La clave de la versión 2 se publicó a la vez. Ahora cualquiera puede leer un V2.",
     "note": "dossier \"Letters From La Sante\" · the gazette's editorialArticle",
     "rev": "b5ea77651a0d"
   },
@@ -91,7 +91,7 @@
     "id": "newsletter",
     "field": "leadQuote",
     "source": "\"Version 6 is out today. This time, nobody reads it. Buy the security update NOW.\"",
-    "text": "«La versión 6 sale hoy. Esta vez nadie lo lee. Compra la actualización de seguridad AHORA.»",
+    "text": "«La versión 6 sale hoy. Esta vez nadie la lee. Compra la actualización de seguridad AHORA».",
     "note": "dossier \"Letters From La Sante\" · the gazette's leadQuote",
     "rev": "6a67a2304426"
   },
@@ -115,7 +115,7 @@
     "id": "documents[metro-1214-vigie]",
     "field": "contentMarkdown",
     "source": "Vigie Assurances is about to become the biggest insurer in Paris. This autumn, it won a run of contracts for the City's buildings. Indeed, Okonjo Insurance, the biggest for years, is in serious trouble!",
-    "text": "Vigie Assurances está a punto de convertirse en la mayor aseguradora de París. Este otoño obtuvo una serie de contratos para los edificios de la Ciudad. De hecho, ¡Okonjo Insurance, la mayor durante años, atraviesa graves problemas!",
+    "text": "Vigie Assurances está a punto de convertirse en la mayor aseguradora de París. Este otoño obtuvo una serie de contratos para los edificios del Ayuntamiento. De hecho, ¡Okonjo Insurance, la mayor durante años, atraviesa graves problemas!",
     "note": "dossier \"Letters From La Sante\" · document `metro-1214-vigie` — contentMarkdown",
     "rev": "83f0957573e4"
   },
@@ -163,7 +163,7 @@
     "id": "documents[guard-report]",
     "field": "contentMarkdown",
     "source": "**\"La Sante\" prison, 13 December.** The 3 men came in on 5 December. They are held in wing D, from cells `D214` to `D216`. Unfortunately, they do not speak to us.\n\nOn Tuesday 15 December, a van takes them to the Tribunal for their hearing.\n\n**They have a telephone.** It was hidden in cell `D216`, a Mutefone V2. We found it on 6 December and put it back to listen to it discreetly. That way, we read what they send. But every message on it is encrypted.",
-    "text": "**Prisión de «La Santé», 13 de diciembre.** Los 3 hombres ingresaron el 5 de diciembre. Están en el ala D, desde las celdas `D214` a `D216`. Por desgracia, no nos dirigen la palabra.\n\nEl martes 15 de diciembre, un furgón los traslada al Tribunal para la vista.\n\n**Tienen un teléfono.** Estaba escondido en la celda `D216`, un Mutefone V2. Lo encontramos el 6 de diciembre y lo dejamos en su sitio para escucharlo discretamente. Así leemos lo que envían. Pero cada mensaje que contiene está cifrado.",
+    "text": "**Prisión de «La Santé», 13 de diciembre.** Los 3 hombres ingresaron el 5 de diciembre. Están en el ala D, en las celdas `D214` a `D216`. Por desgracia, no nos dirigen la palabra.\n\nEl martes 15 de diciembre, un furgón los traslada al Tribunal para la vista.\n\n**Tienen un teléfono.** Estaba escondido en la celda `D216`, un Mutefone V2. Lo encontramos el 6 de diciembre y lo dejamos en su sitio para escucharlo discretamente. Así leemos lo que envían. Pero cada mensaje que contiene está cifrado.",
     "note": "dossier \"Letters From La Sante\" · document `guard-report` — contentMarkdown",
     "rev": "ca7dce27e7a3"
   },
@@ -171,7 +171,7 @@
     "id": "documents[the-leak]",
     "field": "title",
     "source": "POSTED ONLINE, MONDAY 14 DECEMBER",
-    "text": "Publicado en internet, lunes 14 de diciembre",
+    "text": "PUBLICADO EN INTERNET, LUNES 14 DE DICIEMBRE",
     "note": "dossier \"Letters From La Sante\" · document `the-leak` — title",
     "rev": "afe6f77a30f2"
   },
@@ -219,7 +219,7 @@
     "id": "documents[paris-map]",
     "field": "title",
     "source": "THE CREW'S MAP",
-    "text": "El mapa de la banda",
+    "text": "EL MAPA DE LA BANDA",
     "note": "dossier \"Letters From La Sante\" · document `paris-map` — title",
     "rev": "3543463c381b"
   },
@@ -227,7 +227,7 @@
     "id": "documents[found-today]",
     "field": "title",
     "source": "FOUND TODAY",
-    "text": "Encontrado hoy",
+    "text": "ENCONTRADO HOY",
     "note": "dossier \"Letters From La Sante\" · document `found-today` — title",
     "rev": "779f0df7e653"
   },
@@ -243,7 +243,7 @@
     "id": "documents[the-robberies]",
     "field": "title",
     "source": "THE CREW'S 7 BANKS",
-    "text": "Los 7 bancos de la banda",
+    "text": "LOS 7 BANCOS DE LA BANDA",
     "note": "dossier \"Letters From La Sante\" · document `the-robberies` — title",
     "rev": "861c39fdeecc"
   },
@@ -251,7 +251,7 @@
     "id": "documents[the-robberies]",
     "field": "contentMarkdown",
     "source": "**From the bank file.** 6 robberies since June. On 4 December, the 3 men were caught at the 7th bank.\n\n| day | bank |\n| --- | --- |\n| 5 June | Rivage Passy |\n| 10 July | Municipale Vaugirard |\n| 7 August | Vernier Batignolles |\n| 11 September | Orme Lecourbe |\n| 9 October | Civique Auteuil |\n| 6 November | Municipale Ternes |\n| 4 December | Civique Mozart, the attempt |",
-    "text": "**Del archivo bancario.** 6 atracos desde junio. El 4 de diciembre se detuvo a los 3 hombres en el 7.º banco.\n\n| día | banco |\n| --- | --- |\n| 5 de junio | Rivage Passy |\n| 10 de julio | Municipale Vaugirard |\n| 7 de agosto | Vernier Batignolles |\n| 11 de septiembre | Orme Lecourbe |\n| 9 de octubre | Civique Auteuil |\n| 6 de noviembre | Municipale Ternes |\n| 4 de diciembre | Civique Mozart, la tentativa |",
+    "text": "**Del expediente de los bancos.** 6 atracos desde junio. El 4 de diciembre se detuvo a los 3 hombres en el 7.º banco.\n\n| día | banco |\n| --- | --- |\n| 5 de junio | Rivage Passy |\n| 10 de julio | Municipale Vaugirard |\n| 7 de agosto | Vernier Batignolles |\n| 11 de septiembre | Orme Lecourbe |\n| 9 de octubre | Civique Auteuil |\n| 6 de noviembre | Municipale Ternes |\n| 4 de diciembre | Civique Mozart, la tentativa |",
     "note": "dossier \"Letters From La Sante\" · document `the-robberies` — contentMarkdown",
     "rev": "ed39b6783784"
   },
@@ -259,7 +259,7 @@
     "id": "csvFiles[mutefone_codes]",
     "field": "description",
     "source": "Every message of the crew's telephone, one row per code: the message, the day, the contact, `In` or `Out`, the place of the code in the message, and the code, `num`.",
-    "text": "Cada mensaje del teléfono del equipo, una fila por código: el mensaje, el día, el contacto, `In` o `Out`, la posición del código en el mensaje y el código, `num`.",
+    "text": "Cada mensaje del teléfono de la banda, una fila por código: el mensaje, el día, el contacto, `In` o `Out`, la posición del código en el mensaje y el código, `num`.",
     "note": "dossier \"Letters From La Sante\" · the `mutefone_codes` table — description",
     "rev": "424652450dc3"
   },
@@ -267,7 +267,7 @@
     "id": "csvFiles[leaked_key]",
     "field": "description",
     "source": "The Mutefone V2 key, leaked online this morning: each code, `num`, and the `symbol` it stands for.",
-    "text": "La clave Mutefone V2, filtrada en internet esta mañana: cada código, `num`, y el `symbol` que representa.",
+    "text": "La clave de Mutefone V2, filtrada en internet esta mañana: cada código, `num`, y el `symbol` al que corresponde.",
     "note": "dossier \"Letters From La Sante\" · the `leaked_key` table — description",
     "rev": "54e8d4b5dd45"
   },
@@ -283,7 +283,7 @@
     "id": "steps[the-grid]",
     "field": "instructions",
     "source": "Every message on the telephone is in `mutefone_codes`, one row per code. `leaked_key` turns each code into its letter.",
-    "text": "Cada mensaje del teléfono está en `mutefone_codes`, 1 fila por código. `leaked_key` convierte cada código en su letra.",
+    "text": "Cada mensaje del teléfono está en `mutefone_codes`, una fila por código. `leaked_key` convierte cada código en su letra.",
     "note": "dossier \"Letters From La Sante\" · checkpoint 1/2 \"The Grid\" — instructions",
     "rev": "21cb5cbc46ef"
   },
@@ -291,7 +291,7 @@
     "id": "steps[the-grid]",
     "field": "expectedResult",
     "source": "Read the messages in plain text. Keep only the contact the crew planned its robberies with.",
-    "text": "Lee los mensajes en texto claro. Conserva solo el contacto con el que la banda planeó sus atracos.",
+    "text": "Lee los mensajes en claro. Conserva solo el contacto con el que la banda planeó sus atracos.",
     "note": "dossier \"Letters From La Sante\" · checkpoint 1/2 \"The Grid\" — expectedResult",
     "rev": "765fe1583e2a"
   },
@@ -299,7 +299,7 @@
     "id": "steps[the-grid]",
     "field": "expectedShapeNote",
     "source": "1 row per message with that contact, in plain text.",
-    "text": "1 fila por mensaje con ese contacto, en texto claro.",
+    "text": "1 fila por mensaje con ese contacto, en claro.",
     "note": "dossier \"Letters From La Sante\" · checkpoint 1/2 \"The Grid\" — expectedShapeNote",
     "rev": "36df766ce96d"
   },
@@ -307,7 +307,7 @@
     "id": "steps[the-grid]",
     "field": "afterText",
     "source": "Hmm. Who is this K? But I understand how he writes his messages: first, he gets the kit, then goes to the meeting.",
-    "text": "Hmm. ¿Quién es este K? Pero entiendo cómo escribe sus mensajes: primero consigue el material, luego va a la cita.",
+    "text": "Mmm. ¿Quién es este K? Pero entiendo cómo escribe sus mensajes: primero consigue el kit, luego va a la cita.",
     "note": "dossier \"Letters From La Sante\" · checkpoint 1/2 \"The Grid\" — afterText",
     "rev": "45acf08b1103"
   },
@@ -331,7 +331,7 @@
     "id": "steps[tomorrow]",
     "field": "instructions",
     "source": "Today is Monday 14 December. Use the crew's map on the board.",
-    "text": "Hoy es lunes 14 de diciembre. Usa el mapa de la banda en el tablón.",
+    "text": "Hoy es lunes 14 de diciembre. Usa el mapa de la banda en el tablero.",
     "note": "dossier \"Letters From La Sante\" · checkpoint 2/2 \"Tomorrow\" — instructions",
     "rev": "e35ee8cdc7d8"
   },
@@ -370,17 +370,17 @@
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "`mutefone_codes` → `JOIN leaked_key` → K's squares on the map match the robbed banks. Each one the evening before.",
-    "text": "`mutefone_codes` → `JOIN leaked_key` → las casillas de K en el mapa coinciden con los bancos atracados. Cada una la noche anterior.",
+    "source": "A `JOIN` of `mutefone_codes` with `leaked_key` gives K's messages in plain text. His squares on the map are the robbed banks. Each date is the evening before the robbery.",
+    "text": "Un `JOIN` de `mutefone_codes` con `leaked_key` da los mensajes de K en claro. Sus casillas en el mapa son los bancos atracados. Cada fecha es la tarde anterior al atraco.",
     "note": "dossier \"Letters From La Sante\" · the cleared sheet's chain, step 1/2 — text",
-    "rev": "efc37096a694"
+    "rev": "8675f65d82ea"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "After `TRIBUNAL/20261215`, K's messages dated `20261215` → the van's route. `C4` to `C1`, 06:35 to 06:50.",
-    "text": "Tras `TRIBUNAL/20261215`, los mensajes de K con fecha `20261215` → la ruta del furgón. De `C4` a `C1`, de 06:35 a 06:50.",
+    "source": "`TRIBUNAL/20261215` gives the day. K's messages dated `20261215` give the van's route. It goes from `C4` at 06:35 to `C1` at 06:50.",
+    "text": "`TRIBUNAL/20261215` indica el día. Los mensajes de K con fecha `20261215` dan la ruta del furgón. Va de `C4` a las 06:35 a `C1` a las 06:50.",
     "note": "dossier \"Letters From La Sante\" · the cleared sheet's chain, step 2/2 — text",
-    "rev": "51a72232db13"
+    "rev": "6bc2c5f065fd"
   }
 ]

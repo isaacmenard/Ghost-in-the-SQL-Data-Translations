@@ -3,7 +3,7 @@
     "id": "",
     "field": "title",
     "source": "Fontainebleau Forest on Fire Before Christmas",
-    "text": "聖誕節前楓丹白露森林大火",
+    "text": "聖誕節前Fontainebleau森林大火",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · the dossier's own title",
     "rev": "56d2cc4364a8"
   },
@@ -11,7 +11,7 @@
     "id": "",
     "field": "arcTitle",
     "source": "Fontainebleau Forest on Fire Before Christmas",
-    "text": "聖誕節前楓丹白露森林大火",
+    "text": "聖誕節前Fontainebleau森林大火",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · the dossier's own arcTitle",
     "rev": "56d2cc4364a8"
   },
@@ -19,23 +19,23 @@
     "id": "",
     "field": "pitchMarkdown",
     "source": "A huge forest fire burnt a private forest, the Grands Sapins estate, near Fontainebleau. This fire is thought to be criminal, and it is not the first time. Since May, there have been many fires or attempts, and the criminal has never been found. This private forest is insured by Okonjo Insurance.\n\nIt is 29 November 2026. The fire started south of Fontainebleau.",
-    "text": "Fontainebleau附近一處名為Grands Sapins莊園的私有林發生森林大火。這起火災疑似人為縱火，而且不是第一次。自5月以來已發生多起火災或縱火未遂，兇手始終未落網。這座私有林由Okonjo Insurance承保。\n\n今天是2026年11月29日。起火點在Fontainebleau以南。",
+    "text": "Fontainebleau附近一處名為Grands Sapins莊園的私有林發生森林大火。這起火災疑似人為縱火，而且不是第一次。自5月以來已發生多起火災或縱火未遂，縱火犯始終未落網。這座私有林由Okonjo Insurance承保。\n\n今天是2026年11月29日。起火點在Fontainebleau以南。",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · the dossier's own pitchMarkdown",
     "rev": "a663bf75ca96"
   },
   {
     "id": "",
     "field": "rulesMarkdown",
-    "source": "3 tables.\n\n`forest_fires` is every fire the forest office found since 2024. It gives when it was found (`found_at`). `burnt_cells` lists every square it burnt. `spread_m` is how far it ran, `ran_min` for how long. The last 2 columns are the wind when it was found. `wind_direction` is where the wind blew: the fire ran that way.\n\n`dispatch_log` is the Paris Emergency Switchboard. `source` is who called. A vehicle sent is a `unit`, with its `plate` and its `station`. `back_at` is when it came back.\n\n`plate_reads` is every car the forest's 20 plate cameras read since 1 April. It gives the camera and its square (`cell`). `in_at` is when the car came in, `out_at` when it left.",
-    "text": "3個資料表。\n\n`forest_fires`收錄林務局自2024年以來發現的每起火災。記錄發現時間（`found_at`）。`burnt_cells`列出燒毀的每個區塊。`spread_m`是蔓延距離，`ran_min`是持續延燒的分鐘數。最後2個欄位是發現時的風向資料。`wind_direction`是吹風方向：火勢便往該方向蔓延。\n\n`dispatch_log`是巴黎緊急報案中心紀錄。`source`是報案來電者。派出的每輛車為一個`unit`，記有車牌（`plate`）與所屬消防分隊（`station`）。`back_at`是返隊時間。\n\n`plate_reads`收錄林區內20台車牌辨識攝影機自4月1日以來辨識出的每輛車。記錄攝影機編號及其所在區塊（`cell`）。`in_at`是進場時間，`out_at`是離場時間。",
+    "source": "3 tables.\n\n`forest_fires` is every fire the forest office found since 2024. It gives when it was found (`found_at`). `burnt_cells` lists every square it burnt. `spread_m` is how far it ran, `ran_min` for how long. The last 2 columns are the wind when it was found. `wind_blows_to` is where the wind blew: the fire ran that way.\n\n`dispatch_log` is the Paris Emergency Switchboard. `source` is who called. A vehicle sent is a `unit`, with its `plate` and its `station`. `back_at` is when it came back.\n\n`plate_reads` is every car the forest's 20 plate cameras read since 1 April. It gives the camera and its square (`cell`). `in_at` is when the car came in, `out_at` when it left.",
+    "text": "3張資料表。\n\n`forest_fires`收錄林務局自2024年以來發現的每起火災。記錄發現時間（`found_at`）。`burnt_cells`列出燒毀的每個方格。`spread_m`是蔓延距離，`ran_min`是持續延燒的分鐘數。最後2個欄位是發現時的風況。`wind_blows_to`是風吹往的方向：火勢也往那裡蔓延。\n\n`dispatch_log`是巴黎緊急報案中心紀錄。`source`是報案來電者。派出的每輛車為一個`unit`，記有車牌（`plate`）與所屬消防分隊（`station`）。`back_at`是返隊時間。\n\n`plate_reads`收錄林區內20台車牌辨識攝影機自4月1日以來辨識出的每輛車。記錄攝影機編號和它所在的方格（`cell`）。`in_at`是進場時間，`out_at`是離場時間。",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · the dossier's own rulesMarkdown",
-    "rev": "4543edbd2fc7"
+    "rev": "5d930e2762ae"
   },
   {
     "id": "",
     "field": "openQuestion",
     "source": "Find the vehicle of the man who was in the forest during the fires and could be the suspect.",
-    "text": "找出火災期間出現在林區內、可能是嫌犯的男子車輛。",
+    "text": "火災期間有個男人在森林裡，可能就是嫌犯。找出他的車。",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · the dossier's own openQuestion",
     "rev": "97384e082848"
   },
@@ -67,7 +67,7 @@
     "id": "newsletter",
     "field": "headline",
     "source": "Forest Fire at Fontainebleau",
-    "text": "楓丹白露森林大火",
+    "text": "Fontainebleau森林大火",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · the gazette's headline",
     "rev": "60f214122ed0"
   },
@@ -75,7 +75,7 @@
     "id": "newsletter",
     "field": "subheadline",
     "source": "Nobody Saw It for an Hour",
-    "text": "整整一小時無人看見",
+    "text": "一小時無人看見",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · the gazette's subheadline",
     "rev": "0c5e72c24ea0"
   },
@@ -83,7 +83,7 @@
     "id": "newsletter",
     "field": "editorialArticle",
     "source": "A huge forest fire burnt a private forest near Fontainebleau. The fire ran 5 km before it stopped at the road. This fire is thought to be criminal, and it is not the first time. Since May, there have been many fires or attempts, and the criminal has never been found. This private forest is insured by Okonjo Insurance.",
-    "text": "Fontainebleau附近一處私有林發生森林大火。火勢蔓延5公里，直到公路才停下。這起火災疑似人為縱火，而且不是第一次。自5月以來已發生多起火災或縱火未遂，兇手始終未落網。這座私有林由Okonjo Insurance承保。",
+    "text": "Fontainebleau附近一處私有林發生森林大火。火勢蔓延5公里，直到公路才停下。這起火災疑似人為縱火，而且不是第一次。自5月以來已發生多起火災或縱火未遂，縱火犯始終未落網。這座私有林由Okonjo Insurance承保。",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · the gazette's editorialArticle",
     "rev": "3c539aae9e3f"
   },
@@ -91,7 +91,7 @@
     "id": "newsletter",
     "field": "leadQuote",
     "source": "\"Every time we go to Paris, the forest burns behind us. That is not normal. What are the police doing?\"",
-    "text": "「每次我們去巴黎，身後的森林就起火。這不對勁。警察到底在做什麼？」",
+    "text": "「每次我們去巴黎，身後的森林就起火。這不對勁。警察在做什麼？」",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · the gazette's leadQuote",
     "rev": "24b981e54597"
   },
@@ -107,7 +107,7 @@
     "id": "documents[metro-1122-lead]",
     "field": "title",
     "source": "Forest Fire at Fontainebleau",
-    "text": "楓丹白露森林大火",
+    "text": "Fontainebleau森林大火",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · document `metro-1122-lead` — title",
     "rev": "60f214122ed0"
   },
@@ -115,7 +115,7 @@
     "id": "documents[metro-1122-lead]",
     "field": "contentMarkdown",
     "source": "A huge forest fire burnt a private forest, the Grands Sapins estate, near Fontainebleau. This fire is thought to be criminal, and it is not the first time. Since May, there have been many fires or attempts, and the criminal has never been found. This private forest is insured by Okonjo Insurance.",
-    "text": "Fontainebleau附近一處名為Grands Sapins莊園的私有林發生森林大火。這起火災疑似人為縱火，而且不是第一次。自5月以來已發生多起火災或縱火未遂，兇手始終未落網。這座私有林由Okonjo Insurance承保。",
+    "text": "Fontainebleau附近一處名為Grands Sapins莊園的私有林發生森林大火。這起火災疑似人為縱火，而且不是第一次。自5月以來已發生多起火災或縱火未遂，縱火犯始終未落網。這座私有林由Okonjo Insurance承保。",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · document `metro-1122-lead` — contentMarkdown",
     "rev": "4eb6dac18c05"
   },
@@ -123,7 +123,7 @@
     "id": "documents[metro-1122-captain]",
     "field": "title",
     "source": "The Fire Captain: \"Behind Us\"",
-    "text": "消防隊長：「在我們後方」",
+    "text": "消防隊長：「在我們身後」",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · document `metro-1122-captain` — title",
     "rev": "b1ddfb1d176e"
   },
@@ -131,7 +131,7 @@
     "id": "documents[metro-1122-captain]",
     "field": "contentMarkdown",
     "source": "Captain Lea Morel works at the Fontainebleau fire station. Last night, the forest called at 21:54. She says: \"Every time we go to Paris and we are overwhelmed, the forest burns behind us. It is like someone is watching us.\"",
-    "text": "Lea Morel分隊長在Fontainebleau消防分隊任職。昨晚21:54，林區打電話來。她表示：「每次我們去巴黎且分身乏術時，身後的森林就起火。就好像有人在盯著我們一樣。」",
+    "text": "Lea Morel隊長在Fontainebleau消防分隊任職。昨晚21:54，林區打電話來。她表示：「每次我們去巴黎，忙不過來的時候，身後的森林就起火。就好像有人在盯著我們一樣。」",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · document `metro-1122-captain` — contentMarkdown",
     "rev": "43e77dffc9c8"
   },
@@ -139,7 +139,7 @@
     "id": "documents[metro-1122-keeper]",
     "field": "title",
     "source": "The Keeper: \"Down to the Road\"",
-    "text": "護林員：「一路到路邊」",
+    "text": "管理員：「一路到路邊」",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · document `metro-1122-keeper` — title",
     "rev": "c132d1e55163"
   },
@@ -147,9 +147,25 @@
     "id": "documents[metro-1122-keeper]",
     "field": "contentMarkdown",
     "source": "Bernard Rault keeps the Grands Sapins estate. \"I saw the smoke from my house just before 22:00. When I got to the car park, the trees were already burning down to the road. I couldn't do anything to save my forest. Such a tragedy. I don't know how Paris will find Christmas trees this year.\"",
-    "text": "Bernard Rault是Grands Sapins莊園的管理員。「快到22:00時，我從家裡看見濃煙。等我趕到停車場，樹木已經一路燒到了公路。我根本無力挽救我的森林。這真是一場悲劇。我不知道今年巴黎要如何找到聖誕樹了。」",
+    "text": "Bernard Rault是Grands Sapins莊園的管理員。「快到22:00時，我從家裡看見濃煙。等我趕到停車場，樹木已經一路燒到了公路。我救不了我的森林。這真是一場悲劇。我不知道今年巴黎要去哪裡找聖誕樹。」",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · document `metro-1122-keeper` — contentMarkdown",
     "rev": "0f6cf07dd3ac"
+  },
+  {
+    "id": "documents[metro-1122-regular]",
+    "field": "title",
+    "source": "The Regular: \"Trapped by the Fire\"",
+    "text": "常客：「被火困住」",
+    "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · document `metro-1122-regular` — title",
+    "rev": "f75711c47cb3"
+  },
+  {
+    "id": "documents[metro-1122-regular]",
+    "field": "contentMarkdown",
+    "source": "One regular talked to us during our investigation in the forest. \"I've come here for years. But for some time now, somebody has tried to start fires again and again. If this goes on, regulars like me won't come back. We'll be too afraid of being trapped by the fire!\"",
+    "text": "我們在森林裡調查時，一位常客跟我們說了這些話。「我來這裡好多年了。但這陣子，有人一次又一次想放火。再這樣下去，像我這樣的常客就不會再來了。我們會太怕被火困住！」",
+    "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · document `metro-1122-regular` — contentMarkdown",
+    "rev": "c42a089813a3"
   },
   {
     "id": "documents[metro-1122-mutefone]",
@@ -171,7 +187,7 @@
     "id": "documents[forest-plan]",
     "field": "title",
     "source": "THE FOREST, SQUARE BY SQUARE",
-    "text": "森林，一個方格接一個方格",
+    "text": "逐格看森林",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · document `forest-plan` — title",
     "rev": "dd56c91d5041"
   },
@@ -186,16 +202,16 @@
   {
     "id": "csvFiles[forest_fires]",
     "field": "description",
-    "source": "Every fire the forest office found since 2024: where and when it was found, the squares it burnt, how far it ran and for how long, and the wind.",
-    "text": "森林管理局自2024年以來記錄的每一起火災：發現的時間與地點、燒毀的分區、蔓延距離、持續時間與風向。",
+    "source": "Every fire the forest office found since 2024: where and when it was found, the squares it burnt, how far it ran and for how long, and where the wind blew (`wind_blows_to`).",
+    "text": "林務局自2024年以來發現的每一起火災：發現的時間與地點、燒毀的方格、蔓延距離、持續時間，以及風吹往的方向（`wind_blows_to`）。",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · the `forest_fires` table — description",
-    "rev": "88afbbb57d8f"
+    "rev": "c545959cc681"
   },
   {
     "id": "csvFiles[plate_reads]",
     "field": "description",
     "source": "Every car the 20 plate cameras around the forest read since 1 April 2026: the camera and its square, when the car came in (`in_at`) and when it left (`out_at`).",
-    "text": "森林周圍20台車牌辨識攝影機自2026年4月1日以來辨識出的每輛車：攝影機編號及其所在分區、車輛進入時間（`in_at`）與離開時間（`out_at`）。",
+    "text": "森林周圍20台車牌辨識攝影機自2026年4月1日以來辨識出的每輛車：攝影機編號和它所在的方格、車輛進入時間（`in_at`）與離開時間（`out_at`）。",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · the `plate_reads` table — description",
     "rev": "d0292efb140a"
   },
@@ -219,7 +235,7 @@
     "id": "steps[the-match]",
     "field": "expectedResult",
     "source": "Give the plate of the car only.",
-    "text": "只傳回該車車牌。",
+    "text": "只傳回那輛車的車牌。",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · checkpoint 1/1 \"The *Match*\" — expectedResult",
     "rev": "d23d19a47440"
   },
@@ -234,10 +250,10 @@
   {
     "id": "steps[the-match]",
     "field": "afterText",
-    "source": "You found it! We arrested the owner of the car. It held a lot of petrol, which matches the way the fire started.",
-    "text": "你找到了！我們逮捕了車主。車裡裝了大量汽油，這與起火的方式吻合。",
+    "source": "We arrested the owner of the car. It held a lot of petrol, which matches the way the fire started.",
+    "text": "我們逮捕了車主。車裡裝了大量汽油，這與起火的方式吻合。",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · checkpoint 1/1 \"The *Match*\" — afterText",
-    "rev": "dfe4187ede84"
+    "rev": "6dc314f16b59"
   },
   {
     "id": "steps[the-match]",
@@ -258,25 +274,25 @@
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "High number of engines sent to Paris → `dispatch_log` → 24 evenings with 2 engines in the forest.",
-    "text": "派往巴黎的消防車數量偏高 → `dispatch_log` → 24個晚上林區內有2輛消防車。",
+    "source": "In `dispatch_log`, many engines were sent to Paris on 24 evenings. Only 2 engines stayed for the forest.",
+    "text": "在`dispatch_log`裡，有24個晚上大量消防車派往巴黎。留給林區的消防車只有2輛。",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · the cleared sheet's chain, step 1/3 — text",
-    "rev": "a32df6298776"
+    "rev": "cc336a9637e1"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "Each fire on those evenings, minus its run → `forest_fires` → 15 fires lit.",
-    "text": "那些晚上的每起火災減去延燒時間 → `forest_fires` → 點燃了15起火災。",
+    "source": "In `forest_fires`, 15 fires were found while the other engines were away. The time found, minus the time the fire ran, is when it was lit.",
+    "text": "在`forest_fires`裡，有15起火災是在其他消防車離開時發現的。發現時間減去延燒時間，就是點火的時間。",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · the cleared sheet's chain, step 2/3 — text",
-    "rev": "1e700be9abce"
+    "rev": "3df64a8efa10"
   },
   {
     "id": "explanation[step-3]",
     "field": "text",
-    "source": "The car parked at each of those times → `plate_reads` → `EK-419-RD`.",
-    "text": "每次起火時停在現場的車輛 → `plate_reads` → `EK-419-RD`。",
+    "source": "In `plate_reads`, 1 car was parked in the forest at each of those times: `EK-419-RD`.",
+    "text": "在`plate_reads`裡，每到那些時刻都停在林區的車只有1輛：`EK-419-RD`。",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · the cleared sheet's chain, step 3/3 — text",
-    "rev": "088d731584cc"
+    "rev": "304154483a22"
   }
 ]

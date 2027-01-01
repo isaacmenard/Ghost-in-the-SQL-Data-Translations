@@ -19,7 +19,7 @@
     "id": "",
     "field": "pitchMarkdown",
     "source": "This week, 3 staff members have been attacked, every time alone in a room, from behind.\n\nEach victim had just taken a box of morphine from the `Drug Reserve` before, and every time he stole it.",
-    "text": "Cette semaine, 3 membres du personnel ont été attaqués, chaque fois seuls dans une pièce, par derrière.\n\nChaque victime venait de prendre une boîte de morphine dans la réserve de médicaments (`Drug Reserve`), et chaque fois il l’a volée.",
+    "text": "Cette semaine, 3 membres du personnel ont été attaqués, chaque fois seuls dans une pièce, par derrière.\n\nChaque victime venait de prendre une boîte de morphine dans la réserve de médicaments (`Drug Reserve`), et chaque fois l’agresseur la lui a volée.",
     "note": "dossier \"The Hospital Stalker\" · the dossier's own pitchMarkdown",
     "rev": "dd1fce824db4"
   },
@@ -34,10 +34,10 @@
   {
     "id": "",
     "field": "openQuestion",
-    "source": "Find who this attacker is",
-    "text": "Trouve qui est cet agresseur",
+    "source": "Find who this attacker is.",
+    "text": "Trouve qui est cet agresseur.",
     "note": "dossier \"The Hospital Stalker\" · the dossier's own openQuestion",
-    "rev": "0782feadfaf9"
+    "rev": "72d9cf092457"
   },
   {
     "id": "",
@@ -115,7 +115,7 @@
     "id": "documents[statements]",
     "field": "contentMarkdown",
     "source": "**Amira Saleh, Monday `2026-02-02`.** Around 15:30 I took morphine from the `Drug Reserve`. Then in the `Supply Room`, when I was alone with the morphine box, I heard someone approaching, but didn't see anything at first. Then he grabbed me, stole the box from my hand, and left laughing. He's a psychopath!\n\n**Helen Shaw, Wednesday `2026-02-04`.** Around 11:10 I also took morphine from the `Drug Reserve`. Then I wanted to take a bag to the `Waste Room` before giving that morphine. I heard the badge reader, and somebody came in after me. At first I wasn't attentive to it, but after like 3 seconds he, or she, this person pushed me into the wall and took the box. I never saw his face, and I did not recognise his voice. I don't know who could do that. But to use the badge readers, it can only be an employee.\n\n**Grace Mensah, Thursday `2026-02-05`.** Just before 16:00, I took a lot of morphine from the `Drug Reserve`. Then in the `Loading Bay`, while investigating, I noticed that the shutter to the street was down. I placed the morphine next to the door, and like, I heard someone come in. When I asked for help to fix the light, this person was already gone, with my morphine.",
-    "text": "**Amira Saleh, lundi `2026-02-02`.** Vers 15:30, j’ai pris de la morphine dans la réserve de médicaments (`Drug Reserve`). Puis dans le local des fournitures (`Supply Room`), quand j’étais seule avec la boîte de morphine, j’ai entendu quelqu’un approcher, mais je n’ai rien vu d’abord. Puis il m’a attrapée, m’a volé la boîte des mains et est parti en riant. C’est un psychopathe !\n\n**Helen Shaw, mercredi `2026-02-04`.** Vers 11:10, j’ai aussi pris de la morphine dans la réserve de médicaments (`Drug Reserve`). Puis j’ai voulu apporter un sac au local des déchets (`Waste Room`) avant de donner cette morphine. J’ai entendu le lecteur de badge, et quelqu’un est entré après moi. Au début, je n’y ai pas prêté attention, mais après genre 3 secondes, il, ou elle, cette personne m’a poussée contre le mur et a pris la boîte. Je n’ai jamais vu son visage et je n’ai pas reconnu sa voix. Je ne sais pas qui a pu faire ça. Mais pour utiliser les lecteurs de badge, ce ne peut être qu’un employé.\n\n**Grace Mensah, jeudi `2026-02-05`.** Juste avant 16:00, j’ai pris beaucoup de morphine dans la réserve de médicaments (`Drug Reserve`). Puis au quai de déchargement (`Loading Bay`), en regardant, j’ai remarqué que le rideau sur la rue était baissé. J’ai posé la morphine près de la porte et j’ai entendu quelqu’un entrer. Quand j’ai demandé de l’aide pour réparer la lumière, cette personne était déjà partie avec ma morphine.",
+    "text": "**Amira Saleh, lundi `2026-02-02`.** Vers 15:30, j’ai pris de la morphine dans la réserve de médicaments (`Drug Reserve`). Puis dans le local des fournitures (`Supply Room`), quand j’étais seule avec la boîte de morphine, j’ai entendu quelqu’un approcher, mais je n’ai d’abord rien vu. Puis il m’a attrapée, m’a arraché la boîte des mains et est parti en riant. C’est un psychopathe !\n\n**Helen Shaw, mercredi `2026-02-04`.** Vers 11:10, j’ai aussi pris de la morphine dans la réserve de médicaments (`Drug Reserve`). Puis j’ai voulu apporter un sac au local des déchets (`Waste Room`) avant de donner cette morphine. J’ai entendu le lecteur de badge, et quelqu’un est entré après moi. Au début, je n’y ai pas prêté attention, mais après genre 3 secondes, il, ou elle, cette personne m’a poussée contre le mur et a pris la boîte. Je n’ai jamais vu son visage et je n’ai pas reconnu sa voix. Je ne sais pas qui a pu faire ça. Mais pour utiliser les lecteurs de badge, ce ne peut être qu’un employé.\n\n**Grace Mensah, jeudi `2026-02-05`.** Juste avant 16:00, j’ai pris beaucoup de morphine dans la réserve de médicaments (`Drug Reserve`). Puis au quai de déchargement (`Loading Bay`), en inspectant les lieux, j’ai remarqué que le rideau métallique sur la rue était baissé. J’ai posé la morphine près de la porte et j’ai entendu quelqu’un entrer. Quand j’ai demandé de l’aide pour réparer la lumière, cette personne était déjà partie avec ma morphine.",
     "note": "dossier \"The Hospital Stalker\" · document `statements` — contentMarkdown",
     "rev": "ce26b7254fda"
   },
@@ -163,7 +163,7 @@
     "id": "documents[reserve-memo]",
     "field": "contentMarkdown",
     "source": "Only a `Nurse` can open the `Drug Reserve`. The `Pharmacist` has his own key: he is the one who fills the `Drug Reserve` during the evening.",
-    "text": "Seule une infirmière (`Nurse`) peut ouvrir la réserve de médicaments (`Drug Reserve`). Le pharmacien (`Pharmacist`) a sa propre clé : c’est lui qui remplit la réserve de médicaments (`Drug Reserve`) le soir.",
+    "text": "Seuls les infirmiers et infirmières (`Nurse`) peuvent ouvrir la réserve de médicaments (`Drug Reserve`). Le pharmacien (`Pharmacist`) a sa propre clé : c’est lui qui remplit la réserve de médicaments (`Drug Reserve`) le soir.",
     "note": "dossier \"The Hospital Stalker\" · document `reserve-memo` — contentMarkdown",
     "rev": "b7a522ffc91a"
   },
@@ -179,7 +179,7 @@
     "id": "documents[the-arrest]",
     "field": "contentMarkdown",
     "source": "**16:48, `Linen Room`.** Owen Clarke goes in, alone.\n\n**16:50.** Colin Marsh badges in behind him and shuts the door, 2 officers follow him. Colin Marsh is arrested before taking the morphine. He makes no resistance.\n\n**In his coat:** one of the boxes of morphine.",
-    "text": "**16:48, `Linen Room`.** Owen Clarke entre, seul.\n\n**16:50.** Colin Marsh badge derrière lui et ferme la porte, 2 policiers le suivent. Colin Marsh est arrêté avant de prendre la morphine. Aucune résistance.\n\n**Dans son manteau :** l’une des boîtes de morphine.",
+    "text": "**16:48, local du linge (`Linen Room`).** Owen Clarke entre, seul.\n\n**16:50.** Colin Marsh badge derrière lui et ferme la porte, 2 policiers le suivent. Colin Marsh est arrêté avant de prendre la morphine. Aucune résistance.\n\n**Dans son manteau :** l’une des boîtes de morphine.",
     "note": "dossier \"The Hospital Stalker\" · document `the-arrest` — contentMarkdown",
     "rev": "923f505ab834"
   },
@@ -203,7 +203,7 @@
     "id": "documents[metro-0206-pell]",
     "field": "contentMarkdown",
     "source": "Victor Pell, caretaker of College Jean Moulin, is charged with the fire of 14 October 2025 made at his own college. He says that he was paid to do that and that the money came from Okonjo. Okonjo Insurance says it has never heard of him.",
-    "text": "Victor Pell, gardien du collège Jean Moulin, est mis en examen pour l’incendie du 14 octobre 2025 commis dans son propre établissement. Il affirme avoir été payé pour cela et que l’argent venait d’Okonjo. Okonjo Insurance déclare n’avoir jamais entendu parler de lui.",
+    "text": "Victor Pell, gardien du collège Jean Moulin, est mis en examen pour l’incendie du 14 octobre 2025 commis dans son propre établissement. Il affirme qu’il a été payé pour cela et que l’argent venait d’Okonjo. Okonjo Insurance déclare n’avoir jamais entendu parler de lui.",
     "note": "dossier \"The Hospital Stalker\" · document `metro-0206-pell` — contentMarkdown",
     "rev": "d6e71b16abc5"
   },
@@ -251,7 +251,7 @@
     "id": "csvFiles[staff_badges]",
     "field": "description",
     "source": "The 20 badges of the hospital staff. One row per badge: the `badge`, its `holder` and their `role`.",
-    "text": "Les 20 badges du personnel hospitalier. Une ligne par badge : le `badge`, son `holder` et son `role`.",
+    "text": "Les 20 badges du personnel hospitalier. Une ligne par badge : le `badge`, son titulaire (`holder`) et son rôle (`role`).",
     "note": "dossier \"The Hospital Stalker\" · the `staff_badges` table — description",
     "rev": "93979444fe39"
   },
@@ -291,7 +291,7 @@
     "id": "steps[came-in-behind]",
     "field": "afterText",
     "source": "You found Colin Marsh! Indeed, on Tuesday he badged in after Helen Shaw 9 times!",
-    "text": "Tu as trouvé Colin Marsh ! En effet, mardi, il a badgé derrière Helen Shaw 9 fois !",
+    "text": "Tu as trouvé Colin Marsh ! Mardi, il a badgé derrière Helen Shaw 9 fois !",
     "note": "dossier \"The Hospital Stalker\" · checkpoint 1/2 \"Who Came In Behind\" — afterText",
     "rev": "3d2cc0b34c50"
   },
@@ -323,7 +323,7 @@
     "id": "steps[the-next-name]",
     "field": "instructions",
     "source": "The 3 victims are each a `Nurse` in `staff_badges`.",
-    "text": "Les 3 victimes sont chacune infirmière (`Nurse`) dans `staff_badges`.",
+    "text": "Chacune des 3 victimes est infirmière (`Nurse`) dans `staff_badges`.",
     "note": "dossier \"The Hospital Stalker\" · checkpoint 2/2 \"The Next Name\" — instructions",
     "rev": "b0722fe6c0bf"
   },
@@ -331,7 +331,7 @@
     "id": "steps[the-next-name]",
     "field": "expectedResult",
     "source": "Search `door_log` and find who Colin Marsh will attack next. Then return their badge row from `staff_badges`.",
-    "text": "Cherche dans `door_log` et trouve la prochaine cible de Colin Marsh. Puis renvoie sa ligne de badge depuis `staff_badges`.",
+    "text": "Cherche dans `door_log` et trouve la prochaine cible de Colin Marsh. Puis renvoie la ligne de son badge depuis `staff_badges`.",
     "note": "dossier \"The Hospital Stalker\" · checkpoint 2/2 \"The Next Name\" — expectedResult",
     "rev": "9efc443727a3"
   },
@@ -355,7 +355,7 @@
     "id": "closing[the-code]",
     "field": "say",
     "source": "Only a `Nurse` can open this door. Colin Marsh can't. This is why he follows them, waiting for them to take the morphine.",
-    "text": "Seule une infirmière (`Nurse`) peut ouvrir cette porte. Colin Marsh ne peut pas. Voilà pourquoi il les suit en attendant qu’elles sortent la morphine.",
+    "text": "Seuls les infirmiers et infirmières (`Nurse`) peuvent ouvrir cette porte. Colin Marsh ne peut pas. Voilà pourquoi il les suit en attendant qu’ils sortent la morphine.",
     "note": "dossier \"The Hospital Stalker\" · Reyes's closing, shot 1/2, said after the last stamp — say",
     "rev": "40c6031ff6a4"
   },
@@ -363,24 +363,24 @@
     "id": "closing[the-trap]",
     "field": "say",
     "source": "Good job, I sent 2 officers who followed Owen Clarke quietly. That afternoon, Colin Marsh was indeed there to seek an opportunity. They arrested him, congrats!",
-    "text": "Bon travail. J’ai envoyé 2 agents suivre Owen Clarke sans bruit. Cet après-midi-là, Colin Marsh était bien là, à guetter une occasion. Ils l’ont arrêté, bravo !",
+    "text": "Bon travail. J’ai envoyé 2 policiers suivre Owen Clarke sans bruit. Cet après-midi-là, Colin Marsh était bien là, à guetter une occasion. Ils l’ont arrêté, bravo !",
     "note": "dossier \"The Hospital Stalker\" · Reyes's closing, shot 2/2, said after the last stamp — say",
     "rev": "51af7a552453"
   },
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "3 statements: room, day, hour → `door_log` → the swipe after each victim: Colin Marsh.",
-    "text": "3 déclarations : pièce, jour, heure → `door_log` → le badge passé juste après chaque victime : Colin Marsh.",
+    "source": "The 3 statements give a room, a day and an hour. In `door_log`, the swipe after each victim is by Colin Marsh.",
+    "text": "Les 3 dépositions donnent une pièce, un jour et une heure. Dans `door_log`, le badge passé juste après chaque victime est celui de Colin Marsh.",
     "note": "dossier \"The Hospital Stalker\" · the cleared sheet's chain, step 1/2 — text",
-    "rev": "47a16b770af8"
+    "rev": "c1467e46854a"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "Only `Nurse` staff have the code → `door_log`, Colin Marsh on Friday → Owen Clarke.",
-    "text": "Seul le personnel `Nurse` a le code → `door_log`, Colin Marsh le vendredi → Owen Clarke.",
+    "source": "Only `Nurse` staff have the code. On Friday, `door_log` shows Colin Marsh following Owen Clarke, a `Nurse`.",
+    "text": "Seul le personnel infirmier (`Nurse`) a le code. Le vendredi, `door_log` montre que Colin Marsh suit Owen Clarke, un infirmier (`Nurse`).",
     "note": "dossier \"The Hospital Stalker\" · the cleared sheet's chain, step 2/2 — text",
-    "rev": "a1f13e7e7452"
+    "rev": "6250bfff8ea6"
   }
 ]

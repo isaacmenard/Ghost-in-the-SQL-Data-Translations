@@ -10,10 +10,10 @@
   {
     "id": "",
     "field": "subject",
-    "source": "THREE ATTACKS",
-    "text": "TRÊS AGRESSÕES",
+    "source": "Three attacks",
+    "text": "Três agressões",
     "note": "reel hospital-prologue · the line beside the chapter head · chapter: Standalone",
-    "rev": "fe57b1ef1340"
+    "rev": "1b28655f76d9"
   },
   {
     "id": "table",
@@ -36,143 +36,167 @@
     "field": "name",
     "source": "Detective Reyes",
     "text": "Detetive Reyes",
-    "note": "reel hospital-prologue, beat 1/6 · the byline · speaker Detective Reyes",
+    "note": "reel hospital-prologue, beat 1/7 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "H1-three",
     "field": "text",
     "source": "This week at Hopital Lamarck, 3 staff members have been attacked during their work.",
-    "text": "Esta semana no Hopital Lamarck, 3 funcionários foram atacados durante seu trabalho.",
-    "note": "reel hospital-prologue, beat 1/6 · the line itself · speaker Detective Reyes",
+    "text": "Esta semana no Hopital Lamarck, 3 funcionários foram atacados durante o trabalho.",
+    "note": "reel hospital-prologue, beat 1/7 · the line itself · speaker Detective Reyes",
     "rev": "1b1dc6807f28"
   },
   {
     "id": "H1-three",
     "field": "subject",
-    "source": "THREE ATTACKS",
-    "text": "TRÊS AGRESSÕES",
-    "note": "reel hospital-prologue, beat 1/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "fe57b1ef1340"
+    "source": "Three attacks",
+    "text": "Três agressões",
+    "note": "reel hospital-prologue, beat 1/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "1b28655f76d9"
   },
   {
     "id": "H1-mon",
     "field": "name",
     "source": "Detective Reyes",
     "text": "Detetive Reyes",
-    "note": "reel hospital-prologue, beat 2/6 · the byline · speaker Detective Reyes",
+    "note": "reel hospital-prologue, beat 2/7 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "H1-mon",
     "field": "text",
     "source": "On Monday, Amira Saleh got attacked from behind in the `Supply Room`, and the attacker stole the morphine she had just taken.",
-    "text": "Na segunda-feira, Amira Saleh foi atacada por trás no `Supply Room`, e o agressor roubou a morfina que ela tinha acabado de pegar.",
-    "note": "reel hospital-prologue, beat 2/6 · the line itself · speaker Detective Reyes",
+    "text": "Na segunda-feira, Amira Saleh foi atacada por trás no almoxarifado (`Supply Room`), e o agressor roubou a morfina que ela tinha acabado de pegar.",
+    "note": "reel hospital-prologue, beat 2/7 · the line itself · speaker Detective Reyes",
     "rev": "bc428264684b"
   },
   {
     "id": "H1-mon",
     "field": "subject",
-    "source": "THREE ATTACKS",
-    "text": "TRÊS AGRESSÕES",
-    "note": "reel hospital-prologue, beat 2/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "fe57b1ef1340"
+    "source": "Three attacks",
+    "text": "Três agressões",
+    "note": "reel hospital-prologue, beat 2/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "1b28655f76d9"
   },
   {
     "id": "H1-wed",
     "field": "name",
     "source": "Detective Reyes",
     "text": "Detetive Reyes",
-    "note": "reel hospital-prologue, beat 3/6 · the byline · speaker Detective Reyes",
+    "note": "reel hospital-prologue, beat 3/7 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "H1-wed",
     "field": "text",
     "source": "On Wednesday, Helen Shaw was attacked in the `Waste Room`, same circumstances.",
-    "text": "Na quarta-feira, Helen Shaw foi atacada na `Waste Room`, nas mesmas circunstâncias.",
-    "note": "reel hospital-prologue, beat 3/6 · the line itself · speaker Detective Reyes",
+    "text": "Na quarta-feira, Helen Shaw foi atacada na sala de resíduos (`Waste Room`), nas mesmas circunstâncias.",
+    "note": "reel hospital-prologue, beat 3/7 · the line itself · speaker Detective Reyes",
     "rev": "29dec36b91a3"
   },
   {
     "id": "H1-wed",
     "field": "subject",
-    "source": "THREE ATTACKS",
-    "text": "TRÊS AGRESSÕES",
-    "note": "reel hospital-prologue, beat 3/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "fe57b1ef1340"
+    "source": "Three attacks",
+    "text": "Três agressões",
+    "note": "reel hospital-prologue, beat 3/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "1b28655f76d9"
   },
   {
     "id": "H1-thu",
     "field": "name",
     "source": "Detective Reyes",
     "text": "Detetive Reyes",
-    "note": "reel hospital-prologue, beat 4/6 · the byline · speaker Detective Reyes",
+    "note": "reel hospital-prologue, beat 4/7 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "H1-thu",
     "field": "text",
     "source": "And on Thursday, Grace Mensah again.",
-    "text": "E na quinta-feira, Grace Mensah, de novo.",
-    "note": "reel hospital-prologue, beat 4/6 · the line itself · speaker Detective Reyes",
+    "text": "E na quinta-feira, mais uma: Grace Mensah.",
+    "note": "reel hospital-prologue, beat 4/7 · the line itself · speaker Detective Reyes",
     "rev": "2ef290fb5461"
   },
   {
     "id": "H1-thu",
     "field": "subject",
-    "source": "THREE ATTACKS",
-    "text": "TRÊS AGRESSÕES",
-    "note": "reel hospital-prologue, beat 4/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "fe57b1ef1340"
+    "source": "Three attacks",
+    "text": "Três agressões",
+    "note": "reel hospital-prologue, beat 4/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "1b28655f76d9"
   },
   {
     "id": "H1-box",
     "field": "name",
     "source": "Detective Reyes",
     "text": "Detetive Reyes",
-    "note": "reel hospital-prologue, beat 5/6 · the byline · speaker Detective Reyes",
+    "note": "reel hospital-prologue, beat 5/7 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "H1-box",
     "field": "text",
     "source": "The 3 people got grabbed from behind, and every time, the person who was attacked wasn't able to see their attacker's face.",
-    "text": "As 3 pessoas foram agarradas por trás, e a cada vez, a pessoa que foi atacada não conseguiu ver o rosto do seu agressor.",
-    "note": "reel hospital-prologue, beat 5/6 · the line itself · speaker Detective Reyes",
+    "text": "As 3 pessoas foram agarradas por trás, e nenhuma conseguiu ver o rosto do agressor.",
+    "note": "reel hospital-prologue, beat 5/7 · the line itself · speaker Detective Reyes",
     "rev": "d463f37eaccc"
   },
   {
     "id": "H1-box",
     "field": "subject",
-    "source": "THREE ATTACKS",
-    "text": "TRÊS AGRESSÕES",
-    "note": "reel hospital-prologue, beat 5/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "fe57b1ef1340"
+    "source": "Three attacks",
+    "text": "Três agressões",
+    "note": "reel hospital-prologue, beat 5/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "1b28655f76d9"
   },
   {
     "id": "H1-log",
     "field": "name",
     "source": "Detective Reyes",
     "text": "Detetive Reyes",
-    "note": "reel hospital-prologue, beat 6/6 · the byline · speaker Detective Reyes",
+    "note": "reel hospital-prologue, beat 6/7 · the byline · speaker Detective Reyes",
     "rev": "43c2841a616c"
   },
   {
     "id": "H1-log",
     "field": "text",
-    "source": "On each door, there is a badge reader. You can try to use it to find who the attacker is.",
-    "text": "Em cada porta tem um leitor de crachá. Dá para você tentar usar isso para achar quem é o agressor.",
-    "note": "reel hospital-prologue, beat 6/6 · the line itself · speaker Detective Reyes",
-    "rev": "1de5645e92e7"
+    "source": "On each door, there is a badge reader.",
+    "text": "Em cada porta tem um leitor de crachá.",
+    "note": "reel hospital-prologue, beat 6/7 · the line itself · speaker Detective Reyes",
+    "rev": "ae6e549d873e"
   },
   {
     "id": "H1-log",
     "field": "subject",
-    "source": "THE DOOR LOG",
-    "text": "O REGISTRO DE ENTRADAS",
-    "note": "reel hospital-prologue, beat 6/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "5ba11f8c060c"
+    "source": "The door log",
+    "text": "O registro das portas",
+    "note": "reel hospital-prologue, beat 6/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "9a5ec1ed1d9c"
+  },
+  {
+    "id": "H1-order",
+    "field": "name",
+    "source": "Detective Reyes",
+    "text": "Detetive Reyes",
+    "note": "reel hospital-prologue, beat 7/7 · the byline · speaker Detective Reyes",
+    "rev": "43c2841a616c"
+  },
+  {
+    "id": "H1-order",
+    "field": "text",
+    "source": "You can try to use it to find who the attacker is.",
+    "text": "Dá para você tentar usar isso para achar quem é o agressor.",
+    "note": "reel hospital-prologue, beat 7/7 · the line itself · speaker Detective Reyes",
+    "rev": "abcd3f9e26c9"
+  },
+  {
+    "id": "H1-order",
+    "field": "subject",
+    "source": "The door log",
+    "text": "O registro das portas",
+    "note": "reel hospital-prologue, beat 7/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
+    "rev": "9a5ec1ed1d9c"
   }
 ]

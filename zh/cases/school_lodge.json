@@ -171,7 +171,7 @@
     "id": "steps[before-the-call]",
     "field": "lead",
     "source": "With `keycard_log`, find who called from inside the `Lodge`, just before the call.",
-    "text": "用`keycard_log`，找出来电前一刻在校工室（`Lodge`）里、打了这通电话的人。",
+    "text": "用`keycard_log`，找出打这通电话的人：电话打出前一刻，这人就在校工室（`Lodge`）里。",
     "note": "dossier \"ORDER BY\" · checkpoint 2/3 \"Before the *Call*\" — lead",
     "rev": "10f01c0f3370"
   },
@@ -179,7 +179,7 @@
     "id": "steps[the-statement]",
     "field": "title",
     "source": "His *Statement*",
-    "text": "他的*陈述*",
+    "text": "他的*口供*",
     "note": "dossier \"ORDER BY\" · checkpoint 3/3 \"His *Statement*\" — title",
     "rev": "b86c35d6082c"
   },
@@ -210,10 +210,10 @@
   {
     "id": "steps[the-statement]",
     "field": "afterText",
-    "source": "He said the `Gym` and the `Science Wing`, but he went to the `Boiler Room` at 20:35. We were right, he lied. Let's bring him back to the station. Good job!",
-    "text": "他说的是体育馆（`Gym`）和理科楼（`Science Wing`），可他20:35进了锅炉房（`Boiler Room`）。我们没猜错，他撒了谎。带他回警局。干得好！",
+    "source": "He said the `Gym` and the `Science Wing`, but he went to the `Boiler Room` at 20:35. We were right, he lied. Let's bring him back to the station.",
+    "text": "他说的是体育馆（`Gym`）和理科楼（`Science Wing`），可他20:35进了锅炉房（`Boiler Room`）。我们没猜错，他撒了谎。带他回警局。",
     "note": "dossier \"ORDER BY\" · checkpoint 3/3 \"His *Statement*\" — afterText",
-    "rev": "ad0fc8335802"
+    "rev": "5156be490fca"
   },
   {
     "id": "steps[the-statement]",
@@ -226,33 +226,33 @@
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "Flames at 21:12 → `dispatch_log` → 20:58, `LINE 4417`.",
-    "text": "21:12的火光 → `dispatch_log` → 20:58，`LINE 4417`。",
+    "source": "The witness reported the flames at 21:12. In `dispatch_log`, 1 call about this fire came earlier: at 20:58, from `LINE 4417`.",
+    "text": "目击者21:12报告了火光。在`dispatch_log`里，有1通关于这场火灾的电话更早：20:58，来自`LINE 4417`。",
     "note": "dossier \"ORDER BY\" · the cleared sheet's chain, step 1/4 — text",
-    "rev": "ccece4311896"
+    "rev": "17a222c08a6c"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "20:58 is between 18:00 and 22:00 → `line_register` → then `LINE 4417` is in the `Lodge`.",
-    "text": "20:58在18:00到22:00之间 → `line_register` → 所以`LINE 4417`在校工室（`Lodge`）。",
+    "source": "20:58 is between 18:00 and 22:00. In `line_register`, `LINE 4417` is in the `Lodge` at those hours.",
+    "text": "20:58在18:00到22:00之间。在`line_register`里，这段时间`LINE 4417`在校工室（`Lodge`）。",
     "note": "dossier \"ORDER BY\" · the cleared sheet's chain, step 2/4 — text",
-    "rev": "9aff61b4b51e"
+    "rev": "59d42e12c4bb"
   },
   {
     "id": "explanation[step-3]",
     "field": "text",
-    "source": "The last swipe at the `Lodge` door before 20:58 → `keycard_log` → Victor Pell, 20:44.",
-    "text": "20:58之前在校工室（`Lodge`）门处的最后一次刷卡 → `keycard_log` → Victor Pell，20:44。",
+    "source": "In `keycard_log`, the last swipe at the `Lodge` door before 20:58 is Victor Pell's, at 20:44.",
+    "text": "在`keycard_log`里，20:58之前最后一次在校工室（`Lodge`）门处刷卡的是Victor Pell，时间是20:44。",
     "note": "dossier \"ORDER BY\" · the cleared sheet's chain, step 3/4 — text",
-    "rev": "79b0e6af473f"
+    "rev": "9065d4236a50"
   },
   {
     "id": "explanation[step-4]",
     "field": "text",
-    "source": "Victor Pell lied: he went to the `Boiler Room`, where the white spirit is kept → `keycard_log` → Victor Pell, `Boiler Room`, 20:35.",
-    "text": "Victor Pell撒了谎：他去了放松香水的锅炉房（`Boiler Room`） → `keycard_log` → Victor Pell，`Boiler Room`，20:35。",
+    "source": "Victor Pell lied. The white spirit is kept in the `Boiler Room`. In `keycard_log`, he went in there at 20:35.",
+    "text": "Victor Pell撒了谎。松香水放在锅炉房（`Boiler Room`）。在`keycard_log`里，他20:35进了那里。",
     "note": "dossier \"ORDER BY\" · the cleared sheet's chain, step 4/4 — text",
-    "rev": "15d061871080"
+    "rev": "283359dc187b"
   }
 ]

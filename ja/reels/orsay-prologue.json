@@ -10,16 +10,16 @@
   {
     "id": "",
     "field": "subject",
-    "source": "THE CROWN",
+    "source": "The crown",
     "text": "王冠",
     "note": "reel orsay-prologue · the line beside the chapter head · chapter: Standalone",
-    "rev": "e9bae01d4061"
+    "rev": "66c7bcde4374"
   },
   {
     "id": "table",
     "field": "meta",
     "source": "3,329 ROWS · 5 COLUMNS",
-    "text": "3,329行 · 5列",
+    "text": "3,329行・5列",
     "note": "reel orsay-prologue · the words around the figures of the badge_passages set piece · chapter: Standalone",
     "rev": "aaff54c08e0c"
   },
@@ -35,7 +35,7 @@
     "id": "second",
     "field": "meta",
     "source": "224 ROWS · 4 COLUMNS",
-    "text": "224行 · 4列",
+    "text": "224行・4列",
     "note": "reel orsay-prologue · the second set piece (badge_holders) · chapter: Standalone",
     "rev": "e3c613e5eff4"
   },
@@ -59,17 +59,17 @@
     "id": "O1-crown",
     "field": "text",
     "source": "This evening at the Musee d'Orsay, a big exhibition opens at 20:00, with a famous crown on show.",
-    "text": "今夜Musee d'Orsayで、20:00に大規模な展覧会が、有名な王冠を展示して開幕する。",
+    "text": "今夜20:00、Musee d'Orsayで大きな展覧会が始まる。有名な王冠が展示される。",
     "note": "reel orsay-prologue, beat 1/5 · the line itself · speaker Detective Reyes",
     "rev": "79e920075cba"
   },
   {
     "id": "O1-crown",
     "field": "subject",
-    "source": "THE CROWN",
+    "source": "The crown",
     "text": "王冠",
     "note": "reel orsay-prologue, beat 1/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "e9bae01d4061"
+    "rev": "66c7bcde4374"
   },
   {
     "id": "O1-locked",
@@ -83,17 +83,17 @@
     "id": "O1-locked",
     "field": "text",
     "source": "But they called us at 18:50, because someone stole it.",
-    "text": "だが、誰かがそれを盗んだので、彼らは18:50に我々に電話してきた。",
+    "text": "だが18:50に通報が入った。王冠が盗まれたんだ。",
     "note": "reel orsay-prologue, beat 2/5 · the line itself · speaker Detective Reyes",
     "rev": "8a8bb0d40928"
   },
   {
     "id": "O1-locked",
     "field": "subject",
-    "source": "THE CROWN",
+    "source": "The crown",
     "text": "王冠",
     "note": "reel orsay-prologue, beat 2/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "e9bae01d4061"
+    "rev": "66c7bcde4374"
   },
   {
     "id": "O1-door",
@@ -107,17 +107,17 @@
     "id": "O1-door",
     "field": "text",
     "source": "At 17:30, the crown was still here, but at 18:40, nothing. The `Reserve` door wasn't forced, so it's probably someone from the staff.",
-    "text": "17:30には王冠はまだここにあったが、18:40には何もなかった。`Reserve`の扉はこじ開けられていなかったので、おそらく職員の誰かだ。",
+    "text": "17:30には王冠はまだあったが、18:40には消えていた。収蔵庫（`Reserve`）の扉にこじ開けた跡はない。おそらく職員の誰かだ。",
     "note": "reel orsay-prologue, beat 3/5 · the line itself · speaker Detective Reyes",
     "rev": "a86fa889248a"
   },
   {
     "id": "O1-door",
     "field": "subject",
-    "source": "THE CROWN",
+    "source": "The crown",
     "text": "王冠",
     "note": "reel orsay-prologue, beat 3/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "e9bae01d4061"
+    "rev": "66c7bcde4374"
   },
   {
     "id": "O1-log",
@@ -130,18 +130,18 @@
   {
     "id": "O1-log",
     "field": "text",
-    "source": "To confirm that, we can use the `badge_passages` database. It holds everyone's movements from one room to another, by their badges.",
-    "text": "それを確かめるため、我々は`badge_passages`のデータベースを使える。それはバッジによる、ある部屋から別の部屋への全員の移動を保持している。",
+    "source": "To confirm that, we can use the `badge_passages` table. It holds everyone's movements from one room to another, by their badges.",
+    "text": "確かめるには`badge_passages`のテーブルを使う。誰がどの部屋からどの部屋へ移ったか、バッジの記録が全員分入っている。",
     "note": "reel orsay-prologue, beat 4/5 · the line itself · speaker Detective Reyes",
-    "rev": "eab269a04207"
+    "rev": "f0ee50c1f917"
   },
   {
     "id": "O1-log",
     "field": "subject",
-    "source": "THE BADGES",
+    "source": "The badges",
     "text": "バッジ",
     "note": "reel orsay-prologue, beat 4/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "ae0092f0db83"
+    "rev": "31806a16d01d"
   },
   {
     "id": "O1-order",
@@ -155,16 +155,16 @@
     "id": "O1-order",
     "field": "text",
     "source": "`badge_holders` says whose badge is whose. Now, find the badge that opened the `Reserve` and stole the crown.",
-    "text": "`badge_holders`はどのバッジが誰のものかを伝えている。さあ、`Reserve`を開けて王冠を盗んだバッジを見つけろ。",
+    "text": "どのバッジが誰のものかは`badge_holders`でわかる。さあ、収蔵庫（`Reserve`）を開けて王冠を盗んだバッジを見つけろ。",
     "note": "reel orsay-prologue, beat 5/5 · the line itself · speaker Detective Reyes",
     "rev": "905ffbadc0db"
   },
   {
     "id": "O1-order",
     "field": "subject",
-    "source": "THE BADGES",
+    "source": "The badges",
     "text": "バッジ",
     "note": "reel orsay-prologue, beat 5/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "ae0092f0db83"
+    "rev": "31806a16d01d"
   }
 ]

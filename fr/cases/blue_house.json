@@ -115,7 +115,7 @@
     "id": "documents[evidence-tag]",
     "field": "contentMarkdown",
     "source": "**Found:** Sunday 28 June, 06:10, in the hedge of 12 `Villa Godin`.\n\n**Object:** 1 pot of `Blue Paint`.\n\n**Brand on the label:** `Brikoko`.\n\n**Price sticker on the lid:** the Brikoko shop's, dated June 2026.",
-    "text": "**Trouvé :** dimanche 28 juin, 06:10, dans la haie du 12 `Villa Godin`.\n\n**Objet :** 1 pot de `Blue Paint`.\n\n**Marque sur l’étiquette :** `Brikoko`.\n\n**Étiquette de prix sur le couvercle :** celle du magasin Brikoko, datée de juin 2026.",
+    "text": "**Trouvé :** dimanche 28 juin, 06:10, dans la haie du 12 `Villa Godin`.\n\n**Objet :** 1 pot de peinture bleue (`Blue Paint`).\n\n**Marque sur l’étiquette :** `Brikoko`.\n\n**Étiquette de prix sur le couvercle :** celle du magasin Brikoko, datée de juin 2026.",
     "note": "dossier \"The Blue Houses\" · document `evidence-tag` — contentMarkdown",
     "rev": "947b533d4a6a"
   },
@@ -298,10 +298,10 @@
   {
     "id": "closing[his-quarter]",
     "field": "say",
-    "source": "You found it! Miles Greaves lives in `Saint Fargeau`, like the 5 houses.",
-    "text": "Tu l’as trouvé ! Miles Greaves habite à `Saint Fargeau`, comme les 5 maisons.",
+    "source": "Miles Greaves lives in `Saint Fargeau`, like the 5 houses.",
+    "text": "Miles Greaves habite à `Saint Fargeau`, comme les 5 maisons.",
     "note": "dossier \"The Blue Houses\" · Reyes's closing, shot 1/2, said after the last stamp — say",
-    "rev": "e9b278391137"
+    "rev": "6b90a4e85244"
   },
   {
     "id": "closing[the-walk]",
@@ -314,25 +314,25 @@
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "`Brikoko`, sold in June → `shop_sales` → 2 cards.",
-    "text": "`Brikoko`, vendu en juin → `shop_sales` → 2 cartes.",
+    "source": "In `shop_sales`, 2 cards bought `Brikoko` paint in June.",
+    "text": "Dans `shop_sales`, 2 cartes ont servi à acheter de la peinture `Brikoko` en juin.",
     "note": "dossier \"The Blue Houses\" · the cleared sheet's chain, step 1/3 — text",
-    "rev": "026c3b41d092"
+    "rev": "74a9cdde3b66"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "Someone who lives near `Saint Fargeau` → `loyalty_cards` → 1 of the 2 in `Saint Fargeau`.",
-    "text": "Quelqu’un qui habite près de `Saint Fargeau` → `loyalty_cards` → 1 des 2 à `Saint Fargeau`.",
+    "source": "In `loyalty_cards`, 1 of the 2 holders lives in `Saint Fargeau`.",
+    "text": "Dans `loyalty_cards`, 1 des 2 titulaires habite à `Saint Fargeau`.",
     "note": "dossier \"The Blue Houses\" · the cleared sheet's chain, step 2/3 — text",
-    "rev": "6efa53beea3a"
+    "rev": "542c8358ab16"
   },
   {
     "id": "explanation[step-3]",
     "field": "text",
-    "source": "`LC-0147` → Miles Greaves.",
-    "text": "`LC-0147` → Miles Greaves.",
+    "source": "`LC-0147` is the card of Miles Greaves.",
+    "text": "`LC-0147` est la carte de Miles Greaves.",
     "note": "dossier \"The Blue Houses\" · the cleared sheet's chain, step 3/3 — text",
-    "rev": "dd7131b4b05d"
+    "rev": "3b2fd9461eff"
   }
 ]

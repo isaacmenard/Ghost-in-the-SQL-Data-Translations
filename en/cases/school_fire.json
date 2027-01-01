@@ -177,8 +177,8 @@
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "text": "Flames at 21:12 → `dispatch_log` → the row at 20:58, `LINE 4417`.",
+    "text": "The witness reported the flames at 21:12. In `dispatch_log`, 1 call about this fire came earlier: at 20:58, from `LINE 4417`.",
     "note": "dossier \"Intro\" · the cleared sheet's chain, step 1/1 — text",
-    "rev": "39537ad7fdfc"
+    "rev": "17a222c08a6c"
   }
 ]

@@ -10,10 +10,10 @@
   {
     "id": "",
     "field": "subject",
-    "source": "THE CROWN",
-    "text": "A COROA",
+    "source": "The crown",
+    "text": "A coroa",
     "note": "reel orsay-prologue · the line beside the chapter head · chapter: Standalone",
-    "rev": "e9bae01d4061"
+    "rev": "66c7bcde4374"
   },
   {
     "id": "table",
@@ -66,10 +66,10 @@
   {
     "id": "O1-crown",
     "field": "subject",
-    "source": "THE CROWN",
-    "text": "A COROA",
+    "source": "The crown",
+    "text": "A coroa",
     "note": "reel orsay-prologue, beat 1/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "e9bae01d4061"
+    "rev": "66c7bcde4374"
   },
   {
     "id": "O1-locked",
@@ -90,10 +90,10 @@
   {
     "id": "O1-locked",
     "field": "subject",
-    "source": "THE CROWN",
-    "text": "A COROA",
+    "source": "The crown",
+    "text": "A coroa",
     "note": "reel orsay-prologue, beat 2/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "e9bae01d4061"
+    "rev": "66c7bcde4374"
   },
   {
     "id": "O1-door",
@@ -114,10 +114,10 @@
   {
     "id": "O1-door",
     "field": "subject",
-    "source": "THE CROWN",
-    "text": "A COROA",
+    "source": "The crown",
+    "text": "A coroa",
     "note": "reel orsay-prologue, beat 3/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "e9bae01d4061"
+    "rev": "66c7bcde4374"
   },
   {
     "id": "O1-log",
@@ -130,18 +130,18 @@
   {
     "id": "O1-log",
     "field": "text",
-    "source": "To confirm that, we can use the `badge_passages` database. It holds everyone's movements from one room to another, by their badges.",
-    "text": "Para confirmar isso, podemos usar o banco de dados `badge_passages`. Ele guarda o deslocamento de todo mundo de uma sala para outra, pelos crachás.",
+    "source": "To confirm that, we can use the `badge_passages` table. It holds everyone's movements from one room to another, by their badges.",
+    "text": "Para confirmar isso, podemos usar a tabela `badge_passages`. Ela guarda o deslocamento de todo mundo de uma sala para outra, pelos crachás.",
     "note": "reel orsay-prologue, beat 4/5 · the line itself · speaker Detective Reyes",
-    "rev": "eab269a04207"
+    "rev": "f0ee50c1f917"
   },
   {
     "id": "O1-log",
     "field": "subject",
-    "source": "THE BADGES",
-    "text": "OS CRACHÁS",
+    "source": "The badges",
+    "text": "Os crachás",
     "note": "reel orsay-prologue, beat 4/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "ae0092f0db83"
+    "rev": "31806a16d01d"
   },
   {
     "id": "O1-order",
@@ -162,9 +162,9 @@
   {
     "id": "O1-order",
     "field": "subject",
-    "source": "THE BADGES",
-    "text": "OS CRACHÁS",
+    "source": "The badges",
+    "text": "Os crachás",
     "note": "reel orsay-prologue, beat 5/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "ae0092f0db83"
+    "rev": "31806a16d01d"
   }
 ]

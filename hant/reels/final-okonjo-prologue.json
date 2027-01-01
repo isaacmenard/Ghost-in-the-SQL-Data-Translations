@@ -3,17 +3,17 @@
     "id": "",
     "field": "chapter",
     "source": "Standalone",
-    "text": "獨立調查",
+    "text": "獨立案件",
     "note": "reel final-okonjo-prologue · the chapter head, top left · chapter: Standalone",
     "rev": "c697bed3453e"
   },
   {
     "id": "",
     "field": "subject",
-    "source": "THE KIT",
+    "source": "The kit",
     "text": "裝備",
     "note": "reel final-okonjo-prologue · the line beside the chapter head · chapter: Standalone",
-    "rev": "1e9f23d68b25"
+    "rev": "ecb27977ae8e"
   },
   {
     "id": "table",
@@ -27,7 +27,7 @@
     "id": "table",
     "field": "more",
     "source": "… 33 more rows",
-    "text": "… 還有33列",
+    "text": "…還有33列",
     "note": "reel final-okonjo-prologue · what the crew_messages sample leaves out · chapter: Standalone",
     "rev": "e70385c7e73e"
   },
@@ -43,17 +43,17 @@
     "id": "O1-two",
     "field": "text",
     "source": "The evening before each robbery, K sent the crew exactly 2 messages: one about the kit and the other about the meeting.",
-    "text": "每次搶劫前一天的傍晚，K正好發給那夥人2則訊息：一則關於裝備，另一則關於碰面。",
+    "text": "每次搶劫前一天的傍晚，K正好發給這夥人2則訊息：一則關於裝備，另一則關於碰面。",
     "note": "reel final-okonjo-prologue, beat 1/6 · the line itself · speaker Detective Reyes",
     "rev": "8234a3c31a81"
   },
   {
     "id": "O1-two",
     "field": "subject",
-    "source": "THE KIT",
+    "source": "The kit",
     "text": "裝備",
     "note": "reel final-okonjo-prologue, beat 1/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "1e9f23d68b25"
+    "rev": "ecb27977ae8e"
   },
   {
     "id": "O1-shop",
@@ -74,10 +74,10 @@
   {
     "id": "O1-shop",
     "field": "subject",
-    "source": "THE SHOP",
+    "source": "The shop",
     "text": "商店",
     "note": "reel final-okonjo-prologue, beat 2/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "2dfbc3eef4a6"
+    "rev": "5db831d18935"
   },
   {
     "id": "O1-sales",
@@ -90,18 +90,18 @@
   {
     "id": "O1-sales",
     "field": "text",
-    "source": "So I asked Brikoko again for its sales, with the loyalty cards. I also asked for the metro database.",
-    "text": "所以我又向Brikoko要了一次它的銷售紀錄，連同會員卡。我也要了地鐵資料庫。",
+    "source": "So I asked Brikoko again for its sales, with the loyalty cards. I also asked for the metro table.",
+    "text": "所以我又向Brikoko要了一次它的銷售紀錄，連同會員卡。我也要了地鐵資料表。",
     "note": "reel final-okonjo-prologue, beat 3/6 · the line itself · speaker Detective Reyes",
-    "rev": "ca642bb03ab1"
+    "rev": "d19948f1dbc5"
   },
   {
     "id": "O1-sales",
     "field": "subject",
-    "source": "THE SHOP",
+    "source": "The shop",
     "text": "商店",
     "note": "reel final-okonjo-prologue, beat 3/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "2dfbc3eef4a6"
+    "rev": "5db831d18935"
   },
   {
     "id": "O1-okonjo",
@@ -115,17 +115,17 @@
     "id": "O1-okonjo",
     "field": "text",
     "source": "Each of K's plans was to rob or destroy a company that Okonjo Insurance protected.",
-    "text": "K的每一個計畫都是搶劫或破壞一家由Okonjo Insurance保護的公司。",
+    "text": "K的每一個計畫，都是搶劫或破壞一家由Okonjo Insurance承保的公司。",
     "note": "reel final-okonjo-prologue, beat 4/6 · the line itself · speaker Detective Reyes",
     "rev": "c0702ba209a1"
   },
   {
     "id": "O1-okonjo",
     "field": "subject",
-    "source": "OKONJO",
-    "text": "OKONJO",
+    "source": "Okonjo",
+    "text": "Okonjo",
     "note": "reel final-okonjo-prologue, beat 4/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "9a5ad87cad0c"
+    "rev": "ccc7344b2e4b"
   },
   {
     "id": "O1-claims",
@@ -139,17 +139,17 @@
     "id": "O1-claims",
     "field": "text",
     "source": "Here are some of them: the banks, the school, the greenhouses. Okonjo Insurance had to pay the claim on each one.",
-    "text": "這裡就是其中的一些：銀行、學校、溫室。Okonjo Insurance必須支付每一筆理賠。",
+    "text": "這是其中幾個：銀行、學校、溫室。每一筆理賠，Okonjo Insurance都得付。",
     "note": "reel final-okonjo-prologue, beat 5/6 · the line itself · speaker Detective Reyes",
     "rev": "1ddb38490411"
   },
   {
     "id": "O1-claims",
     "field": "subject",
-    "source": "OKONJO",
-    "text": "OKONJO",
+    "source": "Okonjo",
+    "text": "Okonjo",
     "note": "reel final-okonjo-prologue, beat 5/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "9a5ad87cad0c"
+    "rev": "ccc7344b2e4b"
   },
   {
     "id": "O1-order",
@@ -163,16 +163,16 @@
     "id": "O1-order",
     "field": "text",
     "source": "Somebody carried that kit and planned those attacks. Find out who.",
-    "text": "有人攜帶了那個裝備並策劃了那些襲擊。查出是誰。",
+    "text": "有人帶走那套裝備，策劃了那些案件。查出是誰。",
     "note": "reel final-okonjo-prologue, beat 6/6 · the line itself · speaker Detective Reyes",
     "rev": "0a2115a8bff3"
   },
   {
     "id": "O1-order",
     "field": "subject",
-    "source": "THE KIT",
+    "source": "The kit",
     "text": "裝備",
     "note": "reel final-okonjo-prologue, beat 6/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "1e9f23d68b25"
+    "rev": "ecb27977ae8e"
   }
 ]

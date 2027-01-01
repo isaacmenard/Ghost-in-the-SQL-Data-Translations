@@ -27,7 +27,7 @@
     "id": "C3-name-it",
     "field": "goal",
     "source": "Check what came out of the envelope.",
-    "text": "檢查信封裡拿出了什麼。",
+    "text": "看看信封裡有什麼。",
     "note": "lesson board-tour, beat 3/11",
     "rev": "bd425b274dd5"
   },
@@ -35,7 +35,7 @@
     "id": "C4-pan",
     "field": "goal",
     "source": "Try to move and look around the board.",
-    "text": "試著移動並環顧案情板。",
+    "text": "試著移動案情板，到處看看。",
     "note": "lesson board-tour, beat 4/11 · difficulty 3",
     "rev": "b228ff4a9497"
   },
@@ -43,7 +43,7 @@
     "id": "C4-pan",
     "field": "coach",
     "source": "Move the camera by holding `Space` or the mouse wheel, and dragging.",
-    "text": "藉由按住`Space`或滑鼠滾輪並拖曳來移動鏡頭。",
+    "text": "按住`Space`或滑鼠滾輪再拖曳，視角就會移動。",
     "note": "lesson board-tour, beat 4/11 · difficulty 3 · goal: Try to move and look around the board.",
     "rev": "3a1cb0c9e648"
   },
@@ -59,7 +59,7 @@
     "id": "C5-zoom",
     "field": "coach",
     "source": "To zoom in and out, hold `Ctrl` and scroll. On a trackpad, pinch.",
-    "text": "若要縮放，按住`Ctrl`並滾動滾輪。若用觸控板，捏合。",
+    "text": "要縮放，按住`Ctrl`並滾動滾輪。用觸控板就雙指捏合。",
     "note": "lesson board-tour, beat 5/11 · difficulty 2 · goal: Zoom in and out.",
     "rev": "bbcfba0c75dd"
   },
@@ -115,7 +115,7 @@
     "id": "C9-dossier",
     "field": "coach",
     "source": "You already know that window.",
-    "text": "你已經知道那個視窗了。",
+    "text": "那個視窗你已經看過了。",
     "note": "lesson board-tour, beat 9/11 · goal: The case file.",
     "rev": "e9956c231e86"
   },

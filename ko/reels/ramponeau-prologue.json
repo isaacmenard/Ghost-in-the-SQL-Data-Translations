@@ -10,16 +10,16 @@
   {
     "id": "",
     "field": "subject",
-    "source": "RUE RAMPONEAU",
-    "text": "RUE RAMPONEAU",
+    "source": "Rue Ramponeau",
+    "text": "Rue Ramponeau",
     "note": "reel ramponeau-prologue · the line beside the chapter head · chapter: Standalone",
-    "rev": "832ad82ec09a"
+    "rev": "78edc567b1ae"
   },
   {
     "id": "table",
     "field": "meta",
     "source": "5,408 ROWS · 7 COLUMNS",
-    "text": "5,408개 행 · 7개 열",
+    "text": "5,408행 · 7열",
     "note": "reel ramponeau-prologue · the words around the figures of the validations set piece · chapter: Standalone",
     "rev": "d8ede74474fc"
   },
@@ -27,7 +27,7 @@
     "id": "table",
     "field": "more",
     "source": "… 5,404 more rows, and 1 more column",
-    "text": "… 5,404개 행과 1개 열 더 있음",
+    "text": "… 5,404행, 1열 더 있음",
     "note": "reel ramponeau-prologue · what the validations sample leaves out · chapter: Standalone",
     "rev": "1a7dcea5b317"
   },
@@ -43,7 +43,7 @@
     "id": "R1-hallway",
     "field": "text",
     "source": "Friday night, rue Ramponeau in Paris. A man pushes a woman aged 71 to the floor in her entrance hall to steal her handbag.",
-    "text": "금요일 밤, 파리 rue Ramponeau. 한 남자가 핸드백을 훔치기 위해 그녀의 현관 홀에서 71세 여성을 바닥으로 밀쳐 넘어뜨린다.",
+    "text": "금요일 밤, 파리 rue Ramponeau. 한 남자가 71세 여성을 건물 현관에서 밀어 넘어뜨렸다. 핸드백을 노린 거다.",
     "note": "reel ramponeau-prologue, beat 1/5 · the line itself · speaker Detective Reyes",
     "rev": "fb639ac0ab15"
   },
@@ -67,7 +67,7 @@
     "id": "R2-ticket",
     "field": "text",
     "source": "But during the attack, he dropped a very promising piece of evidence on the floor: a metro ticket.",
-    "text": "하지만 범행 중에 놈은 바닥에 아주 유력한 증거를 떨어뜨렸다: 지하철 승차권.",
+    "text": "하지만 범행 중에 놈은 바닥에 아주 유력한 증거를 떨어뜨렸다. 지하철 승차권이다.",
     "note": "reel ramponeau-prologue, beat 2/5 · the line itself · speaker Detective Reyes",
     "rev": "fde04c5f4243"
   },
@@ -91,7 +91,7 @@
     "id": "R3-network",
     "field": "text",
     "source": "I managed to get you the records of the metro tickets on all 7 lines.",
-    "text": "7개 노선 전체의 지하철 승차권 기록을 네게 구해 왔다.",
+    "text": "7개 노선의 지하철 승차권 기록을 전부 구해 왔다.",
     "note": "reel ramponeau-prologue, beat 3/5 · the line itself · speaker Detective Reyes",
     "rev": "73d91bb1f633"
   },

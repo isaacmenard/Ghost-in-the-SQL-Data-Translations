@@ -3,17 +3,17 @@
     "id": "",
     "field": "chapter",
     "source": "Standalone",
-    "text": "獨立調查",
+    "text": "獨立案件",
     "note": "reel final-cipher-prologue · the chapter head, top left · chapter: Standalone",
     "rev": "c697bed3453e"
   },
   {
     "id": "",
     "field": "subject",
-    "source": "LA SANTE",
-    "text": "LA SANTE",
+    "source": "La Sante",
+    "text": "La Sante",
     "note": "reel final-cipher-prologue · the line beside the chapter head · chapter: Standalone",
-    "rev": "6d4fc7829b13"
+    "rev": "1166e675e989"
   },
   {
     "id": "table",
@@ -43,17 +43,17 @@
     "id": "F1-prison",
     "field": "text",
     "source": "In \"La Sante\" prison, we got news about the 3 men who robbed the banks. They have been there since 5 December. They won't talk, unfortunately.",
-    "text": "在「La Sante」監獄，我們得到了關於那3名搶銀行男子的消息。他們從12月5日起就在那裡了。他們不肯開口，真遺憾。",
+    "text": "我們從「La Sante」監獄得到了那3名銀行搶匪的消息。他們從12月5日起就在那裡了。可惜，他們不肯開口。",
     "note": "reel final-cipher-prologue, beat 1/7 · the line itself · speaker Detective Reyes",
     "rev": "3ca05c91ac03"
   },
   {
     "id": "F1-prison",
     "field": "subject",
-    "source": "LA SANTE",
-    "text": "LA SANTE",
+    "source": "La Sante",
+    "text": "La Sante",
     "note": "reel final-cipher-prologue, beat 1/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "6d4fc7829b13"
+    "rev": "1166e675e989"
   },
   {
     "id": "F1-phone",
@@ -67,17 +67,17 @@
     "id": "F1-phone",
     "field": "text",
     "source": "But they had a Mutefone hidden in their cell. A guard found it on 6 December, which changed everything.",
-    "text": "但他們在牢房裡藏了一支Mutefone。一名守衛在12月6日找到了它，這改變了一切。",
+    "text": "但他們在牢房裡藏了一支Mutefone。一名獄警在12月6日找到了它，這改變了一切。",
     "note": "reel final-cipher-prologue, beat 2/7 · the line itself · speaker Detective Reyes",
     "rev": "ce51bf1a2ef5"
   },
   {
     "id": "F1-phone",
     "field": "subject",
-    "source": "THE CELL",
+    "source": "The cell",
     "text": "牢房",
     "note": "reel final-cipher-prologue, beat 2/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "c2176dcc201d"
+    "rev": "079d5ddc8d8d"
   },
   {
     "id": "F1-left",
@@ -91,17 +91,17 @@
     "id": "F1-left",
     "field": "text",
     "source": "We scanned everything they sent and received, then we put the phone back. Now we read every new message, but it's encrypted.",
-    "text": "我們掃描了他們發送和接收的所有內容，然後把手機放了回去。現在我們閱讀每一則新訊息，但它是加密的。",
+    "text": "我們掃描了他們收發的所有內容，然後把手機放了回去。現在我們看得到每一則新訊息，但都是加密的。",
     "note": "reel final-cipher-prologue, beat 3/7 · the line itself · speaker Detective Reyes",
     "rev": "b1e074efddc1"
   },
   {
     "id": "F1-left",
     "field": "subject",
-    "source": "THE CELL",
+    "source": "The cell",
     "text": "牢房",
     "note": "reel final-cipher-prologue, beat 3/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "c2176dcc201d"
+    "rev": "079d5ddc8d8d"
   },
   {
     "id": "F1-leak",
@@ -115,17 +115,17 @@
     "id": "F1-leak",
     "field": "text",
     "source": "But this morning, somebody leaked online how those codes work! It's still a bit difficult, but I know that you can manage to decrypt them.",
-    "text": "不過今天早上，有人在網路上洩漏了那些代碼是怎麼運作的！它仍然有點難，但我知道你能夠解密它們。",
+    "text": "不過今天早上，有人在網路上洩漏了那些代碼是怎麼運作的！還是有點難，但我知道你解得開。",
     "note": "reel final-cipher-prologue, beat 4/7 · the line itself · speaker Detective Reyes",
     "rev": "f787c3f9e6f1"
   },
   {
     "id": "F1-leak",
     "field": "subject",
-    "source": "THE CELL",
+    "source": "The cell",
     "text": "牢房",
     "note": "reel final-cipher-prologue, beat 4/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "c2176dcc201d"
+    "rev": "079d5ddc8d8d"
   },
   {
     "id": "F1-k",
@@ -139,17 +139,17 @@
     "id": "F1-k",
     "field": "text",
     "source": "The prison guards have already noticed that they mostly talk to one person.",
-    "text": "監獄守衛早就注意到，他們大多只跟一個人說話。",
+    "text": "獄警早就注意到，他們大多只跟一個人說話。",
     "note": "reel final-cipher-prologue, beat 5/7 · the line itself · speaker Detective Reyes",
     "rev": "4eecf143d359"
   },
   {
     "id": "F1-k",
     "field": "subject",
-    "source": "THE CELL",
+    "source": "The cell",
     "text": "牢房",
     "note": "reel final-cipher-prologue, beat 5/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "c2176dcc201d"
+    "rev": "079d5ddc8d8d"
   },
   {
     "id": "F1-map",
@@ -163,17 +163,17 @@
     "id": "F1-map",
     "field": "text",
     "source": "Also, another guard found this map in their cell today.",
-    "text": "還有，另一名守衛今天在他們的牢房裡發現了這張地圖。",
+    "text": "還有，另一名獄警今天在他們的牢房裡發現了這張地圖。",
     "note": "reel final-cipher-prologue, beat 6/7 · the line itself · speaker Detective Reyes",
     "rev": "0311c65bb716"
   },
   {
     "id": "F1-map",
     "field": "subject",
-    "source": "THE CELL",
+    "source": "The cell",
     "text": "牢房",
     "note": "reel final-cipher-prologue, beat 6/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "c2176dcc201d"
+    "rev": "079d5ddc8d8d"
   },
   {
     "id": "F1-order",
@@ -194,9 +194,9 @@
   {
     "id": "F1-order",
     "field": "subject",
-    "source": "THE CELL",
+    "source": "The cell",
     "text": "牢房",
     "note": "reel final-cipher-prologue, beat 7/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "c2176dcc201d"
+    "rev": "079d5ddc8d8d"
   }
 ]

@@ -30,9 +30,9 @@
   {
     "id": "casefile.open",
     "field": "",
-    "text": "Still open:",
+    "text": "Still open",
     "note": "Before the question this dossier exists to answer.",
-    "rev": "18bf9be03475"
+    "rev": "ccde2b49c256"
   },
   {
     "id": "casefile.more",
@@ -217,27 +217,6 @@
     "rev": "6eb00b4b2614"
   },
   {
-    "id": "credits.translations",
-    "field": "",
-    "text": "Translations",
-    "note": "The translators, one row per language, under the name the language gives itself. `byAi` stands where nobody has claimed a language yet; and `improvable` follows the English translator's name in brackets.",
-    "rev": "266a41b90d4f"
-  },
-  {
-    "id": "credits.byAi",
-    "field": "",
-    "text": "AI",
-    "note": "group credits: The colophon: who made it, who is thanked, and what the tools were. A page of the same paper as the rest, so it is written the way a masthead colophon is written — flat statements of fact, no thank-you speech.",
-    "rev": "11fb682be0a0"
-  },
-  {
-    "id": "credits.improvable",
-    "field": "",
-    "text": "can be improved",
-    "note": "group credits: The colophon: who made it, who is thanked, and what the tools were. A page of the same paper as the rest, so it is written the way a masthead colophon is written — flat statements of fact, no thank-you speech.",
-    "rev": "0a773da4898a"
-  },
-  {
     "id": "credits.aiLabel",
     "field": "",
     "text": "Use of AI",
@@ -313,13 +292,6 @@
     "text": "Case {n}: classified",
     "note": "group levelSelect: The newsstand: the run of gazettes, one per case, and the rack they sit in. Two things to know before translating a word of it.",
     "rev": "ec3c9eb43eae"
-  },
-  {
-    "id": "levelSelect.solvedTitle",
-    "field": "",
-    "text": "{solved} of {total} checkpoints cleared",
-    "note": "group levelSelect: The newsstand: the run of gazettes, one per case, and the rack they sit in. Two things to know before translating a word of it.",
-    "rev": "088c858cef2b"
   },
   {
     "id": "levelSelect.found",
@@ -457,9 +429,9 @@
   {
     "id": "levelSelect.coldDispatchBody",
     "field": "",
-    "text": "Thank you for playing, and the game goes on! The cold cases are still being written and need more feedback from players. They will be ready by the end of 2026, or early 2027 at the latest.",
+    "text": "Thank you for playing, and the game goes on! The cold cases are still being written and need more feedback from players. They will be ready between January and February 2027.",
     "note": "group levelSelect: The newsstand: the run of gazettes, one per case, and the rack they sit in. Two things to know before translating a word of it.",
-    "rev": "599a5f12ac13"
+    "rev": "091b4da71b33"
   },
   {
     "id": "levelSelect.locked",
@@ -532,6 +504,34 @@
     "rev": "7d577f6ca32f"
   },
   {
+    "id": "levelSelect.coldReyes",
+    "field": "",
+    "text": "This is the cold cases office. You've got some really tough cases in here that nobody's ever solved. That's above my pay grade.",
+    "note": "The scene the first press on Cold cases plays (ColdCasesScene), SPOKEN: Reyes, Camille twice, Reyes. She runs the cold cases, she is his equal and says `du`/`tu` to him; he answers under his breath. The rookie they talk about is the player, who is standing there.",
+    "rev": "143bf5c5706f"
+  },
+  {
+    "id": "levelSelect.coldCamille",
+    "field": "",
+    "text": "Whoa, whoa, whoa, Reyes! Two weeks in Seville at your mother's, and you're already giving up?",
+    "note": "group levelSelect: The newsstand: the run of gazettes, one per case, and the rack they sit in. Two things to know before translating a word of it.",
+    "rev": "1424acc337e1"
+  },
+  {
+    "id": "levelSelect.coldCamilleAsks",
+    "field": "",
+    "text": "Your rookie, though, has real promise. If they can help me, send them over! And you? You'll have to work harder if you want to get promoted!",
+    "note": "group levelSelect: The newsstand: the run of gazettes, one per case, and the rack they sit in. Two things to know before translating a word of it.",
+    "rev": "042ab570d7e3"
+  },
+  {
+    "id": "levelSelect.coldReyesEnds",
+    "field": "",
+    "text": "Tch, Camille, leave my mother out of this... I'll send them over once they've settled in a bit better.",
+    "note": "group levelSelect: The newsstand: the run of gazettes, one per case, and the rack they sit in. Two things to know before translating a word of it.",
+    "rev": "0fa7215de313"
+  },
+  {
     "id": "jacket.pick",
     "field": "",
     "text": "Choose a save",
@@ -555,23 +555,16 @@
   {
     "id": "jacket.resume",
     "field": "",
-    "text": "Resume ▸",
+    "text": "Resume",
     "note": "group jacket: The case jacket: the card a player picks a save file off, in the notebook. Short labels on a paper folder — a case number, a tab, a count.",
-    "rev": "9478036fb452"
+    "rev": "d640c7421da0"
   },
   {
     "id": "jacket.open",
     "field": "",
-    "text": "Open ▸",
+    "text": "Open",
     "note": "group jacket: The case jacket: the card a player picks a save file off, in the notebook. Short labels on a paper folder — a case number, a tab, a count.",
-    "rev": "f4921e0adde5"
-  },
-  {
-    "id": "jacket.checkpointsOf",
-    "field": "",
-    "text": "{done} of {total} checkpoints",
-    "note": "group jacket: The case jacket: the card a player picks a save file off, in the notebook. Short labels on a paper folder — a case number, a tab, a count.",
-    "rev": "20a66abbbd5b"
+    "rev": "ed077f3d8125"
   },
   {
     "id": "desk.title",
@@ -621,13 +614,6 @@
     "text": "What you have run",
     "note": "The run-history panel's own words. They were English string literals in the JSX until the checkpoint log gave the panel a second tab and made the gap obvious — a French player opened a translated desk onto \"What you've run\".",
     "rev": "9acbc4be68b6"
-  },
-  {
-    "id": "desk.ranScope",
-    "field": "",
-    "text": "This checkpoint · {n}",
-    "note": "group desk: The query desk and the whiteboard around it — the screen a player spends every hour of the game on.",
-    "rev": "76a0986532d0"
   },
   {
     "id": "desk.ranEmpty",
@@ -814,9 +800,9 @@
   {
     "id": "desk.databases",
     "field": "",
-    "text": "Databases:",
+    "text": "Tables:",
     "note": "The label beside the chips in the checkpoint panel, on one line with them, read as the first word of a sentence the chips finish. The colon is inside the string so a language can put its own space in front of it.",
-    "rev": "30ae66d3645b"
+    "rev": "0aef4f2bc409"
   },
   {
     "id": "desk.caseNotes",
@@ -849,9 +835,9 @@
   {
     "id": "desk.tableUnlocked",
     "field": "",
-    "text": "You unlocked a new database to explore!",
+    "text": "You unlocked a new table to explore!",
     "note": "The note beside a table the moment it is unlocked, under the pencil ring (TableUnlockMoment). No name: the ring is round the chip that has it. The one exclamation mark in the interface, asked for by the project owner.",
-    "rev": "b3a5cffe5e77"
+    "rev": "1255aba18d49"
   },
   {
     "id": "desk.copyName",
@@ -992,6 +978,20 @@
     "text": "Running…",
     "note": "group desk: The query desk and the whiteboard around it — the screen a player spends every hour of the game on.",
     "rev": "46c541363b02"
+  },
+  {
+    "id": "desk.stillRunning",
+    "field": "",
+    "text": "Still running",
+    "note": "A query that has been running for over a second, on a strip under the editor, beside the button that stops it (`stopQuery`).",
+    "rev": "89acce558ffc"
+  },
+  {
+    "id": "desk.stopQuery",
+    "field": "",
+    "text": "Stop",
+    "note": "group desk: The query desk and the whiteboard around it — the screen a player spends every hour of the game on.",
+    "rev": "cae7d57bc067"
   },
   {
     "id": "desk.runWithKeys",
@@ -1136,16 +1136,16 @@
   {
     "id": "desk.endMatches",
     "field": "",
-    "text": "End of result · matches expected shape",
+    "text": "End of result. It matches the expected shape.",
     "note": "group desk: The query desk and the whiteboard around it — the screen a player spends every hour of the game on.",
-    "rev": "2c795519de3e"
+    "rev": "afc16511fc81"
   },
   {
     "id": "desk.endRows",
     "field": "",
-    "text": "End of result · {count} rows",
+    "text": "End of result",
     "note": "group desk: The query desk and the whiteboard around it — the screen a player spends every hour of the game on.",
-    "rev": "d4c4ebecffb1"
+    "rev": "8fc609837e58"
   },
   {
     "id": "desk.rows",
@@ -1160,27 +1160,6 @@
     "text": "Error",
     "note": "group desk: The query desk and the whiteboard around it — the screen a player spends every hour of the game on.",
     "rev": "54a0e8c17ebb"
-  },
-  {
-    "id": "desk.notRun",
-    "field": "",
-    "text": "Not run",
-    "note": "group desk: The query desk and the whiteboard around it — the screen a player spends every hour of the game on.",
-    "rev": "25f0c23a0878"
-  },
-  {
-    "id": "desk.resultOf",
-    "field": "",
-    "text": "Result of {name}",
-    "note": "The header of the result panel, naming the tab it shows: `Result of Query 1`. `{name}` is the tab's own name, which the player may have typed. It was written into ResultFocus in English and read as English in every language.",
-    "rev": "e8d8ebf5f959"
-  },
-  {
-    "id": "desk.resultOfNone",
-    "field": "",
-    "text": "Result of the query",
-    "note": "What `resultOf` names when no tab is open.",
-    "rev": "2ee607356ffa"
   },
   {
     "id": "desk.expectedShape",
@@ -1272,13 +1251,6 @@
     "text": "The query that cleared checkpoint {n}. Read only.",
     "note": "A cleared checkpoint's record: the tab on the desk strip and the card on the board, both read only. The banner sits over the locked query.",
     "rev": "ccfda9b66d57"
-  },
-  {
-    "id": "desk.checkpointOf",
-    "field": "",
-    "text": "Checkpoint {n} of {total}",
-    "note": "group desk: The query desk and the whiteboard around it — the screen a player spends every hour of the game on.",
-    "rev": "bfaca5cb5d03"
   },
   {
     "id": "desk.checkpointN",
@@ -1426,13 +1398,6 @@
     "text": "Unseal dossier & evidence",
     "note": "The button on the sealed case-mail letter, which is the first thing a player presses on a new board.",
     "rev": "2b7b85e06086"
-  },
-  {
-    "id": "board.evidenceTable",
-    "field": "",
-    "text": "{table} · evidence table",
-    "note": "The evidence post-it the game deals for each table it opens. Its title carries the table's own name, so it is written into the card rather than read back through a key at render; the card's words are rebuilt from the dossier every time the board is opened. See utils/dealtCards.ts.",
-    "rev": "459a0ecbbc20"
   },
   {
     "id": "board.evidenceEmpty",
@@ -2093,6 +2058,34 @@
     "rev": "43c2841a616c"
   },
   {
+    "id": "wire.camille",
+    "field": "",
+    "text": "Camille",
+    "note": "First name only: she has no other in the game.",
+    "rev": "d64757106605"
+  },
+  {
+    "id": "wire.praise",
+    "field": "",
+    "text": "Good job!",
+    "note": "What Reyes says the moment a case is solved, big and smiling, before his line about the case (casePraise.ts picks one). SPOKEN. The first is for any case, the second for a person or an answer found, the third for the room the call was made from.",
+    "rev": "50bc133e0543"
+  },
+  {
+    "id": "wire.praiseFound",
+    "field": "",
+    "text": "You found it!",
+    "note": "group wire: The dispatch a checkpoint's `afterText` arrives on. One key, because one man answers the desk.",
+    "rev": "42aa22bdbd5b"
+  },
+  {
+    "id": "wire.praiseRoom",
+    "field": "",
+    "text": "Congrats, you found it!",
+    "note": "group wire: The dispatch a checkpoint's `afterText` arrives on. One key, because one man answers the desk.",
+    "rev": "5a8c82767261"
+  },
+  {
     "id": "wire.next",
     "field": "",
     "text": "Continue",
@@ -2133,20 +2126,6 @@
     "text": "line before",
     "note": "Printed after a ← key cap at the foot of the list. The key was the only way back for a year and nothing on screen said so.",
     "rev": "b789b31e1159"
-  },
-  {
-    "id": "tutorial.goal",
-    "field": "",
-    "text": "Goal",
-    "note": "group tutorial: The tutorial's own chrome — the rail, the coach mark, the verdict card. Not the lessons: those are authored prose and live in a per-language script overlay, keyed by beat id (see i18n/scriptText).",
-    "rev": "cdbf6975e8a3"
-  },
-  {
-    "id": "tutorial.caseClosed",
-    "field": "",
-    "text": "Case closed",
-    "note": "group tutorial: The tutorial's own chrome — the rail, the coach mark, the verdict card. Not the lessons: those are authored prose and live in a per-language script overlay, keyed by beat id (see i18n/scriptText).",
-    "rev": "aa56ad4b2d16"
   },
   {
     "id": "tutorial.ready",
@@ -2280,13 +2259,6 @@
     "text": "Next 20 rows",
     "note": "group viz: The views a result can be drawn as. Read by vizTabs.",
     "rev": "1a473897aace"
-  },
-  {
-    "id": "log.scope",
-    "field": "",
-    "text": "{done} of {total} cleared",
-    "note": "group log: The cleared checkpoints, at the foot of More: what you asked, and what you wrote to ask it. Also read by the run history's \"Checkpoints\" tab.",
-    "rev": "1f96c3f614c8"
   },
   {
     "id": "log.whatYouWrote",
@@ -2457,11 +2429,11 @@
     "rev": "ca794f28fbd1"
   },
   {
-    "id": "sheet.thisOne",
+    "id": "sheet.forThis",
     "field": "",
-    "text": "this one",
+    "text": "For this checkpoint",
     "note": "Pinned to the corner of the clause the current checkpoint needs. Four words at most: the card is the explanation, this only has to point.",
-    "rev": "5be1b402d626"
+    "rev": "b074fb20b8f3"
   },
   {
     "id": "walk.editHint",
@@ -2560,13 +2532,6 @@
     "text": "No rows come back.",
     "note": "group walk: The walkthrough \"Show me how\" opens. A full-screen sheet: the example tables on the left, the result on the right, an editor the player can type in, and one caption per step.",
     "rev": "90b34fb197c5"
-  },
-  {
-    "id": "walk.tableMeta",
-    "field": "",
-    "text": "{rows} ROWS · {cols} COLUMNS",
-    "note": "The bar over an example table, in capitals like a reel's.",
-    "rev": "23e2ecca6345"
   },
   {
     "id": "walk.select.allTitle",
@@ -3479,25 +3444,25 @@
     "rev": "2f422afa2340"
   },
   {
-    "id": "modal.cleared.checkpoints",
-    "field": "",
-    "text": "Checkpoints",
-    "note": "group modal: The dispatches, the cleared front page, the create dialog, the curtain.",
-    "rev": "d76c241e62e3"
-  },
-  {
     "id": "modal.cleared.queriesRun",
     "field": "",
-    "text": "Queries run",
+    "text": "Queries run: {n}.",
     "note": "group modal: The dispatches, the cleared front page, the create dialog, the curtain.",
-    "rev": "85b392a0eb08"
+    "rev": "0160af1f27f7"
   },
   {
     "id": "modal.cleared.hintsUsed",
     "field": "",
-    "text": "Hints used",
+    "text": "Hints used: {n}.",
     "note": "The third counter, and the one that costs something. It counts reveals, not helped checkpoints: three hints on one checkpoint is three.",
-    "rev": "b18da462a474"
+    "rev": "99944979deab"
+  },
+  {
+    "id": "modal.cleared.noHint",
+    "field": "",
+    "text": "No hint used.",
+    "note": "group modal: The dispatches, the cleared front page, the create dialog, the curtain.",
+    "rev": "3e747b123fa1"
   },
   {
     "id": "modal.cleared.nextCase",
@@ -3577,13 +3542,6 @@
     "rev": "02fcf01edaf6"
   },
   {
-    "id": "modal.news.kicker",
-    "field": "",
-    "text": "From the Steam page",
-    "note": "group modal.news: The Steam announcements, over the menu at launch when one is new. See NewsNotice.",
-    "rev": "757ba0ac3388"
-  },
-  {
     "id": "modal.news.title",
     "field": "",
     "text": "Latest announcements",
@@ -3605,20 +3563,6 @@
     "rev": "1b9f384c1436"
   },
   {
-    "id": "modal.news.kindMajor",
-    "field": "",
-    "text": "Announcement",
-    "note": "group modal.news: The Steam announcements, over the menu at launch when one is new. See NewsNotice.",
-    "rev": "028cd1c88345"
-  },
-  {
-    "id": "modal.news.kindMinor",
-    "field": "",
-    "text": "Update",
-    "note": "group modal.news: The Steam announcements, over the menu at launch when one is new. See NewsNotice.",
-    "rev": "c1c1009d3f37"
-  },
-  {
     "id": "modal.news.read",
     "field": "",
     "text": "Read on Steam",
@@ -3631,13 +3575,6 @@
     "text": "Continue",
     "note": "group modal.news: The Steam announcements, over the menu at launch when one is new. See NewsNotice.",
     "rev": "31fbef162594"
-  },
-  {
-    "id": "modal.demo.kicker",
-    "field": "",
-    "text": "Notice to readers",
-    "note": "group modal.demo: The demo's front matter, read once on first launch — see DemoNotice. Two runs in the title: `demo` sits inside the marker block.",
-    "rev": "9a2f4a72970e"
   },
   {
     "id": "modal.demo.titleLead",
@@ -3675,18 +3612,11 @@
     "rev": "fb814856966d"
   },
   {
-    "id": "modal.demoEnd.kicker",
-    "field": "",
-    "text": "Last edition",
-    "note": "group modal.demoEnd: The sheet that closes the demo, printed once when the last reel ends and never again. See DemoEndNotice.",
-    "rev": "5eb68498c627"
-  },
-  {
     "id": "modal.demoEnd.titleLead",
     "field": "",
-    "text": "That is the end of the demo",
+    "text": "That is the end of the",
     "note": "group modal.demoEnd: The sheet that closes the demo, printed once when the last reel ends and never again. See DemoEndNotice.",
-    "rev": "ce11873e8aee"
+    "rev": "50e9c54e490f"
   },
   {
     "id": "modal.demoEnd.titleAccent",
@@ -3705,9 +3635,9 @@
   {
     "id": "modal.demoEnd.review",
     "field": "",
-    "text": "Add the game to your wishlist so you do not miss its release on 29 October 2026. Until then, a review on the demo's Steam page is what supports us most. Thank you.",
+    "text": "The full game is available now on Steam, with new cases to solve. If you enjoyed the demo, a review on the demo's Steam page is what helps us most. Thank you.",
     "note": "group modal.demoEnd: The sheet that closes the demo, printed once when the last reel ends and never again. See DemoEndNotice.",
-    "rev": "f2842923df93"
+    "rev": "87409201a878"
   },
   {
     "id": "modal.demoEnd.linkReview",
@@ -3719,9 +3649,9 @@
   {
     "id": "modal.demoEnd.linkWishlist",
     "field": "",
-    "text": "Wishlist",
+    "text": "Get the full game",
     "note": "group modal.demoEnd: The sheet that closes the demo, printed once when the last reel ends and never again. See DemoEndNotice.",
-    "rev": "edc279c643e5"
+    "rev": "31231bfa503b"
   },
   {
     "id": "modal.fullGame.body",
@@ -3866,16 +3796,16 @@
   {
     "id": "modal.create.fileName",
     "field": "",
-    "text": "Save name:",
+    "text": "Save name",
     "note": "group modal: The dispatches, the cleared front page, the create dialog, the curtain.",
-    "rev": "2685ac13dca8"
+    "rev": "b7297226fd1f"
   },
   {
     "id": "modal.create.boardName",
     "field": "",
-    "text": "Board name:",
+    "text": "Board name",
     "note": "group modal: The dispatches, the cleared front page, the create dialog, the curtain.",
-    "rev": "fd879a534f83"
+    "rev": "6fec762b2016"
   },
   {
     "id": "modal.create.open",
@@ -3990,13 +3920,6 @@
     "rev": "2037fa761fa6"
   },
   {
-    "id": "setup.kicker",
-    "field": "",
-    "text": "Before the first case",
-    "note": "group setup: The options panel, which is a page torn out of the detective's own manual. Every row is now a `label` and its control, and nothing else.",
-    "rev": "35ced3bfd17f"
-  },
-  {
     "id": "setup.title",
     "field": "",
     "text": "Set up the game",
@@ -4042,7 +3965,7 @@
     "id": "setup.listen",
     "field": "",
     "text": "Listen",
-    "note": "Plays 3 seconds of the menu music at the chosen volume.",
+    "note": "Plays 5 seconds of the menu music at the chosen volume.",
     "rev": "225d29f6201e"
   },
   {
@@ -4235,6 +4158,27 @@
     "rev": "6eb00b4b2614"
   },
   {
+    "id": "options.musicStyle.label",
+    "field": "",
+    "text": "Music style",
+    "note": "group options.musicStyle: Which of the two scores plays, under the music volume. `label` names the setting; the other two are the names of the styles, as a record shop would write them on a shelf.",
+    "rev": "f89d28d8c13f"
+  },
+  {
+    "id": "options.musicStyle.funkJazz",
+    "field": "",
+    "text": "Funk jazz",
+    "note": "group options.musicStyle: Which of the two scores plays, under the music volume. `label` names the setting; the other two are the names of the styles, as a record shop would write them on a shelf.",
+    "rev": "555e52606459"
+  },
+  {
+    "id": "options.musicStyle.lofi",
+    "field": "",
+    "text": "Lofi",
+    "note": "group options.musicStyle: Which of the two scores plays, under the music volume. `label` names the setting; the other two are the names of the styles, as a record shop would write them on a shelf.",
+    "rev": "575b665e5a16"
+  },
+  {
     "id": "options.streamer.label",
     "field": "",
     "text": "Streamer mode",
@@ -4244,9 +4188,9 @@
   {
     "id": "options.streamer.note",
     "field": "",
-    "text": "(no music)",
+    "text": "No music.",
     "note": "group options.streamer: Holds the score silent for a broadcast, and leaves the effects alone. Translators: `label` names the person, not the act.",
-    "rev": "7df596e165a3"
+    "rev": "e05ec9b0ef74"
   },
   {
     "id": "options.coaching.label",
@@ -4261,6 +4205,20 @@
     "text": "Suggest table and column names",
     "note": "group options.suggestions: The list of table and column names that opens under the query box as the player types. A label naming what the switch turns off.",
     "rev": "e3d5b4639b2b"
+  },
+  {
+    "id": "options.closeQuotes.label",
+    "field": "",
+    "text": "Close quotes automatically",
+    "note": "group options.closeQuotes: The second quote the query box adds when the player types one. A label, and one line under it saying what the setting does.",
+    "rev": "93c54c35a99b"
+  },
+  {
+    "id": "options.closeQuotes.note",
+    "field": "",
+    "text": "Type one quote and the game adds the second. Enter moves past it.",
+    "note": "group options.closeQuotes: The second quote the query box adds when the player types one. A label, and one line under it saying what the setting does.",
+    "rev": "9490ba7e6244"
   },
   {
     "id": "options.parallax.label",
@@ -4706,9 +4664,9 @@
   {
     "id": "diagnosis.didYouMean",
     "field": "",
-    "text": " Did you mean {near}?",
-    "note": "Appended to the sentence above it, so it opens with a space and every language's version has to as well.",
-    "rev": "3594beb055dc"
+    "text": "Did you mean {near}?",
+    "note": "Said after the sentence above it. `afterSentence` puts the space between the two, in the languages that want one, so write none here.",
+    "rev": "a606032e25cd"
   },
   {
     "id": "diagnosis.emptyValue",
@@ -4737,6 +4695,20 @@
     "text": "More than 1,000,000 rows. Each table after FROM multiplies the rows by its own count. Link the tables with JOIN … ON, or add a WHERE.",
     "note": "A result too large to hold: every table listed in FROM multiplies the rows by its own count, and five copies of a 52-row table is 380 million. `sqlEngine` stops at a million and throws a marker; this is what the player reads.",
     "rev": "808819cc0bd4"
+  },
+  {
+    "id": "diagnosis.tooManyCombinations",
+    "field": "",
+    "text": "This query makes too many combinations. Add a condition between your tables, or use fewer of them.",
+    "note": "The game stopped a query after 15 seconds, or it ran out of memory. Nearly always several tables listed after FROM with nothing linking them, so every row of one is paired with every row of the others.",
+    "rev": "1365c554fff0"
+  },
+  {
+    "id": "diagnosis.queryStopped",
+    "field": "",
+    "text": "Query stopped.",
+    "note": "The player pressed Stop on a slow query. A plain fact, not a fault.",
+    "rev": "780cbbac3752"
   },
   {
     "id": "diagnosis.tableSealed",
@@ -5152,13 +5124,6 @@
     "rev": "6afd1bf313ab"
   },
   {
-    "id": "checkpoint.titleCase",
-    "field": "",
-    "text": "lower",
-    "note": "Whether a title runs into the sentence in lower case. `lower` for English and French; leave it as anything else for German, where the nouns in a title are capitalised and lowercasing them is a spelling mistake.",
-    "rev": "8c6fb1e9e37a"
-  },
-  {
     "id": "checkpoint.confirmedTitled",
     "field": "",
     "text": "{title}. Confirmed.",
@@ -5252,16 +5217,9 @@
   {
     "id": "hint.rail.solvedHelped",
     "field": "",
-    "text": "Cleared. {n} of {total} revealed.",
+    "text": "Cleared with hints.",
     "note": "group hint.rail: One line under each checkpoint of the left rail.",
-    "rev": "d8d403b4248f"
-  },
-  {
-    "id": "hint.rail.current",
-    "field": "",
-    "text": "Current. {n} of {total} revealed.",
-    "note": "group hint.rail: One line under each checkpoint of the left rail.",
-    "rev": "71410ec94c2f"
+    "rev": "6af890c8d1f5"
   },
   {
     "id": "hint.rail.locked",
@@ -5271,39 +5229,11 @@
     "rev": "2e93e29eebde"
   },
   {
-    "id": "hint.tier.chip",
-    "field": "",
-    "text": "Hint {n}",
-    "note": "group hint: The hint panel: the way out of a checkpoint nobody can finish. NONE OF THESE IS A HINT.",
-    "rev": "545e1cbd7fa4"
-  },
-  {
-    "id": "hint.tier.leadChip",
-    "field": "",
-    "text": "Lead",
-    "note": "The tier before hint 1, on a checkpoint whose answer is a deduction: how to find the value, written by hand in the case file as `lead`.",
-    "rev": "645978287991"
-  },
-  {
-    "id": "hint.tier.answerChip",
-    "field": "",
-    "text": "Answer",
-    "note": "The chip over the answer on a deduction, where it comes straight after the lead and is not \"hint 3\" of anything.",
-    "rev": "b2a3aa602762"
-  },
-  {
     "id": "hint.tier.lead",
     "field": "",
     "text": "Where to look",
     "note": "group hint: The hint panel: the way out of a checkpoint nobody can finish. NONE OF THESE IS A HINT.",
     "rev": "2ae4d501a5e4"
-  },
-  {
-    "id": "hint.tier.needsLead",
-    "field": "",
-    "text": "Read the lead first.",
-    "note": "group hint: The hint panel: the way out of a checkpoint nobody can finish. NONE OF THESE IS A HINT.",
-    "rev": "1e5066602e69"
   },
   {
     "id": "hint.tier.one",
@@ -5327,20 +5257,6 @@
     "rev": "f6c2c97e47a2"
   },
   {
-    "id": "hint.tier.revealed",
-    "field": "",
-    "text": "Revealed",
-    "note": "group hint: The hint panel: the way out of a checkpoint nobody can finish. NONE OF THESE IS A HINT.",
-    "rev": "17376ee4cfe2"
-  },
-  {
-    "id": "hint.tier.locked",
-    "field": "",
-    "text": "Locked",
-    "note": "group hint: The hint panel: the way out of a checkpoint nobody can finish. NONE OF THESE IS A HINT.",
-    "rev": "a424e33d9093"
-  },
-  {
     "id": "hint.tier.reveal",
     "field": "",
     "text": "Reveal",
@@ -5348,11 +5264,11 @@
     "rev": "36b830bdb447"
   },
   {
-    "id": "hint.tier.needsPrevious",
+    "id": "hint.tier.needsAbove",
     "field": "",
-    "text": "Read hint {n} first.",
+    "text": "Read the hint above first.",
     "note": "Refused because the tier above it is still sealed.",
-    "rev": "d976284b3fef"
+    "rev": "4f8685c15d55"
   },
   {
     "id": "hint.two.caption",
@@ -6349,48 +6265,6 @@
     "rev": "9f088dbebd6c"
   },
   {
-    "id": "workshop.item.kicker",
-    "field": "",
-    "text": "Community case · by {author}",
-    "note": "group workshop.item: One case's page.",
-    "rev": "66937e803bc0"
-  },
-  {
-    "id": "workshop.item.kickerAnon",
-    "field": "",
-    "text": "Community case",
-    "note": "group workshop.item: One case's page.",
-    "rev": "f9bbf62a7fca"
-  },
-  {
-    "id": "workshop.item.subscribers",
-    "field": "",
-    "text": "Subscribers",
-    "note": "group workshop.item: One case's page.",
-    "rev": "a344c89d660e"
-  },
-  {
-    "id": "workshop.item.votesFor",
-    "field": "",
-    "text": "For",
-    "note": "group workshop.item: One case's page.",
-    "rev": "ca15ebc05a3c"
-  },
-  {
-    "id": "workshop.item.votesAgainst",
-    "field": "",
-    "text": "Against",
-    "note": "group workshop.item: One case's page.",
-    "rev": "101a944bd45f"
-  },
-  {
-    "id": "workshop.item.size",
-    "field": "",
-    "text": "File size",
-    "note": "group workshop.item: One case's page.",
-    "rev": "ff0442941bd8"
-  },
-  {
     "id": "workshop.item.megabytes",
     "field": "",
     "text": "{n} MB",
@@ -6407,9 +6281,9 @@
   {
     "id": "workshop.item.downloading",
     "field": "",
-    "text": "Downloading · {pct}%",
+    "text": "Downloading: {pct}%",
     "note": "group workshop.item: One case's page.",
-    "rev": "3afac4c1e110"
+    "rev": "c4c9ca99ad26"
   },
   {
     "id": "workshop.item.subscribing",
@@ -6510,18 +6384,25 @@
     "rev": "4668f9d2808e"
   },
   {
+    "id": "workshop.item.votes",
+    "field": "",
+    "text": "{up} votes for, {down} against",
+    "note": "group workshop.item: One case's page.",
+    "rev": "77eed2cea6f8"
+  },
+  {
     "id": "workshop.desk.tabPublished",
     "field": "",
-    "text": "Published · {n}",
+    "text": "Published",
     "note": "group workshop.desk: The creator's desk: published items and local drafts.",
-    "rev": "db8d554bbb86"
+    "rev": "2ef42ec21d93"
   },
   {
     "id": "workshop.desk.tabDrafts",
     "field": "",
-    "text": "Drafts · {n}",
+    "text": "Drafts",
     "note": "group workshop.desk: The creator's desk: published items and local drafts.",
-    "rev": "6dc0cb11871c"
+    "rev": "f592e6a4db3c"
   },
   {
     "id": "workshop.desk.newLevel",
@@ -6568,16 +6449,23 @@
   {
     "id": "workshop.desk.colAudience",
     "field": "",
-    "text": "Subscribers · votes",
+    "text": "Subscribers and votes",
     "note": "group workshop.desk: The creator's desk: published items and local drafts.",
-    "rev": "e5101ba62c91"
+    "rev": "bf2f22ebf8c3"
   },
   {
     "id": "workshop.desk.publishedMeta",
     "field": "",
-    "text": "Published {created} · updated {updated}",
+    "text": "Updated {updated}",
     "note": "group workshop.desk: The creator's desk: published items and local drafts.",
-    "rev": "10fa4488e944"
+    "rev": "b0dabd492144"
+  },
+  {
+    "id": "workshop.desk.votes",
+    "field": "",
+    "text": "{up} for, {down} against",
+    "note": "group workshop.desk: The creator's desk: published items and local drafts.",
+    "rev": "73a20b0a9a51"
   },
   {
     "id": "workshop.desk.stats",
@@ -6596,9 +6484,9 @@
   {
     "id": "workshop.desk.colDraft",
     "field": "",
-    "text": "Draft · kept on this computer",
+    "text": "Draft",
     "note": "group workshop.desk: The creator's desk: published items and local drafts.",
-    "rev": "0c3034487a59"
+    "rev": "ebf12ef47cf5"
   },
   {
     "id": "workshop.desk.colReady",
@@ -6608,11 +6496,25 @@
     "rev": "c056e02b87d5"
   },
   {
-    "id": "workshop.desk.checksOf",
+    "id": "workshop.desk.fixSql",
     "field": "",
-    "text": "{n} checks of {total}",
+    "text": "A solution to correct",
     "note": "group workshop.desk: The creator's desk: published items and local drafts.",
-    "rev": "fecd5761e673"
+    "rev": "7da9a0ad69da"
+  },
+  {
+    "id": "workshop.desk.fixCsv",
+    "field": "",
+    "text": "A table to correct",
+    "note": "group workshop.desk: The creator's desk: published items and local drafts.",
+    "rev": "e592d6689d03"
+  },
+  {
+    "id": "workshop.desk.fixIds",
+    "field": "",
+    "text": "An identifier to correct",
+    "note": "group workshop.desk: The creator's desk: published items and local drafts.",
+    "rev": "927722a8b55e"
   },
   {
     "id": "workshop.desk.test",
@@ -6960,9 +6862,9 @@
   {
     "id": "workshop.versions.restored",
     "field": "",
-    "text": "Version {n} restored in the draft · {shortcut} to undo",
+    "text": "Version {n} restored in the draft. {shortcut} to undo",
     "note": "",
-    "rev": "ae68aee68353"
+    "rev": "2d92ffac7cec"
   },
   {
     "id": "workshop.update.note",
@@ -7007,32 +6909,25 @@
     "rev": "7d9eb7acb13e"
   },
   {
-    "id": "workshop.editor.savedNow",
-    "field": "",
-    "text": "Local draft · saved just now",
-    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "f93d89fc4051"
-  },
-  {
-    "id": "workshop.editor.savedAt",
-    "field": "",
-    "text": "Local draft · saved {when}",
-    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "75c411eebde7"
-  },
-  {
     "id": "workshop.editor.saving",
     "field": "",
-    "text": "Local draft · saving",
+    "text": "Saving",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "8fc97ca19be4"
+    "rev": "096b73624b09"
+  },
+  {
+    "id": "workshop.editor.saved",
+    "field": "",
+    "text": "Saved",
+    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
+    "rev": "b5c120b316c2"
   },
   {
     "id": "workshop.editor.saveFailed",
     "field": "",
-    "text": "Local draft · not saved",
+    "text": "Not saved",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "b4508aeab52d"
+    "rev": "22b3467c1ba9"
   },
   {
     "id": "workshop.editor.test",
@@ -7107,9 +7002,9 @@
   {
     "id": "workshop.editor.language",
     "field": "",
-    "text": "Editing",
+    "text": "Translate",
     "note": "The row of language buttons: which language the fields are showing.",
-    "rev": "fab4539d26e0"
+    "rev": "8fe147696fbf"
   },
   {
     "id": "workshop.editor.source",
@@ -7247,9 +7142,9 @@
   {
     "id": "workshop.editor.briefingAlways",
     "field": "",
-    "text": "always first",
+    "text": "First",
     "note": "The case briefing, pinned first in the Documents tab.",
-    "rev": "3a11e5107798"
+    "rev": "a151ceb1711a"
   },
   {
     "id": "workshop.editor.briefingHint",
@@ -7264,13 +7159,6 @@
     "text": "The story the player reads before the first query: who, when, what was said.",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
     "rev": "e3d50c977701"
-  },
-  {
-    "id": "workshop.editor.markdown",
-    "field": "",
-    "text": "Markdown",
-    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "0e52f6b9d025"
   },
   {
     "id": "workshop.editor.markdownHelp",
@@ -7296,9 +7184,9 @@
   {
     "id": "workshop.editor.previewHint",
     "field": "",
-    "text": "16:9 · 1 MB max.",
+    "text": "1 MB at most",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "f04faf6ac24c"
+    "rev": "ad8a8f5a4ed4"
   },
   {
     "id": "workshop.editor.tags",
@@ -7401,9 +7289,9 @@
   {
     "id": "workshop.editor.docImage",
     "field": "",
-    "text": "Image · optional",
+    "text": "Image",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "392b154175d6"
+    "rev": "1aa4cb0bcca7"
   },
   {
     "id": "workshop.editor.docBackground",
@@ -7497,13 +7385,6 @@
     "rev": "e3fe2a3fe52c"
   },
   {
-    "id": "workshop.editor.rows",
-    "field": "",
-    "text": "{n} rows",
-    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "e5d1c0250904"
-  },
-  {
     "id": "workshop.editor.importCsv",
     "field": "",
     "text": "Import a CSV",
@@ -7516,13 +7397,6 @@
     "text": "A CSV is a table saved as plain text: one line per row, commas between the columns, and a first line that names them. Each CSV becomes one table the player queries.",
     "note": "What a CSV is, for an author who has never saved one.",
     "rev": "c309f6755950"
-  },
-  {
-    "id": "workshop.editor.csvHint",
-    "field": "",
-    "text": "Made in Excel, Numbers or Google Sheets: File, then Save as or Download, then CSV.",
-    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "d05f2d91b6a4"
   },
   {
     "id": "workshop.editor.tableName",
@@ -7541,16 +7415,16 @@
   {
     "id": "workshop.editor.previewRows",
     "field": "",
-    "text": "Preview · first 20 rows of {n}",
+    "text": "First {n} rows",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "d961226dd86d"
+    "rev": "46e96b451fb0"
   },
   {
-    "id": "workshop.editor.typesHint",
+    "id": "workshop.editor.allRows",
     "field": "",
-    "text": "Types are taken from the values. The schema and the values are the same in every language.",
+    "text": "All the rows",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "751440cf21d4"
+    "rev": "c32d1fa28847"
   },
   {
     "id": "workshop.editor.badTableName",
@@ -7576,9 +7450,9 @@
   {
     "id": "workshop.editor.renamedTable",
     "field": "",
-    "text": "Table renamed to {table} · {shortcut} to undo",
+    "text": "Table renamed to {table}. {shortcut} to undo",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "738d2bb59fb8"
+    "rev": "f466bf173718"
   },
   {
     "id": "workshop.editor.noTables",
@@ -7607,13 +7481,6 @@
     "text": "Add a checkpoint",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
     "rev": "491e095f80f4"
-  },
-  {
-    "id": "workshop.editor.final",
-    "field": "",
-    "text": "Final",
-    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "f4ed8fa656b7"
   },
   {
     "id": "workshop.editor.instructions",
@@ -7695,16 +7562,16 @@
   {
     "id": "workshop.editor.runRow",
     "field": "",
-    "text": "1 row · {ms} ms",
+    "text": "1 row, {ms} ms",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "b25117ea545c"
+    "rev": "39d68d22c0cd"
   },
   {
     "id": "workshop.editor.runRows",
     "field": "",
-    "text": "{n} rows · {ms} ms",
+    "text": "{n} rows, {ms} ms",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "21bfd8733548"
+    "rev": "ef2dfc334ab7"
   },
   {
     "id": "workshop.editor.expectedShape",
@@ -7712,13 +7579,6 @@
     "text": "Expected shape",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
     "rev": "f0ed7f6ae032"
-  },
-  {
-    "id": "workshop.editor.derived",
-    "field": "",
-    "text": "derived from the result",
-    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "0e07324ba471"
   },
   {
     "id": "workshop.editor.orderFixed",
@@ -7807,9 +7667,9 @@
   {
     "id": "workshop.editor.sampleRows",
     "field": "",
-    "text": "{table} · rows {from} to {to}",
+    "text": "{table}, rows {from} to {to}",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "e81c14bf426c"
+    "rev": "28fdfe9878c8"
   },
   {
     "id": "workshop.editor.background",
@@ -7842,16 +7702,9 @@
   {
     "id": "workshop.editor.stageHint",
     "field": "",
-    "text": "Click a row to highlight it, fade it or clear it · Beat {n} of {total}",
+    "text": "Click a row to highlight it, fade it or clear it",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "c0fa9fedfd9f"
-  },
-  {
-    "id": "workshop.editor.beatOf",
-    "field": "",
-    "text": "Beat {n} of {total}",
-    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "3d3a7a8c077d"
+    "rev": "bfe97f3c6d9a"
   },
   {
     "id": "workshop.editor.stageNoTable",
@@ -7924,11 +7777,95 @@
     "rev": "f87b04754449"
   },
   {
+    "id": "workshop.editor.size",
+    "field": "",
+    "text": "Size",
+    "note": "Where the speaker is on one line of the cinematic: the small framed photo on the text box, or the whole picture standing beside it.",
+    "rev": "1af851907331"
+  },
+  {
+    "id": "workshop.editor.sizeHelp",
+    "field": "",
+    "text": "Small is the framed photo on the text box. Large stands next to it, with no frame.",
+    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
+    "rev": "10a98d864516"
+  },
+  {
+    "id": "workshop.editor.sizeSmall",
+    "field": "",
+    "text": "Small",
+    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
+    "rev": "5263293fc202"
+  },
+  {
+    "id": "workshop.editor.sizeBig",
+    "field": "",
+    "text": "Large",
+    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
+    "rev": "ab80540d98d2"
+  },
+  {
+    "id": "workshop.editor.side",
+    "field": "",
+    "text": "Side",
+    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
+    "rev": "630ef00b7c4f"
+  },
+  {
+    "id": "workshop.editor.sideHelp",
+    "field": "",
+    "text": "The side of the screen the speaker stands on. The table and the photo move to the other side.",
+    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
+    "rev": "3fbd98f624a2"
+  },
+  {
+    "id": "workshop.editor.sideLeft",
+    "field": "",
+    "text": "Left",
+    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
+    "rev": "58eb9032e3bb"
+  },
+  {
+    "id": "workshop.editor.sideRight",
+    "field": "",
+    "text": "Right",
+    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
+    "rev": "883361d5d682"
+  },
+  {
+    "id": "workshop.editor.face",
+    "field": "",
+    "text": "Expression",
+    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
+    "rev": "c67415bcff32"
+  },
+  {
+    "id": "workshop.editor.faceHelp",
+    "field": "",
+    "text": "Add other pictures of the same character, then choose one for each line.",
+    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
+    "rev": "0c76d00ff6f1"
+  },
+  {
+    "id": "workshop.editor.faceNormal",
+    "field": "",
+    "text": "Normal",
+    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
+    "rev": "a7248eeb45eb"
+  },
+  {
+    "id": "workshop.editor.faceN",
+    "field": "",
+    "text": "Expression {n}",
+    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
+    "rev": "bad54bef91fc"
+  },
+  {
     "id": "workshop.editor.beatImage",
     "field": "",
-    "text": "Photo · optional",
+    "text": "Photo",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "3866826e5a57"
+    "rev": "d84eebada93e"
   },
   {
     "id": "workshop.editor.beatImageHelp",
@@ -7943,13 +7880,6 @@
     "text": "Beats",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
     "rev": "b886ee351b9c"
-  },
-  {
-    "id": "workshop.editor.beatsHelp",
-    "field": "",
-    "text": "A beat is one line on screen. The player presses Space to move to the next one.",
-    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "c2ffae3d355a"
   },
   {
     "id": "workshop.editor.showTable",
@@ -8038,51 +7968,51 @@
   {
     "id": "workshop.editor.replaced",
     "field": "",
-    "text": "Table {table} replaced · {shortcut} to undo",
+    "text": "Table {table} replaced. {shortcut} to undo",
     "note": "After a delete or a replaced table. One whole sentence per kind of thing, so a language can agree the participle with its noun. `{shortcut}` is the key cap, ⌘Z or Ctrl+Z, and is never translated.",
-    "rev": "7c1b806dcbf7"
+    "rev": "66a74f8d075c"
   },
   {
     "id": "workshop.editor.deletedTable",
     "field": "",
-    "text": "Table deleted · {shortcut} to undo",
+    "text": "Table deleted. {shortcut} to undo",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "8f073790bb48"
+    "rev": "5f514e831813"
   },
   {
     "id": "workshop.editor.deletedDocument",
     "field": "",
-    "text": "Document deleted · {shortcut} to undo",
+    "text": "Document deleted. {shortcut} to undo",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "c6ff9e373884"
+    "rev": "db8c6abfc924"
   },
   {
     "id": "workshop.editor.deletedCheckpoint",
     "field": "",
-    "text": "Checkpoint deleted · {shortcut} to undo",
+    "text": "Checkpoint deleted. {shortcut} to undo",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "c1838f83ace0"
+    "rev": "c5061ba5f1d9"
   },
   {
     "id": "workshop.editor.deletedBeat",
     "field": "",
-    "text": "Beat deleted · {shortcut} to undo",
+    "text": "Beat deleted. {shortcut} to undo",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "a21b88f60d6d"
+    "rev": "a5efb23ff84f"
   },
   {
     "id": "workshop.editor.deletedCharacter",
     "field": "",
-    "text": "Character deleted · {shortcut} to undo",
+    "text": "Character deleted. {shortcut} to undo",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "fd7bb42122f1"
+    "rev": "764ec4c1f5ce"
   },
   {
     "id": "workshop.editor.deletedImage",
     "field": "",
-    "text": "Image removed · {shortcut} to undo",
+    "text": "Image removed. {shortcut} to undo",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "6b0312f38a16"
+    "rev": "a478aabd323c"
   },
   {
     "id": "workshop.editor.characterName",
@@ -8150,16 +8080,16 @@
   {
     "id": "workshop.validate.csvDetail",
     "field": "",
-    "text": "{tables} tables · {rows} rows",
+    "text": "{tables} tables, {rows} rows",
     "note": "group workshop.validate: The \"Before publishing\" modal. Every check is one the game's own tests make.",
-    "rev": "f1d94434cb0d"
+    "rev": "4de5e2333f9f"
   },
   {
     "id": "workshop.validate.csvDetailOne",
     "field": "",
-    "text": "1 table · {rows} rows",
+    "text": "1 table, {rows} rows",
     "note": "group workshop.validate: The \"Before publishing\" modal. Every check is one the game's own tests make.",
-    "rev": "12508b05920b"
+    "rev": "174cbeb62571"
   },
   {
     "id": "workshop.validate.ids",
@@ -8414,20 +8344,6 @@
     "rev": "6852e604384c"
   },
   {
-    "id": "workshop.stats.kicker",
-    "field": "",
-    "text": "Steam statistics",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "f0f77686e508"
-  },
-  {
-    "id": "workshop.stats.source",
-    "field": "",
-    "text": "Source: the Workshop item statistics",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "7d10c4657c9f"
-  },
-  {
     "id": "workshop.stats.subscribers",
     "field": "",
     "text": "Subscribers",
@@ -8463,116 +8379,11 @@
     "rev": "93679dc73a31"
   },
   {
-    "id": "workshop.stats.unique",
-    "field": "",
-    "text": "{n} unique",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "721f0b34eeb1"
-  },
-  {
-    "id": "workshop.stats.onPage",
-    "field": "",
-    "text": "on the Workshop page",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "6d17d0ae38df"
-  },
-  {
-    "id": "workshop.stats.uniqueVisitors",
-    "field": "",
-    "text": "unique visitors",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "39cef0a78497"
-  },
-  {
     "id": "workshop.stats.votes",
     "field": "",
     "text": "Votes",
     "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
     "rev": "cd8e974be238"
-  },
-  {
-    "id": "workshop.stats.positive",
-    "field": "",
-    "text": "positive votes",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "663e99c56e07"
-  },
-  {
-    "id": "workshop.stats.noVotes",
-    "field": "",
-    "text": "no votes yet",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "55adcbe14c97"
-  },
-  {
-    "id": "workshop.stats.votesFor",
-    "field": "",
-    "text": "{n} for",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "b65ab6218ccf"
-  },
-  {
-    "id": "workshop.stats.votesAgainst",
-    "field": "",
-    "text": "{n} against",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "ebf1512e1a90"
-  },
-  {
-    "id": "workshop.stats.totalUnique",
-    "field": "",
-    "text": "Total and unique",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "d7a699ffdd3b"
-  },
-  {
-    "id": "workshop.stats.total",
-    "field": "",
-    "text": "Total",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "c9b3c38247f7"
-  },
-  {
-    "id": "workshop.stats.uniques",
-    "field": "",
-    "text": "Unique",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "3a7275307918"
-  },
-  {
-    "id": "workshop.stats.subscriptions",
-    "field": "",
-    "text": "Subscriptions",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "a151f2e912fe"
-  },
-  {
-    "id": "workshop.stats.funnel",
-    "field": "",
-    "text": "From the Workshop page to a subscription",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "d33285e0d51f"
-  },
-  {
-    "id": "workshop.stats.uniqueSubscribers",
-    "field": "",
-    "text": "Unique subscribers",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "26083661dc36"
-  },
-  {
-    "id": "workshop.stats.uniqueFavorites",
-    "field": "",
-    "text": "Unique favourites",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "b4ef8d2a2aa6"
-  },
-  {
-    "id": "workshop.stats.funnelHint",
-    "field": "",
-    "text": "As a share of unique web views.",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "7da002cb6e47"
   },
   {
     "id": "workshop.stats.playtime",
@@ -8582,60 +8393,11 @@
     "rev": "2391dd9e868d"
   },
   {
-    "id": "workshop.stats.periodDays",
-    "field": "",
-    "text": "{n} days",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "901bac8a6572"
-  },
-  {
-    "id": "workshop.stats.lastDays",
-    "field": "",
-    "text": "Last {n} days",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "e07fe51a0615"
-  },
-  {
-    "id": "workshop.stats.overall",
-    "field": "",
-    "text": "In total",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "b23fed688d2a"
-  },
-  {
-    "id": "workshop.stats.sessions",
-    "field": "",
-    "text": "{n} sessions",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "665eeb6fe1b6"
-  },
-  {
     "id": "workshop.stats.hours",
     "field": "",
     "text": "{n} h",
     "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
     "rev": "068deca46a36"
-  },
-  {
-    "id": "workshop.stats.perSession",
-    "field": "",
-    "text": "About {n} min a session",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "e7f2de17dda5"
-  },
-  {
-    "id": "workshop.stats.notTracked",
-    "field": "",
-    "text": "Not tracked",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "4367a6002fa7"
-  },
-  {
-    "id": "workshop.stats.notTrackedBody",
-    "field": "",
-    "text": "Steam counts play time only when the game asks it to, and this version does not ask yet.",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "10b5040e1a29"
   },
   {
     "id": "workshop.stats.compare",
@@ -8645,18 +8407,25 @@
     "rev": "6929fc3ae002"
   },
   {
-    "id": "workshop.stats.compareHint",
-    "field": "",
-    "text": "Click a case to show its statistics.",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "1cc07d9f5ecd"
-  },
-  {
     "id": "workshop.stats.empty",
     "field": "",
     "text": "Publish a case to see its statistics.",
     "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
     "rev": "180913bfbdcb"
+  },
+  {
+    "id": "workshop.stats.thisCase",
+    "field": "",
+    "text": "This case",
+    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
+    "rev": "3fe0d142d983"
+  },
+  {
+    "id": "workshop.stats.otherCases",
+    "field": "",
+    "text": "My other cases",
+    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
+    "rev": "fe7c5e091b9d"
   },
   {
     "id": "workshop.scene.meta",
@@ -9177,11 +8946,11 @@
     "rev": "607a1940fb77"
   },
   {
-    "id": "tableColumns.forest_fires.wind_direction",
+    "id": "tableColumns.forest_fires.wind_blows_to",
     "field": "",
-    "text": "where the wind blew the fire when it was found, e.g. NE",
+    "text": "where the wind pushed the fire when it was found, e.g. NE",
     "note": "group tableColumns: What each column of each table holds, by table then by column, in the order of the CSV header.",
-    "rev": "ff591aa135d7"
+    "rev": "8674800a7c46"
   },
   {
     "id": "tableColumns.forest_fires.wind_kmh",

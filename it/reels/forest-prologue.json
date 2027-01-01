@@ -3,17 +3,17 @@
     "id": "",
     "field": "chapter",
     "source": "Standalone",
-    "text": "Fascicolo autonomo",
+    "text": "Fascicolo singolo",
     "note": "reel forest-prologue · the chapter head, top left · chapter: Standalone",
     "rev": "c697bed3453e"
   },
   {
     "id": "",
     "field": "subject",
-    "source": "FONTAINEBLEAU",
-    "text": "FONTAINEBLEAU",
+    "source": "Fontainebleau",
+    "text": "Fontainebleau",
     "note": "reel forest-prologue · the line beside the chapter head · chapter: Standalone",
-    "rev": "e89f9f6e6709"
+    "rev": "f26d0e90a3bd"
   },
   {
     "id": "table",
@@ -66,10 +66,10 @@
   {
     "id": "F1-burn",
     "field": "subject",
-    "source": "FONTAINEBLEAU",
-    "text": "FONTAINEBLEAU",
+    "source": "Fontainebleau",
+    "text": "Fontainebleau",
     "note": "reel forest-prologue, beat 1/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "e89f9f6e6709"
+    "rev": "f26d0e90a3bd"
   },
   {
     "id": "F1-series",
@@ -83,17 +83,17 @@
     "id": "F1-series",
     "field": "text",
     "source": "But it's not the first one. Since May, the forest office has found fire after fire. A lot of them are criminal.",
-    "text": "Ma non è il primo. Da maggio, l’ufficio forestale ha trovato un incendio dopo l’altro. Molti di essi sono dolosi.",
+    "text": "Ma non è il primo. Da maggio, l’ufficio forestale ha trovato un incendio dopo l’altro. Molti sono dolosi.",
     "note": "reel forest-prologue, beat 2/5 · the line itself · speaker Detective Reyes",
     "rev": "2821d2d814a1"
   },
   {
     "id": "F1-series",
     "field": "subject",
-    "source": "FONTAINEBLEAU",
-    "text": "FONTAINEBLEAU",
+    "source": "Fontainebleau",
+    "text": "Fontainebleau",
     "note": "reel forest-prologue, beat 2/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "e89f9f6e6709"
+    "rev": "f26d0e90a3bd"
   },
   {
     "id": "F1-cells",
@@ -107,17 +107,17 @@
     "id": "F1-cells",
     "field": "text",
     "source": "On this map, you can see which squares of the forest burnt.",
-    "text": "Su questa mappa puoi vedere quali quadranti della foresta hanno bruciato.",
+    "text": "Su questa mappa puoi vedere quali quadranti della foresta sono bruciati.",
     "note": "reel forest-prologue, beat 3/5 · the line itself · speaker Detective Reyes",
     "rev": "32f26f3c3067"
   },
   {
     "id": "F1-cells",
     "field": "subject",
-    "source": "FONTAINEBLEAU",
-    "text": "FONTAINEBLEAU",
+    "source": "Fontainebleau",
+    "text": "Fontainebleau",
     "note": "reel forest-prologue, beat 3/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "e89f9f6e6709"
+    "rev": "f26d0e90a3bd"
   },
   {
     "id": "F1-plates",
@@ -138,10 +138,10 @@
   {
     "id": "F1-plates",
     "field": "subject",
-    "source": "THE CAR PARKS",
-    "text": "I PARCHEGGI",
+    "source": "The car parks",
+    "text": "I parcheggi",
     "note": "reel forest-prologue, beat 4/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "971af6aa8a3b"
+    "rev": "3954f3d85872"
   },
   {
     "id": "F1-end",
@@ -162,9 +162,9 @@
   {
     "id": "F1-end",
     "field": "subject",
-    "source": "THE CAR PARKS",
-    "text": "I PARCHEGGI",
+    "source": "The car parks",
+    "text": "I parcheggi",
     "note": "reel forest-prologue, beat 5/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "971af6aa8a3b"
+    "rev": "3954f3d85872"
   }
 ]

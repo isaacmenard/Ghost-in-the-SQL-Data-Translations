@@ -139,7 +139,7 @@
     "id": "steps[link-the-two]",
     "field": "instructions",
     "source": "Did you notice? Both tables, `dispatch_log` and `line_register`, use the same information: the line's name. For professional numbers, some also use `hours` to describe when the line is enabled.",
-    "text": "Reparou? As duas tabelas, `dispatch_log` e `line_register`, usam a mesma informação: o nome da linha. Nos números comerciais, algumas também usam `hours` para dizer quando a linha está ativa.",
+    "text": "Reparou? As duas tabelas, `dispatch_log` e `line_register`, usam a mesma informação: o nome da linha. Nos números comerciais, alguns também usam `hours` para dizer quando a linha está ativa.",
     "note": "dossier \"JOIN\" · checkpoint 2/3 \"Join the *Two*\" — instructions",
     "rev": "0978a9f78c6e"
   },
@@ -202,10 +202,10 @@
   {
     "id": "steps[which-room]",
     "field": "afterText",
-    "source": "Congrats, you found it! The `Lodge`. Now let's ask the school who went into that room.",
-    "text": "Parabéns, você achou! A sala do zelador (`Lodge`). Agora vamos perguntar à escola quem entrou nessa sala.",
+    "source": "The `Lodge`. Now let's ask the school who went into that room.",
+    "text": "A sala do zelador (`Lodge`). Agora vamos perguntar à escola quem entrou nessa sala.",
     "note": "dossier \"JOIN\" · checkpoint 3/3 \"Which *Room*\" — afterText",
-    "rev": "fc94f421f313"
+    "rev": "442fad8737fb"
   },
   {
     "id": "steps[which-room]",
@@ -218,17 +218,17 @@
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "Flames at 21:12 → `dispatch_log` → one school fire call before it: 20:58, `LINE 4417`.",
-    "text": "Chamas às 21:12 → `dispatch_log` → uma chamada sobre o incêndio da escola antes delas: 20:58, `LINE 4417`.",
+    "source": "The witness reported the flames at 21:12. In `dispatch_log`, 1 call about this fire came earlier: at 20:58, from `LINE 4417`.",
+    "text": "A testemunha avisou das chamas às 21:12. Em `dispatch_log`, 1 chamada sobre este incêndio chegou antes: às 20:58, de `LINE 4417`.",
     "note": "dossier \"JOIN\" · the cleared sheet's chain, step 1/2 — text",
-    "rev": "d2913b0af757"
+    "rev": "17a222c08a6c"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "20:58 is between 18:00 and 22:00 → `line_register` → `Lodge`.",
-    "text": "20:58 fica entre 18:00 e 22:00 → `line_register` → a sala do zelador (`Lodge`).",
+    "source": "20:58 is between 18:00 and 22:00. In `line_register`, `LINE 4417` is in the `Lodge` at those hours.",
+    "text": "20:58 fica entre 18:00 e 22:00. Em `line_register`, `LINE 4417` fica na sala do zelador (`Lodge`) nesse horário.",
     "note": "dossier \"JOIN\" · the cleared sheet's chain, step 2/2 — text",
-    "rev": "3372158b8835"
+    "rev": "59d42e12c4bb"
   }
 ]

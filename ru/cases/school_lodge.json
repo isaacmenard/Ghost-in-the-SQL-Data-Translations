@@ -51,7 +51,7 @@
     "id": "newsletter",
     "field": "headline",
     "source": "School Fire Call Came From the School's Own Lodge",
-    "text": "Звонок о пожаре поступил из собственной сторожки школы",
+    "text": "Звонок о пожаре поступил из школьной сторожки",
     "note": "dossier \"ORDER BY\" · the gazette's headline",
     "rev": "1262701a34af"
   },
@@ -83,7 +83,7 @@
     "id": "csvFiles[keycard_log]",
     "field": "description",
     "source": "College Jean Moulin's own badge log: every badge, every door, on Monday 13 and Tuesday 14 October, up to the night of the fire. Doors: `Main Gate`, `Lodge`, `Science Wing`, `Library`, `Gym`, `Staff Room`, `Boiler Room`.",
-    "text": "Собственный журнал пропусков College Jean Moulin: каждый пропуск, каждая дверь, в понедельник 13 и во вторник 14 октября, вплоть до ночи пожара. Двери: главный вход (`Main Gate`), сторожка (`Lodge`), научное крыло (`Science Wing`), библиотека (`Library`), спортзал (`Gym`), учительская (`Staff Room`), котельная (`Boiler Room`).",
+    "text": "Собственный журнал пропусков College Jean Moulin: каждый пропуск, каждая дверь, в понедельник, 13 октября, и во вторник, 14 октября, вплоть до ночи пожара. Двери: главный вход (`Main Gate`), сторожка (`Lodge`), научное крыло (`Science Wing`), библиотека (`Library`), спортзал (`Gym`), учительская (`Staff Room`), котельная (`Boiler Room`).",
     "note": "dossier \"ORDER BY\" · the `keycard_log` table — description",
     "rev": "c86c1e8a3e9e"
   },
@@ -107,7 +107,7 @@
     "id": "steps[last-out]",
     "field": "expectedResult",
     "source": "At 20:58 the school is supposed to be closed; only a few employees should still be inside. Let's try to find the last person who left the school. On `2025-10-14`, through the `Main Gate`, use `ORDER BY at_time DESC` to order rows from last to first. Use `LIMIT 1` to return only the first row of the table.",
-    "text": "В 20:58 школа должна быть закрыта, внутри должны были оставаться лишь несколько сотрудников. Попробуем найти, кто вышел из школы последним. Возьми `2025-10-14` и главный вход (`Main Gate`). Используй `ORDER BY at_time DESC`, чтобы упорядочить строки от последней к первой. `ORDER BY` значит «упорядочить по», `DESC` значит «по убыванию». Используй `LIMIT 1`, чтобы вывести только первую строку таблицы. `LIMIT` значит «ограничить».",
+    "text": "В 20:58 школа должна быть закрыта, внутри должны оставаться лишь несколько сотрудников. Попробуем найти, кто вышел из школы последним. Возьми `2025-10-14` и главный вход (`Main Gate`). Используй `ORDER BY at_time DESC`, чтобы упорядочить строки от последней к первой. `ORDER BY` значит «упорядочить по», `DESC` значит «по убыванию». Используй `LIMIT 1`, чтобы вывести только первую строку таблицы. `LIMIT` значит «ограничить».",
     "note": "dossier \"ORDER BY\" · checkpoint 1/3 \"The *Last* Out\" — expectedResult",
     "rev": "38121548359f"
   },
@@ -210,10 +210,10 @@
   {
     "id": "steps[the-statement]",
     "field": "afterText",
-    "source": "He said the `Gym` and the `Science Wing`, but he went to the `Boiler Room` at 20:35. We were right, he lied. Let's bring him back to the station. Good job!",
-    "text": "Он назвал спортзал (`Gym`) и научное крыло (`Science Wing`), но в 20:35 зашёл в котельную (`Boiler Room`). Мы были правы, он солгал. Доставим его обратно в участок. Отличная работа!",
+    "source": "He said the `Gym` and the `Science Wing`, but he went to the `Boiler Room` at 20:35. We were right, he lied. Let's bring him back to the station.",
+    "text": "Он назвал спортзал (`Gym`) и научное крыло (`Science Wing`), но в 20:35 зашёл в котельную (`Boiler Room`). Мы были правы, он солгал. Доставим его обратно в участок.",
     "note": "dossier \"ORDER BY\" · checkpoint 3/3 \"His *Statement*\" — afterText",
-    "rev": "ad0fc8335802"
+    "rev": "5156be490fca"
   },
   {
     "id": "steps[the-statement]",
@@ -226,33 +226,33 @@
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "Flames at 21:12 → `dispatch_log` → 20:58, `LINE 4417`.",
-    "text": "Пламя в 21:12 → `dispatch_log` → 20:58, `LINE 4417`.",
+    "source": "The witness reported the flames at 21:12. In `dispatch_log`, 1 call about this fire came earlier: at 20:58, from `LINE 4417`.",
+    "text": "Свидетель сообщил о пламени в 21:12. В `dispatch_log` 1 звонок об этом пожаре поступил раньше: в 20:58, с `LINE 4417`.",
     "note": "dossier \"ORDER BY\" · the cleared sheet's chain, step 1/4 — text",
-    "rev": "ccece4311896"
+    "rev": "17a222c08a6c"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "20:58 is between 18:00 and 22:00 → `line_register` → then `LINE 4417` is in the `Lodge`.",
-    "text": "20:58 между 18:00 и 22:00 → `line_register` → значит, `LINE 4417` в сторожке (`Lodge`).",
+    "source": "20:58 is between 18:00 and 22:00. In `line_register`, `LINE 4417` is in the `Lodge` at those hours.",
+    "text": "20:58 приходится на время между 18:00 и 22:00. По `line_register` в эти часы `LINE 4417` находится в сторожке (`Lodge`).",
     "note": "dossier \"ORDER BY\" · the cleared sheet's chain, step 2/4 — text",
-    "rev": "9aff61b4b51e"
+    "rev": "59d42e12c4bb"
   },
   {
     "id": "explanation[step-3]",
     "field": "text",
-    "source": "The last swipe at the `Lodge` door before 20:58 → `keycard_log` → Victor Pell, 20:44.",
-    "text": "Последняя отметка пропуска на двери сторожки (`Lodge`) до 20:58 → `keycard_log` → Victor Pell, 20:44.",
+    "source": "In `keycard_log`, the last swipe at the `Lodge` door before 20:58 is Victor Pell's, at 20:44.",
+    "text": "В `keycard_log` последняя отметка пропуска на двери сторожки (`Lodge`) до 20:58 принадлежит Victor Pell, в 20:44.",
     "note": "dossier \"ORDER BY\" · the cleared sheet's chain, step 3/4 — text",
-    "rev": "79b0e6af473f"
+    "rev": "9065d4236a50"
   },
   {
     "id": "explanation[step-4]",
     "field": "text",
-    "source": "Victor Pell lied: he went to the `Boiler Room`, where the white spirit is kept → `keycard_log` → Victor Pell, `Boiler Room`, 20:35.",
-    "text": "Victor Pell солгал: он ходил в котельную (`Boiler Room`), где хранится уайт-спирит → `keycard_log` → Victor Pell, `Boiler Room`, 20:35.",
+    "source": "Victor Pell lied. The white spirit is kept in the `Boiler Room`. In `keycard_log`, he went in there at 20:35.",
+    "text": "Victor Pell солгал. Уайт-спирит хранится в котельной (`Boiler Room`). Судя по `keycard_log`, он вошёл туда в 20:35.",
     "note": "dossier \"ORDER BY\" · the cleared sheet's chain, step 4/4 — text",
-    "rev": "15d061871080"
+    "rev": "283359dc187b"
   }
 ]

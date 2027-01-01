@@ -35,7 +35,7 @@
     "id": "C4-pan",
     "field": "goal",
     "source": "Try to move and look around the board.",
-    "text": "Попробуй перемещаться по доске и осмотреться.",
+    "text": "Попробуй подвигать доску и осмотреться.",
     "note": "lesson board-tour, beat 4/11 · difficulty 3",
     "rev": "b228ff4a9497"
   },
@@ -59,7 +59,7 @@
     "id": "C5-zoom",
     "field": "coach",
     "source": "To zoom in and out, hold `Ctrl` and scroll. On a trackpad, pinch.",
-    "text": "Чтобы приблизить или отдалить, зажми `Ctrl` и прокручивай. На трекпаде своди и разводи пальцы.",
+    "text": "Чтобы приблизить или отдалить, зажми `Ctrl` и крути колёсико. На тачпаде своди и разводи пальцы.",
     "note": "lesson board-tour, beat 5/11 · difficulty 2 · goal: Zoom in and out.",
     "rev": "bbcfba0c75dd"
   },
@@ -75,7 +75,7 @@
     "id": "C7-brief",
     "field": "goal",
     "source": "Here is the briefing, same as before.",
-    "text": "Вот инструктаж, как и раньше.",
+    "text": "Вот сводка по делу, как и раньше.",
     "note": "lesson board-tour, beat 7/11",
     "rev": "6be1d1cb5014"
   },

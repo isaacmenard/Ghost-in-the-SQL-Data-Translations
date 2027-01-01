@@ -10,10 +10,10 @@
   {
     "id": "",
     "field": "subject",
-    "source": "WHAT HAPPENED",
+    "source": "What happened",
     "text": "事發經過",
     "note": "reel school-prologue · the line beside the chapter head · chapter: Chapter One",
-    "rev": "1e3455c3f4b8"
+    "rev": "483bd49023ae"
   },
   {
     "id": "table",
@@ -43,17 +43,17 @@
     "id": "S1-fire",
     "field": "text",
     "source": "On 14 October, the science wing of College Jean Moulin burned. We're almost sure it was criminal.",
-    "text": "10月14日，College Jean Moulin的理科大樓起火。我們幾乎能確定這是犯罪行為。",
+    "text": "10月14日，College Jean Moulin的理科大樓起火。我們幾乎能確定是人為縱火。",
     "note": "reel school-prologue, beat 1/4 · the line itself · speaker Detective Reyes",
     "rev": "ea56d4fbf212"
   },
   {
     "id": "S1-fire",
     "field": "subject",
-    "source": "WHAT HAPPENED",
+    "source": "What happened",
     "text": "事發經過",
     "note": "reel school-prologue, beat 1/4 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "1e3455c3f4b8"
+    "rev": "483bd49023ae"
   },
   {
     "id": "S1-unit",
@@ -67,17 +67,17 @@
     "id": "S1-unit",
     "field": "text",
     "source": "We are the Paris detective team at La Défense. That's why we got this case.",
-    "text": "我們是La Défense的巴黎警探團隊。這就是為什麼我們接到了這個案件。",
+    "text": "我們是La Défense的巴黎警探團隊。所以這個案件歸我們辦。",
     "note": "reel school-prologue, beat 2/4 · the line itself · speaker Detective Reyes",
     "rev": "a8a37da8ff94"
   },
   {
     "id": "S1-unit",
     "field": "subject",
-    "source": "WHAT HAPPENED",
+    "source": "What happened",
     "text": "事發經過",
     "note": "reel school-prologue, beat 2/4 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "1e3455c3f4b8"
+    "rev": "483bd49023ae"
   },
   {
     "id": "S1-room",
@@ -91,17 +91,17 @@
     "id": "S1-room",
     "field": "text",
     "source": "Every time someone calls for an emergency, a row is created in that table. I managed to get a whole year.",
-    "text": "每次有人因緊急情況打電話，那張表就會建立一列。我設法拿到了整整一年的份。",
+    "text": "每次有人打緊急電話，那張表就多一列。我弄到了整整一年的紀錄。",
     "note": "reel school-prologue, beat 3/4 · the line itself · speaker Detective Reyes",
     "rev": "8ed1533aba2e"
   },
   {
     "id": "S1-room",
     "field": "subject",
-    "source": "WHAT HAPPENED",
+    "source": "What happened",
     "text": "事發經過",
     "note": "reel school-prologue, beat 3/4 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "1e3455c3f4b8"
+    "rev": "483bd49023ae"
   },
   {
     "id": "S1-handoff",
@@ -122,9 +122,9 @@
   {
     "id": "S1-handoff",
     "field": "subject",
-    "source": "WHAT TO DO NEXT",
+    "source": "What to do next",
     "text": "下一步",
     "note": "reel school-prologue, beat 4/4 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "9cdf97745e26"
+    "rev": "6164ad73de30"
   }
 ]

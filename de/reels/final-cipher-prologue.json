@@ -10,10 +10,10 @@
   {
     "id": "",
     "field": "subject",
-    "source": "LA SANTE",
-    "text": "LA SANTÉ",
+    "source": "La Sante",
+    "text": "La Santé",
     "note": "reel final-cipher-prologue · the line beside the chapter head · chapter: Standalone",
-    "rev": "6d4fc7829b13"
+    "rev": "1166e675e989"
   },
   {
     "id": "table",
@@ -43,17 +43,17 @@
     "id": "F1-prison",
     "field": "text",
     "source": "In \"La Sante\" prison, we got news about the 3 men who robbed the banks. They have been there since 5 December. They won't talk, unfortunately.",
-    "text": "Im Gefängnis „La Santé“ haben wir Neuigkeiten über die 3 Männer bekommen, die die Banken überfallen haben. Sie sind seit dem 5. Dezember dort. Sie reden leider nicht.",
+    "text": "Aus dem Gefängnis „La Santé“ gibt es Neuigkeiten über die 3 Männer, die die Banken überfallen haben. Sie sind seit dem 5. Dezember dort. Sie reden leider nicht.",
     "note": "reel final-cipher-prologue, beat 1/7 · the line itself · speaker Detective Reyes",
     "rev": "3ca05c91ac03"
   },
   {
     "id": "F1-prison",
     "field": "subject",
-    "source": "LA SANTE",
-    "text": "LA SANTÉ",
+    "source": "La Sante",
+    "text": "La Santé",
     "note": "reel final-cipher-prologue, beat 1/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "6d4fc7829b13"
+    "rev": "1166e675e989"
   },
   {
     "id": "F1-phone",
@@ -74,10 +74,10 @@
   {
     "id": "F1-phone",
     "field": "subject",
-    "source": "THE CELL",
-    "text": "DIE ZELLE",
+    "source": "The cell",
+    "text": "Die Zelle",
     "note": "reel final-cipher-prologue, beat 2/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "c2176dcc201d"
+    "rev": "079d5ddc8d8d"
   },
   {
     "id": "F1-left",
@@ -98,10 +98,10 @@
   {
     "id": "F1-left",
     "field": "subject",
-    "source": "THE CELL",
-    "text": "DIE ZELLE",
+    "source": "The cell",
+    "text": "Die Zelle",
     "note": "reel final-cipher-prologue, beat 3/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "c2176dcc201d"
+    "rev": "079d5ddc8d8d"
   },
   {
     "id": "F1-leak",
@@ -122,10 +122,10 @@
   {
     "id": "F1-leak",
     "field": "subject",
-    "source": "THE CELL",
-    "text": "DIE ZELLE",
+    "source": "The cell",
+    "text": "Die Zelle",
     "note": "reel final-cipher-prologue, beat 4/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "c2176dcc201d"
+    "rev": "079d5ddc8d8d"
   },
   {
     "id": "F1-k",
@@ -139,17 +139,17 @@
     "id": "F1-k",
     "field": "text",
     "source": "The prison guards have already noticed that they mostly talk to one person.",
-    "text": "Die Gefängniswärter haben bereits bemerkt, dass sie größtenteils mit einer Person sprechen.",
+    "text": "Die Gefängniswärter haben bereits bemerkt, dass sie hauptsächlich mit einer Person sprechen.",
     "note": "reel final-cipher-prologue, beat 5/7 · the line itself · speaker Detective Reyes",
     "rev": "4eecf143d359"
   },
   {
     "id": "F1-k",
     "field": "subject",
-    "source": "THE CELL",
-    "text": "DIE ZELLE",
+    "source": "The cell",
+    "text": "Die Zelle",
     "note": "reel final-cipher-prologue, beat 5/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "c2176dcc201d"
+    "rev": "079d5ddc8d8d"
   },
   {
     "id": "F1-map",
@@ -170,10 +170,10 @@
   {
     "id": "F1-map",
     "field": "subject",
-    "source": "THE CELL",
-    "text": "DIE ZELLE",
+    "source": "The cell",
+    "text": "Die Zelle",
     "note": "reel final-cipher-prologue, beat 6/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "c2176dcc201d"
+    "rev": "079d5ddc8d8d"
   },
   {
     "id": "F1-order",
@@ -194,9 +194,9 @@
   {
     "id": "F1-order",
     "field": "subject",
-    "source": "THE CELL",
-    "text": "DIE ZELLE",
+    "source": "The cell",
+    "text": "Die Zelle",
     "note": "reel final-cipher-prologue, beat 7/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "c2176dcc201d"
+    "rev": "079d5ddc8d8d"
   }
 ]

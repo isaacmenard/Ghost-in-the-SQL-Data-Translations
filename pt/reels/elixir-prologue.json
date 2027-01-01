@@ -10,10 +10,10 @@
   {
     "id": "",
     "field": "subject",
-    "source": "HER GREENHOUSES, AUTEUIL",
-    "text": "AS ESTUFAS DELA, AUTEUIL",
+    "source": "Her greenhouses, Auteuil",
+    "text": "As estufas dela, Auteuil",
     "note": "reel elixir-prologue · the line beside the chapter head · chapter: Standalone",
-    "rev": "76c6b77108bc"
+    "rev": "bba529dc6cb0"
   },
   {
     "id": "table",
@@ -50,10 +50,10 @@
   {
     "id": "E1-fire",
     "field": "subject",
-    "source": "HER GREENHOUSES, AUTEUIL",
-    "text": "AS ESTUFAS DELA, AUTEUIL",
+    "source": "Her greenhouses, Auteuil",
+    "text": "As estufas dela, Auteuil",
     "note": "reel elixir-prologue, beat 1/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "76c6b77108bc"
+    "rev": "bba529dc6cb0"
   },
   {
     "id": "E1-died",
@@ -74,10 +74,10 @@
   {
     "id": "E1-died",
     "field": "subject",
-    "source": "HER GREENHOUSES, AUTEUIL",
-    "text": "AS ESTUFAS DELA, AUTEUIL",
+    "source": "Her greenhouses, Auteuil",
+    "text": "As estufas dela, Auteuil",
     "note": "reel elixir-prologue, beat 2/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "76c6b77108bc"
+    "rev": "bba529dc6cb0"
   },
   {
     "id": "E1-elixir",
@@ -98,10 +98,10 @@
   {
     "id": "E1-elixir",
     "field": "subject",
-    "source": "HER GREENHOUSES, AUTEUIL",
-    "text": "AS ESTUFAS DELA, AUTEUIL",
+    "source": "Her greenhouses, Auteuil",
+    "text": "As estufas dela, Auteuil",
     "note": "reel elixir-prologue, beat 3/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "76c6b77108bc"
+    "rev": "bba529dc6cb0"
   },
   {
     "id": "E1-mix",
@@ -122,10 +122,10 @@
   {
     "id": "E1-mix",
     "field": "subject",
-    "source": "HER GREENHOUSES, AUTEUIL",
-    "text": "AS ESTUFAS DELA, AUTEUIL",
+    "source": "Her greenhouses, Auteuil",
+    "text": "As estufas dela, Auteuil",
     "note": "reel elixir-prologue, beat 4/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "76c6b77108bc"
+    "rev": "bba529dc6cb0"
   },
   {
     "id": "E1-lost",
@@ -146,10 +146,10 @@
   {
     "id": "E1-lost",
     "field": "subject",
-    "source": "HER GREENHOUSES, AUTEUIL",
-    "text": "AS ESTUFAS DELA, AUTEUIL",
+    "source": "Her greenhouses, Auteuil",
+    "text": "As estufas dela, Auteuil",
     "note": "reel elixir-prologue, beat 5/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "76c6b77108bc"
+    "rev": "bba529dc6cb0"
   },
   {
     "id": "E1-left",
@@ -163,17 +163,17 @@
     "id": "E1-left",
     "field": "text",
     "source": "But scientists weren't able to find how she made it. They found only one intact bottle and some documents. A lab tested the bottle and got some indications of how the Elixir was made.",
-    "text": "Mas os cientistas não conseguiram descobrir como ela o fez. Eles só acharam um frasco intacto e alguns documentos. Um laboratório testou o frasco e conseguiu algumas indicações de como o Elixir era feito.",
+    "text": "Mas os cientistas não conseguiram descobrir como ela o fez. Eles só acharam um frasco intacto e alguns documentos. Um laboratório testou o frasco e conseguiu algumas pistas de como o Elixir era feito.",
     "note": "reel elixir-prologue, beat 6/8 · the line itself · speaker Detective Reyes",
     "rev": "ca9cdaff784e"
   },
   {
     "id": "E1-left",
     "field": "subject",
-    "source": "HER GREENHOUSES, AUTEUIL",
-    "text": "AS ESTUFAS DELA, AUTEUIL",
+    "source": "Her greenhouses, Auteuil",
+    "text": "As estufas dela, Auteuil",
     "note": "reel elixir-prologue, beat 6/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "76c6b77108bc"
+    "rev": "bba529dc6cb0"
   },
   {
     "id": "E1-table",
@@ -186,18 +186,18 @@
   {
     "id": "E1-table",
     "field": "text",
-    "source": "Also, her foundation sent us every flower she tested, in the `flowers` database.",
-    "text": "A fundação dela também nos mandou todas as flores que ela testou, no banco de dados `flowers`.",
+    "source": "Also, her foundation sent us every flower she tested, in the `flowers` table.",
+    "text": "A fundação dela também nos mandou todas as flores que ela testou, na tabela `flowers`.",
     "note": "reel elixir-prologue, beat 7/8 · the line itself · speaker Detective Reyes",
-    "rev": "1a8ee6f6b357"
+    "rev": "b8b3e3807c84"
   },
   {
     "id": "E1-table",
     "field": "subject",
-    "source": "HER FLOWERS",
-    "text": "AS FLORES DELA",
+    "source": "Her flowers",
+    "text": "As flores dela",
     "note": "reel elixir-prologue, beat 7/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "6e1d76854ea8"
+    "rev": "a3caeb9319d6"
   },
   {
     "id": "E1-order",
@@ -218,9 +218,9 @@
   {
     "id": "E1-order",
     "field": "subject",
-    "source": "HER FLOWERS",
-    "text": "AS FLORES DELA",
+    "source": "Her flowers",
+    "text": "As flores dela",
     "note": "reel elixir-prologue, beat 8/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "6e1d76854ea8"
+    "rev": "a3caeb9319d6"
   }
 ]

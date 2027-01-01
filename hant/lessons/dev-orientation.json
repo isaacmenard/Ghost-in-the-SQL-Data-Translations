@@ -35,7 +35,7 @@
     "id": "V2-editor",
     "field": "coach",
     "source": "This is where you will write SQL.",
-    "text": "這是你將要寫SQL的地方。",
+    "text": "SQL就寫在這裡。",
     "note": "lesson dev-orientation, beat 2/5 · goal: Write inside the query desk.",
     "rev": "f3ffa31aeb2d"
   },
@@ -43,7 +43,7 @@
     "id": "V3-run",
     "field": "goal",
     "source": "Run to execute your code.",
-    "text": "執行以執行你的程式碼。",
+    "text": "點「執行」，跑你寫的SQL。",
     "note": "lesson dev-orientation, beat 3/5 · difficulty 1",
     "rev": "18f7bed83951"
   },
@@ -51,7 +51,7 @@
     "id": "V3-run",
     "field": "coach",
     "source": "Press the Run button to test your code.",
-    "text": "按「執行」按鈕測試你的程式碼。",
+    "text": "點「執行」按鈕，測試你寫的SQL。",
     "note": "lesson dev-orientation, beat 3/5 · difficulty 1 · goal: Run to execute your code.",
     "rev": "3955d3cf9102"
   },
@@ -59,7 +59,7 @@
     "id": "V4-verify",
     "field": "goal",
     "source": "Verify to validate the step.",
-    "text": "核實以確認這一步。",
+    "text": "點「核實」，確認這一步。",
     "note": "lesson dev-orientation, beat 4/5 · difficulty 1",
     "rev": "4822ce05ac5a"
   },
@@ -67,7 +67,7 @@
     "id": "V4-verify",
     "field": "coach",
     "source": "Verify allows you to let me check your work and validate it.",
-    "text": "「核實」讓你可以讓我檢查你的工作並確認它。",
+    "text": "點「核實」，我就會檢查你寫的查詢。",
     "note": "lesson dev-orientation, beat 4/5 · difficulty 1 · goal: Verify to validate the step.",
     "rev": "c1ebea895bf3"
   },
@@ -83,7 +83,7 @@
     "id": "V5-card",
     "field": "coach",
     "source": "This card will help you with SQL. Don't hesitate to read what's inside.",
-    "text": "這張卡能幫你寫SQL。讀裡面的內容。",
+    "text": "這張卡能幫你寫SQL。看看裡面的內容。",
     "note": "lesson dev-orientation, beat 5/5 · goal: This card lists every clause.",
     "rev": "dc5610145b8f"
   }

@@ -10,10 +10,10 @@
   {
     "id": "",
     "field": "subject",
-    "source": "HER GREENHOUSES, AUTEUIL",
-    "text": "IHRE GEWÄCHSHÄUSER, AUTEUIL",
+    "source": "Her greenhouses, Auteuil",
+    "text": "Ihre Gewächshäuser, Auteuil",
     "note": "reel elixir-prologue · the line beside the chapter head · chapter: Standalone",
-    "rev": "76c6b77108bc"
+    "rev": "bba529dc6cb0"
   },
   {
     "id": "table",
@@ -50,10 +50,10 @@
   {
     "id": "E1-fire",
     "field": "subject",
-    "source": "HER GREENHOUSES, AUTEUIL",
-    "text": "IHRE GEWÄCHSHÄUSER, AUTEUIL",
+    "source": "Her greenhouses, Auteuil",
+    "text": "Ihre Gewächshäuser, Auteuil",
     "note": "reel elixir-prologue, beat 1/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "76c6b77108bc"
+    "rev": "bba529dc6cb0"
   },
   {
     "id": "E1-died",
@@ -74,10 +74,10 @@
   {
     "id": "E1-died",
     "field": "subject",
-    "source": "HER GREENHOUSES, AUTEUIL",
-    "text": "IHRE GEWÄCHSHÄUSER, AUTEUIL",
+    "source": "Her greenhouses, Auteuil",
+    "text": "Ihre Gewächshäuser, Auteuil",
     "note": "reel elixir-prologue, beat 2/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "76c6b77108bc"
+    "rev": "bba529dc6cb0"
   },
   {
     "id": "E1-elixir",
@@ -91,17 +91,17 @@
     "id": "E1-elixir",
     "field": "text",
     "source": "She worked on Elixir V, a promising medicine, but still in the prototyping phase.",
-    "text": "Sie arbeitete an Elixir V, einem vielversprechenden Medikament, aber noch in der Prototypphase.",
+    "text": "Sie arbeitete an Elixir V, einem vielversprechenden Medikament, das noch in der Erprobung steckte.",
     "note": "reel elixir-prologue, beat 3/8 · the line itself · speaker Detective Reyes",
     "rev": "c493a554cbeb"
   },
   {
     "id": "E1-elixir",
     "field": "subject",
-    "source": "HER GREENHOUSES, AUTEUIL",
-    "text": "IHRE GEWÄCHSHÄUSER, AUTEUIL",
+    "source": "Her greenhouses, Auteuil",
+    "text": "Ihre Gewächshäuser, Auteuil",
     "note": "reel elixir-prologue, beat 3/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "76c6b77108bc"
+    "rev": "bba529dc6cb0"
   },
   {
     "id": "E1-mix",
@@ -122,10 +122,10 @@
   {
     "id": "E1-mix",
     "field": "subject",
-    "source": "HER GREENHOUSES, AUTEUIL",
-    "text": "IHRE GEWÄCHSHÄUSER, AUTEUIL",
+    "source": "Her greenhouses, Auteuil",
+    "text": "Ihre Gewächshäuser, Auteuil",
     "note": "reel elixir-prologue, beat 4/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "76c6b77108bc"
+    "rev": "bba529dc6cb0"
   },
   {
     "id": "E1-lost",
@@ -146,10 +146,10 @@
   {
     "id": "E1-lost",
     "field": "subject",
-    "source": "HER GREENHOUSES, AUTEUIL",
-    "text": "IHRE GEWÄCHSHÄUSER, AUTEUIL",
+    "source": "Her greenhouses, Auteuil",
+    "text": "Ihre Gewächshäuser, Auteuil",
     "note": "reel elixir-prologue, beat 5/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "76c6b77108bc"
+    "rev": "bba529dc6cb0"
   },
   {
     "id": "E1-left",
@@ -163,17 +163,17 @@
     "id": "E1-left",
     "field": "text",
     "source": "But scientists weren't able to find how she made it. They found only one intact bottle and some documents. A lab tested the bottle and got some indications of how the Elixir was made.",
-    "text": "Aber Wissenschaftler konnten nicht herausfinden, wie sie es hergestellt hat. Sie fanden nur eine intakte Flasche und ein paar Dokumente. Ein Labor hat die Flasche getestet und einige Hinweise darauf bekommen, wie das Elixir hergestellt wurde.",
+    "text": "Aber Wissenschaftler konnten nicht herausfinden, wie sie es hergestellt hat. Sie fanden nur eine intakte Flasche und ein paar Dokumente. Ein Labor hat die Flasche getestet und einige Hinweise darauf bekommen, wie das Elixier hergestellt wurde.",
     "note": "reel elixir-prologue, beat 6/8 · the line itself · speaker Detective Reyes",
     "rev": "ca9cdaff784e"
   },
   {
     "id": "E1-left",
     "field": "subject",
-    "source": "HER GREENHOUSES, AUTEUIL",
-    "text": "IHRE GEWÄCHSHÄUSER, AUTEUIL",
+    "source": "Her greenhouses, Auteuil",
+    "text": "Ihre Gewächshäuser, Auteuil",
     "note": "reel elixir-prologue, beat 6/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "76c6b77108bc"
+    "rev": "bba529dc6cb0"
   },
   {
     "id": "E1-table",
@@ -186,18 +186,18 @@
   {
     "id": "E1-table",
     "field": "text",
-    "source": "Also, her foundation sent us every flower she tested, in the `flowers` database.",
-    "text": "Außerdem hat ihre Stiftung uns jede Blume geschickt, die sie getestet hat, in der Datenbank `flowers`.",
+    "source": "Also, her foundation sent us every flower she tested, in the `flowers` table.",
+    "text": "Außerdem hat uns ihre Stiftung die Tabelle `flowers` geschickt, mit jeder Blume, die sie getestet hat.",
     "note": "reel elixir-prologue, beat 7/8 · the line itself · speaker Detective Reyes",
-    "rev": "1a8ee6f6b357"
+    "rev": "b8b3e3807c84"
   },
   {
     "id": "E1-table",
     "field": "subject",
-    "source": "HER FLOWERS",
-    "text": "IHRE BLUMEN",
+    "source": "Her flowers",
+    "text": "Ihre Blumen",
     "note": "reel elixir-prologue, beat 7/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "6e1d76854ea8"
+    "rev": "a3caeb9319d6"
   },
   {
     "id": "E1-order",
@@ -211,16 +211,16 @@
     "id": "E1-order",
     "field": "text",
     "source": "Find the 3 flowers she used to make the Elixir. Her work's too important to be lost.",
-    "text": "Finde die 3 Blumen, die sie verwendet hat, um das Elixir herzustellen. Ihre Arbeit ist zu wichtig, um verloren zu gehen.",
+    "text": "Finde die 3 Blumen, die sie verwendet hat, um das Elixier herzustellen. Ihre Arbeit ist zu wichtig, um verloren zu gehen.",
     "note": "reel elixir-prologue, beat 8/8 · the line itself · speaker Detective Reyes",
     "rev": "7e8311990864"
   },
   {
     "id": "E1-order",
     "field": "subject",
-    "source": "HER FLOWERS",
-    "text": "IHRE BLUMEN",
+    "source": "Her flowers",
+    "text": "Ihre Blumen",
     "note": "reel elixir-prologue, beat 8/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "6e1d76854ea8"
+    "rev": "a3caeb9319d6"
   }
 ]

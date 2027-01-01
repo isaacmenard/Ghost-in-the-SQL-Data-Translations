@@ -3,7 +3,7 @@
     "id": "",
     "field": "title",
     "source": "La Sante",
-    "text": "La Sante",
+    "text": "La Santé",
     "note": "dossier \"La Sante\" · the dossier's own title",
     "rev": "1166e675e989"
   },
@@ -27,7 +27,7 @@
     "id": "",
     "field": "pitchMarkdown",
     "source": "Before the tables: the 3 men in \"La Sante\" prison, and their telephone.\n\n1 minute, no typing. Reyes shows what the 3 men who robbed the banks write from prison.",
-    "text": "Prima delle tabelle: i 3 uomini nel carcere «La Sante» e il loro telefono.\n\n1 minuto, niente da digitare. Reyes mostra cosa scrivono dal carcere i 3 uomini che hanno rapinato le banche.",
+    "text": "Prima delle tabelle: i 3 uomini nel carcere de «La Santé» e il loro telefono.\n\n1 minuto, niente da digitare. Reyes mostra cosa scrivono dal carcere i 3 uomini che hanno rapinato le banche.",
     "note": "dossier \"La Sante\" · the dossier's own pitchMarkdown",
     "rev": "8dcc14388056"
   },
@@ -43,7 +43,7 @@
     "id": "newsletter",
     "field": "headline",
     "source": "La Sante",
-    "text": "La Sante",
+    "text": "La Santé",
     "note": "dossier \"La Sante\" · the gazette's headline",
     "rev": "1166e675e989"
   },

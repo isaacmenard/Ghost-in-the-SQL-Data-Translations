@@ -27,7 +27,7 @@
     "id": "",
     "field": "pitchMarkdown",
     "source": "Before the badge log: a crown gone from the `Reserve`. Then the table that recorded every badge.\n\n1 minute, no typing. Reyes names the crown, the hours and the door, and hands over the badge log.",
-    "text": "До журнала бейджей: корона пропала из запасника (`Reserve`). Затем таблица, которая фиксировала каждый бейдж.\n\n1 минута, без ввода. Рейес называет корону, время и дверь и передаёт журнал бейджей.",
+    "text": "До журнала пропусков: корона пропала из запасника (`Reserve`). Затем таблица, которая фиксировала каждый пропуск.\n\n1 минута, вводить ничего не нужно. Рейес называет корону, время и дверь и передаёт журнал пропусков.",
     "note": "dossier \"An Empty Case\" · the dossier's own pitchMarkdown",
     "rev": "0626dcb47578"
   },
@@ -35,7 +35,7 @@
     "id": "newsletter",
     "field": "date",
     "source": "NOVEMBER 19, 2026",
-    "text": "19 НОЯБРЯ 2026",
+    "text": "19 НОЯБРЯ 2026 ГОДА",
     "note": "dossier \"An Empty Case\" · the gazette's date",
     "rev": "001ce02fbaf1"
   },

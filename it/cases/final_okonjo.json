@@ -19,7 +19,7 @@
     "id": "",
     "field": "pitchMarkdown",
     "source": "Wednesday 16 December. Paris.\n\nThe van reached the Tribunal yesterday. K's false alarms went off, and the police were already inside the banks. The evening before each robbery, K had the crew's kit ready at a shop. Find who carried the kit. Then find who K is and why he is doing that.",
-    "text": "Mercoledì 16 dicembre. Parigi.\n\nIl furgone è arrivato al Tribunale ieri. I falsi allarmi di K sono scattati, e la polizia era già dentro le banche. La sera prima di ogni rapina, K faceva preparare il materiale della banda in un negozio. Trova chi ha portato il materiale. Poi trova chi è K e perché fa questo.",
+    "text": "Mercoledì 16 dicembre. Parigi.\n\nIl furgone è arrivato al Tribunale ieri. I falsi allarmi di K sono scattati, e la polizia era già dentro le banche. La sera prima di ogni rapina, K faceva preparare il kit della banda in un negozio. Trova chi ha portato il kit. Poi trova chi è K e perché lo fa.",
     "note": "dossier \"Who Is K?\" · the dossier's own pitchMarkdown",
     "rev": "e8fa8fce6f5d"
   },
@@ -27,7 +27,7 @@
     "id": "",
     "field": "rulesMarkdown",
     "source": "8 tables, 1 map and 1 telephone.\n\n`crew_messages` holds the crew's messages with K, already in plain text. `brikoko_sales` and `brikoko_cards` are the shop's sales and its loyalty cards.\n\n`metro_validations` holds the Navigo exits at 14 stations: the shop's, each claim's, and 4 more. `navigo_cards` says whose Navigo it is.\n\n`dele_phone_v4`, `leaked_key` and `fair_badges` are for later in the file. `fair_badges` is the badge log of the June fair.",
-    "text": "8 tabelle, 1 mappa e 1 telefono.\n\n`crew_messages` contiene i messaggi della banda con K, già in testo chiaro. `brikoko_sales` e `brikoko_cards` registrano le vendite del negozio e le sue carte fedeltà.\n\n`metro_validations` contiene le uscite Navigo in 14 stazioni: quella del negozio, quelle di ciascun sinistro e altre 4. `navigo_cards` indica a chi appartiene il Navigo.\n\n`dele_phone_v4`, `leaked_key` e `fair_badges` serviranno più avanti nel fascicolo. `fair_badges` è il registro dei badge della fiera di giugno.",
+    "text": "8 tabelle, 1 mappa e 1 telefono.\n\n`crew_messages` contiene i messaggi della banda con K, già in chiaro. `brikoko_sales` e `brikoko_cards` registrano le vendite del negozio e le sue carte fedeltà.\n\n`metro_validations` contiene le uscite Navigo in 14 stazioni: quella del negozio, quelle di ciascun sinistro e altre 4. `navigo_cards` indica a chi appartiene il Navigo.\n\n`dele_phone_v4`, `leaked_key` e `fair_badges` serviranno più avanti nel fascicolo. `fair_badges` è il registro dei badge della fiera di giugno.",
     "note": "dossier \"Who Is K?\" · the dossier's own rulesMarkdown",
     "rev": "5230cb04779b"
   },
@@ -43,7 +43,7 @@
     "id": "",
     "field": "verdictText",
     "source": "K is Dele Okonjo, and Bertrand Lacombe of Vigie pays him. Dele Okonjo also wants his brother's company to fail.",
-    "text": "K è Dele Okonjo, e Bertrand Lacombe di Vigie lo paga. Dele Okonjo vuole anche che la società del fratello fallisca.",
+    "text": "K è Dele Okonjo, e Bertrand Lacombe di Vigie lo paga. Dele Okonjo vuole anche che la compagnia del fratello fallisca.",
     "note": "dossier \"Who Is K?\" · the dossier's own verdictText",
     "rev": "5431252a20bc"
   },
@@ -83,7 +83,7 @@
     "id": "newsletter",
     "field": "editorialArticle",
     "source": "On Tuesday from 06:35, 3 banks raised an alarm. Police officers were already inside each of them. It was an impressive operation. The van reached the Tribunal at 06:50. Fortunately, nothing was damaged.\n\nThe man who planned it signs his messages with one letter: K.",
-    "text": "Martedì dalle 06:35, 3 banche hanno fatto scattare l’allarme. Gli agenti di polizia erano già all’interno di ognuna. È stata un’operazione notevole. Il furgone è arrivato al Tribunale alle 06:50. Fortunatamente, nulla è stato danneggiato.\n\nL’uomo che l'ha preparata firma i suoi messaggi con una sola lettera: K.",
+    "text": "Martedì dalle 06:35, 3 banche hanno fatto scattare l’allarme. Gli agenti di polizia erano già all’interno di ognuna. È stata un’operazione notevole. Il furgone è arrivato al Tribunale alle 06:50. Fortunatamente, nulla è stato danneggiato.\n\nL’uomo che l’ha preparata firma i suoi messaggi con una sola lettera: K.",
     "note": "dossier \"Who Is K?\" · the gazette's editorialArticle",
     "rev": "9b5a4936ca30"
   },
@@ -115,7 +115,7 @@
     "id": "documents[metro-1216-city]",
     "field": "contentMarkdown",
     "source": "In January, the City of Paris picks the insurer for all its buildings. Vigie Assurances is currently the favourite; indeed, Okonjo Insurance, hit by a year of claims, could go bankrupt!",
-    "text": "A gennaio, la Città di Parigi sceglie l’assicuratore per tutti i suoi edifici. Vigie Assurances è attualmente la favorita; in effetti, Okonjo Insurance, colpita da un anno di sinistri, potrebbe fallire!",
+    "text": "A gennaio il Comune di Parigi sceglie l’assicuratore per tutti i suoi edifici. Vigie Assurances è attualmente la favorita; Okonjo Insurance, colpita da un anno di sinistri, potrebbe fallire!",
     "note": "dossier \"Who Is K?\" · document `metro-1216-city` — contentMarkdown",
     "rev": "bcdecf638981"
   },
@@ -131,7 +131,7 @@
     "id": "documents[metro-1216-samuel]",
     "field": "contentMarkdown",
     "source": "Samuel Okonjo, head of Okonjo Insurance, spoke about it for the first time yesterday. \"7 banks, 2 fires, and a lot more this year. Somebody wants our company to fail.\"",
-    "text": "Samuel Okonjo, a capo di Okonjo Insurance, ne ha parlato ieri per la prima volta. «7 banche, 2 incendi, e molto altro quest’anno. Qualcuno vuole che la nostra società fallisca.»",
+    "text": "Samuel Okonjo, a capo di Okonjo Insurance, ne ha parlato ieri per la prima volta. «7 banche, 2 incendi e molto altro quest’anno. Qualcuno vuole che la nostra compagnia fallisca.»",
     "note": "dossier \"Who Is K?\" · document `metro-1216-samuel` — contentMarkdown",
     "rev": "7ba01acf6006"
   },
@@ -139,7 +139,7 @@
     "id": "documents[metro-1216-fair]",
     "field": "title",
     "source": "Paris Public Insurance Day: Next Week",
-    "text": "Giornata dell’assicurazione pubblica di Parigi: la prossima settimana",
+    "text": "Giornata delle assicurazioni pubbliche di Parigi: la prossima settimana",
     "note": "dossier \"Who Is K?\" · document `metro-1216-fair` — title",
     "rev": "fa9ca4a6ae59"
   },
@@ -147,7 +147,7 @@
     "id": "documents[metro-1216-fair]",
     "field": "contentMarkdown",
     "source": "On 22 and 23 December, the City's buyers meet the insurance companies at Porte de Versailles. Vigie Assurances comes with its 2 directors, Helene Marsac and Bertrand Lacombe.",
-    "text": "Il 22 e 23 dicembre i responsabili acquisti della Città incontrano le compagnie assicurative a Porte de Versailles. Vigie Assurances si presenta con i suoi 2 dirigenti, Helene Marsac e Bertrand Lacombe.",
+    "text": "Il 22 e 23 dicembre i responsabili acquisti del Comune incontrano le compagnie assicurative a Porte de Versailles. Vigie Assurances si presenta con i suoi 2 dirigenti, Helene Marsac e Bertrand Lacombe.",
     "note": "dossier \"Who Is K?\" · document `metro-1216-fair` — contentMarkdown",
     "rev": "305bf0e607bc"
   },
@@ -171,7 +171,7 @@
     "id": "documents[paris-map]",
     "field": "title",
     "source": "THE CREW'S MAP",
-    "text": "La mappa della banda",
+    "text": "LA MAPPA DELLA BANDA",
     "note": "dossier \"Who Is K?\" · document `paris-map` — title",
     "rev": "3543463c381b"
   },
@@ -187,7 +187,7 @@
     "id": "documents[okonjo-claims]",
     "field": "title",
     "source": "OKONJO INSURANCE: THE CLAIMS",
-    "text": "ASSICURAZIONI OKONJO: I SINISTRI",
+    "text": "OKONJO INSURANCE: I SINISTRI",
     "note": "dossier \"Who Is K?\" · document `okonjo-claims` — title",
     "rev": "20759bff5c3b"
   },
@@ -195,7 +195,7 @@
     "id": "documents[okonjo-claims]",
     "field": "contentMarkdown",
     "source": "**Every closed file where Okonjo Insurance is the insurer.** Beside each, the nearest metro station.\n\n| day | what | metro |\n| --- | --- | --- |\n| 14 October 2025 | College Jean Moulin, the fire | `Crimee` |\n| 5 June | Rivage Passy, robbed | `Passy` |\n| 10 July | Municipale Vaugirard, robbed | `Vaugirard` |\n| 7 August | Vernier Batignolles, robbed | `Rome` |\n| 11 September | Orme Lecourbe, robbed | `Sevres-Lecourbe` |\n| 9 October | Civique Auteuil, robbed | `Michel-Ange-Auteuil` |\n| 21 October | The Auteuil greenhouses, the fire | `Michel-Ange-Molitor` |\n| 6 November | Municipale Ternes, robbed | `Ternes` |\n| 28 November | The Grands Sapins forest, Fontainebleau, the fire | none |\n| 4 December | Civique Mozart, the attempt | `Jasmin` |",
-    "text": "**Ogni fascicolo chiuso in cui Okonjo Insurance è l’assicuratore.** Accanto a ciascuno, la stazione della metropolitana più vicina.\n\n| giorno | cosa | metro |\n| --- | --- | --- |\n| 14 ottobre 2025 | College Jean Moulin, l’incendio | `Crimee` |\n| 5 giugno | Rivage Passy, rapina | `Passy` |\n| 10 luglio | Municipale Vaugirard, rapina | `Vaugirard` |\n| 7 agosto | Vernier Batignolles, rapina | `Rome` |\n| 11 settembre | Orme Lecourbe, rapina | `Sevres-Lecourbe` |\n| 9 ottobre | Civique Auteuil, rapina | `Michel-Ange-Auteuil` |\n| 21 ottobre | Le serre di Auteuil, l’incendio | `Michel-Ange-Molitor` |\n| 6 novembre | Municipale Ternes, rapina | `Ternes` |\n| 28 novembre | La foresta dei Grands Sapins, Fontainebleau, l’incendio | nessuno |\n| 4 dicembre | Civique Mozart, il tentativo | `Jasmin` |",
+    "text": "**Ogni fascicolo chiuso in cui Okonjo Insurance è l’assicuratore.** Accanto a ciascuno, la stazione della metropolitana più vicina.\n\n| giorno | cosa | metro |\n| --- | --- | --- |\n| 14 ottobre 2025 | College Jean Moulin, l’incendio | `Crimee` |\n| 5 giugno | Rivage Passy, rapina | `Passy` |\n| 10 luglio | Municipale Vaugirard, rapina | `Vaugirard` |\n| 7 agosto | Vernier Batignolles, rapina | `Rome` |\n| 11 settembre | Orme Lecourbe, rapina | `Sevres-Lecourbe` |\n| 9 ottobre | Civique Auteuil, rapina | `Michel-Ange-Auteuil` |\n| 21 ottobre | Le serre di Auteuil, l’incendio | `Michel-Ange-Molitor` |\n| 6 novembre | Municipale Ternes, rapina | `Ternes` |\n| 28 novembre | La foresta dei Grands Sapins, Fontainebleau, l’incendio | nessuna |\n| 4 dicembre | Civique Mozart, il tentativo | `Jasmin` |",
     "note": "dossier \"Who Is K?\" · document `okonjo-claims` — contentMarkdown",
     "rev": "626b731e2475"
   },
@@ -203,7 +203,7 @@
     "id": "documents[fair-cutting]",
     "field": "title",
     "source": "FROM THE PAPER, 1 JULY 2026",
-    "text": "DAL GIORNALE, 1 LUGLIO 2026",
+    "text": "DAL GIORNALE, 1º LUGLIO 2026",
     "note": "dossier \"Who Is K?\" · document `fair-cutting` — title",
     "rev": "d43b9ca5146e"
   },
@@ -211,7 +211,7 @@
     "id": "documents[fair-cutting]",
     "field": "contentMarkdown",
     "source": "**Paris Insurance Fair: 3 Days, 40 Insurers.** The fair closes today at Porte de Versailles. It opened on 29 June.\n\n*Dele Okonjo, for the City of Paris, with his brother Samuel Okonjo, head of Okonjo Insurance.*",
-    "text": "**Fiera delle assicurazioni di Parigi: 3 giorni, 40 assicuratori.** La fiera chiude oggi a Porte de Versailles. Ha aperto il 29 giugno.\n\n*Dele Okonjo, per la Città di Parigi, con il fratello Samuel Okonjo, responsabile di Okonjo Insurance.*",
+    "text": "**Fiera delle assicurazioni di Parigi: 3 giorni, 40 assicuratori.** La fiera chiude oggi a Porte de Versailles. Ha aperto il 29 giugno.\n\n*Dele Okonjo, per il Comune di Parigi, con il fratello Samuel Okonjo, a capo di Okonjo Insurance.*",
     "note": "dossier \"Who Is K?\" · document `fair-cutting` — contentMarkdown",
     "rev": "c647c2a95192"
   },
@@ -227,7 +227,7 @@
     "id": "documents[the-search]",
     "field": "contentMarkdown",
     "source": "**12 Rue de Reuilly, 4th floor. Wednesday 16 December 2026, 18:40.**\n\nDele Okonjo was arrested at home, once his name was known. In his flat:\n\n| what | how many |\n| --- | --- |\n| `Crowbar`, Brikoko label | 3 |\n| `Rope`, Brikoko label | 4 |\n| `Tape`, Brikoko label | 5 |\n| `Gloves`, Brikoko label | 4 pairs |\n| cash, in 50-euro notes, in a sports bag | 60,000 euros |\n| a Mutefone V4 | 1 |\n| a badge for the Paris Public Insurance Day: `Dele Okonjo`, `City of Paris` | 1 |\n| a badge for the same day: `Kevin Germon`, `Vigie Assurances` | 1 |\n| a badge kept from the June fair: `F-101`, `Dele Okonjo`, `City of Paris` | 1 |\n| a badge kept from the June fair: `F-131`, `Kevin Germon`, `Vigie Assurances` | 1 |",
-    "text": "**12 Rue de Reuilly, 4° piano. Mercoledì 16 dicembre 2026, 18:40.**\n\nDele Okonjo è stato arrestato nella sua abitazione, non appena il suo nome è stato identificato. Nel suo appartamento:\n\n| cosa | quanti |\n| --- | --- |\n| `Crowbar`, etichetta Brikoko | 3 |\n| `Rope`, etichetta Brikoko | 4 |\n| `Tape`, etichetta Brikoko | 5 |\n| `Gloves`, etichetta Brikoko | 4 paia |\n| contanti, in banconote da 50 euro, in una borsa sportiva | 60.000 euro |\n| un Mutefone V4 | 1 |\n| un badge per la Giornata delle assicurazioni pubbliche di Parigi: `Dele Okonjo`, `City of Paris` | 1 |\n| un badge per la stessa giornata: `Kevin Germon`, `Vigie Assurances` | 1 |\n| un badge conservato dalla fiera di giugno: `F-101`, `Dele Okonjo`, `City of Paris` | 1 |\n| un badge conservato dalla fiera di giugno: `F-131`, `Kevin Germon`, `Vigie Assurances` | 1 |",
+    "text": "**12 Rue de Reuilly, 4º piano. Mercoledì 16 dicembre 2026, 18:40.**\n\nDele Okonjo è stato arrestato nella sua abitazione, una volta scoperto il suo nome. Nel suo appartamento:\n\n| cosa | quanti |\n| --- | --- |\n| `Crowbar`, etichetta Brikoko | 3 |\n| `Rope`, etichetta Brikoko | 4 |\n| `Tape`, etichetta Brikoko | 5 |\n| `Gloves`, etichetta Brikoko | 4 paia |\n| contanti, in banconote da 50 euro, in una borsa sportiva | 60.000 euro |\n| un Mutefone V4 | 1 |\n| un badge per la Giornata delle assicurazioni pubbliche di Parigi: `Dele Okonjo`, `City of Paris` | 1 |\n| un badge per la stessa giornata: `Kevin Germon`, `Vigie Assurances` | 1 |\n| un badge conservato dalla fiera di giugno: `F-101`, `Dele Okonjo`, `City of Paris` | 1 |\n| un badge conservato dalla fiera di giugno: `F-131`, `Kevin Germon`, `Vigie Assurances` | 1 |",
     "note": "dossier \"Who Is K?\" · document `the-search` — contentMarkdown",
     "rev": "ce010c0baffb"
   },
@@ -251,7 +251,7 @@
     "id": "documents[the-leak-v4]",
     "field": "title",
     "source": "POSTED ONLINE, MONDAY 14 DECEMBER",
-    "text": "Pubblicato online, lunedì 14 dicembre",
+    "text": "PUBBLICATO ONLINE, LUNEDÌ 14 DICEMBRE",
     "note": "dossier \"Who Is K?\" · document `the-leak-v4` — title",
     "rev": "afe6f77a30f2"
   },
@@ -315,7 +315,7 @@
     "id": "csvFiles[leaked_key]",
     "field": "description",
     "source": "The Mutefone V2 key, leaked online on 14 December: each code, `num`, and the `symbol` it stands for.",
-    "text": "La chiave del Mutefone V2, diffusa online il 14 dicembre: ogni codice, `num`, e il `symbol` corrispondente.",
+    "text": "La chiave del Mutefone V2, trapelata online il 14 dicembre: ogni codice, `num`, e il `symbol` corrispondente.",
     "note": "dossier \"Who Is K?\" · the `leaked_key` table — description",
     "rev": "a9e60b12469a"
   },
@@ -323,7 +323,7 @@
     "id": "csvFiles[fair_badges]",
     "field": "description",
     "source": "The badge log of the Paris Insurance Fair, 29 June to 1 July 2026: the badge, its holder, the company, the door, the day and the time.",
-    "text": "Il registro dei badge della Fiera delle assicurazioni di Parigi, dal 29 giugno al 1 luglio 2026: il badge, il titolare, la compagnia, la porta, il giorno e l’ora.",
+    "text": "Il registro dei badge della Fiera delle assicurazioni di Parigi, dal 29 giugno al 1º luglio 2026: il badge, il titolare, la società, la porta, il giorno e l’ora.",
     "note": "dossier \"Who Is K?\" · the `fair_badges` table — description",
     "rev": "42919343146b"
   },
@@ -339,7 +339,7 @@
     "id": "steps[the-kit]",
     "field": "instructions",
     "source": "The evening before each robbery, K had the kit ready at the shop by 18:00. A company card paid each time.",
-    "text": "La sera prima di ogni rapina, K faceva preparare il materiale al negozio per le 18:00. Una carta aziendale pagava ogni volta.",
+    "text": "La sera prima di ogni rapina, K faceva preparare il kit al negozio per le 18:00. Ogni volta è stato pagato con una carta aziendale.",
     "note": "dossier \"Who Is K?\" · checkpoint 1/2 \"18:00, the Shop\" — instructions",
     "rev": "feffb1f4f994"
   },
@@ -347,7 +347,7 @@
     "id": "steps[the-kit]",
     "field": "expectedResult",
     "source": "Find the man who carried the kit. Then follow his trips in the metro and return his row of `navigo_cards`.",
-    "text": "Trova l’uomo che ha portato il materiale. Poi segui i suoi spostamenti nella metropolitana e restituisci la sua riga di `navigo_cards`.",
+    "text": "Trova l’uomo che ha portato il kit. Poi segui i suoi spostamenti nella metropolitana e restituisci la sua riga di `navigo_cards`.",
     "note": "dossier \"Who Is K?\" · checkpoint 1/2 \"18:00, the Shop\" — expectedResult",
     "rev": "ca634e63d8b2"
   },
@@ -363,7 +363,7 @@
     "id": "steps[the-kit]",
     "field": "afterText",
     "source": "Dele Okonjo, Samuel Okonjo's brother. We successfully arrested him at home this evening.",
-    "text": "Dele Okonjo, il fratello di Samuel Okonjo. L'abbiamo arrestato con successo a casa questa sera.",
+    "text": "Dele Okonjo, il fratello di Samuel Okonjo. L’abbiamo arrestato stasera a casa sua.",
     "note": "dossier \"Who Is K?\" · checkpoint 1/2 \"18:00, the Shop\" — afterText",
     "rev": "9898bad659ff"
   },
@@ -371,7 +371,7 @@
     "id": "steps[the-kit]",
     "field": "afterTextNext",
     "source": "Also, we found the shop's tools at his home, and 60,000 euros in cash. There was also a Mutefone V4 and 4 fair badges.",
-    "text": "Abbiamo trovato gli attrezzi del negozio a casa sua, e 60.000 euro in contanti. C'erano anche un Mutefone V4 e 4 badge della fiera.",
+    "text": "Abbiamo trovato gli attrezzi del negozio a casa sua, e 60.000 euro in contanti. C’erano anche un Mutefone V4 e 4 badge della fiera.",
     "note": "dossier \"Who Is K?\" · checkpoint 1/2 \"18:00, the Shop\" — afterTextNext",
     "rev": "a1a63d89d2e0"
   },
@@ -379,7 +379,7 @@
     "id": "steps[the-kit]",
     "field": "afterTextThen",
     "source": "2 of those badges are for next week; the 2 others are from the June fair. Now find out who paid him to do that, and why.",
-    "text": "2 di quei badge sono per la settimana prossima, gli altri 2 sono della fiera di giugno. Ora scopri chi l'ha pagato per farlo, e perché.",
+    "text": "2 di quei badge sono per la settimana prossima, gli altri 2 sono della fiera di giugno. Ora scopri chi l’ha pagato per farlo, e perché.",
     "note": "dossier \"Who Is K?\" · checkpoint 1/2 \"18:00, the Shop\" — afterTextThen",
     "rev": "594d5a7cb42c"
   },
@@ -387,7 +387,7 @@
     "id": "steps[the-kit]",
     "field": "lead",
     "source": "Check the Brikoko sales first. They have to match K's plans. Then look in the metro for the one person who was there at every incident.",
-    "text": "Controlla prima le vendite di Brikoko. Devono corrispondere ai piani di K. Poi cerca nella metropolitana l'unica persona presente a ogni incidente.",
+    "text": "Controlla prima le vendite di Brikoko. Devono corrispondere ai piani di K. Poi cerca nella metropolitana l’unica persona presente a ogni sinistro.",
     "note": "dossier \"Who Is K?\" · checkpoint 1/2 \"18:00, the Shop\" — lead",
     "rev": "1b6858aad778"
   },
@@ -419,7 +419,7 @@
     "id": "steps[the-handler]",
     "field": "expectedShapeNote",
     "source": "1 row: a name, a company and a door.",
-    "text": "1 riga: un nome, un’azienda e una porta.",
+    "text": "1 riga: un nome, una società e una porta.",
     "note": "dossier \"Who Is K?\" · checkpoint 2/2 \"Who Runs Kevin Germon?\" — expectedShapeNote",
     "rev": "7fbee06a3bbb"
   },
@@ -435,32 +435,32 @@
     "id": "steps[the-handler]",
     "field": "lead",
     "source": "Find out who Dele Okonjo, or rather Kevin Germon, was with at the June insurance fair, and check for meetings.",
-    "text": "Trova con chi era Dele Okonjo, o meglio Kevin Germon, alla fiera delle assicurazioni di giugno, e controlla le riunioni.",
+    "text": "Trova con chi era Dele Okonjo, o meglio Kevin Germon, alla fiera delle assicurazioni di giugno, e controlla gli incontri.",
     "note": "dossier \"Who Is K?\" · checkpoint 2/2 \"Who Runs Kevin Germon?\" — lead",
     "rev": "028dcfa33d51"
   },
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "`brikoko_sales`: the company card buys the kit on the 7 evenings. `metro_validations`: 2 Navigo at `Ledru-Rollin` before each purchase. Only 1 also left the metro near every claim. `navigo_cards`: Dele Okonjo.",
-    "text": "`brikoko_sales`: la carta aziendale compra l’attrezzatura nelle 7 sere. `metro_validations`: 2 Navigo a `Ledru-Rollin` prima di ogni acquisto. Solo 1 è uscito dalla metro anche vicino a ogni sinistro. `navigo_cards`: Dele Okonjo.",
+    "source": "In `brikoko_sales`, the kit is bought with the company card on the 7 evenings. In `metro_validations`, 2 Navigo cards come out at `Ledru-Rollin` before each purchase. Only 1 also left the metro near every claim, and `navigo_cards` gives its holder: Dele Okonjo.",
+    "text": "In `brikoko_sales`, il kit è comprato con la carta aziendale nelle 7 sere. In `metro_validations`, 2 Navigo escono a `Ledru-Rollin` prima di ogni acquisto. Solo 1 è uscito dalla metro anche vicino a ogni sinistro, e `navigo_cards` dà il titolare: Dele Okonjo.",
     "note": "dossier \"Who Is K?\" · the cleared sheet's chain, step 1/3 — text",
-    "rev": "eea69191c440"
+    "rev": "a5ee58f09f90"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "`dele_phone_v4`, read backwards with `leaked_key`, each code minus 5. It names Kevin Germon and 3 meetings in `Room B` at 11:00. `fair_badges`: Bertrand Lacombe, Vigie Assurances.",
-    "text": "`dele_phone_v4`, decifrato all’indietro con `leaked_key`, ogni codice meno 5. Indica Kevin Germon e 3 incontri in `Room B` alle 11:00. `fair_badges`: Bertrand Lacombe, Vigie Assurances.",
+    "source": "`dele_phone_v4` is read backwards with `leaked_key`, each code minus 5. It gives the name Kevin Germon and 3 meetings in `Room B` at 11:00. In `fair_badges`, the man he met there is Bertrand Lacombe, of Vigie Assurances.",
+    "text": "`dele_phone_v4` si legge all’indietro con `leaked_key`, ogni codice meno 5. Dà il nome Kevin Germon e 3 incontri nella sala riunioni `Room B` alle 11:00. In `fair_badges`, l’uomo che ha visto lì è Bertrand Lacombe, di Vigie Assurances.",
     "note": "dossier \"Who Is K?\" · the cleared sheet's chain, step 2/3 — text",
-    "rev": "e1ba61904d34"
+    "rev": "484f1e86acdb"
   },
   {
     "id": "explanation[step-3]",
     "field": "text",
-    "source": "`fair_badges`: Helene Marsac is Vigie's other director. She met Dele Okonjo under his own name, in `Room A` at 14:00, at a City meeting.",
-    "text": "`fair_badges`: Helene Marsac è l’altra direttrice di Vigie. Ha visto Dele Okonjo con il suo vero nome, in `Room A` alle 14:00, a una riunione del Comune.",
+    "source": "Helene Marsac is Vigie's other director. In `fair_badges`, she met Dele Okonjo in `Room A` at 14:00. It was a City meeting, and he used his own name.",
+    "text": "Helene Marsac è l’altra dirigente di Vigie. In `fair_badges`, ha visto Dele Okonjo nella sala riunioni `Room A` alle 14:00. Era una riunione del Comune, e lui usava il suo vero nome.",
     "note": "dossier \"Who Is K?\" · the cleared sheet's chain, step 3/3 — text",
-    "rev": "3405d18c7d9f"
+    "rev": "367ce8ded7e0"
   }
 ]

@@ -51,7 +51,7 @@
     "id": "newsletter",
     "field": "headline",
     "source": "School Fire Call Came Before Any Witness, Police Confirm",
-    "text": "Brandnotruf aus der Schule ging vor allen Zeugen ein, bestätigt die Polizei",
+    "text": "Notruf zum Schulbrand kam vor dem ersten Zeugen, bestätigt die Polizei",
     "note": "dossier \"JOIN\" · the gazette's headline",
     "rev": "44a2bbc65338"
   },
@@ -75,7 +75,7 @@
     "id": "newsletter",
     "field": "leadQuote",
     "source": "\"That call came 14 minutes before any witness.\"",
-    "text": "„Dieser Anruf kam 14 Minuten vor jedem Zeugen.“",
+    "text": "„Dieser Anruf kam 14 Minuten vor dem ersten Zeugen.“",
     "note": "dossier \"JOIN\" · the gazette's leadQuote",
     "rev": "01ab9fddb58c"
   },
@@ -83,7 +83,7 @@
     "id": "csvFiles[line_register]",
     "field": "description",
     "source": "Every telephone line the telephone company bills: the subscriber, the room its telephone is in and at which hours, the street and the district. A `Flat` is where a caretaker lives on site.",
-    "text": "Jede Telefonleitung, die die Telefongesellschaft abrechnet: der Anschlussinhaber, der Raum, in dem das Telefon steht, und zu welchen Zeiten, die Straße und der Bezirk. Das `Flat` ist die Dienstwohnung eines Hausmeisters (`Caretaker`) vor Ort.",
+    "text": "Jede Telefonleitung, die die Telefongesellschaft abrechnet: der Anschlussinhaber, der Raum, in dem das Telefon steht, und zu welchen Zeiten, die Straße und das Viertel. `Flat` steht für die Dienstwohnung eines Hausmeisters (`Caretaker`) vor Ort.",
     "note": "dossier \"JOIN\" · the `line_register` table — description",
     "rev": "d1d43a3365c6"
   },
@@ -91,7 +91,7 @@
     "id": "csvFiles[dispatch_log]",
     "field": "description",
     "source": "A year at the Paris Emergency Switchboard: every call, sighting, alarm panel, patrol and fire engine in Paris, with the day and the hour it was written down.",
-    "text": "Ein Jahr bei der Pariser Notrufzentrale: jeder Anruf, jede Sichtung, jeder Melder, jede Streife und jedes Löschfahrzeug in Paris, mit Tag und Stunde der Niederschrift.",
+    "text": "Ein Jahr bei der Pariser Notrufzentrale: jeder Anruf, jede Sichtung, jeder Melder, jede Streife und jedes Löschfahrzeug in Paris, mit Tag und Uhrzeit der Erfassung.",
     "note": "dossier \"JOIN\" · the `dispatch_log` table — description",
     "rev": "1d81c8a3f444"
   },
@@ -99,7 +99,7 @@
     "id": "steps[the-line-book]",
     "field": "title",
     "source": "The *Register*",
-    "text": "Das *Register*",
+    "text": "Das *Verzeichnis*",
     "note": "dossier \"JOIN\" · checkpoint 1/3 \"The *Register*\" — title",
     "rev": "77e36607e75d"
   },
@@ -123,7 +123,7 @@
     "id": "steps[the-line-book]",
     "field": "expectedShapeNote",
     "source": "Every row of the register: 30 rows, 2 columns.",
-    "text": "Jede Zeile des Registers: 30 Zeilen, 2 Spalten.",
+    "text": "Jede Zeile des Verzeichnisses: 30 Zeilen, 2 Spalten.",
     "note": "dossier \"JOIN\" · checkpoint 1/3 \"The *Register*\" — expectedShapeNote",
     "rev": "18f7ff3c5d59"
   },
@@ -139,7 +139,7 @@
     "id": "steps[link-the-two]",
     "field": "instructions",
     "source": "Did you notice? Both tables, `dispatch_log` and `line_register`, use the same information: the line's name. For professional numbers, some also use `hours` to describe when the line is enabled.",
-    "text": "Ist es dir aufgefallen? Beide Tabellen, `dispatch_log` und `line_register`, enthalten dieselbe Information: den Namen der Leitung. Bei manchen Geschäftsnummern steht in `hours` außerdem, wann die Leitung freigeschaltet ist.",
+    "text": "Ist dir etwas aufgefallen? Beide Tabellen, `dispatch_log` und `line_register`, enthalten dieselbe Information: den Namen der Leitung. Bei manchen Geschäftsnummern steht in `hours` außerdem, wann die Leitung freigeschaltet ist.",
     "note": "dossier \"JOIN\" · checkpoint 2/3 \"Join the *Two*\" — instructions",
     "rev": "0978a9f78c6e"
   },
@@ -202,10 +202,10 @@
   {
     "id": "steps[which-room]",
     "field": "afterText",
-    "source": "Congrats, you found it! The `Lodge`. Now let's ask the school who went into that room.",
-    "text": "Glückwunsch, du hast es gefunden! Die Hausmeisterloge (`Lodge`). Jetzt fragen wir die Schule, wer in diesen Raum gegangen ist.",
+    "source": "The `Lodge`. Now let's ask the school who went into that room.",
+    "text": "Die Hausmeisterloge (`Lodge`). Jetzt fragen wir die Schule, wer in diesen Raum gegangen ist.",
     "note": "dossier \"JOIN\" · checkpoint 3/3 \"Which *Room*\" — afterText",
-    "rev": "fc94f421f313"
+    "rev": "442fad8737fb"
   },
   {
     "id": "steps[which-room]",
@@ -218,17 +218,17 @@
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "Flames at 21:12 → `dispatch_log` → one school fire call before it: 20:58, `LINE 4417`.",
-    "text": "Flammen um 21:12 → `dispatch_log` → ein Anruf wegen des Feuers in der Schule davor: 20:58, `LINE 4417`.",
+    "source": "The witness reported the flames at 21:12. In `dispatch_log`, 1 call about this fire came earlier: at 20:58, from `LINE 4417`.",
+    "text": "Der Zeuge meldete die Flammen um 21:12. In `dispatch_log` ging 1 Anruf wegen dieses Feuers früher ein: um 20:58, von `LINE 4417`.",
     "note": "dossier \"JOIN\" · the cleared sheet's chain, step 1/2 — text",
-    "rev": "d2913b0af757"
+    "rev": "17a222c08a6c"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "20:58 is between 18:00 and 22:00 → `line_register` → `Lodge`.",
-    "text": "20:58 liegt zwischen 18:00 und 22:00 → `line_register` → `Lodge`.",
+    "source": "20:58 is between 18:00 and 22:00. In `line_register`, `LINE 4417` is in the `Lodge` at those hours.",
+    "text": "20:58 liegt zwischen 18:00 und 22:00. Laut `line_register` ist `LINE 4417` zu dieser Zeit in der Hausmeisterloge (`Lodge`).",
     "note": "dossier \"JOIN\" · the cleared sheet's chain, step 2/2 — text",
-    "rev": "3372158b8835"
+    "rev": "59d42e12c4bb"
   }
 ]

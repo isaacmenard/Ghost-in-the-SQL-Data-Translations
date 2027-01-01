@@ -11,7 +11,7 @@
     "id": "C1-envelope",
     "field": "coach",
     "source": "This is the case envelope. Open it.",
-    "text": "Das ist die Fallpost. Öffne sie.",
+    "text": "Das ist der Umschlag zum Fall. Öffne ihn.",
     "note": "lesson board-tour, beat 1/11 · difficulty 1 · goal: Open this document.",
     "rev": "77ef5f5f4e08"
   },
@@ -27,7 +27,7 @@
     "id": "C3-name-it",
     "field": "goal",
     "source": "Check what came out of the envelope.",
-    "text": "Nachsehen, was in der Fallpost war.",
+    "text": "Nachsehen, was im Umschlag war.",
     "note": "lesson board-tour, beat 3/11",
     "rev": "bd425b274dd5"
   },

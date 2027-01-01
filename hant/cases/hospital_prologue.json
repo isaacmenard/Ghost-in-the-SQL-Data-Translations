@@ -3,7 +3,7 @@
     "id": "",
     "field": "title",
     "source": "Three Back Rooms",
-    "text": "三間後方的房間",
+    "text": "三間後場房間",
     "note": "dossier \"Three Back Rooms\" · the dossier's own title",
     "rev": "af43269df92c"
   },
@@ -27,7 +27,7 @@
     "id": "",
     "field": "pitchMarkdown",
     "source": "Before the door log: 3 attacks in one week, and the table that recorded every badge.\n\n1 minute, no typing. Reyes names the 3 attacks and hands over the door log.",
-    "text": "查門禁紀錄之前：一週內發生3起攻擊，以及記錄每張門禁卡的資料表。\n\n1分鐘，不用打字。雷耶斯說出這3起攻擊，並交出門禁紀錄。",
+    "text": "查門禁紀錄之前：一週內發生3起襲擊，以及記錄每張門禁卡的資料表。\n\n1分鐘，不用打字。雷耶斯說出這3起襲擊，並交出門禁紀錄。",
     "note": "dossier \"Three Back Rooms\" · the dossier's own pitchMarkdown",
     "rev": "bf84b908ab60"
   },
@@ -43,7 +43,7 @@
     "id": "newsletter",
     "field": "headline",
     "source": "Three Back Rooms",
-    "text": "三間後方的房間",
+    "text": "三間後場房間",
     "note": "dossier \"Three Back Rooms\" · the gazette's headline",
     "rev": "af43269df92c"
   },

@@ -10,10 +10,10 @@
   {
     "id": "",
     "field": "subject",
-    "source": "THE CROWN",
+    "source": "The crown",
     "text": "王冠",
     "note": "reel orsay-prologue · the line beside the chapter head · chapter: Standalone",
-    "rev": "e9bae01d4061"
+    "rev": "66c7bcde4374"
   },
   {
     "id": "table",
@@ -66,10 +66,10 @@
   {
     "id": "O1-crown",
     "field": "subject",
-    "source": "THE CROWN",
+    "source": "The crown",
     "text": "王冠",
     "note": "reel orsay-prologue, beat 1/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "e9bae01d4061"
+    "rev": "66c7bcde4374"
   },
   {
     "id": "O1-locked",
@@ -90,10 +90,10 @@
   {
     "id": "O1-locked",
     "field": "subject",
-    "source": "THE CROWN",
+    "source": "The crown",
     "text": "王冠",
     "note": "reel orsay-prologue, beat 2/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "e9bae01d4061"
+    "rev": "66c7bcde4374"
   },
   {
     "id": "O1-door",
@@ -107,17 +107,17 @@
     "id": "O1-door",
     "field": "text",
     "source": "At 17:30, the crown was still here, but at 18:40, nothing. The `Reserve` door wasn't forced, so it's probably someone from the staff.",
-    "text": "17:30时，王冠还在这里，但到了18:40，什么都没了。`Reserve`的门没有被强行撬开，所以大概是员工中的某个人。",
+    "text": "17:30，王冠还在。18:40，王冠不见了。库房（`Reserve`）的门没有撬过，多半是内部员工干的。",
     "note": "reel orsay-prologue, beat 3/5 · the line itself · speaker Detective Reyes",
     "rev": "a86fa889248a"
   },
   {
     "id": "O1-door",
     "field": "subject",
-    "source": "THE CROWN",
+    "source": "The crown",
     "text": "王冠",
     "note": "reel orsay-prologue, beat 3/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "e9bae01d4061"
+    "rev": "66c7bcde4374"
   },
   {
     "id": "O1-log",
@@ -130,18 +130,18 @@
   {
     "id": "O1-log",
     "field": "text",
-    "source": "To confirm that, we can use the `badge_passages` database. It holds everyone's movements from one room to another, by their badges.",
-    "text": "要确认这点，我们可以使用`badge_passages`数据库。它通过每个人的门禁卡记录他们从一个房间到另一个房间的动向。",
+    "source": "To confirm that, we can use the `badge_passages` table. It holds everyone's movements from one room to another, by their badges.",
+    "text": "要确认这点，可以用`badge_passages`这张表。谁从哪个房间去了哪个房间，门禁卡都有记录。",
     "note": "reel orsay-prologue, beat 4/5 · the line itself · speaker Detective Reyes",
-    "rev": "eab269a04207"
+    "rev": "f0ee50c1f917"
   },
   {
     "id": "O1-log",
     "field": "subject",
-    "source": "THE BADGES",
+    "source": "The badges",
     "text": "门禁卡",
     "note": "reel orsay-prologue, beat 4/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "ae0092f0db83"
+    "rev": "31806a16d01d"
   },
   {
     "id": "O1-order",
@@ -155,16 +155,16 @@
     "id": "O1-order",
     "field": "text",
     "source": "`badge_holders` says whose badge is whose. Now, find the badge that opened the `Reserve` and stole the crown.",
-    "text": "`badge_holders`写着每张门禁卡归谁。现在，找出打开了`Reserve`并偷走王冠的门禁卡。",
+    "text": "`badge_holders`写着每张门禁卡归谁。现在，找出打开库房（`Reserve`）、偷走王冠用的那张门禁卡。",
     "note": "reel orsay-prologue, beat 5/5 · the line itself · speaker Detective Reyes",
     "rev": "905ffbadc0db"
   },
   {
     "id": "O1-order",
     "field": "subject",
-    "source": "THE BADGES",
+    "source": "The badges",
     "text": "门禁卡",
     "note": "reel orsay-prologue, beat 5/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "ae0092f0db83"
+    "rev": "31806a16d01d"
   }
 ]

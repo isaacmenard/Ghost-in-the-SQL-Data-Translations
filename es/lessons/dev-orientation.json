@@ -3,7 +3,7 @@
     "id": "V1-desk",
     "field": "goal",
     "source": "Your desk.",
-    "text": "Tu escritorio.",
+    "text": "Tu mesa.",
     "note": "lesson dev-orientation, beat 1/5 · speaker Detective Reyes",
     "rev": "5b31a74d1f48"
   },
@@ -19,7 +19,7 @@
     "id": "V1-desk",
     "field": "say",
     "source": "Welcome to your desk. Let me show you how things work.",
-    "text": "Te doy la bienvenida a tu escritorio. Te enseño cómo funciona todo.",
+    "text": "Te doy la bienvenida a tu mesa. Te enseño cómo funciona todo.",
     "note": "lesson dev-orientation, beat 1/5 · speaker Detective Reyes · goal: Your desk.",
     "rev": "682f50ab77f3"
   },
@@ -75,7 +75,7 @@
     "id": "V5-card",
     "field": "goal",
     "source": "This card lists every clause.",
-    "text": "Esta ficha lista todas las cláusulas.",
+    "text": "Esta ficha recoge todas las cláusulas.",
     "note": "lesson dev-orientation, beat 5/5",
     "rev": "0d05596a0a08"
   },

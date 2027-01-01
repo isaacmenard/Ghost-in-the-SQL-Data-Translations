@@ -27,7 +27,7 @@
     "id": "",
     "field": "pitchMarkdown",
     "source": "Before the tables: the burnt forest, the plan of the forest and its cameras.\n\n1 minute, no typing. Reyes shows the burn, the plan and the car parks.",
-    "text": "До таблиц: сгоревший лес, план леса и его камеры.\n\n1 минута, без набора текста. Рейес показывает выгоревшую зону, план и парковки.",
+    "text": "До таблиц: сгоревший лес, план леса и его камеры.\n\n1 минута, вводить ничего не нужно. Рейес показывает выгоревшую зону, план и парковки.",
     "note": "dossier \"Fire After Fire\" · the dossier's own pitchMarkdown",
     "rev": "4b236700f89e"
   },
@@ -35,7 +35,7 @@
     "id": "newsletter",
     "field": "date",
     "source": "NOVEMBER 29, 2026",
-    "text": "29 НОЯБРЯ 2026 Г.",
+    "text": "29 НОЯБРЯ 2026 ГОДА",
     "note": "dossier \"Fire After Fire\" · the gazette's date",
     "rev": "e7d77cf14480"
   },

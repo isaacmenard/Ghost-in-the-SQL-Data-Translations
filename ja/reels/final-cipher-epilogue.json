@@ -10,10 +10,10 @@
   {
     "id": "",
     "field": "subject",
-    "source": "THE MAP",
+    "source": "The map",
     "text": "地図",
     "note": "reel final-cipher-epilogue · the line beside the chapter head · chapter: Standalone",
-    "rev": "330a58d99dfb"
+    "rev": "dc711bb38f50"
   },
   {
     "id": "table",
@@ -27,7 +27,7 @@
     "id": "table",
     "field": "more",
     "source": "… 481 more rows",
-    "text": "…他481行",
+    "text": "…残り481行",
     "note": "reel final-cipher-epilogue · what the mutefone_codes sample leaves out · chapter: Standalone",
     "rev": "77b8bc70e671"
   },
@@ -43,17 +43,17 @@
     "id": "E1-route",
     "field": "text",
     "source": "There are 3 banks on the van's route; they really like money! But this time they don't want to steal anything, just to make the Paris police panic.",
-    "text": "護送車のルート上に銀行が3行ある；奴らは本当に金が好きだな！だが今回は何も盗む気はなく、パリ警察をパニックに陥れたいだけだ。",
+    "text": "護送車のルート上に銀行が3軒ある。奴らは本当に金が好きだな！だが今回は何も盗む気はなく、パリ警察をパニックに陥れたいだけだ。",
     "note": "reel final-cipher-epilogue, beat 1/5 · the line itself · speaker Detective Reyes",
     "rev": "1d7e4f86f07c"
   },
   {
     "id": "E1-route",
     "field": "subject",
-    "source": "THE MAP",
+    "source": "The map",
     "text": "地図",
     "note": "reel final-cipher-epilogue, beat 1/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "330a58d99dfb"
+    "rev": "dc711bb38f50"
   },
   {
     "id": "E1-chaos",
@@ -74,10 +74,10 @@
   {
     "id": "E1-chaos",
     "field": "subject",
-    "source": "THE MAP",
+    "source": "The map",
     "text": "地図",
     "note": "reel final-cipher-epilogue, beat 2/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "330a58d99dfb"
+    "rev": "dc711bb38f50"
   },
   {
     "id": "E1-warn",
@@ -91,17 +91,17 @@
     "id": "E1-warn",
     "field": "text",
     "source": "But not this time. I'm warning the banks and the police right now! Congrats, Detective!",
-    "text": "だが今回はそうはいかない。今すぐ銀行と警察に警告する！おめでとう、探偵！",
+    "text": "だが今回はそうはいかない。今すぐ銀行と警察に警告する！おめでとう、刑事！",
     "note": "reel final-cipher-epilogue, beat 3/5 · the line itself · speaker Detective Reyes",
     "rev": "f8dd2eef686d"
   },
   {
     "id": "E1-warn",
     "field": "subject",
-    "source": "THE MAP",
+    "source": "The map",
     "text": "地図",
     "note": "reel final-cipher-epilogue, beat 3/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "330a58d99dfb"
+    "rev": "dc711bb38f50"
   },
   {
     "id": "E1-letter",
@@ -115,7 +115,7 @@
     "id": "E1-letter",
     "field": "text",
     "source": "Also, we still have only this name: K.",
-    "text": "我々にはまだこの名前しかない：K。",
+    "text": "それに、わかっている名前はまだこれだけだ。K。",
     "note": "reel final-cipher-epilogue, beat 4/5 · the line itself · speaker Detective Reyes",
     "rev": "fa5f17b41144"
   },
@@ -139,7 +139,7 @@
     "id": "E1-name",
     "field": "text",
     "source": "Our next step is to find out who K is. Good luck!",
-    "text": "我々の次の段階はKが誰かを突き止めることだ。幸運を祈る！",
+    "text": "次は、Kの正体を突き止める。頼んだぞ！",
     "note": "reel final-cipher-epilogue, beat 5/5 · the line itself · speaker Detective Reyes",
     "rev": "9653e4b48327"
   },

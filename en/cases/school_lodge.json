@@ -184,9 +184,9 @@
   {
     "id": "steps[the-statement]",
     "field": "afterText",
-    "text": "He said the `Gym` and the `Science Wing`, but he went to the `Boiler Room` at 20:35. We were right, he lied. Let's bring him back to the station. Good job!",
+    "text": "He said the `Gym` and the `Science Wing`, but he went to the `Boiler Room` at 20:35. We were right, he lied. Let's bring him back to the station.",
     "note": "dossier \"ORDER BY\" · checkpoint 3/3 \"His *Statement*\" — afterText",
-    "rev": "ad0fc8335802"
+    "rev": "5156be490fca"
   },
   {
     "id": "steps[the-statement]",
@@ -198,29 +198,29 @@
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "text": "Flames at 21:12 → `dispatch_log` → 20:58, `LINE 4417`.",
+    "text": "The witness reported the flames at 21:12. In `dispatch_log`, 1 call about this fire came earlier: at 20:58, from `LINE 4417`.",
     "note": "dossier \"ORDER BY\" · the cleared sheet's chain, step 1/4 — text",
-    "rev": "ccece4311896"
+    "rev": "17a222c08a6c"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "text": "20:58 is between 18:00 and 22:00 → `line_register` → then `LINE 4417` is in the `Lodge`.",
+    "text": "20:58 is between 18:00 and 22:00. In `line_register`, `LINE 4417` is in the `Lodge` at those hours.",
     "note": "dossier \"ORDER BY\" · the cleared sheet's chain, step 2/4 — text",
-    "rev": "9aff61b4b51e"
+    "rev": "59d42e12c4bb"
   },
   {
     "id": "explanation[step-3]",
     "field": "text",
-    "text": "The last swipe at the `Lodge` door before 20:58 → `keycard_log` → Victor Pell, 20:44.",
+    "text": "In `keycard_log`, the last swipe at the `Lodge` door before 20:58 is Victor Pell's, at 20:44.",
     "note": "dossier \"ORDER BY\" · the cleared sheet's chain, step 3/4 — text",
-    "rev": "79b0e6af473f"
+    "rev": "9065d4236a50"
   },
   {
     "id": "explanation[step-4]",
     "field": "text",
-    "text": "Victor Pell lied: he went to the `Boiler Room`, where the white spirit is kept → `keycard_log` → Victor Pell, `Boiler Room`, 20:35.",
+    "text": "Victor Pell lied. The white spirit is kept in the `Boiler Room`. In `keycard_log`, he went in there at 20:35.",
     "note": "dossier \"ORDER BY\" · the cleared sheet's chain, step 4/4 — text",
-    "rev": "15d061871080"
+    "rev": "283359dc187b"
   }
 ]

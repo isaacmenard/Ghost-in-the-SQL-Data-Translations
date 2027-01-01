@@ -202,9 +202,9 @@
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "Flames at 21:12 → `dispatch_log` → the row at 20:58, `LINE 4417`.",
-    "text": "21:12의 불길 → `dispatch_log` → 20:58의 행, `LINE 4417`.",
+    "source": "The witness reported the flames at 21:12. In `dispatch_log`, 1 call about this fire came earlier: at 20:58, from `LINE 4417`.",
+    "text": "목격자는 21:12에 불길을 신고했다. `dispatch_log`에는 이 화재에 대한 더 이른 신고가 1통 있다: 20:58, `LINE 4417`에서.",
     "note": "dossier \"Intro\" · the cleared sheet's chain, step 1/1 — text",
-    "rev": "39537ad7fdfc"
+    "rev": "17a222c08a6c"
   }
 ]

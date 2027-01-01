@@ -67,7 +67,7 @@
     "id": "newsletter",
     "field": "editorialArticle",
     "source": "The science wing of College Jean Moulin burned last night. Nobody was hurt. A passer-by saw flames at 21:12, and the firefighters were there a minute later. By the next morning the district said somebody started it on purpose. There was a chemistry store, and no system to put out a fire.\n\nThe police have no suspects and one file. It holds a year of calls from the Paris Emergency Switchboard. Detectives have to find one night in a year of calls. Then they have to find the time of that call.",
-    "text": "昨夜、College Jean Moulinの理科棟（`Science Wing`）が燃えた。負傷者は出なかった。通行人が21:12に炎を目撃し、消防隊はその1分後に到着した。翌朝には地区で放火の噂が立っていた。化学薬品の保管室があったが、消火設備は一切なかった。\n\n警察に容疑者はなく、ファイルが1つあるだけだ。パリ緊急通報センターの1年分の通報が入っている。刑事たちは1年分の通報の中から、その一夜を特定しなければならない。そのうえで、その通報の時刻を突き止めなければならない。",
+    "text": "昨夜、College Jean Moulinの理科棟（`Science Wing`）が燃えた。負傷者は出なかった。通行人が21:12に炎を目撃し、消防隊はその1分後に到着した。翌朝には地区で放火の噂が立っていた。化学薬品の保管室があったが、消火設備は一切なかった。\n\n警察に容疑者はおらず、ファイルが1つあるだけだ。パリ緊急通報センターの1年分の通報が入っている。刑事たちは1年分の通報の中から、その一夜を特定しなければならない。そのうえで、その通報の時刻を突き止めなければならない。",
     "note": "dossier \"Intro\" · the gazette's editorialArticle",
     "rev": "373db2f3dbdb"
   },
@@ -202,9 +202,9 @@
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "Flames at 21:12 → `dispatch_log` → the row at 20:58, `LINE 4417`.",
-    "text": "21:12の炎 → `dispatch_log` → 20:58の行、`LINE 4417`。",
+    "source": "The witness reported the flames at 21:12. In `dispatch_log`, 1 call about this fire came earlier: at 20:58, from `LINE 4417`.",
+    "text": "目撃者が炎を通報したのは21:12。`dispatch_log`には、それより早いこの火災の通報が1件ある：20:58、`LINE 4417`から。",
     "note": "dossier \"Intro\" · the cleared sheet's chain, step 1/1 — text",
-    "rev": "39537ad7fdfc"
+    "rev": "17a222c08a6c"
   }
 ]

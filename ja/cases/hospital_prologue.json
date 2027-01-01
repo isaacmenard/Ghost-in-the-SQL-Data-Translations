@@ -27,7 +27,7 @@
     "id": "",
     "field": "pitchMarkdown",
     "source": "Before the door log: 3 attacks in one week, and the table that recorded every badge.\n\n1 minute, no typing. Reyes names the 3 attacks and hands over the door log.",
-    "text": "入室ログを手にする前に：1週間に3件の襲撃と、すべてのバッジを記録していたテーブル。\n\n1分、入力なし。レイエスは3件の襲撃を挙げ、扉の記録を手渡す。",
+    "text": "入室ログの前に：1週間に3件の襲撃と、すべてのバッジを記録していたテーブル。\n\n1分、入力なし。レイエスが3件の襲撃を挙げ、入室ログを手渡す。",
     "note": "dossier \"Three Back Rooms\" · the dossier's own pitchMarkdown",
     "rev": "bf84b908ab60"
   },

@@ -10,10 +10,10 @@
   {
     "id": "",
     "field": "subject",
-    "source": "RUE RAMPONEAU",
-    "text": "RUE RAMPONEAU",
+    "source": "Rue Ramponeau",
+    "text": "Rue Ramponeau",
     "note": "reel ramponeau-prologue · the line beside the chapter head · chapter: Standalone",
-    "rev": "832ad82ec09a"
+    "rev": "78edc567b1ae"
   },
   {
     "id": "table",
@@ -27,7 +27,7 @@
     "id": "table",
     "field": "more",
     "source": "… 5,404 more rows, and 1 more column",
-    "text": "…ほか5,404行、さらに1列",
+    "text": "…残り5,404行、残り1列",
     "note": "reel ramponeau-prologue · what the validations sample leaves out · chapter: Standalone",
     "rev": "1a7dcea5b317"
   },
@@ -43,7 +43,7 @@
     "id": "R1-hallway",
     "field": "text",
     "source": "Friday night, rue Ramponeau in Paris. A man pushes a woman aged 71 to the floor in her entrance hall to steal her handbag.",
-    "text": "金曜の夜、パリのrue Ramponeau。男が彼女のエントランスホールで71歳の女性を床に突き倒し、ハンドバッグを奪う。",
+    "text": "金曜の夜、パリのrue Ramponeau。71歳の女性が、自宅の建物の玄関ホールで男に床へ突き倒され、ハンドバッグを奪われた。",
     "note": "reel ramponeau-prologue, beat 1/5 · the line itself · speaker Detective Reyes",
     "rev": "fb639ac0ab15"
   },
@@ -67,7 +67,7 @@
     "id": "R2-ticket",
     "field": "text",
     "source": "But during the attack, he dropped a very promising piece of evidence on the floor: a metro ticket.",
-    "text": "だが襲撃の間、奴は床に極めて有望な証拠を落とした：メトロの切符だ。",
+    "text": "だが襲ったとき、奴は有力な証拠を床に落としていった。地下鉄の切符だ。",
     "note": "reel ramponeau-prologue, beat 2/5 · the line itself · speaker Detective Reyes",
     "rev": "fde04c5f4243"
   },
@@ -91,7 +91,7 @@
     "id": "R3-network",
     "field": "text",
     "source": "I managed to get you the records of the metro tickets on all 7 lines.",
-    "text": "俺は何とか全7路線のメトロの切符の記録をお前に手に入れた。",
+    "text": "全7路線の地下鉄の切符の記録を、なんとか手に入れてきたぞ。",
     "note": "reel ramponeau-prologue, beat 3/5 · the line itself · speaker Detective Reyes",
     "rev": "73d91bb1f633"
   },
@@ -99,7 +99,7 @@
     "id": "R3-network",
     "field": "subject",
     "source": "WHAT THE NETWORK WROTE DOWN",
-    "text": "交通網が記録したもの",
+    "text": "改札の記録",
     "note": "reel ramponeau-prologue, beat 3/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "cf071dce8c91"
   },
@@ -123,7 +123,7 @@
     "id": "R4-book",
     "field": "subject",
     "source": "WHAT THE NETWORK WROTE DOWN",
-    "text": "交通網が記録したもの",
+    "text": "改札の記録",
     "note": "reel ramponeau-prologue, beat 4/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "cf071dce8c91"
   },
@@ -139,7 +139,7 @@
     "id": "R6-handoff",
     "field": "text",
     "source": "From that ticket, find out who the attacker is.",
-    "text": "その切符から、襲撃犯が誰か突き止めろ。",
+    "text": "その切符から、襲撃者が誰か突き止めろ。",
     "note": "reel ramponeau-prologue, beat 5/5 · the line itself · speaker Detective Reyes",
     "rev": "4820035cb814"
   },

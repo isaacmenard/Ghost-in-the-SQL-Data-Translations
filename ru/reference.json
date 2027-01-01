@@ -10,10 +10,10 @@
   {
     "id": "SELECT … FROM",
     "field": "note",
-    "source": "5 rows: the whole table.",
-    "text": "5 строк: вся таблица.",
+    "source": "The whole table.",
+    "text": "Вся таблица.",
     "note": "the SQL reference card, entry `SELECT … FROM` · the caveat under it · its example: SELECT column_1, column_2 FROM demo",
-    "rev": "2fcc9982d940"
+    "rev": "9faf3623c1c3"
   },
   {
     "id": "WHERE",
@@ -35,33 +35,33 @@
     "id": "LIKE",
     "field": "what",
     "source": "Matches a pattern instead of a whole value. `%` stands for any number of characters, so `'%lph%'` finds `Alpha`. With `%` only at the end, the value must start with the letters before it: `'Al%'`.",
-    "text": "Ищет по образцу, а не по точному значению. `%` заменяет любую цепочку знаков, поэтому `'%lph%'` находит `Alpha`. Если `%` стоит только на конце, значение должно начинаться с букв перед ним: `'Al%'`.",
+    "text": "Ищет по образцу, а не по точному значению. `%` заменяет любую цепочку знаков, поэтому `'%lph%'` находит `Alpha`. Если `%` стоит только в конце, значение должно начинаться с букв перед ним: `'Al%'`.",
     "note": "the SQL reference card, entry `LIKE` · what the clause does, in the player's terms · its example: SELECT column_1, column_2 FROM demo WHERE column_1 LIKE '%lph%'",
     "rev": "b0158765f741"
   },
   {
     "id": "LIKE",
     "field": "note",
-    "source": "2 rows. LIKE ignores upper and lower case, so `'%LPH%'` returns the same 2. That is the tool for a value somebody has typed 2 ways. `_` is the other pattern symbol. It matches exactly 1 character, so `'Al___'` is a 5-letter value beginning Al.",
-    "text": "2 строки. LIKE не различает строчные и прописные буквы, поэтому `'%LPH%'` возвращает те же 2. Это решение для случаев, когда значение записали 2 способами. `_` служит вторым подстановочным знаком. Он заменяет ровно 1 знак, поэтому `'Al___'` означает значение из 5 букв, начинающееся с Al.",
+    "source": "LIKE ignores upper and lower case, so `'%LPH%'` returns the same 2. That is the tool for a value somebody has typed 2 ways. `_` is the other pattern symbol. It matches exactly 1 character, so `'Al___'` is a 5-letter value beginning Al.",
+    "text": "LIKE не различает строчные и прописные буквы, поэтому `'%LPH%'` возвращает те же 2. Это решение для случаев, когда значение записали 2 способами. `_` служит вторым подстановочным знаком. Он заменяет ровно 1 знак, поэтому `'Al___'` означает значение из 5 букв, начинающееся с Al.",
     "note": "the SQL reference card, entry `LIKE` · the caveat under it · its example: SELECT column_1, column_2 FROM demo WHERE column_1 LIKE '%lph%'",
-    "rev": "6d6cf7401bbb"
+    "rev": "277582b2f010"
   },
   {
     "id": "AND / OR",
     "field": "what",
     "source": "Combines conditions. `AND` needs both to be true; `OR` needs either.",
-    "text": "Объединяет условия. `AND` требует выполнения обоих условий, `OR` требует любого из них.",
+    "text": "Объединяет условия. `AND` требует выполнения обоих условий, `OR` требует хотя бы одного из них.",
     "note": "the SQL reference card, entry `AND / OR` · what the clause does, in the player's terms · its example: SELECT column_1, at_time FROM demo WHERE column_1 = 'Alpha' AND at_time < '12:00'",
     "rev": "fe1b3e1cda36"
   },
   {
     "id": "AND / OR",
     "field": "note",
-    "source": "1 row. Mixing both in one filter needs brackets. That has its own entry on this card: `AND (A OR B)`.",
-    "text": "1 строка. Для сочетания обоих в одном фильтре требуются скобки. Для этого на карточке есть отдельная статья: `AND (A OR B)`.",
+    "source": "Mixing both in one filter needs brackets. That has its own entry on this card: `AND (A OR B)`.",
+    "text": "Для сочетания обоих в одном фильтре требуются скобки. Для этого на карточке есть отдельная статья: `AND (A OR B)`.",
     "note": "the SQL reference card, entry `AND / OR` · the caveat under it · its example: SELECT column_1, at_time FROM demo WHERE column_1 = 'Alpha' AND at_time < '12:00'",
-    "rev": "47f8c60ad75e"
+    "rev": "0092dc1f7ca2"
   },
   {
     "id": "AND (A OR B)",
@@ -74,10 +74,10 @@
   {
     "id": "AND (A OR B)",
     "field": "note",
-    "source": "2 rows: the 14th, and either name. **The brackets are the whole entry.** Without them `AND` runs before `OR`, so `A AND B OR C` reads as `(A AND B) OR C`. The `OR` then splits the filter in 2 instead of offering a choice inside it. Take the brackets off the example above and it returns 3 rows instead of 2.",
-    "text": "2 строки: 14-е число и любое из двух имён. **Вся суть этой статьи в скобках.** Без них `AND` выполняется раньше `OR`, поэтому `A AND B OR C` читается как `(A AND B) OR C`. Тогда `OR` делит фильтр на 2 части вместо выбора внутри него. Уберите скобки в примере выше, и вернутся 3 строки вместо 2.",
+    "source": "The 14th, and either name. **The brackets are the whole entry.** Without them `AND` runs before `OR`, so `A AND B OR C` reads as `(A AND B) OR C`. The `OR` then splits the filter in 2 instead of offering a choice inside it. Take the brackets off the example above and it returns 3 rows instead of 2.",
+    "text": "14-е число и любое из двух имён. **Вся суть этой статьи в скобках.** Без них `AND` выполняется раньше `OR`, поэтому `A AND B OR C` читается как `(A AND B) OR C`. Тогда `OR` делит фильтр на 2 части вместо выбора внутри него. Уберите скобки в примере выше, и вернутся 3 строки вместо 2.",
     "note": "the SQL reference card, entry `AND (A OR B)` · the caveat under it · its example: SELECT column_1, day FROM demo WHERE day = '2026-03-14' AND (column_1 = 'Alpha' OR column…",
-    "rev": "661c7768f0fa"
+    "rev": "17697185ed5d"
   },
   {
     "id": "IN (…)",
@@ -90,10 +90,10 @@
   {
     "id": "IN (…)",
     "field": "note",
-    "source": "4 rows: every row whose name is one of the 2 asked for. Commas between the values, brackets around the list. Each value is quoted, because the column is text.",
-    "text": "4 строки: каждая строка, где имя совпадает с одним из 2 запрошенных. Запятые между значениями, скобки вокруг списка. Каждое значение взято в кавычки, так как столбец текстовый.",
+    "source": "Every row whose name is one of the 2 asked for. Commas between the values, brackets around the list. Each value is quoted, because the column is text.",
+    "text": "Каждая строка, где имя совпадает с одним из 2 запрошенных. Запятые между значениями, скобки вокруг списка. Каждое значение взято в кавычки, так как столбец текстовый.",
     "note": "the SQL reference card, entry `IN (…)` · the caveat under it · its example: SELECT column_1, day FROM demo WHERE column_1 IN ('Alpha', 'Beta')",
-    "rev": "c69bee4c97c6"
+    "rev": "278f979ee71e"
   },
   {
     "id": "IN (SELECT …)",
@@ -106,10 +106,26 @@
   {
     "id": "IN (SELECT …)",
     "field": "note",
-    "source": "3 rows: the 2 names with a row after 22:00, and every row with those names. The inner query runs first, on its own. Swap `IN` for `NOT IN` and the answer is the other 2 rows.",
-    "text": "3 строки: 2 имени со строкой после 22:00 и все их строки. Внутренний запрос выполняется первым, сам по себе. Замените `IN` на `NOT IN`, и в ответе будут 2 другие строки.",
+    "source": "The 2 names with a row after 22:00, and every row with those names. The inner query runs first, on its own. Swap `IN` for `NOT IN` and the answer is the other 2 rows.",
+    "text": "2 имени со строкой после 22:00 и все их строки. Внутренний запрос выполняется первым, сам по себе. Замените `IN` на `NOT IN`, и в ответе будут 2 другие строки.",
     "note": "the SQL reference card, entry `IN (SELECT …)` · the caveat under it · its example: SELECT column_1, column_2 FROM demo WHERE column_1 IN ( SELECT column_1 FROM demo W…",
-    "rev": "3ab8add9c70d"
+    "rev": "a91080bb309b"
+  },
+  {
+    "id": "= (SELECT …)",
+    "field": "what",
+    "source": "Compares with the result of another query. The inner query must return 1 value.",
+    "text": "Сравнивает с результатом другого запроса. Внутренний запрос должен возвращать 1 значение.",
+    "note": "the SQL reference card, entry `= (SELECT …)` · what the clause does, in the player's terms · its example: SELECT column_1, column_2 FROM demo WHERE column_2 = (SELECT MAX(column_2) FROM demo)",
+    "rev": "1a949ef1645b"
+  },
+  {
+    "id": "= (SELECT …)",
+    "field": "note",
+    "source": "The biggest `column_2` is 30. The inner query runs first, on its own. `>` and `<` work the same way. If it returns more than 1 value, only the first is used: write `IN (SELECT …)` instead.",
+    "text": "Наибольшее значение в `column_2` равно 30. Внутренний запрос выполняется первым, сам по себе. `>` и `<` работают так же. Если внутренний запрос возвращает больше 1 значения, берётся только первое: пишите вместо этого `IN (SELECT …)`.",
+    "note": "the SQL reference card, entry `= (SELECT …)` · the caveat under it · its example: SELECT column_1, column_2 FROM demo WHERE column_2 = (SELECT MAX(column_2) FROM demo)",
+    "rev": "4f7e4813bfa8"
   },
   {
     "id": "-- a comment",
@@ -122,26 +138,26 @@
   {
     "id": "-- a comment",
     "field": "note",
-    "source": "2 rows, the same 2 the query returns without the notes. Ignore a filter for now with `--`, or say what a query is for.",
-    "text": "2 строки, те же 2, что запрос возвращает без заметок. Временно отключите фильтр с помощью `--` или поясните назначение запроса.",
+    "source": "The same 2 rows the query returns without the notes. Ignore a filter for now with `--`, or say what a query is for.",
+    "text": "Те же 2 строки, что запрос возвращает без заметок. Временно отключите фильтр с помощью `--` или поясните назначение запроса.",
     "note": "the SQL reference card, entry `-- a comment` · the caveat under it · its example: -- everything Alpha did SELECT column_1, day FROM demo WHERE column_1 = 'Alpha' -- in q…",
-    "rev": "e509c57f2b93"
+    "rev": "d95be5b34a16"
   },
   {
     "id": "Dates and hours",
     "field": "what",
     "source": "Stored as text, `'YYYY-MM-DD'` and `'HH:MM'`, so they compare like text. The bigger value is the later one. `BETWEEN` takes a range, ends included.",
-    "text": "Хранятся как текст, `'YYYY-MM-DD'` и `'HH:MM'`, поэтому и сравниваются как текст. Большее значение означает более позднее время. `BETWEEN` принимает диапазон, включая обе границы.",
+    "text": "Хранятся как текст, `'YYYY-MM-DD'` и `'HH:MM'`, поэтому и сравниваются как текст. Большее значение означает более поздний момент. `BETWEEN` принимает диапазон, включая обе границы.",
     "note": "the SQL reference card, entry `Dates and hours` · what the clause does, in the player's terms · its example: SELECT day, at_time FROM demo WHERE day BETWEEN '2026-03-14' AND '2026-03-15'",
     "rev": "7156dd88bf66"
   },
   {
     "id": "Dates and hours",
     "field": "note",
-    "source": "3 rows.\n\n**One day.** `WHERE day = '2026-03-14'`\n\n**A range of days.** `WHERE day BETWEEN '2026-03-14' AND '2026-03-15'`, ends included\n\n**From an hour on.** `WHERE at_time >= '23:00'`\n\n**Before an hour.** `WHERE at_time < '04:00'`\n\nBoth columns are text, so `>` and `<` read as later and earlier.",
-    "text": "3 строки.\n\n**Один день.** `WHERE day = '2026-03-14'`\n\n**Диапазон дней.** `WHERE day BETWEEN '2026-03-14' AND '2026-03-15'`, включая обе границы\n\n**Начиная с указанного часа.** `WHERE at_time >= '23:00'`\n\n**До указанного часа.** `WHERE at_time < '04:00'`\n\nОба столбца текстовые, поэтому `>` и `<` читаются как позже и раньше.",
+    "source": "**One day.** `WHERE day = '2026-03-14'`\n\n**A range of days.** `WHERE day BETWEEN '2026-03-14' AND '2026-03-15'`, ends included\n\n**From an hour on.** `WHERE at_time >= '23:00'`\n\n**Before an hour.** `WHERE at_time < '04:00'`\n\nBoth columns are text, so `>` and `<` read as later and earlier.",
+    "text": "**Один день.** `WHERE day = '2026-03-14'`\n\n**Диапазон дней.** `WHERE day BETWEEN '2026-03-14' AND '2026-03-15'`, включая обе границы\n\n**Начиная с указанного часа.** `WHERE at_time >= '23:00'`\n\n**До указанного часа.** `WHERE at_time < '04:00'`\n\nОба столбца текстовые, поэтому `>` и `<` читаются как «позже» и «раньше».",
     "note": "the SQL reference card, entry `Dates and hours` · the caveat under it · its example: SELECT day, at_time FROM demo WHERE day BETWEEN '2026-03-14' AND '2026-03-15'",
-    "rev": "aa423a31f683"
+    "rev": "993fd8d15eaa"
   },
   {
     "id": "BETWEEN … AND …",
@@ -154,10 +170,26 @@
   {
     "id": "BETWEEN … AND …",
     "field": "note",
-    "source": "3 rows: the 14th and the 15th, both ends in. No brackets and no comma around the ends: `BETWEEN ('09:00', '15:00')` is refused. Hours and numbers work the same way.",
-    "text": "3 строки: 14-е и 15-е числа, включая обе границы. Никаких скобок и запятых вокруг границ: `BETWEEN ('09:00', '15:00')` не принимается. Время и числа обрабатываются точно так же.",
+    "source": "The 14th and the 15th, both ends in. No brackets and no comma around the ends: `BETWEEN ('09:00', '15:00')` is refused. Hours and numbers work the same way.",
+    "text": "14-е и 15-е числа, включая обе границы. Никаких скобок и запятых вокруг границ: `BETWEEN ('09:00', '15:00')` не принимается. Время и числа обрабатываются точно так же.",
     "note": "the SQL reference card, entry `BETWEEN … AND …` · the caveat under it · its example: SELECT day, at_time FROM demo WHERE day BETWEEN '2026-03-14' AND '2026-03-15'",
-    "rev": "13e9e4fe0970"
+    "rev": "4fb2d64ca86c"
+  },
+  {
+    "id": "Add minutes",
+    "field": "what",
+    "source": "Moves an hour forward or back. `'%H:%M'` keeps the result as hours and minutes.",
+    "text": "Сдвигает время вперёд или назад. `'%H:%M'` оставляет в результате часы и минуты.",
+    "note": "the SQL reference card, entry `Add minutes` · what the clause does, in the player's terms · its example: SELECT column_1, at_time, strftime('%H:%M', at_time, '+5 minutes') AS later FROM demo",
+    "rev": "11b3250c7292"
+  },
+  {
+    "id": "Add minutes",
+    "field": "note",
+    "source": "`'-5 minutes'` goes back.\n\n**Minutes from a column.** Join the text with `||`: `'-' || column_2 || ' minutes'`.",
+    "text": "`'-5 minutes'` сдвигает время назад.\n\n**Минуты из столбца.** Соедините текст с помощью `||`: `'-' || column_2 || ' minutes'`.",
+    "note": "the SQL reference card, entry `Add minutes` · the caveat under it · its example: SELECT column_1, at_time, strftime('%H:%M', at_time, '+5 minutes') AS later FROM demo",
+    "rev": "6634b46b64de"
   },
   {
     "id": "DISTINCT",
@@ -170,10 +202,10 @@
   {
     "id": "DISTINCT",
     "field": "note",
-    "source": "3 rows out of 5. The quickest way to see which values a column holds before you filter on it.",
-    "text": "3 строки из 5. Самый быстрый способ узнать состав значений в столбце до того, как вы примените к нему фильтр.",
+    "source": "The quickest way to see which values a column holds before you filter on it.",
+    "text": "Самый быстрый способ узнать состав значений в столбце до того, как вы примените к нему фильтр.",
     "note": "the SQL reference card, entry `DISTINCT` · the caveat under it · its example: SELECT DISTINCT column_1 FROM demo",
-    "rev": "c902720d2524"
+    "rev": "48ead37f0b1b"
   },
   {
     "id": "IS NULL",
@@ -186,10 +218,10 @@
   {
     "id": "IS NULL",
     "field": "note",
-    "source": "5 rows: every cell in the example table is filled, and that is the point. The test is about whether there is a value, never about what it is.\n\n**Empty.** `WHERE column_2 IS NULL`\n\n**Filled.** `WHERE column_2 IS NOT NULL`\n\n`!= NULL` is wrong the same way `= NULL` is, and neither is an error. They just return nothing.",
-    "text": "5 строк: в таблице из примера заполнена каждая ячейка, и в этом суть. Проверка выясняет, есть ли значение вообще, а не каково оно.\n\n**Пусто.** `WHERE column_2 IS NULL`\n\n**Заполнено.** `WHERE column_2 IS NOT NULL`\n\n`!= NULL` ошибочно так же, как `= NULL`, но ни то ни другое не вызывает ошибки. Они просто ничего не возвращают.",
+    "source": "Every cell in the example table is filled, and that is the point. The test is about whether there is a value, never about what it is.\n\n**Empty.** `WHERE column_2 IS NULL`\n\n**Filled.** `WHERE column_2 IS NOT NULL`\n\n`!= NULL` is wrong the same way `= NULL` is, and neither is an error. They just return nothing.",
+    "text": "В таблице из примера заполнена каждая ячейка, и в этом суть. Проверка выясняет, есть ли значение вообще, а не каково оно.\n\n**Пусто.** `WHERE column_2 IS NULL`\n\n**Заполнено.** `WHERE column_2 IS NOT NULL`\n\n`!= NULL` ошибочно так же, как `= NULL`, но ни то ни другое не вызывает ошибки. Они просто ничего не возвращают.",
     "note": "the SQL reference card, entry `IS NULL` · the caveat under it · its example: SELECT column_1, column_2 FROM demo WHERE column_2 IS NOT NULL",
-    "rev": "0d5a51ab84f5"
+    "rev": "474d1c20d1ed"
   },
   {
     "id": "JOIN",
@@ -202,10 +234,10 @@
   {
     "id": "JOIN",
     "field": "note",
-    "source": "4 rows out of 5. `Gamma` has no code in `demo_codes`, so it is dropped, like any row with no match.",
-    "text": "4 строки из 5. У `Gamma` нет кода в `demo_codes`, поэтому она выпадает, как любая строка без пары.",
+    "source": "`Gamma` has no code in `demo_codes`, so it is dropped, like any row with no match.",
+    "text": "У `Gamma` нет кода в `demo_codes`, поэтому она выпадает, как любая строка без пары.",
     "note": "the SQL reference card, entry `JOIN` · the caveat under it · its example: SELECT column_1, code, at_time FROM demo JOIN demo_codes ON column_1 = label",
-    "rev": "80d75fc7ed01"
+    "rev": "4cc333c230e0"
   },
   {
     "id": "GROUP_CONCAT(…)",
@@ -218,42 +250,58 @@
   {
     "id": "GROUP_CONCAT(…)",
     "field": "note",
-    "source": "4 rows, one per day. On the 14th, Beta comes first because its `at_time` is earlier. With `''` as the second value, nothing goes between them. One letter per row then makes a word.",
-    "text": "4 строки, по одной на день. 14 числа Beta идёт первой, потому что её `at_time` раньше. Если вторым значением указать `''`, между ними ничего не вставляется. По одной букве на строку, и тогда получается слово.",
+    "source": "One row per day. On the 14th, Beta comes first because its `at_time` is earlier. With `''` as the second value, nothing goes between them. One letter per row then makes a word.",
+    "text": "По одной строке на день. 14-го числа Beta идёт первой, потому что её `at_time` раньше. Если вторым значением указать `''`, между ними ничего не вставляется. По одной букве на строку, и тогда получается слово.",
     "note": "the SQL reference card, entry `GROUP_CONCAT(…)` · the caveat under it · its example: SELECT day, GROUP_CONCAT(column_1, '+' ORDER BY at_time) AS names FROM demo GROUP BY day",
-    "rev": "48b95431edd0"
+    "rev": "404d2866dce3"
+  },
+  {
+    "id": "Text: ||, REPLACE, UPPER",
+    "field": "what",
+    "source": "`||` joins 2 texts. `REPLACE` changes every match in a text. `UPPER` writes it in capitals.",
+    "text": "`||` соединяет 2 текста. `REPLACE` заменяет в тексте каждое совпадение. `UPPER` пишет его прописными буквами.",
+    "note": "the SQL reference card, entry `Text: ||, REPLACE, UPPER` · what the clause does, in the player's terms · its example: SELECT REPLACE(day, '-', '') || '/' || UPPER(column_1) AS code FROM demo",
+    "rev": "c0c4f833b0de"
+  },
+  {
+    "id": "Text: ||, REPLACE, UPPER",
+    "field": "note",
+    "source": "`REPLACE` takes the text, what to find, and what to put there. With `''` last, what it finds is removed.",
+    "text": "В `REPLACE` указывают текст, что в нём найти и что поставить взамен. Если последним стоит `''`, найденное удаляется.",
+    "note": "the SQL reference card, entry `Text: ||, REPLACE, UPPER` · the caveat under it · its example: SELECT REPLACE(day, '-', '') || '/' || UPPER(column_1) AS code FROM demo",
+    "rev": "e8d655043dcf"
   },
   {
     "id": "Calculation AS name",
     "field": "what",
     "source": "A formula in the SELECT, on every row: `+`, `-`, `*`, `/` and brackets. No GROUP BY needed. `AS` names the new column.",
-    "text": "Формула в SELECT, на каждой строке: `+`, `-`, `*`, `/` и скобки. GROUP BY не нужен. `AS` даёт имя новому столбцу.",
+    "text": "Формула в SELECT, для каждой строки: `+`, `-`, `*`, `/` и скобки. GROUP BY не нужен. `AS` даёт имя новому столбцу.",
     "note": "the SQL reference card, entry `Calculation AS name` · what the clause does, in the player's terms · its example: SELECT column_1, column_2, column_2 * 2 + 1 AS score FROM demo",
     "rev": "93f13b933793"
   },
   {
     "id": "Calculation AS name",
     "field": "note",
-    "source": "5 rows, 1 new column. `score` exists only in this result: the table does not change. A whole number divided by a whole number drops the decimals: `1/2` is `0`, `1.0/2` is `0.5`.",
-    "text": "5 строк, 1 новый столбец. `score` существует только в этом результате: таблица не меняется. Целое число, делённое на целое, теряет дробную часть: `1/2` даёт `0`, `1.0/2` даёт `0.5`.",
+    "source": "`score` exists only in this result: the table does not change. A whole number divided by a whole number drops the decimals: `1/2` is `0`, `1.0/2` is `0.5`.",
+    "text": "`score` существует только в этом результате: таблица не меняется. Целое число, делённое на целое, теряет дробную часть: `1/2` даёт `0`, `1.0/2` даёт `0.5`.",
     "note": "the SQL reference card, entry `Calculation AS name` · the caveat under it · its example: SELECT column_1, column_2, column_2 * 2 + 1 AS score FROM demo",
-    "rev": "f79793d9716c"
+    "rev": "1ddd9e108280"
   },
   {
     "id": "CASE WHEN … THEN … END",
     "field": "what",
     "source": "A new column whose value depends on a condition. The first `WHEN` that holds gives the value. `ELSE` gives it for every other row.",
-    "text": "Новый столбец, значение которого зависит от условия. Первый выполненный `WHEN` дает значение. `ELSE` дает его для всех остальных строк.",
+    "text": "Новый столбец, значение которого зависит от условия. Первый выполненный `WHEN` даёт значение. `ELSE` даёт его для всех остальных строк.",
     "note": "the SQL reference card, entry `CASE WHEN … THEN … END` · what the clause does, in the player's terms · its example: SELECT column_1, column_2, CASE WHEN column_2 < 15 THEN 'small' ELSE 'big' END A…",
     "rev": "c7360b2ea0cd"
   },
   {
     "id": "CASE WHEN … THEN … END",
     "field": "note",
-    "source": "5 rows, 1 new column. `CASE` stops at the first `WHEN` that holds, so write the narrow condition first. With no `ELSE`, a row that matches nothing gets an empty cell.",
-    "text": "5 строк, 1 новый столбец. `CASE` останавливается на первом выполненном `WHEN`, поэтому пишите более строгое условие первым. Без `ELSE` строка без совпадений получает пустую ячейку.",
+    "source": "`CASE` stops at the first `WHEN` that holds, so write the narrow condition first. With no `ELSE`, a row that matches nothing gets an empty cell.",
+    "text": "`CASE` останавливается на первом выполненном `WHEN`, поэтому пишите более строгое условие первым. Без `ELSE` строка без совпадений получает пустую ячейку.",
     "note": "the SQL reference card, entry `CASE WHEN … THEN … END` · the caveat under it · its example: SELECT column_1, column_2, CASE WHEN column_2 < 15 THEN 'small' ELSE 'big' END A…",
-    "rev": "30a4d247c127"
+    "rev": "b2ee8701691a"
   },
   {
     "id": "FROM, twice",
@@ -266,10 +314,10 @@
   {
     "id": "FROM, twice",
     "field": "note",
-    "source": "1 row: Alpha and Gamma, 2 + 8 = 10. `a.label < b.label` drops a box paired with itself, and keeps each pair once. Add `, demo_boxes AS c` to use the table 3 times.",
-    "text": "1 строка: Alpha и Gamma, 2 + 8 = 10. `a.label < b.label` исключает сопоставление коробки с самой собой и оставляет каждую пару один раз. Добавьте `, demo_boxes AS c`, чтобы взять таблицу 3 раза.",
+    "source": "Alpha and Gamma, 2 + 8 = 10. `a.label < b.label` drops a box paired with itself, and keeps each pair once. Add `, demo_boxes AS c` to use the table 3 times.",
+    "text": "Alpha и Gamma, 2 + 8 = 10. `a.label < b.label` исключает сопоставление коробки с самой собой и оставляет каждую пару один раз. Добавьте `, demo_boxes AS c`, чтобы взять таблицу 3 раза.",
     "note": "the SQL reference card, entry `FROM, twice` · the caveat under it · its example: SELECT a.label AS first, b.label AS second FROM demo_boxes AS a, demo_boxes AS b WHERE a.…",
-    "rev": "277243dc493a"
+    "rev": "3fbeaf207d4a"
   },
   {
     "id": "COUNT(*)",
@@ -306,10 +354,10 @@
   {
     "id": "SUM(…) and arithmetic",
     "field": "note",
-    "source": "3 rows: one per group, each the total of its own. `COUNT` says how many lines a group has. `SUM` gives their total.",
-    "text": "3 строки: по одной на группу, и каждая содержит собственный итог. `COUNT` сообщает, сколько строк в группе. `SUM` даёт их сумму.",
+    "source": "One per group, each the total of its own. `COUNT` says how many lines a group has. `SUM` gives their total. `SUM(column_1 = 'Alpha')` counts the rows where it is true.",
+    "text": "По одной на группу, и каждая содержит собственный итог. `COUNT` сообщает, сколько строк в группе. `SUM` даёт их сумму. `SUM(column_1 = 'Alpha')` считает строки, для которых это условие истинно.",
     "note": "the SQL reference card, entry `SUM(…) and arithmetic` · the caveat under it · its example: SELECT column_1, SUM(column_2) AS total FROM demo GROUP BY column_1",
-    "rev": "cc4e00386a52"
+    "rev": "ca9c3455cc7d"
   },
   {
     "id": "AVG(…)",
@@ -322,26 +370,26 @@
   {
     "id": "AVG(…)",
     "field": "note",
-    "source": "3 rows. Alpha has 10 and 20, so 15. Put 2 groups side by side to see which one is higher.",
-    "text": "3 строки. У Alpha 10 и 20, значит, 15. Поставьте 2 группы рядом, чтобы увидеть, какая из них выше.",
+    "source": "Alpha has 10 and 20, so 15. Put 2 groups side by side to see which one is higher.",
+    "text": "У Alpha 10 и 20, значит, 15. Поставьте 2 группы рядом, чтобы увидеть, в какой среднее больше.",
     "note": "the SQL reference card, entry `AVG(…)` · the caveat under it · its example: SELECT column_1, AVG(column_2) AS average FROM demo GROUP BY column_1",
-    "rev": "2ea9877e9eec"
+    "rev": "8f0c053c7bb1"
   },
   {
     "id": "COUNT(DISTINCT …)",
     "field": "what",
     "source": "Counts how many *different* values a column holds, not how many rows there are. The way to count things that each wrote more than one line.",
-    "text": "Считает, сколько *разных* значений содержит столбец, а не сколько в нём строк. Способ вести подсчёт объектов, каждый из которых записал больше одной строки.",
+    "text": "Считает, сколько *разных* значений содержит столбец, а не сколько в нём строк. Так считают то, что занимает в таблице больше одной строки.",
     "note": "the SQL reference card, entry `COUNT(DISTINCT …)` · what the clause does, in the player's terms · its example: SELECT column_1, COUNT(DISTINCT day) AS days FROM demo GROUP BY column_1",
     "rev": "d14b5ca9fd0f"
   },
   {
     "id": "COUNT(DISTINCT …)",
     "field": "note",
-    "source": "3 rows: one per group. Compare it with `COUNT(*)`: Alpha's 2 lines fall on 2 different days, so both counts say 2. Add a second line on one of those days, and the 2 counts differ.",
-    "text": "3 строки: по одной на группу. Сравните с `COUNT(*)`: 2 строки Alpha приходятся на 2 разных дня, поэтому оба подсчёта показывают 2. Добавьте вторую строку на один из тех дней, и 2 подсчёта перестанут совпадать.",
+    "source": "One per group. Compare it with `COUNT(*)`: Alpha's 2 lines fall on 2 different days, so both counts say 2. Add a second line on one of those days, and the 2 counts differ.",
+    "text": "По одной на группу. Сравните с `COUNT(*)`: 2 строки Alpha приходятся на 2 разных дня, поэтому оба подсчёта показывают 2. Добавьте вторую строку на один из тех дней, и 2 подсчёта перестанут совпадать.",
     "note": "the SQL reference card, entry `COUNT(DISTINCT …)` · the caveat under it · its example: SELECT column_1, COUNT(DISTINCT day) AS days FROM demo GROUP BY column_1",
-    "rev": "76c660a3ec64"
+    "rev": "a29e1c8b66fe"
   },
   {
     "id": "HAVING",
@@ -354,26 +402,26 @@
   {
     "id": "HAVING",
     "field": "note",
-    "source": "2 rows: Gamma appears once and is dropped. Use it to keep only the values that occur more often than a number you choose.",
-    "text": "2 строки: Gamma встречается один раз и отбрасывается. Используйте это условие, чтобы оставить только те значения, которые встречаются чаще выбранного вами числа.",
+    "source": "Gamma appears once and is dropped. Use it to keep only the values that occur more often than a number you choose.",
+    "text": "Gamma встречается один раз и отбрасывается. Используйте это условие, чтобы оставить только те значения, которые встречаются чаще выбранного вами числа.",
     "note": "the SQL reference card, entry `HAVING` · the caveat under it · its example: SELECT column_1, COUNT(*) AS rows_in_group FROM demo GROUP BY column_1 HAVING COUNT(*) > 1",
-    "rev": "1e85d3a715a6"
+    "rev": "3f500a08e65c"
   },
   {
     "id": "MIN(…) and MAX(…)",
     "field": "what",
     "source": "The smallest and the largest value in each group. On text they read alphabetically, so on an hour they mean earliest and latest.",
-    "text": "Наименьшее и наибольшее значение в каждой группе. Для текста они читаются по алфавиту, поэтому применительно ко времени означают самое раннее и самое позднее значение.",
+    "text": "Наименьшее и наибольшее значение в каждой группе. Текст они сравнивают по алфавиту, поэтому для времени это самое раннее и самое позднее значение.",
     "note": "the SQL reference card, entry `MIN(…) and MAX(…)` · what the clause does, in the player's terms · its example: SELECT column_1, MIN(at_time) AS first_seen, MAX(at_time) AS last_seen FROM demo GROUP BY…",
     "rev": "2d934b8ab3d6"
   },
   {
     "id": "MIN(…) and MAX(…)",
     "field": "note",
-    "source": "3 rows. A group of 1 gives the same answer twice. That is correct: it happened once. Side by side, the 2 columns give each row a beginning and an end.",
-    "text": "3 строки. Группа из 1 строки даёт один и тот же ответ дважды. Всё верно: событие случилось один раз. Рядом друг с другом 2 столбца дают каждой строке начало и конец.",
+    "source": "A group of 1 gives the same answer twice. That is correct: it happened once. Side by side, the 2 columns give each row a beginning and an end.",
+    "text": "Группа из 1 строки даёт один и тот же ответ дважды. Всё верно: событие случилось один раз. Рядом друг с другом 2 столбца дают каждой строке начало и конец.",
     "note": "the SQL reference card, entry `MIN(…) and MAX(…)` · the caveat under it · its example: SELECT column_1, MIN(at_time) AS first_seen, MAX(at_time) AS last_seen FROM demo GROUP BY…",
-    "rev": "1cdc71ea8307"
+    "rev": "b479bd141c93"
   },
   {
     "id": "ORDER BY … ASC / DESC",
@@ -398,5 +446,21 @@
     "text": "Оставляет только первые N строк. Указывается в самом конце: сначала отсортируйте, затем берите верхние.",
     "note": "the SQL reference card, entry `LIMIT` · what the clause does, in the player's terms · its example: SELECT column_1, column_2 FROM demo ORDER BY column_2 DESC LIMIT 1",
     "rev": "a89fe47141e5"
+  },
+  {
+    "id": "WITH … AS",
+    "field": "what",
+    "source": "Gives a name to a query, so the next one can read it like a table. With `VALUES`, you type the rows yourself.",
+    "text": "Даёт запросу имя, чтобы следующий мог читать его как таблицу. С `VALUES` вы вводите строки сами.",
+    "note": "the SQL reference card, entry `WITH … AS` · what the clause does, in the player's terms · its example: WITH totals AS ( SELECT column_1, COUNT(*) AS n FROM demo GROUP BY column_1 ) SELEC…",
+    "rev": "8a6bc02310a8"
+  },
+  {
+    "id": "WITH … AS",
+    "field": "note",
+    "source": "`totals` exists only in this query. Put a comma after the bracket to add a second one.\n\n**Your own rows.** `WITH names (label, day) AS (VALUES ('Alpha', '2026-03-12'), ('Beta', '2026-03-14'))` makes a table of 2 rows and 2 columns.",
+    "text": "`totals` существует только в этом запросе. Чтобы добавить ещё одно такое имя, поставьте запятую после скобки.\n\n**Свои строки.** `WITH names (label, day) AS (VALUES ('Alpha', '2026-03-12'), ('Beta', '2026-03-14'))` создаёт таблицу из 2 строк и 2 столбцов.",
+    "note": "the SQL reference card, entry `WITH … AS` · the caveat under it · its example: WITH totals AS ( SELECT column_1, COUNT(*) AS n FROM demo GROUP BY column_1 ) SELEC…",
+    "rev": "c57806c41ac2"
   }
 ]

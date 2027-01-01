@@ -27,7 +27,7 @@
     "id": "",
     "field": "openQuestion",
     "source": "We need to find which call reported the fire first.",
-    "text": "Нужно найти, какой вызов первым сообщил о пожаре.",
+    "text": "Нужно найти, в каком звонке впервые сообщили о пожаре.",
     "note": "dossier \"Intro\" · the dossier's own openQuestion",
     "rev": "b76d4137a12f"
   },
@@ -67,7 +67,7 @@
     "id": "newsletter",
     "field": "editorialArticle",
     "source": "The science wing of College Jean Moulin burned last night. Nobody was hurt. A passer-by saw flames at 21:12, and the firefighters were there a minute later. By the next morning the district said somebody started it on purpose. There was a chemistry store, and no system to put out a fire.\n\nThe police have no suspects and one file. It holds a year of calls from the Paris Emergency Switchboard. Detectives have to find one night in a year of calls. Then they have to find the time of that call.",
-    "text": "Научное крыло (`Science Wing`) College Jean Moulin сгорело вчера вечером. Никто не пострадал. Прохожий увидел пламя в 21:12, а пожарные прибыли туда минуту спустя. На следующее утро район заговорил о преднамеренном поджоге. Там было хранилище химикатов и никакой системы пожаротушения.\n\nУ полиции нет подозреваемых, есть только одна папка. В ней собраны вызовы за год из Парижской службы экстренных вызовов. Сыщикам нужно найти одну ночь среди вызовов за целый год. Затем узнать время этого вызова.",
+    "text": "Научное крыло (`Science Wing`) College Jean Moulin сгорело вчера вечером. Никто не пострадал. Прохожий увидел пламя в 21:12, а пожарные прибыли туда минуту спустя. На следующее утро район заговорил о преднамеренном поджоге. Там было хранилище химикатов и никакой системы пожаротушения.\n\nУ полиции нет подозреваемых, есть только одна папка. В ней собраны вызовы за год из Парижской службы экстренных вызовов. Детективам нужно найти одну ночь среди вызовов за целый год. Затем узнать время этого вызова.",
     "note": "dossier \"Intro\" · the gazette's editorialArticle",
     "rev": "373db2f3dbdb"
   },
@@ -171,7 +171,7 @@
     "id": "steps[too-early]",
     "field": "instructions",
     "source": "A witness saw the fire explode and start for no reason, like a chemical reaction made on purpose. The witness reported it at 21:12. One call about the fire was made before that witness.",
-    "text": "Свидетель видел, как огонь вдруг вспыхнул со взрывом, будто от нарочно устроенной химической реакции. Свидетель сообщил об этом в 21:12. Один звонок о пожаре поступил раньше, чем сообщение этого свидетеля.",
+    "text": "Свидетель видел, как огонь без всякой причины вспыхнул со взрывом, будто от нарочно устроенной химической реакции. Свидетель сообщил об этом в 21:12. Один звонок о пожаре поступил раньше, чем сообщение этого свидетеля.",
     "note": "dossier \"Intro\" · checkpoint 3/3 \"Too *Early*\" — instructions",
     "rev": "1d8c8801c7c3"
   },
@@ -202,9 +202,9 @@
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "Flames at 21:12 → `dispatch_log` → the row at 20:58, `LINE 4417`.",
-    "text": "Пламя в 21:12 → `dispatch_log` → строка в 20:58, `LINE 4417`.",
+    "source": "The witness reported the flames at 21:12. In `dispatch_log`, 1 call about this fire came earlier: at 20:58, from `LINE 4417`.",
+    "text": "Свидетель сообщил о пламени в 21:12. В `dispatch_log` 1 звонок об этом пожаре поступил раньше: в 20:58, с `LINE 4417`.",
     "note": "dossier \"Intro\" · the cleared sheet's chain, step 1/1 — text",
-    "rev": "39537ad7fdfc"
+    "rev": "17a222c08a6c"
   }
 ]

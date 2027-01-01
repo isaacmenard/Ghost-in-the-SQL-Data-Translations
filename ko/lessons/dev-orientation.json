@@ -19,7 +19,7 @@
     "id": "V1-desk",
     "field": "say",
     "source": "Welcome to your desk. Let me show you how things work.",
-    "text": "네 책상에 온 걸 환영한다. 어떻게 돌아가는지 보여주지.",
+    "text": "여기가 네 책상이다. 어떻게 돌아가는지 보여주지.",
     "note": "lesson dev-orientation, beat 1/5 · speaker Detective Reyes · goal: Your desk.",
     "rev": "682f50ab77f3"
   },
@@ -83,7 +83,7 @@
     "id": "V5-card",
     "field": "coach",
     "source": "This card will help you with SQL. Don't hesitate to read what's inside.",
-    "text": "SQL을 쓸 때 이 카드가 도움이 된다. 안에 적힌 건 망설이지 말고 읽어라.",
+    "text": "SQL을 쓸 때 이 카드가 도움이 된다. 막히면 여기를 읽어라.",
     "note": "lesson dev-orientation, beat 5/5 · goal: This card lists every clause.",
     "rev": "dc5610145b8f"
   }

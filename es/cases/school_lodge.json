@@ -11,7 +11,7 @@
     "id": "",
     "field": "pitchMarkdown",
     "source": "The call on `LINE 4417` at 20:58 was made from the `Lodge`, the caretaker's room. The school keeps a record of every badge read at every door.\n\nSomebody called from the `Lodge` telephone at 20:58. That was 14 minutes before the first witness saw the fire.\n\nThe school sent its badge record: every door, up to the night of the fire.",
-    "text": "La llamada de `LINE 4417` a las 20:58 se hizo desde la conserjería (`Lodge`), la sala del conserje. El colegio guarda un registro de cada tarjeta en cada puerta.\n\nAlguien llamó desde el teléfono de la conserjería (`Lodge`) a las 20:58. Fue 14 minutos antes de que el primer testigo viera el fuego.\n\nEl colegio envió el registro de tarjetas: cada puerta, hasta la noche del incendio.",
+    "text": "La llamada de `LINE 4417` a las 20:58 se hizo desde la conserjería (`Lodge`), la sala del conserje. El colegio guarda un registro de cada tarjeta leída en cada puerta.\n\nAlguien llamó desde el teléfono de la conserjería (`Lodge`) a las 20:58. Fue 14 minutos antes de que el primer testigo viera el fuego.\n\nEl colegio envió el registro de tarjetas: cada puerta, hasta la noche del incendio.",
     "note": "dossier \"ORDER BY\" · the dossier's own pitchMarkdown",
     "rev": "32ae80f274af"
   },
@@ -67,7 +67,7 @@
     "id": "newsletter",
     "field": "editorialArticle",
     "source": "The first call about the school fire came from the caretaker's lodge. No witness had seen the fire yet. In the evening, that line is the lodge telephone, not the `Main Office` one.\n\nThe school keeps a record of every badge read at every door. Detectives are checking every badge read on the evening of the 14th.",
-    "text": "La primera llamada sobre el incendio del colegio se realizó desde la conserjería (`Lodge`). Ningún testigo había visto el fuego todavía. Por la noche, esa línea es el teléfono de la conserjería, no el de la secretaría (`Main Office`).\n\nEl colegio guarda un registro de cada tarjeta en cada puerta. Los inspectores revisan cada tarjeta leída la noche del 14.",
+    "text": "La primera llamada sobre el incendio del colegio se realizó desde la conserjería (`Lodge`). Ningún testigo había visto el fuego todavía. Por la noche, esa línea es el teléfono de la conserjería, no el de la secretaría (`Main Office`).\n\nEl colegio guarda un registro de cada tarjeta leída en cada puerta. Los inspectores revisan cada tarjeta leída la noche del 14.",
     "note": "dossier \"ORDER BY\" · the gazette's editorialArticle",
     "rev": "ab246ab2972a"
   },
@@ -75,7 +75,7 @@
     "id": "newsletter",
     "field": "leadQuote",
     "source": "\"Somebody was in that room at 20:58.\"",
-    "text": "«Alguien estaba en esa sala a las 20:58.»",
+    "text": "«Alguien estaba en esa sala a las 20:58».",
     "note": "dossier \"ORDER BY\" · the gazette's leadQuote",
     "rev": "2ebeb5dfa0e0"
   },
@@ -107,7 +107,7 @@
     "id": "steps[last-out]",
     "field": "expectedResult",
     "source": "At 20:58 the school is supposed to be closed; only a few employees should still be inside. Let's try to find the last person who left the school. On `2025-10-14`, through the `Main Gate`, use `ORDER BY at_time DESC` to order rows from last to first. Use `LIMIT 1` to return only the first row of the table.",
-    "text": "A las 20:58 el colegio debería estar cerrado; solo unos pocos empleados deberían seguir dentro. Busquemos a la última persona que salió del colegio. Filtra el `2025-10-14` y la puerta principal (`Main Gate`), y usa `ORDER BY at_time DESC` para ordenar las filas de la última a la primera. Usa `LIMIT 1` para devolver solo la primera fila de la tabla.",
+    "text": "A las 20:58 el colegio debería estar cerrado; solo unos pocos empleados deberían seguir dentro. Busquemos a la última persona que salió del colegio. Filtra por `2025-10-14` y por la puerta principal (`Main Gate`), y usa `ORDER BY at_time DESC` para ordenar las filas de la última a la primera. Usa `LIMIT 1` para devolver solo la primera fila de la tabla.",
     "note": "dossier \"ORDER BY\" · checkpoint 1/3 \"The *Last* Out\" — expectedResult",
     "rev": "38121548359f"
   },
@@ -210,10 +210,10 @@
   {
     "id": "steps[the-statement]",
     "field": "afterText",
-    "source": "He said the `Gym` and the `Science Wing`, but he went to the `Boiler Room` at 20:35. We were right, he lied. Let's bring him back to the station. Good job!",
-    "text": "Habló del gimnasio (`Gym`) y del ala de ciencias (`Science Wing`), pero a las 20:35 entró en la sala de calderas (`Boiler Room`). Teníamos razón: mintió. Volvamos a traerlo a comisaría. ¡Buen trabajo!",
+    "source": "He said the `Gym` and the `Science Wing`, but he went to the `Boiler Room` at 20:35. We were right, he lied. Let's bring him back to the station.",
+    "text": "Habló del gimnasio (`Gym`) y del ala de ciencias (`Science Wing`), pero a las 20:35 entró en la sala de calderas (`Boiler Room`). Teníamos razón: mintió. Traigámoslo de vuelta a comisaría.",
     "note": "dossier \"ORDER BY\" · checkpoint 3/3 \"His *Statement*\" — afterText",
-    "rev": "ad0fc8335802"
+    "rev": "5156be490fca"
   },
   {
     "id": "steps[the-statement]",
@@ -226,33 +226,33 @@
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "Flames at 21:12 → `dispatch_log` → 20:58, `LINE 4417`.",
-    "text": "Llamas a las 21:12 → `dispatch_log` → 20:58, `LINE 4417`.",
+    "source": "The witness reported the flames at 21:12. In `dispatch_log`, 1 call about this fire came earlier: at 20:58, from `LINE 4417`.",
+    "text": "El testigo avisó de las llamas a las 21:12. En `dispatch_log`, 1 llamada por este incendio llegó antes: a las 20:58, desde `LINE 4417`.",
     "note": "dossier \"ORDER BY\" · the cleared sheet's chain, step 1/4 — text",
-    "rev": "ccece4311896"
+    "rev": "17a222c08a6c"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "20:58 is between 18:00 and 22:00 → `line_register` → then `LINE 4417` is in the `Lodge`.",
-    "text": "Las 20:58 están entre las 18:00 y las 22:00 → `line_register` → entonces `LINE 4417` está en la conserjería (`Lodge`).",
+    "source": "20:58 is between 18:00 and 22:00. In `line_register`, `LINE 4417` is in the `Lodge` at those hours.",
+    "text": "Las 20:58 están entre las 18:00 y las 22:00. En `line_register`, `LINE 4417` está en la conserjería (`Lodge`) a esas horas.",
     "note": "dossier \"ORDER BY\" · the cleared sheet's chain, step 2/4 — text",
-    "rev": "9aff61b4b51e"
+    "rev": "59d42e12c4bb"
   },
   {
     "id": "explanation[step-3]",
     "field": "text",
-    "source": "The last swipe at the `Lodge` door before 20:58 → `keycard_log` → Victor Pell, 20:44.",
-    "text": "El último pase de tarjeta en la puerta de la conserjería (`Lodge`) antes de las 20:58 → `keycard_log` → Victor Pell, 20:44.",
+    "source": "In `keycard_log`, the last swipe at the `Lodge` door before 20:58 is Victor Pell's, at 20:44.",
+    "text": "En `keycard_log`, el último pase de tarjeta en la puerta de la conserjería (`Lodge`) antes de las 20:58 es de Victor Pell, a las 20:44.",
     "note": "dossier \"ORDER BY\" · the cleared sheet's chain, step 3/4 — text",
-    "rev": "79b0e6af473f"
+    "rev": "9065d4236a50"
   },
   {
     "id": "explanation[step-4]",
     "field": "text",
-    "source": "Victor Pell lied: he went to the `Boiler Room`, where the white spirit is kept → `keycard_log` → Victor Pell, `Boiler Room`, 20:35.",
-    "text": "Victor Pell mintió: fue a la sala de calderas (`Boiler Room`), donde se guarda el aguarrás → `keycard_log` → Victor Pell, `Boiler Room`, 20:35.",
+    "source": "Victor Pell lied. The white spirit is kept in the `Boiler Room`. In `keycard_log`, he went in there at 20:35.",
+    "text": "Victor Pell mintió. El aguarrás se guarda en la sala de calderas (`Boiler Room`). En `keycard_log`, entró allí a las 20:35.",
     "note": "dossier \"ORDER BY\" · the cleared sheet's chain, step 4/4 — text",
-    "rev": "15d061871080"
+    "rev": "283359dc187b"
   }
 ]

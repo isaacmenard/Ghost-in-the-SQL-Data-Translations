@@ -75,7 +75,7 @@
     "id": "newsletter",
     "field": "editorialArticle",
     "source": "The crown was to open the exhibition at 20:00. At 18:40 a guard went to fetch it from the reserve and found its case empty. Only a staff badge opens the reserve. The museum logged 3,329 badge swipes that day.",
-    "text": "Die Krone sollte die Ausstellung um 20:00 eröffnen. Um 18:40 ging ein Wachmann (`Security Guard`) sie aus dem Depot (`Reserve`) holen und fand ihre Vitrine leer vor. Das Depot öffnet nur mit einem Ausweis des Personals. Das Museum verzeichnete an diesem Tag 3.329 Durchgänge mit Ausweis.",
+    "text": "Die Krone sollte die Ausstellung um 20:00 eröffnen. Um 18:40 ging ein Wachmann (`Security Guard`) sie aus dem Depot (`Reserve`) holen und fand ihre Vitrine leer vor. Das Depot lässt sich nur mit einem Ausweis des Personals öffnen. Das Museum verzeichnete an diesem Tag 3.329 Durchgänge mit Ausweis.",
     "note": "dossier \"The Orsay Crown\" · the gazette's editorialArticle",
     "rev": "00b1f74ebaca"
   },
@@ -107,7 +107,7 @@
     "id": "documents[the-timetable]",
     "field": "contentMarkdown",
     "source": "Here is what happened, according to Claire Fontanel, who manages the exhibition:\n\n17:30. The crown is locked in its case in the `Reserve`. It was Claire Fontanel's last check before the ceremony.\n\n18:40. A guard discovers that the crown has been stolen.",
-    "text": "Hier ist, was passiert ist, laut Claire Fontanel, die die Ausstellung leitet:\n\n17:30. Die Krone ist in ihrer Vitrine im Depot (`Reserve`) eingeschlossen. Es war Claire Fontanels letzte Kontrolle vor der Zeremonie.\n\n18:40. Ein Wachmann entdeckt, dass die Krone gestohlen wurde.",
+    "text": "Der Ablauf laut Claire Fontanel, die die Ausstellung leitet:\n\n17:30. Die Krone ist in ihrer Vitrine im Depot (`Reserve`) eingeschlossen. Es war Claire Fontanels letzte Kontrolle vor der Zeremonie.\n\n18:40. Ein Wachmann entdeckt, dass die Krone gestohlen wurde.",
     "note": "dossier \"The Orsay Crown\" · document `the-timetable` — contentMarkdown",
     "rev": "980f514e95e1"
   },
@@ -123,7 +123,7 @@
     "id": "documents[vasseur-statement]",
     "field": "contentMarkdown",
     "source": "He had been fine all day until his lunch at 17:25. He took his meal from the `Kitchen` fridge at 16:48 and worked a bit before taking his break. But just after one bite, he felt very sick and had to go to the `Restrooms` from 17:30 until at least 19:00.",
-    "text": "Ihm ging es den ganzen Tag gut bis zu seinem Mittagessen um 17:25. Er nahm seine Mahlzeit um 16:48 aus dem Kühlschrank der `Kitchen` und arbeitete ein wenig, bevor er seine Pause machte. Aber genau nach einem Bissen fühlte er sich sehr krank und musste von 17:30 bis mindestens 19:00 in die `Restrooms` gehen.",
+    "text": "Ihm ging es den ganzen Tag gut bis zu seinem Mittagessen um 17:25. Er nahm sein Essen um 16:48 aus dem Kühlschrank der Küche (`Kitchen`) und arbeitete ein wenig, bevor er seine Pause machte. Aber schon nach einem Bissen wurde ihm sehr schlecht, und er war von 17:30 bis mindestens 19:00 in den Toiletten (`Restrooms`).",
     "note": "dossier \"The Orsay Crown\" · document `vasseur-statement` — contentMarkdown",
     "rev": "d1475209716f"
   },
@@ -139,7 +139,7 @@
     "id": "documents[his-badge]",
     "field": "contentMarkdown",
     "source": "| badge | in | out |\n| --- | --- | --- |\n| `B-0218`, Etienne Vasseur | 17:31 | 17:38 |\n| `B-0109`, Hugo Delorme | 17:33 | none |\n\nAfter that, `B-0109` opens the `Kitchen` at 18:03 and leaves by the `Main Entrance` at 18:10.",
-    "text": "| badge | in | out |\n| --- | --- | --- |\n| `B-0218`, Etienne Vasseur | 17:31 | 17:38 |\n| `B-0109`, Hugo Delorme | 17:33 | keine |\n\nDanach öffnet `B-0109` um 18:03 die `Kitchen` und geht um 18:10 durch den `Main Entrance` hinaus.",
+    "text": "| Ausweis | hinein | hinaus |\n| --- | --- | --- |\n| `B-0218`, Etienne Vasseur | 17:31 | 17:38 |\n| `B-0109`, Hugo Delorme | 17:33 | fehlt |\n\nDanach öffnet `B-0109` um 18:03 die Küche (`Kitchen`) und geht um 18:10 durch den Haupteingang (`Main Entrance`) hinaus.",
     "note": "dossier \"The Orsay Crown\" · document `his-badge` — contentMarkdown",
     "rev": "f0f104548545"
   },
@@ -147,7 +147,7 @@
     "id": "csvFiles[badge_passages]",
     "field": "description",
     "source": "Every badge swipe on Thursday, from 07:25 until the log was pulled at 19:00. One row per swipe, `'in'` or `'out'` of one room.",
-    "text": "Jeder Durchgang mit Ausweis am Donnerstag, von 07:25 bis das Protokoll um 19:00 gezogen wurde. Eine Zeile pro Durchgang, `'in'` oder `'out'` für einen Raum.",
+    "text": "Jeder Durchgang mit Ausweis am Donnerstag, von 07:25 bis zum Abruf des Protokolls um 19:00. Eine Zeile pro Durchgang, `'in'` oder `'out'` für einen Raum.",
     "note": "dossier \"The Orsay Crown\" · the `badge_passages` table — description",
     "rev": "740cae7f0c61"
   },
@@ -203,7 +203,7 @@
     "id": "steps[the-reserve-door]",
     "field": "afterText",
     "source": "Indeed, Etienne Vasseur's badge opened the door. But when I sent police officers to find him, he was very sick in the `Restrooms`. A colleague of his said he had been inside since 17:30, just after his meal. Somebody must have taken his badge. Find out who.",
-    "text": "Tatsächlich hat der Ausweis von Etienne Vasseur die Tür geöffnet. Aber als ich Polizisten schickte, um ihn zu finden, war er sehr krank in den `Restrooms`. Ein Kollege von ihm sagte, er sei seit 17:30 drinnen gewesen, direkt nach seinem Essen. Jemand muss seinen Ausweis genommen haben. Finde heraus, wer.",
+    "text": "Tatsächlich hat der Ausweis von Etienne Vasseur die Tür geöffnet. Aber als ich Polizisten schickte, um ihn zu finden, lag er mit starker Übelkeit in den Toiletten (`Restrooms`). Ein Kollege von ihm sagte, er sei seit 17:30 drinnen gewesen, direkt nach seinem Essen. Jemand muss seinen Ausweis genommen haben. Finde heraus, wer.",
     "note": "dossier \"The Orsay Crown\" · checkpoint 1/2 \"The Reserve Door\" — afterText",
     "rev": "27465982ea31"
   },
@@ -211,7 +211,7 @@
     "id": "steps[the-reserve-door]",
     "field": "lead",
     "source": "You need to find the badge that entered the reserve from 17:30 to 18:40.",
-    "text": "Du musst den Ausweis finden, der von 17:30 bis 18:40 ins Depot (`Reserve`) hineingegangen ist.",
+    "text": "Du musst den Ausweis finden, mit dem zwischen 17:30 und 18:40 das Depot (`Reserve`) betreten wurde.",
     "note": "dossier \"The Orsay Crown\" · checkpoint 1/2 \"The Reserve Door\" — lead",
     "rev": "97df3ce01f22"
   },
@@ -227,7 +227,7 @@
     "id": "steps[the-thief]",
     "field": "instructions",
     "source": "Etienne Vasseur was probably poisoned. Nobody else was ill. Etienne Vasseur stayed in the `Restrooms` from 17:30 to 19:00.",
-    "text": "Etienne Vasseur wurde wahrscheinlich vergiftet. Niemand sonst war krank. Etienne Vasseur blieb von 17:30 bis 19:00 in den `Restrooms`.",
+    "text": "Etienne Vasseur wurde wahrscheinlich vergiftet. Niemand sonst war krank. Etienne Vasseur blieb von 17:30 bis 19:00 in den Toiletten (`Restrooms`).",
     "note": "dossier \"The Orsay Crown\" · checkpoint 2/2 \"The Thief\" — instructions",
     "rev": "61ca4bf33609"
   },
@@ -235,7 +235,7 @@
     "id": "steps[the-thief]",
     "field": "expectedResult",
     "source": "When he came out to talk to us, he noticed that his badge was gone. Who took the badge, and the crown?",
-    "text": "Als er herauskam, um mit uns zu sprechen, bemerkte er, dass sein Ausweis weg war. Wer hat den Ausweis genommen und die Krone?",
+    "text": "Als er herauskam, um mit uns zu sprechen, bemerkte er, dass sein Ausweis weg war. Wer hat den Ausweis und die Krone genommen?",
     "note": "dossier \"The Orsay Crown\" · checkpoint 2/2 \"The Thief\" — expectedResult",
     "rev": "b4f7c30e7efa"
   },
@@ -251,7 +251,7 @@
     "id": "steps[the-thief]",
     "field": "lead",
     "source": "Understand why he got sick, and who could have stolen his badge inside the Restrooms. This man probably went to the Kitchen.",
-    "text": "Verstehe, warum er krank wurde, und wer seinen Ausweis in den `Restrooms` gestohlen haben könnte. Dieser Mann ist wahrscheinlich in die `Kitchen` gegangen.",
+    "text": "Finde heraus, warum ihm schlecht wurde und wer seinen Ausweis in den Toiletten (`Restrooms`) gestohlen haben könnte. Dieser Mann ist wahrscheinlich in die Küche (`Kitchen`) gegangen.",
     "note": "dossier \"The Orsay Crown\" · checkpoint 2/2 \"The Thief\" — lead",
     "rev": "0571d77d1dcb"
   },
@@ -259,7 +259,7 @@
     "id": "closing[his-statement]",
     "field": "say",
     "source": "Etienne Vasseur was sick from 17:30, in the `Restrooms`. His badge was on his jacket, but when he came out to us, it was already gone.",
-    "text": "Etienne Vasseur war ab 17:30 krank, in den `Restrooms`. Sein Ausweis war an seiner Jacke, aber als er zu uns herauskam, war er schon weg.",
+    "text": "Etienne Vasseur war ab 17:30 krank, in den Toiletten (`Restrooms`). Sein Ausweis war an seiner Jacke, aber als er zu uns herauskam, war der Ausweis schon weg.",
     "note": "dossier \"The Orsay Crown\" · Reyes's closing, shot 1/3, said after the last stamp — say",
     "rev": "563784eacb93"
   },
@@ -267,7 +267,7 @@
     "id": "closing[the-restrooms]",
     "field": "say",
     "source": "Hugo Delorme went into the `Restrooms` after Etienne Vasseur. After that, he never badged out of that door with his own badge. Etienne Vasseur's badge went out at 17:38, while Etienne Vasseur was still inside.",
-    "text": "Hugo Delorme ging nach Etienne Vasseur in die `Restrooms`. Danach hat er an dieser Tür nie mit seinem eigenen Ausweis ausgecheckt. Der Ausweis von Etienne Vasseur ging um 17:38 hinaus, während Etienne Vasseur noch drinnen war.",
+    "text": "Hugo Delorme ging nach Etienne Vasseur in die Toiletten (`Restrooms`). Danach hat er an dieser Tür seinen eigenen Ausweis nicht mehr vorgehalten. Der Ausweis von Etienne Vasseur ging um 17:38 hinaus, während Etienne Vasseur noch drinnen war.",
     "note": "dossier \"The Orsay Crown\" · Reyes's closing, shot 2/3, said after the last stamp — say",
     "rev": "706513906c36"
   },
@@ -275,32 +275,32 @@
     "id": "closing[the-reserve]",
     "field": "say",
     "source": "Etienne Vasseur's badge went into the `Reserve` at 17:55 and out at 18:01. So it must have been Hugo Delorme. I'm issuing a criminal wanted notice. We have to find him. Congrats, Detective!",
-    "text": "Der Ausweis von Etienne Vasseur ging um 17:55 in das Depot (`Reserve`) und um 18:01 wieder heraus. Es muss also Hugo Delorme gewesen sein. Ich gebe eine strafrechtliche Fahndung heraus. Wir müssen ihn finden. Glückwunsch, Detective!",
+    "text": "Der Ausweis von Etienne Vasseur ging um 17:55 in das Depot (`Reserve`) und um 18:01 wieder heraus. Es muss also Hugo Delorme gewesen sein. Ich schreibe ihn zur Fahndung aus. Wir müssen ihn finden. Glückwunsch!",
     "note": "dossier \"The Orsay Crown\" · Reyes's closing, shot 3/3, said after the last stamp — say",
     "rev": "0fd3dca63b32"
   },
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "One badge opened the `Reserve` between 17:30 and 18:40 → `badge_passages` → `B-0218`, Etienne Vasseur's.",
-    "text": "Ein Ausweis öffnete das Depot (`Reserve`) zwischen 17:30 und 18:40 → `badge_passages` → `B-0218`, der von Etienne Vasseur.",
+    "source": "In `badge_passages`, 1 badge opened the `Reserve` between 17:30 and 18:40. It is `B-0218`, the badge of Etienne Vasseur.",
+    "text": "Laut `badge_passages` öffnete 1 Ausweis das Depot (`Reserve`) zwischen 17:30 und 18:40. Es ist `B-0218`, der Ausweis von Etienne Vasseur.",
     "note": "dossier \"The Orsay Crown\" · the cleared sheet's chain, step 1/3 — text",
-    "rev": "06039397e9d4"
+    "rev": "58ad2f414ede"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "`Restrooms` after Etienne Vasseur → `badge_passages` → one badge never came out → `B-0109`.",
-    "text": "`Restrooms` nach Etienne Vasseur → `badge_passages` → ein Ausweis kam nie wieder heraus → `B-0109`.",
+    "source": "In `badge_passages`, other badges went into the `Restrooms` after Etienne Vasseur. 1 of them never came out: `B-0109`.",
+    "text": "Laut `badge_passages` gingen nach Etienne Vasseur weitere Ausweise in die Toiletten (`Restrooms`). 1 davon kam nie wieder heraus: `B-0109`.",
     "note": "dossier \"The Orsay Crown\" · the cleared sheet's chain, step 2/3 — text",
-    "rev": "8d6120b3a0f3"
+    "rev": "7daa4fb8fc9f"
   },
   {
     "id": "explanation[step-3]",
     "field": "text",
-    "source": "`B-0109` → `badge_holders` → Hugo Delorme, `Visitor`.",
-    "text": "`B-0109` → `badge_holders` → Hugo Delorme, `Visitor`.",
+    "source": "In `badge_holders`, `B-0109` is the badge of Hugo Delorme, a `Visitor`.",
+    "text": "Laut `badge_holders` ist `B-0109` der Ausweis von Hugo Delorme, einem `Visitor`.",
     "note": "dossier \"The Orsay Crown\" · the cleared sheet's chain, step 3/3 — text",
-    "rev": "535b7d667bf0"
+    "rev": "5c8ccf5761b0"
   }
 ]

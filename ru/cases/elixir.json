@@ -19,7 +19,7 @@
     "id": "",
     "field": "pitchMarkdown",
     "source": "An unexpected fire killed Odile Vernet on 21 October, in her Paris greenhouse. She was a famous plant scientist. She worked on a very promising medicine, a prototype named Elixir V, composed of 3 flowers. But nobody knows which.\n\nFind its 3 flowers, based on the remaining documents that were saved.",
-    "text": "Неожиданный пожар убил Odile Vernet 21 октября в её парижской теплице. Она была знаменитым ботаником. Она работала над очень многообещающим лекарством, прототипом под названием Elixir V, состоящим из 3 цветков. Но никто не знает, каких.\n\nНайди его 3 цветка на основе сохранившихся документов, которые были спасены.",
+    "text": "Odile Vernet погибла 21 октября при внезапном пожаре в своей парижской теплице. Она была знаменитым ботаником. Она работала над очень многообещающим лекарством, прототипом под названием Elixir V, состоящим из 3 цветков. Но никто не знает, каких.\n\nНайди эти 3 цветка по уцелевшим документам.",
     "note": "dossier \"Elixir V\" · the dossier's own pitchMarkdown",
     "rev": "2479a2d41ee5"
   },
@@ -27,7 +27,7 @@
     "id": "",
     "field": "rulesMarkdown",
     "source": "1 table.\n\n`flowers` is every flower Odile Vernet tested, 1 row each, with its lab figures. `state` is `'fresh'` or `'dried'`. `moisture` is the share of water in a dried flower, from 0 to 1. It is empty for a fresh one.\n\nOdile Vernet never heated her greenhouses, so a flower bloomed only in its `season`. `spring` is March to May. `summer` is June to August. `autumn` is September to November. `winter` is December to February. A flower marked `ALL` is in bloom all year.\n\nYou can use one table 3 times in one query, as 3 copies: `FROM flowers AS a, flowers AS b, flowers AS c`. That puts every flower beside every flower, itself included. Write `a.common_name`, `b.common_name` and `c.common_name` to tell the copies apart.",
-    "text": "1 таблица.\n\n`flowers` содержит все цветы, которые проверяла Odile Vernet, по 1 строке на цветок, с лабораторными показателями. `state` равен свежему (`'fresh'`) или сушёному (`'dried'`). `moisture` показывает долю воды в сушёном цветке, от 0 до 1. У свежего цветка там пусто.\n\nOdile Vernet никогда не отапливала теплицы, поэтому цветок цвёл только в свой сезон, `season`. Весна (`spring`) длится с марта по май. Лето (`summer`) длится с июня по август. Осень (`autumn`) длится с сентября по ноябрь. Зима (`winter`) длится с декабря по февраль. Цветок с отметкой все сезоны (`ALL`) цветёт круглый год.\n\nОдну таблицу можно взять в одном запросе 3 раза, как 3 копии: `FROM flowers AS a, flowers AS b, flowers AS c`. Так каждый цветок встаёт рядом с каждым, включая самого себя. Пиши `a.common_name`, `b.common_name` и `c.common_name`, чтобы различать копии.",
+    "text": "1 таблица.\n\n`flowers` содержит все цветы, которые проверяла Odile Vernet, по 1 строке на цветок, с лабораторными показателями. `state` указывает, свежий цветок (`'fresh'`) или сушёный (`'dried'`). `moisture` показывает долю воды в сушёном цветке, от 0 до 1. У свежего цветка там пусто.\n\nOdile Vernet никогда не отапливала теплицы, поэтому цветок цвёл только в свой сезон, `season`. Весна (`spring`): с марта по май. Лето (`summer`): с июня по август. Осень (`autumn`): с сентября по ноябрь. Зима (`winter`): с декабря по февраль. Цветок с отметкой «все сезоны» (`ALL`) цветёт круглый год.\n\nОдну таблицу можно взять в одном запросе 3 раза, как 3 копии: `FROM flowers AS a, flowers AS b, flowers AS c`. Так каждый цветок встаёт рядом с каждым, включая самого себя. Пиши `a.common_name`, `b.common_name` и `c.common_name`, чтобы различать копии.",
     "note": "dossier \"Elixir V\" · the dossier's own rulesMarkdown",
     "rev": "0e384219ec87"
   },
@@ -51,7 +51,7 @@
     "id": "newsletter",
     "field": "date",
     "source": "NOVEMBER 23, 2026",
-    "text": "23 НОЯБРЯ 2026",
+    "text": "23 НОЯБРЯ 2026 ГОДА",
     "note": "dossier \"Elixir V\" · the gazette's date",
     "rev": "940382e7453a"
   },
@@ -83,7 +83,7 @@
     "id": "newsletter",
     "field": "editorialArticle",
     "source": "On 21 October a fire destroyed Odile Vernet's private greenhouses in Auteuil, in Paris. She died in the fire while trying to save her work.\n\nShe had made 1 extract, Elixir V, from 3 flowers. Now talented scientists are working hard to find how to reproduce Elixir V.",
-    "text": "21 октября пожар уничтожил частные теплицы Odile Vernet в Auteuil в Париже. Она погибла в огне, пытаясь спасти свою работу.\n\nОна приготовила 1 экстракт, Elixir V, из 3 цветков. Сейчас талантливые учёные упорно работают над тем, чтобы найти, как воспроизвести Elixir V.",
+    "text": "21 октября пожар уничтожил частные теплицы Odile Vernet в Auteuil в Париже. Она погибла в огне, пытаясь спасти свою работу.\n\nОна приготовила 1 экстракт, Elixir V, из 3 цветков. Сейчас талантливые учёные упорно ищут способ воспроизвести Elixir V.",
     "note": "dossier \"Elixir V\" · the gazette's editorialArticle",
     "rev": "bea782847246"
   },
@@ -91,7 +91,7 @@
     "id": "newsletter",
     "field": "leadQuote",
     "source": "\"We didn't find any documentation left of how she did it. We have 1 bottle and 2 burnt pages,\" says the director of her foundation.",
-    "text": "«Мы не нашли никакой оставшейся документации о том, как она это сделала. У нас есть 1 флакон и 2 обгоревшие страницы», — говорит директор её фонда.",
+    "text": "«Никаких записей о том, как она это сделала, не осталось. У нас есть 1 флакон и 2 обгоревшие страницы», — говорит директор её фонда.",
     "note": "dossier \"Elixir V\" · the gazette's leadQuote",
     "rev": "ac7ff97c6c9d"
   },
@@ -123,7 +123,7 @@
     "id": "documents[odile-notebook]",
     "field": "contentMarkdown",
     "source": "**5 July 2025, 14:00.** Elixir V, the first version of the prototype Elixir V. It's composed of 2 `fresh` flowers and 1 `dried` flower, in equal parts. The first fresh flower is from the mint family, `Lamiaceae`.\n\nThis week I picked all 3 in my greenhouse while they were in bloom. The third one took 2 days to dry.",
-    "text": "**5 июля 2025, 14:00.** Elixir V, первая версия прототипа Elixir V. Он состоит из 2 цветков `fresh` и 1 цветка `dried`, в равных долях. Первый свежий цветок — из семейства яснотковых, `Lamiaceae`.\n\nНа этой неделе я сорвала все 3 в своей теплице, пока они цвели. Третий сох 2 дня.",
+    "text": "**5 июля 2025 года, 14:00.** Elixir V, первая версия прототипа Elixir V. Он состоит из 2 свежих цветков (`fresh`) и 1 сушёного (`dried`), в равных долях. Первый свежий цветок — из семейства яснотковых, `Lamiaceae`.\n\nНа этой неделе я сорвала все 3 в своей теплице, пока они цвели. Третий сох 2 дня.",
     "note": "dossier \"Elixir V\" · document `odile-notebook` — contentMarkdown",
     "rev": "41f808e1a2e5"
   },
@@ -131,7 +131,7 @@
     "id": "documents[lab-report]",
     "field": "title",
     "source": "LAB REPORT: THE BOTTLE",
-    "text": "ЛАБОРАТОРНОЕ ЗАКЛЮЧЕНИЕ: ФЛАКОН",
+    "text": "ОТЧЁТ ЛАБОРАТОРИИ: ФЛАКОН",
     "note": "dossier \"Elixir V\" · document `lab-report` — title",
     "rev": "8b23d90c1804"
   },
@@ -139,7 +139,7 @@
     "id": "documents[lab-report]",
     "field": "contentMarkdown",
     "source": "An independent lab tested the bottle that was left. The combination of flowers had to meet Odile Vernet's rules and limits. The limits are on 3 figures, `A`, `K` and `F`, from the 3 flowers.\n\n**In the formulas.** 1 and 2 are the fresh flowers, 3 is the dried one. `D` is `dpph_ic50`. `N` is `nfkb_ic50`. `P` is `phenols_100g`. `h₃` is the `moisture` of flower 3.\n\n**Why (1−h₃).** The figures of the dried flower are for its dry weight, without water. In the mix, only (1−h₃) of its weight is that dry part.\n\n**The limits.** A batch passes only if all 3 hold. `F` must be 17 or more, and 21 or less.\n\n**The tests.** `A` comes from the DPPH test. `K` comes from the NF-κB test. `F` counts the phenols. `abts_ic50` is another test, and the limits do not use it.",
-    "text": "Независимая лаборатория проверила уцелевший флакон. Сочетание цветков должно было отвечать правилам и пределам Odile Vernet. Пределы установлены для 3 величин, `A`, `K` и `F`, от 3 цветков.\n\n**В формулах.** 1 и 2 — это свежие цветки, 3 — сушёный. `D` — это `dpph_ic50`. `N` — это `nfkb_ic50`. `P` — это `phenols_100g`. `h₃` — это `moisture` цветка 3.\n\n**Почему (1−h₃).** Величины сушёного цветка приведены для его сухого веса, без воды. В смеси лишь (1−h₃) его веса является этой сухой частью.\n\n**Пределы.** Партия проходит, только если соблюдены все 3. `F` должен быть 17 или больше, и 21 или меньше.\n\n**Тесты.** `A` происходит из теста DPPH. `K` происходит из теста NF-κB. `F` считает фенолы. `abts_ic50` — это другой тест, и пределы его не используют.",
+    "text": "Независимая лаборатория проверила уцелевший флакон. Сочетание цветков должно было отвечать правилам и пределам Odile Vernet. Пределы установлены для 3 величин, `A`, `K` и `F`, от 3 цветков.\n\n**В формулах.** 1 и 2 — это свежие цветки, 3 — сушёный. `D` — это `dpph_ic50`. `N` — это `nfkb_ic50`. `P` — это `phenols_100g`. `h₃` — это `moisture` цветка 3.\n\n**Почему (1−h₃).** Величины сушёного цветка приведены для его сухого веса, без воды. В смеси на сухую часть приходится лишь (1−h₃) его веса.\n\n**Пределы.** Партия проходит, только если соблюдены все 3. `F` должен быть не меньше 17 и не больше 21.\n\n**Тесты.** `A` берётся из теста DPPH. `K` берётся из теста NF-κB. `F` считает фенолы. `abts_ic50` — это другой тест, и пределы его не используют.",
     "note": "dossier \"Elixir V\" · document `lab-report` — contentMarkdown",
     "rev": "2dad567e4d86"
   },
@@ -171,7 +171,7 @@
     "id": "documents[three-times]",
     "field": "contentMarkdown",
     "source": "`FROM flowers AS a, flowers AS b, flowers AS c`\n\nEach flower is paired with every flower, itself included. Keep `a` and `b` `'fresh'`, `c` `'dried'`. `a` is her first fresh flower.",
-    "text": "`FROM flowers AS a, flowers AS b, flowers AS c`\n\nКаждый цветок сопоставляется с каждым цветком, включая самого себя. Оставь `a` и `b` `'fresh'`, `c` `'dried'`. `a` — это её первый свежий цветок.",
+    "text": "`FROM flowers AS a, flowers AS b, flowers AS c`\n\nКаждый цветок сопоставляется с каждым цветком, включая самого себя. Для `a` и `b` оставь `'fresh'`, для `c` — `'dried'`. `a` — это её первый свежий цветок.",
     "note": "dossier \"Elixir V\" · document `three-times` — contentMarkdown",
     "rev": "bfdf15c063e8"
   },
@@ -211,7 +211,7 @@
     "id": "documents[metro-1123-auteuil]",
     "field": "contentMarkdown",
     "source": "The cause of the fire in Odile Vernet's greenhouses is still unknown. One of her coworkers said: \"She always respected the security protocols. Even if one mistake can happen, she can't be the origin of the fire.\" Again, Okonjo Insurance is handling the claim.",
-    "text": "Причина пожара в теплицах Odile Vernet до сих пор неизвестна. Одна из её коллег сказала: «Она всегда соблюдала протоколы безопасности. Даже если одна ошибка может случиться, она не может быть источником пожара». Снова Okonjo Insurance занимается страховым случаем.",
+    "text": "Причина пожара в теплицах Odile Vernet до сих пор неизвестна. Одна из её коллег сказала: «Она всегда соблюдала правила безопасности. Ошибиться может каждый, но пожар случился не из-за неё». Страховым случаем снова занимается Okonjo Insurance.",
     "note": "dossier \"Elixir V\" · document `metro-1123-auteuil` — contentMarkdown",
     "rev": "a2f9b8ba849d"
   },
@@ -243,7 +243,7 @@
     "id": "documents[metro-1123-orsay]",
     "field": "contentMarkdown",
     "source": "The crown stolen on 19 November was found a few days later and is now on display again in the museum, with better security protocols.",
-    "text": "Корона, украденная 19 ноября, была найдена через несколько дней и теперь снова выставлена в музее, с улучшенными протоколами безопасности.",
+    "text": "Корона, украденная 19 ноября, была найдена через несколько дней и теперь снова выставлена в музее, под усиленной охраной.",
     "note": "dossier \"Elixir V\" · document `metro-1123-orsay` — contentMarkdown",
     "rev": "08515e073eed"
   },
@@ -259,7 +259,7 @@
     "id": "documents[metro-1123-mutefone]",
     "field": "contentMarkdown",
     "source": "Nobody else reads it. Not even us! Secrecy is the real quality!",
-    "text": "Больше никто этого не читает. Даже мы! Тайна — подлинное качество!",
+    "text": "Больше никто этого не читает. Даже мы! Настоящее качество — это тайна!",
     "note": "dossier \"Elixir V\" · document `metro-1123-mutefone` — contentMarkdown",
     "rev": "2f6d43adc609"
   },
@@ -291,7 +291,7 @@
     "id": "steps[the-elixir]",
     "field": "expectedResult",
     "source": "First, search `flowers` and find her mix. Then give me only the 3 flowers' names.",
-    "text": "Сначала выполни поиск в `flowers` и найди её смесь. Затем дай мне только названия 3 цветков.",
+    "text": "Сначала найди в `flowers` её смесь. Затем дай мне только названия 3 цветков.",
     "note": "dossier \"Elixir V\" · checkpoint 1/1 \"The Elixir\" — expectedResult",
     "rev": "20ea0976e7aa"
   },
@@ -314,16 +314,16 @@
   {
     "id": "closing[the-key]",
     "field": "say",
-    "source": "You found it! Your solution met the limits!",
-    "text": "Есть! Твоё решение уложилось в пределы!",
+    "source": "Your solution met the limits!",
+    "text": "Твоё решение уложилось в пределы!",
     "note": "dossier \"Elixir V\" · Reyes's closing, shot 1/3, said after the last stamp — say",
-    "rev": "61d74bf4cb7a"
+    "rev": "63623e0df7d3"
   },
   {
     "id": "closing[july]",
     "field": "say",
     "source": "Odile Vernet made the batch on 5 July. So each flower had to be in bloom in July: `summer` or `ALL`. Only 1 mix meets the limits and the season.",
-    "text": "Odile Vernet приготовила партию 5 июля. Значит, каждый цветок должен цвести в июле: летом (`summer`) или круглый год (`ALL`). Пределам и сезону соответствует лишь 1 смесь.",
+    "text": "Odile Vernet приготовила партию 5 июля. Значит, каждый цветок должен был цвести в июле: летом (`summer`) или круглый год (`ALL`). Пределам и сезону соответствует лишь 1 смесь.",
     "note": "dossier \"Elixir V\" · Reyes's closing, shot 2/3, said after the last stamp — say",
     "rev": "d04f68c1ffde"
   },
@@ -338,17 +338,17 @@
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "The rules → `flowers`, 3 at a time → the mixes that meet them.",
-    "text": "Правила → `flowers`, по 3 за раз → смеси, отвечающие им.",
+    "source": "The rules are tested on `flowers`, 3 flowers at a time. This gives the mixes that meet them.",
+    "text": "Правила проверяются на `flowers`, по 3 цветка за раз. Остаются смеси, которые им отвечают.",
     "note": "dossier \"Elixir V\" · the cleared sheet's chain, step 1/2 — text",
-    "rev": "39132c3c00f5"
+    "rev": "0ca5c1665c79"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "Made 5 July → `flowers.season` → first fresh flower `Lamiaceae` → 1 mix: `Lemon Balm`, `German Chamomile`, `True Lavender`.",
-    "text": "Приготовлено 5 июля → `flowers.season` → первый свежий цветок `Lamiaceae` → 1 смесь: `Lemon Balm`, `German Chamomile`, `True Lavender`.",
+    "source": "The mix dates from 5 July, so flowers out of season (`flowers.season`) are removed. The first fresh flower is a `Lamiaceae`. 1 mix is left: `Lemon Balm`, `German Chamomile`, `True Lavender`.",
+    "text": "Смесь приготовлена 5 июля, поэтому по `flowers.season` отпадают цветы не по сезону. Первый свежий цветок относится к `Lamiaceae`. Остаётся 1 смесь: `Lemon Balm`, `German Chamomile`, `True Lavender`.",
     "note": "dossier \"Elixir V\" · the cleared sheet's chain, step 2/2 — text",
-    "rev": "ab7b7edffd8d"
+    "rev": "bbb98e258c8a"
   }
 ]

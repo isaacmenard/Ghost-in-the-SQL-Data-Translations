@@ -27,7 +27,7 @@
     "id": "",
     "field": "pitchMarkdown",
     "source": "Before the badge log: a crown gone from the `Reserve`. Then the table that recorded every badge.\n\n1 minute, no typing. Reyes names the crown, the hours and the door, and hands over the badge log.",
-    "text": "Antes del registro de accesos: una corona desaparecida de la reserva (`Reserve`). Luego la tabla que registró cada acceso.\n\n1 minuto, sin teclear. Reyes cita la corona, las horas y la puerta, y entrega el registro de accesos.",
+    "text": "Antes del registro de tarjetas: una corona desaparecida de la reserva (`Reserve`). Luego la tabla que registró cada tarjeta.\n\n1 minuto, sin teclear. Reyes nombra la corona, las horas y la puerta, y entrega el registro de tarjetas.",
     "note": "dossier \"An Empty Case\" · the dossier's own pitchMarkdown",
     "rev": "0626dcb47578"
   },
@@ -51,7 +51,7 @@
     "id": "newsletter",
     "field": "subheadline",
     "source": "Musee d'Orsay",
-    "text": "Museo de Orsay",
+    "text": "Musee d'Orsay",
     "note": "dossier \"An Empty Case\" · the gazette's subheadline",
     "rev": "50d93856fa86"
   },

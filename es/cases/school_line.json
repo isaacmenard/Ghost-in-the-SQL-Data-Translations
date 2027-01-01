@@ -59,7 +59,7 @@
     "id": "newsletter",
     "field": "subheadline",
     "source": "Detectives Trace a Single Line to rue Curial",
-    "text": "Los detectives rastrean una sola línea hasta rue Curial",
+    "text": "Los inspectores rastrean una sola línea hasta rue Curial",
     "note": "dossier \"JOIN\" · the gazette's subheadline",
     "rev": "dc5bed2fee79"
   },
@@ -75,7 +75,7 @@
     "id": "newsletter",
     "field": "leadQuote",
     "source": "\"That call came 14 minutes before any witness.\"",
-    "text": "«Esa llamada llegó 14 minutos antes que ningún testigo.»",
+    "text": "«Esa llamada llegó 14 minutos antes que ningún testigo».",
     "note": "dossier \"JOIN\" · the gazette's leadQuote",
     "rev": "01ab9fddb58c"
   },
@@ -83,7 +83,7 @@
     "id": "csvFiles[line_register]",
     "field": "description",
     "source": "Every telephone line the telephone company bills: the subscriber, the room its telephone is in and at which hours, the street and the district. A `Flat` is where a caretaker lives on site.",
-    "text": "Cada línea telefónica que factura la compañía telefónica: el abonado, la sala donde está el teléfono y a qué horas, la calle y el distrito. El `Flat` es la vivienda de un conserje (`Caretaker`), en el propio centro.",
+    "text": "Cada línea telefónica que factura la compañía telefónica: el abonado, la sala donde está el teléfono y a qué horas, la calle y el distrito. El `Flat` es la vivienda de un conserje (`Caretaker`), en su lugar de trabajo.",
     "note": "dossier \"JOIN\" · the `line_register` table — description",
     "rev": "d1d43a3365c6"
   },
@@ -202,10 +202,10 @@
   {
     "id": "steps[which-room]",
     "field": "afterText",
-    "source": "Congrats, you found it! The `Lodge`. Now let's ask the school who went into that room.",
-    "text": "¡Enhorabuena, lo has encontrado! La conserjería (`Lodge`). Ahora preguntemos al colegio quién entró en esa sala.",
+    "source": "The `Lodge`. Now let's ask the school who went into that room.",
+    "text": "La conserjería (`Lodge`). Ahora preguntemos al colegio quién entró en esa sala.",
     "note": "dossier \"JOIN\" · checkpoint 3/3 \"Which *Room*\" — afterText",
-    "rev": "fc94f421f313"
+    "rev": "442fad8737fb"
   },
   {
     "id": "steps[which-room]",
@@ -218,17 +218,17 @@
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "Flames at 21:12 → `dispatch_log` → one school fire call before it: 20:58, `LINE 4417`.",
-    "text": "Llamas a las 21:12 → `dispatch_log` → una llamada previa por el incendio del colegio: 20:58, `LINE 4417`.",
+    "source": "The witness reported the flames at 21:12. In `dispatch_log`, 1 call about this fire came earlier: at 20:58, from `LINE 4417`.",
+    "text": "El testigo avisó de las llamas a las 21:12. En `dispatch_log`, 1 llamada por este incendio llegó antes: a las 20:58, desde `LINE 4417`.",
     "note": "dossier \"JOIN\" · the cleared sheet's chain, step 1/2 — text",
-    "rev": "d2913b0af757"
+    "rev": "17a222c08a6c"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "20:58 is between 18:00 and 22:00 → `line_register` → `Lodge`.",
-    "text": "Las 20:58 están entre las 18:00 y las 22:00 → `line_register` → la conserjería (`Lodge`).",
+    "source": "20:58 is between 18:00 and 22:00. In `line_register`, `LINE 4417` is in the `Lodge` at those hours.",
+    "text": "Las 20:58 están entre las 18:00 y las 22:00. En `line_register`, `LINE 4417` está en la conserjería (`Lodge`) a esas horas.",
     "note": "dossier \"JOIN\" · the cleared sheet's chain, step 2/2 — text",
-    "rev": "3372158b8835"
+    "rev": "59d42e12c4bb"
   }
 ]

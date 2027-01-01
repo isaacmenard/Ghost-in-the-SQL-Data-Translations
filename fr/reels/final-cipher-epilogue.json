@@ -10,10 +10,10 @@
   {
     "id": "",
     "field": "subject",
-    "source": "THE MAP",
-    "text": "LA CARTE",
+    "source": "The map",
+    "text": "La carte",
     "note": "reel final-cipher-epilogue · the line beside the chapter head · chapter: Standalone",
-    "rev": "330a58d99dfb"
+    "rev": "dc711bb38f50"
   },
   {
     "id": "table",
@@ -50,10 +50,10 @@
   {
     "id": "E1-route",
     "field": "subject",
-    "source": "THE MAP",
-    "text": "LA CARTE",
+    "source": "The map",
+    "text": "La carte",
     "note": "reel final-cipher-epilogue, beat 1/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "330a58d99dfb"
+    "rev": "dc711bb38f50"
   },
   {
     "id": "E1-chaos",
@@ -67,17 +67,17 @@
     "id": "E1-chaos",
     "field": "text",
     "source": "Because of that, the van is able to reach the Tribunal alone.",
-    "text": "À cause de cela, le fourgon peut atteindre le Tribunal seul.",
+    "text": "Du coup, le fourgon peut arriver seul au Tribunal.",
     "note": "reel final-cipher-epilogue, beat 2/5 · the line itself · speaker Detective Reyes",
     "rev": "a3cf81c5f20f"
   },
   {
     "id": "E1-chaos",
     "field": "subject",
-    "source": "THE MAP",
-    "text": "LA CARTE",
+    "source": "The map",
+    "text": "La carte",
     "note": "reel final-cipher-epilogue, beat 2/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "330a58d99dfb"
+    "rev": "dc711bb38f50"
   },
   {
     "id": "E1-warn",
@@ -91,17 +91,17 @@
     "id": "E1-warn",
     "field": "text",
     "source": "But not this time. I'm warning the banks and the police right now! Congrats, Detective!",
-    "text": "Mais pas cette fois. Je préviens les banques et la police dès maintenant ! Félicitations, Détective !",
+    "text": "Mais pas cette fois. Je préviens les banques et la police dès maintenant ! Félicitations, inspecteur !",
     "note": "reel final-cipher-epilogue, beat 3/5 · the line itself · speaker Detective Reyes",
     "rev": "f8dd2eef686d"
   },
   {
     "id": "E1-warn",
     "field": "subject",
-    "source": "THE MAP",
-    "text": "LA CARTE",
+    "source": "The map",
+    "text": "La carte",
     "note": "reel final-cipher-epilogue, beat 3/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "330a58d99dfb"
+    "rev": "dc711bb38f50"
   },
   {
     "id": "E1-letter",
@@ -115,7 +115,7 @@
     "id": "E1-letter",
     "field": "text",
     "source": "Also, we still have only this name: K.",
-    "text": "De plus, nous n’avons toujours que ce nom : K.",
+    "text": "Et on n’a toujours que ce nom : K.",
     "note": "reel final-cipher-epilogue, beat 4/5 · the line itself · speaker Detective Reyes",
     "rev": "fa5f17b41144"
   },

@@ -3,7 +3,7 @@
     "id": "",
     "field": "title",
     "source": "The Last Meeting",
-    "text": "A Última Reunião",
+    "text": "O último encontro",
     "note": "dossier \"The Last Meeting\" · the dossier's own title",
     "rev": "ac204103d9d0"
   },
@@ -43,7 +43,7 @@
     "id": "newsletter",
     "field": "headline",
     "source": "The Last Meeting",
-    "text": "A Última Reunião",
+    "text": "O último encontro",
     "note": "dossier \"The Last Meeting\" · the gazette's headline",
     "rev": "ac204103d9d0"
   },

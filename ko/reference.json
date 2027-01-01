@@ -10,10 +10,10 @@
   {
     "id": "SELECT … FROM",
     "field": "note",
-    "source": "5 rows: the whole table.",
-    "text": "5개 행: 테이블 전체.",
+    "source": "The whole table.",
+    "text": "테이블 전체.",
     "note": "the SQL reference card, entry `SELECT … FROM` · the caveat under it · its example: SELECT column_1, column_2 FROM demo",
-    "rev": "2fcc9982d940"
+    "rev": "9faf3623c1c3"
   },
   {
     "id": "WHERE",
@@ -42,10 +42,10 @@
   {
     "id": "LIKE",
     "field": "note",
-    "source": "2 rows. LIKE ignores upper and lower case, so `'%LPH%'` returns the same 2. That is the tool for a value somebody has typed 2 ways. `_` is the other pattern symbol. It matches exactly 1 character, so `'Al___'` is a 5-letter value beginning Al.",
-    "text": "2개 행. LIKE는 대소문자를 구분하지 않으므로 `'%LPH%'`도 똑같이 2개 행을 반환한다. 누군가 2가지 방식으로 입력한 값에는 이 방식을 쓴다. `_`는 또 다른 패턴 기호다. 정확히 1글자와 일치하므로 `'Al___'`은 Al로 시작하는 5글자 값이다.",
+    "source": "LIKE ignores upper and lower case, so `'%LPH%'` returns the same 2. That is the tool for a value somebody has typed 2 ways. `_` is the other pattern symbol. It matches exactly 1 character, so `'Al___'` is a 5-letter value beginning Al.",
+    "text": "LIKE는 대소문자를 구분하지 않으므로 `'%LPH%'`도 똑같이 2개 행을 반환한다. 누군가 2가지 방식으로 입력한 값에는 이 방식을 쓴다. `_`는 또 다른 패턴 기호다. 정확히 1글자와 일치하므로 `'Al___'`은 Al로 시작하는 5글자 값이다.",
     "note": "the SQL reference card, entry `LIKE` · the caveat under it · its example: SELECT column_1, column_2 FROM demo WHERE column_1 LIKE '%lph%'",
-    "rev": "6d6cf7401bbb"
+    "rev": "277582b2f010"
   },
   {
     "id": "AND / OR",
@@ -58,10 +58,10 @@
   {
     "id": "AND / OR",
     "field": "note",
-    "source": "1 row. Mixing both in one filter needs brackets. That has its own entry on this card: `AND (A OR B)`.",
-    "text": "1개 행. 한 필터에 둘을 섞어 쓸 때는 괄호가 필요하다. 이 카드에 `AND (A OR B)` 항목으로 따로 나와 있다.",
+    "source": "Mixing both in one filter needs brackets. That has its own entry on this card: `AND (A OR B)`.",
+    "text": "한 필터에 둘을 섞어 쓸 때는 괄호가 필요하다. 이 카드에 `AND (A OR B)` 항목으로 따로 나와 있다.",
     "note": "the SQL reference card, entry `AND / OR` · the caveat under it · its example: SELECT column_1, at_time FROM demo WHERE column_1 = 'Alpha' AND at_time < '12:00'",
-    "rev": "47f8c60ad75e"
+    "rev": "0092dc1f7ca2"
   },
   {
     "id": "AND (A OR B)",
@@ -74,10 +74,10 @@
   {
     "id": "AND (A OR B)",
     "field": "note",
-    "source": "2 rows: the 14th, and either name. **The brackets are the whole entry.** Without them `AND` runs before `OR`, so `A AND B OR C` reads as `(A AND B) OR C`. The `OR` then splits the filter in 2 instead of offering a choice inside it. Take the brackets off the example above and it returns 3 rows instead of 2.",
-    "text": "2개 행: 14일, 그리고 두 이름 중 하나. **괄호가 이 항목의 핵심이다.** 괄호가 없으면 `AND`가 `OR`보다 먼저 묶여 `A AND B OR C`를 `(A AND B) OR C`로 해석한다. 그러면 `OR`가 필터 내부에서 선택지를 주는 대신 필터를 둘로 쪼개 버린다. 위 예시에서 괄호를 없애면 2개 행 대신 3개 행이 반환된다.",
+    "source": "The 14th, and either name. **The brackets are the whole entry.** Without them `AND` runs before `OR`, so `A AND B OR C` reads as `(A AND B) OR C`. The `OR` then splits the filter in 2 instead of offering a choice inside it. Take the brackets off the example above and it returns 3 rows instead of 2.",
+    "text": "14일, 그리고 두 이름 중 하나. **괄호가 이 항목의 핵심이다.** 괄호가 없으면 `AND`가 `OR`보다 먼저 묶여 `A AND B OR C`를 `(A AND B) OR C`로 해석한다. 그러면 `OR`가 필터 내부에서 선택지를 주는 대신 필터를 둘로 쪼개 버린다. 위 예시에서 괄호를 없애면 2개 행 대신 3개 행이 반환된다.",
     "note": "the SQL reference card, entry `AND (A OR B)` · the caveat under it · its example: SELECT column_1, day FROM demo WHERE day = '2026-03-14' AND (column_1 = 'Alpha' OR column…",
-    "rev": "661c7768f0fa"
+    "rev": "17697185ed5d"
   },
   {
     "id": "IN (…)",
@@ -90,10 +90,10 @@
   {
     "id": "IN (…)",
     "field": "note",
-    "source": "4 rows: every row whose name is one of the 2 asked for. Commas between the values, brackets around the list. Each value is quoted, because the column is text.",
-    "text": "4개 행: 요청한 2개 중 하나와 이름이 일치하는 모든 행. 값 사이에는 쉼표, 목록 양옆에는 괄호. 열이 텍스트이므로 각 값은 따옴표로 감싼다.",
+    "source": "Every row whose name is one of the 2 asked for. Commas between the values, brackets around the list. Each value is quoted, because the column is text.",
+    "text": "요청한 2개 중 하나와 이름이 일치하는 모든 행. 값 사이에는 쉼표, 목록 양옆에는 괄호. 열이 텍스트이므로 각 값은 따옴표로 감싼다.",
     "note": "the SQL reference card, entry `IN (…)` · the caveat under it · its example: SELECT column_1, day FROM demo WHERE column_1 IN ('Alpha', 'Beta')",
-    "rev": "c69bee4c97c6"
+    "rev": "278f979ee71e"
   },
   {
     "id": "IN (SELECT …)",
@@ -106,10 +106,26 @@
   {
     "id": "IN (SELECT …)",
     "field": "note",
-    "source": "3 rows: the 2 names with a row after 22:00, and every row with those names. The inner query runs first, on its own. Swap `IN` for `NOT IN` and the answer is the other 2 rows.",
-    "text": "3개 행: 22:00 이후 행이 있는 2개 이름과 그 이름의 모든 행. 내부 쿼리가 먼저 단독으로 실행된다. `IN`을 `NOT IN`으로 바꾸면 답은 나머지 2개 행이다.",
+    "source": "The 2 names with a row after 22:00, and every row with those names. The inner query runs first, on its own. Swap `IN` for `NOT IN` and the answer is the other 2 rows.",
+    "text": "22:00보다 늦은 행이 있는 2개 이름과 그 이름의 모든 행. 내부 쿼리가 먼저 단독으로 실행된다. `IN`을 `NOT IN`으로 바꾸면 답은 나머지 2개 행이다.",
     "note": "the SQL reference card, entry `IN (SELECT …)` · the caveat under it · its example: SELECT column_1, column_2 FROM demo WHERE column_1 IN ( SELECT column_1 FROM demo W…",
-    "rev": "3ab8add9c70d"
+    "rev": "a91080bb309b"
+  },
+  {
+    "id": "= (SELECT …)",
+    "field": "what",
+    "source": "Compares with the result of another query. The inner query must return 1 value.",
+    "text": "다른 쿼리의 결과와 비교한다. 내부 쿼리는 값 1개를 반환해야 한다.",
+    "note": "the SQL reference card, entry `= (SELECT …)` · what the clause does, in the player's terms · its example: SELECT column_1, column_2 FROM demo WHERE column_2 = (SELECT MAX(column_2) FROM demo)",
+    "rev": "1a949ef1645b"
+  },
+  {
+    "id": "= (SELECT …)",
+    "field": "note",
+    "source": "The biggest `column_2` is 30. The inner query runs first, on its own. `>` and `<` work the same way. If it returns more than 1 value, only the first is used: write `IN (SELECT …)` instead.",
+    "text": "가장 큰 `column_2`는 30이다. 내부 쿼리가 먼저 단독으로 실행된다. `>`와 `<`도 똑같이 작동한다. 값이 1개보다 많이 나오면 첫 번째만 쓰인다. 그럴 때는 `IN (SELECT …)`을 쓴다.",
+    "note": "the SQL reference card, entry `= (SELECT …)` · the caveat under it · its example: SELECT column_1, column_2 FROM demo WHERE column_2 = (SELECT MAX(column_2) FROM demo)",
+    "rev": "4f7e4813bfa8"
   },
   {
     "id": "-- a comment",
@@ -122,10 +138,10 @@
   {
     "id": "-- a comment",
     "field": "note",
-    "source": "2 rows, the same 2 the query returns without the notes. Ignore a filter for now with `--`, or say what a query is for.",
-    "text": "2개 행, 메모 없이 쿼리가 반환하는 2개 행과 동일하다. `--`로 필터를 당분간 무시하거나 쿼리의 목적을 적어 둘 때 쓴다.",
+    "source": "The same 2 rows the query returns without the notes. Ignore a filter for now with `--`, or say what a query is for.",
+    "text": "메모 없이 쿼리가 반환하는 2개 행과 동일하다. `--`로 필터를 당분간 무시하거나 쿼리의 목적을 적어 둘 때 쓴다.",
     "note": "the SQL reference card, entry `-- a comment` · the caveat under it · its example: -- everything Alpha did SELECT column_1, day FROM demo WHERE column_1 = 'Alpha' -- in q…",
-    "rev": "e509c57f2b93"
+    "rev": "d95be5b34a16"
   },
   {
     "id": "Dates and hours",
@@ -138,10 +154,10 @@
   {
     "id": "Dates and hours",
     "field": "note",
-    "source": "3 rows.\n\n**One day.** `WHERE day = '2026-03-14'`\n\n**A range of days.** `WHERE day BETWEEN '2026-03-14' AND '2026-03-15'`, ends included\n\n**From an hour on.** `WHERE at_time >= '23:00'`\n\n**Before an hour.** `WHERE at_time < '04:00'`\n\nBoth columns are text, so `>` and `<` read as later and earlier.",
-    "text": "3개 행.\n\n**단 하루.** `WHERE day = '2026-03-14'`\n\n**날짜 범위.** `WHERE day BETWEEN '2026-03-14' AND '2026-03-15'`, 양 끝 포함\n\n**특정 시각 이후.** `WHERE at_time >= '23:00'`\n\n**특정 시각 이전.** `WHERE at_time < '04:00'`\n\n두 열 모두 텍스트이므로 `>`는 더 나중, `<`는 더 이른 시각을 뜻한다.",
+    "source": "**One day.** `WHERE day = '2026-03-14'`\n\n**A range of days.** `WHERE day BETWEEN '2026-03-14' AND '2026-03-15'`, ends included\n\n**From an hour on.** `WHERE at_time >= '23:00'`\n\n**Before an hour.** `WHERE at_time < '04:00'`\n\nBoth columns are text, so `>` and `<` read as later and earlier.",
+    "text": "**단 하루.** `WHERE day = '2026-03-14'`\n\n**날짜 범위.** `WHERE day BETWEEN '2026-03-14' AND '2026-03-15'`, 양 끝 포함\n\n**특정 시각 이후.** `WHERE at_time >= '23:00'`\n\n**특정 시각 전.** `WHERE at_time < '04:00'`\n\n두 열 모두 텍스트이므로 `>`는 더 나중, `<`는 더 이른 시각을 뜻한다.",
     "note": "the SQL reference card, entry `Dates and hours` · the caveat under it · its example: SELECT day, at_time FROM demo WHERE day BETWEEN '2026-03-14' AND '2026-03-15'",
-    "rev": "aa423a31f683"
+    "rev": "993fd8d15eaa"
   },
   {
     "id": "BETWEEN … AND …",
@@ -154,10 +170,26 @@
   {
     "id": "BETWEEN … AND …",
     "field": "note",
-    "source": "3 rows: the 14th and the 15th, both ends in. No brackets and no comma around the ends: `BETWEEN ('09:00', '15:00')` is refused. Hours and numbers work the same way.",
-    "text": "3개 행: 14일과 15일, 양 끝 값 포함. 양 끝 값 주위에 괄호나 쉼표 없음: `BETWEEN ('09:00', '15:00')`은 거부된다. 시간과 숫자도 같은 방식으로 작동한다.",
+    "source": "The 14th and the 15th, both ends in. No brackets and no comma around the ends: `BETWEEN ('09:00', '15:00')` is refused. Hours and numbers work the same way.",
+    "text": "14일과 15일, 양 끝 값 포함. 양 끝 값 주위에 괄호나 쉼표 없음: `BETWEEN ('09:00', '15:00')`은 거부된다. 시간과 숫자도 같은 방식으로 작동한다.",
     "note": "the SQL reference card, entry `BETWEEN … AND …` · the caveat under it · its example: SELECT day, at_time FROM demo WHERE day BETWEEN '2026-03-14' AND '2026-03-15'",
-    "rev": "13e9e4fe0970"
+    "rev": "4fb2d64ca86c"
+  },
+  {
+    "id": "Add minutes",
+    "field": "what",
+    "source": "Moves an hour forward or back. `'%H:%M'` keeps the result as hours and minutes.",
+    "text": "시각을 더 늦게 또는 더 이르게 옮긴다. `'%H:%M'`을 쓰면 결과가 시와 분으로 나온다.",
+    "note": "the SQL reference card, entry `Add minutes` · what the clause does, in the player's terms · its example: SELECT column_1, at_time, strftime('%H:%M', at_time, '+5 minutes') AS later FROM demo",
+    "rev": "11b3250c7292"
+  },
+  {
+    "id": "Add minutes",
+    "field": "note",
+    "source": "`'-5 minutes'` goes back.\n\n**Minutes from a column.** Join the text with `||`: `'-' || column_2 || ' minutes'`.",
+    "text": "`'-5 minutes'`는 시각을 앞당긴다.\n\n**열에 있는 분.** 텍스트를 `||`로 잇는다: `'-' || column_2 || ' minutes'`.",
+    "note": "the SQL reference card, entry `Add minutes` · the caveat under it · its example: SELECT column_1, at_time, strftime('%H:%M', at_time, '+5 minutes') AS later FROM demo",
+    "rev": "6634b46b64de"
   },
   {
     "id": "DISTINCT",
@@ -170,10 +202,10 @@
   {
     "id": "DISTINCT",
     "field": "note",
-    "source": "3 rows out of 5. The quickest way to see which values a column holds before you filter on it.",
-    "text": "5개 행 중 3개 행. 필터를 걸기 전에 열에 어떤 값들이 있는지 파악하는 가장 빠른 방법이다.",
+    "source": "The quickest way to see which values a column holds before you filter on it.",
+    "text": "필터를 걸기 전에 열에 어떤 값들이 있는지 파악하는 가장 빠른 방법이다.",
     "note": "the SQL reference card, entry `DISTINCT` · the caveat under it · its example: SELECT DISTINCT column_1 FROM demo",
-    "rev": "c902720d2524"
+    "rev": "48ead37f0b1b"
   },
   {
     "id": "IS NULL",
@@ -186,10 +218,10 @@
   {
     "id": "IS NULL",
     "field": "note",
-    "source": "5 rows: every cell in the example table is filled, and that is the point. The test is about whether there is a value, never about what it is.\n\n**Empty.** `WHERE column_2 IS NULL`\n\n**Filled.** `WHERE column_2 IS NOT NULL`\n\n`!= NULL` is wrong the same way `= NULL` is, and neither is an error. They just return nothing.",
-    "text": "5개 행: 예시 테이블의 모든 칸이 채워져 있으며, 바로 그 점을 보여 준다. 값이 무엇인지가 아니라 값이 있는지만 검사한다.\n\n**비어 있음.** `WHERE column_2 IS NULL`\n\n**채워져 있음.** `WHERE column_2 IS NOT NULL`\n\n`!= NULL`도 `= NULL`과 똑같이 잘못되었지만 오류가 발생하지는 않는다. 그저 아무것도 반환하지 않는다.",
+    "source": "Every cell in the example table is filled, and that is the point. The test is about whether there is a value, never about what it is.\n\n**Empty.** `WHERE column_2 IS NULL`\n\n**Filled.** `WHERE column_2 IS NOT NULL`\n\n`!= NULL` is wrong the same way `= NULL` is, and neither is an error. They just return nothing.",
+    "text": "예시 테이블의 모든 칸이 채워져 있으며, 바로 그 점을 보여 준다. 값이 무엇인지가 아니라 값이 있는지만 검사한다.\n\n**비어 있음.** `WHERE column_2 IS NULL`\n\n**채워져 있음.** `WHERE column_2 IS NOT NULL`\n\n`!= NULL`도 `= NULL`과 똑같이 잘못되었지만 오류가 발생하지는 않는다. 그저 아무것도 반환하지 않는다.",
     "note": "the SQL reference card, entry `IS NULL` · the caveat under it · its example: SELECT column_1, column_2 FROM demo WHERE column_2 IS NOT NULL",
-    "rev": "0d5a51ab84f5"
+    "rev": "474d1c20d1ed"
   },
   {
     "id": "JOIN",
@@ -202,10 +234,10 @@
   {
     "id": "JOIN",
     "field": "note",
-    "source": "4 rows out of 5. `Gamma` has no code in `demo_codes`, so it is dropped, like any row with no match.",
-    "text": "5개 행 중 4개 행. `Gamma`는 `demo_codes`에 코드가 없어 제외된다. 일치하는 항목이 없는 행은 모두 그렇다.",
+    "source": "`Gamma` has no code in `demo_codes`, so it is dropped, like any row with no match.",
+    "text": "`Gamma`는 `demo_codes`에 코드가 없어 제외된다. 일치하는 항목이 없는 행은 모두 그렇다.",
     "note": "the SQL reference card, entry `JOIN` · the caveat under it · its example: SELECT column_1, code, at_time FROM demo JOIN demo_codes ON column_1 = label",
-    "rev": "80d75fc7ed01"
+    "rev": "4cc333c230e0"
   },
   {
     "id": "GROUP_CONCAT(…)",
@@ -218,10 +250,26 @@
   {
     "id": "GROUP_CONCAT(…)",
     "field": "note",
-    "source": "4 rows, one per day. On the 14th, Beta comes first because its `at_time` is earlier. With `''` as the second value, nothing goes between them. One letter per row then makes a word.",
-    "text": "4개 행, 하루에 하나씩이다. 14일에는 `at_time`이 더 이른 Beta가 먼저 나온다. 두 번째 값으로 `''`를 넣으면 사이에 아무것도 들어가지 않는다. 행마다 한 글자씩 모여 단어가 된다.",
+    "source": "One row per day. On the 14th, Beta comes first because its `at_time` is earlier. With `''` as the second value, nothing goes between them. One letter per row then makes a word.",
+    "text": "하루에 한 행씩이다. 14일에는 `at_time`이 더 이른 Beta가 먼저 나온다. 두 번째 값으로 `''`를 넣으면 사이에 아무것도 들어가지 않는다. 행마다 한 글자씩 모여 단어가 된다.",
     "note": "the SQL reference card, entry `GROUP_CONCAT(…)` · the caveat under it · its example: SELECT day, GROUP_CONCAT(column_1, '+' ORDER BY at_time) AS names FROM demo GROUP BY day",
-    "rev": "48b95431edd0"
+    "rev": "404d2866dce3"
+  },
+  {
+    "id": "Text: ||, REPLACE, UPPER",
+    "field": "what",
+    "source": "`||` joins 2 texts. `REPLACE` changes every match in a text. `UPPER` writes it in capitals.",
+    "text": "`||`는 텍스트 2개를 잇는다. `REPLACE`는 텍스트에서 일치하는 부분을 모두 바꾼다. `UPPER`는 텍스트를 대문자로 바꾼다.",
+    "note": "the SQL reference card, entry `Text: ||, REPLACE, UPPER` · what the clause does, in the player's terms · its example: SELECT REPLACE(day, '-', '') || '/' || UPPER(column_1) AS code FROM demo",
+    "rev": "c0c4f833b0de"
+  },
+  {
+    "id": "Text: ||, REPLACE, UPPER",
+    "field": "note",
+    "source": "`REPLACE` takes the text, what to find, and what to put there. With `''` last, what it finds is removed.",
+    "text": "`REPLACE`에는 텍스트, 찾을 것, 그 자리에 넣을 것을 차례로 적는다. 마지막에 `''`를 적으면 찾은 부분이 지워진다.",
+    "note": "the SQL reference card, entry `Text: ||, REPLACE, UPPER` · the caveat under it · its example: SELECT REPLACE(day, '-', '') || '/' || UPPER(column_1) AS code FROM demo",
+    "rev": "e8d655043dcf"
   },
   {
     "id": "Calculation AS name",
@@ -234,26 +282,26 @@
   {
     "id": "Calculation AS name",
     "field": "note",
-    "source": "5 rows, 1 new column. `score` exists only in this result: the table does not change. A whole number divided by a whole number drops the decimals: `1/2` is `0`, `1.0/2` is `0.5`.",
-    "text": "5개 행, 새 열 1개. `score`는 이 결과에만 있다: 테이블은 바뀌지 않는다. 정수를 정수로 나누면 소수점 아래가 버려진다: `1/2`는 `0`, `1.0/2`는 `0.5`다.",
+    "source": "`score` exists only in this result: the table does not change. A whole number divided by a whole number drops the decimals: `1/2` is `0`, `1.0/2` is `0.5`.",
+    "text": "`score`는 이 결과에만 있다: 테이블은 바뀌지 않는다. 정수를 정수로 나누면 소수점 아래가 버려진다: `1/2`는 `0`, `1.0/2`는 `0.5`다.",
     "note": "the SQL reference card, entry `Calculation AS name` · the caveat under it · its example: SELECT column_1, column_2, column_2 * 2 + 1 AS score FROM demo",
-    "rev": "f79793d9716c"
+    "rev": "1ddd9e108280"
   },
   {
     "id": "CASE WHEN … THEN … END",
     "field": "what",
     "source": "A new column whose value depends on a condition. The first `WHEN` that holds gives the value. `ELSE` gives it for every other row.",
-    "text": "조건에 따라 값이 결정되는 새 열입니다. 참이 되는 첫 번째 `WHEN`의 값을 반환합니다. 그 외의 모든 행에는 `ELSE`의 값을 반환합니다.",
+    "text": "조건에 따라 값이 결정되는 새 열. 처음으로 참이 되는 `WHEN`의 값을 쓴다. 나머지 행에는 모두 `ELSE`의 값이 들어간다.",
     "note": "the SQL reference card, entry `CASE WHEN … THEN … END` · what the clause does, in the player's terms · its example: SELECT column_1, column_2, CASE WHEN column_2 < 15 THEN 'small' ELSE 'big' END A…",
     "rev": "c7360b2ea0cd"
   },
   {
     "id": "CASE WHEN … THEN … END",
     "field": "note",
-    "source": "5 rows, 1 new column. `CASE` stops at the first `WHEN` that holds, so write the narrow condition first. With no `ELSE`, a row that matches nothing gets an empty cell.",
-    "text": "5행, 1개의 새 열. `CASE`는 참이 되는 첫 번째 `WHEN`에서 멈추므로, 가장 좁은 조건을 먼저 작성하십시오. `ELSE`가 없으면 일치하는 조건이 없는 행은 빈 셀이 됩니다.",
+    "source": "`CASE` stops at the first `WHEN` that holds, so write the narrow condition first. With no `ELSE`, a row that matches nothing gets an empty cell.",
+    "text": "`CASE`는 처음으로 참이 되는 `WHEN`에서 멈추므로 좁은 조건을 먼저 쓴다. `ELSE`가 없으면 맞는 조건이 없는 행은 빈 칸이 된다.",
     "note": "the SQL reference card, entry `CASE WHEN … THEN … END` · the caveat under it · its example: SELECT column_1, column_2, CASE WHEN column_2 < 15 THEN 'small' ELSE 'big' END A…",
-    "rev": "30a4d247c127"
+    "rev": "b2ee8701691a"
   },
   {
     "id": "FROM, twice",
@@ -266,10 +314,10 @@
   {
     "id": "FROM, twice",
     "field": "note",
-    "source": "1 row: Alpha and Gamma, 2 + 8 = 10. `a.label < b.label` drops a box paired with itself, and keeps each pair once. Add `, demo_boxes AS c` to use the table 3 times.",
-    "text": "1개 행: Alpha와 Gamma, 2 + 8 = 10. `a.label < b.label`은 자기 자신과 짝지은 상자를 빼고, 각 쌍을 한 번만 남긴다. `, demo_boxes AS c`를 더하면 테이블을 3번 쓴다.",
+    "source": "Alpha and Gamma, 2 + 8 = 10. `a.label < b.label` drops a box paired with itself, and keeps each pair once. Add `, demo_boxes AS c` to use the table 3 times.",
+    "text": "Alpha와 Gamma, 2 + 8 = 10. `a.label < b.label`은 자기 자신과 짝지은 상자를 빼고, 각 쌍을 한 번만 남긴다. `, demo_boxes AS c`를 더하면 테이블을 3번 쓴다.",
     "note": "the SQL reference card, entry `FROM, twice` · the caveat under it · its example: SELECT a.label AS first, b.label AS second FROM demo_boxes AS a, demo_boxes AS b WHERE a.…",
-    "rev": "277243dc493a"
+    "rev": "3fbeaf207d4a"
   },
   {
     "id": "COUNT(*)",
@@ -291,7 +339,7 @@
     "id": "GROUP BY",
     "field": "note",
     "source": "Note the order: grouped, not ranked. The biggest number is not necessarily first. That is what ORDER BY is for.",
-    "text": "순서에 주목하라. 묶였을 뿐 순위를 매긴 것이 아니다. 가장 큰 숫자가 반드시 맨 위에 오지는 않는다. 그럴 때 ORDER BY를 쓴다.",
+    "text": "순서에 주의. 묶였을 뿐 순위를 매긴 것이 아니다. 가장 큰 숫자가 반드시 맨 위에 오지는 않는다. 그럴 때 ORDER BY를 쓴다.",
     "note": "the SQL reference card, entry `GROUP BY` · the caveat under it · its example: SELECT column_1, COUNT(*) AS rows_in_group FROM demo GROUP BY column_1",
     "rev": "8d4a05a94caa"
   },
@@ -306,10 +354,10 @@
   {
     "id": "SUM(…) and arithmetic",
     "field": "note",
-    "source": "3 rows: one per group, each the total of its own. `COUNT` says how many lines a group has. `SUM` gives their total.",
-    "text": "3개 행: 그룹마다 하나씩, 각 그룹의 합계다. `COUNT`는 그룹에 속한 행 수를 알려 주고, `SUM`은 그 합계를 알려 준다.",
+    "source": "One per group, each the total of its own. `COUNT` says how many lines a group has. `SUM` gives their total. `SUM(column_1 = 'Alpha')` counts the rows where it is true.",
+    "text": "그룹마다 하나씩, 각 그룹의 합계다. `COUNT`는 그룹에 속한 행 수를 알려 주고, `SUM`은 그 합계를 알려 준다. `SUM(column_1 = 'Alpha')`는 이 조건이 참인 행을 센다.",
     "note": "the SQL reference card, entry `SUM(…) and arithmetic` · the caveat under it · its example: SELECT column_1, SUM(column_2) AS total FROM demo GROUP BY column_1",
-    "rev": "cc4e00386a52"
+    "rev": "ca9c3455cc7d"
   },
   {
     "id": "AVG(…)",
@@ -322,10 +370,10 @@
   {
     "id": "AVG(…)",
     "field": "note",
-    "source": "3 rows. Alpha has 10 and 20, so 15. Put 2 groups side by side to see which one is higher.",
-    "text": "3개 행. Alpha에 10과 20이 있으므로 15. 2개 그룹을 나란히 놓으면 어느 쪽이 더 높은지 보인다.",
+    "source": "Alpha has 10 and 20, so 15. Put 2 groups side by side to see which one is higher.",
+    "text": "Alpha에 10과 20이 있으므로 15. 2개 그룹을 나란히 놓으면 어느 쪽이 더 높은지 보인다.",
     "note": "the SQL reference card, entry `AVG(…)` · the caveat under it · its example: SELECT column_1, AVG(column_2) AS average FROM demo GROUP BY column_1",
-    "rev": "2ea9877e9eec"
+    "rev": "8f0c053c7bb1"
   },
   {
     "id": "COUNT(DISTINCT …)",
@@ -338,10 +386,10 @@
   {
     "id": "COUNT(DISTINCT …)",
     "field": "note",
-    "source": "3 rows: one per group. Compare it with `COUNT(*)`: Alpha's 2 lines fall on 2 different days, so both counts say 2. Add a second line on one of those days, and the 2 counts differ.",
-    "text": "3개 행: 그룹마다 하나씩. `COUNT(*)`와 비교해 보면 된다. Alpha의 2개 행은 서로 다른 2개 날짜에 걸쳐 있어 두 집계 모두 2를 가리킨다. 그 날짜 중 하루에 행 하나를 더 넣으면 2개 집계 결과가 서로 달라진다.",
+    "source": "One per group. Compare it with `COUNT(*)`: Alpha's 2 lines fall on 2 different days, so both counts say 2. Add a second line on one of those days, and the 2 counts differ.",
+    "text": "그룹마다 하나씩. `COUNT(*)`와 비교해 보면 된다. Alpha의 2개 행은 서로 다른 2개 날짜에 걸쳐 있어 두 집계 모두 2를 가리킨다. 그 날짜 중 하루에 행 하나를 더 넣으면 2개 집계 결과가 서로 달라진다.",
     "note": "the SQL reference card, entry `COUNT(DISTINCT …)` · the caveat under it · its example: SELECT column_1, COUNT(DISTINCT day) AS days FROM demo GROUP BY column_1",
-    "rev": "76c660a3ec64"
+    "rev": "a29e1c8b66fe"
   },
   {
     "id": "HAVING",
@@ -354,10 +402,10 @@
   {
     "id": "HAVING",
     "field": "note",
-    "source": "2 rows: Gamma appears once and is dropped. Use it to keep only the values that occur more often than a number you choose.",
-    "text": "2개 행: Gamma는 1번만 나타나 제외된다. 직접 정한 횟수보다 더 자주 나타나는 값만 남길 때 쓴다.",
+    "source": "Gamma appears once and is dropped. Use it to keep only the values that occur more often than a number you choose.",
+    "text": "Gamma는 1번만 나타나 제외된다. 직접 정한 횟수보다 더 자주 나타나는 값만 남길 때 쓴다.",
     "note": "the SQL reference card, entry `HAVING` · the caveat under it · its example: SELECT column_1, COUNT(*) AS rows_in_group FROM demo GROUP BY column_1 HAVING COUNT(*) > 1",
-    "rev": "1e85d3a715a6"
+    "rev": "3f500a08e65c"
   },
   {
     "id": "MIN(…) and MAX(…)",
@@ -370,10 +418,10 @@
   {
     "id": "MIN(…) and MAX(…)",
     "field": "note",
-    "source": "3 rows. A group of 1 gives the same answer twice. That is correct: it happened once. Side by side, the 2 columns give each row a beginning and an end.",
-    "text": "3개 행. 1개 항목으로 이루어진 그룹은 같은 결과를 두 번 낸다. 맞는 결과다. 1번만 일어났기 때문이다. 2개 열을 나란히 놓으면 각 행의 시작과 끝이 드러난다.",
+    "source": "A group of 1 gives the same answer twice. That is correct: it happened once. Side by side, the 2 columns give each row a beginning and an end.",
+    "text": "1개 항목으로 이루어진 그룹은 같은 결과를 두 번 낸다. 맞는 결과다. 1번만 일어났기 때문이다. 2개 열을 나란히 놓으면 각 행의 시작과 끝이 드러난다.",
     "note": "the SQL reference card, entry `MIN(…) and MAX(…)` · the caveat under it · its example: SELECT column_1, MIN(at_time) AS first_seen, MAX(at_time) AS last_seen FROM demo GROUP BY…",
-    "rev": "1cdc71ea8307"
+    "rev": "b479bd141c93"
   },
   {
     "id": "ORDER BY … ASC / DESC",
@@ -398,5 +446,21 @@
     "text": "처음 N개 행만 남긴다. 맨 마지막에 위치한다. 먼저 정렬한 뒤 맨 위에서부터 가져온다.",
     "note": "the SQL reference card, entry `LIMIT` · what the clause does, in the player's terms · its example: SELECT column_1, column_2 FROM demo ORDER BY column_2 DESC LIMIT 1",
     "rev": "a89fe47141e5"
+  },
+  {
+    "id": "WITH … AS",
+    "field": "what",
+    "source": "Gives a name to a query, so the next one can read it like a table. With `VALUES`, you type the rows yourself.",
+    "text": "쿼리에 이름을 붙인다. 다음 쿼리가 그 이름을 테이블처럼 읽는다. `VALUES`를 쓰면 행을 직접 입력한다.",
+    "note": "the SQL reference card, entry `WITH … AS` · what the clause does, in the player's terms · its example: WITH totals AS ( SELECT column_1, COUNT(*) AS n FROM demo GROUP BY column_1 ) SELEC…",
+    "rev": "8a6bc02310a8"
+  },
+  {
+    "id": "WITH … AS",
+    "field": "note",
+    "source": "`totals` exists only in this query. Put a comma after the bracket to add a second one.\n\n**Your own rows.** `WITH names (label, day) AS (VALUES ('Alpha', '2026-03-12'), ('Beta', '2026-03-14'))` makes a table of 2 rows and 2 columns.",
+    "text": "`totals`는 이 쿼리 안에만 있다. 두 번째를 더하려면 괄호 뒤에 쉼표를 찍는다.\n\n**직접 만든 행.** `WITH names (label, day) AS (VALUES ('Alpha', '2026-03-12'), ('Beta', '2026-03-14'))`는 행 2개, 열 2개짜리 테이블을 만든다.",
+    "note": "the SQL reference card, entry `WITH … AS` · the caveat under it · its example: WITH totals AS ( SELECT column_1, COUNT(*) AS n FROM demo GROUP BY column_1 ) SELEC…",
+    "rev": "c57806c41ac2"
   }
 ]

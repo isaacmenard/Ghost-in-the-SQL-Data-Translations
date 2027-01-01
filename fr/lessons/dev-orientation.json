@@ -19,7 +19,7 @@
     "id": "V1-desk",
     "field": "say",
     "source": "Welcome to your desk. Let me show you how things work.",
-    "text": "Bienvenue à ton bureau. Je vais te montrer comment ça marche.",
+    "text": "Voici ton bureau. Je vais te montrer comment ça marche.",
     "note": "lesson dev-orientation, beat 1/5 · speaker Detective Reyes · goal: Your desk.",
     "rev": "682f50ab77f3"
   },
@@ -27,7 +27,7 @@
     "id": "V2-editor",
     "field": "goal",
     "source": "Write inside the query desk.",
-    "text": "Écris dans le pupitre des requêtes.",
+    "text": "Écris dans le bureau des requêtes.",
     "note": "lesson dev-orientation, beat 2/5",
     "rev": "dd43743f7d03"
   },
@@ -59,7 +59,7 @@
     "id": "V4-verify",
     "field": "goal",
     "source": "Verify to validate the step.",
-    "text": "Vérifier valide l’étape.",
+    "text": "Vérifier valide le point de contrôle.",
     "note": "lesson dev-orientation, beat 4/5 · difficulty 1",
     "rev": "4822ce05ac5a"
   },

@@ -19,17 +19,17 @@
     "id": "",
     "field": "pitchMarkdown",
     "source": "A huge forest fire burnt a private forest, the Grands Sapins estate, near Fontainebleau. This fire is thought to be criminal, and it is not the first time. Since May, there have been many fires or attempts, and the criminal has never been found. This private forest is insured by Okonjo Insurance.\n\nIt is 29 November 2026. The fire started south of Fontainebleau.",
-    "text": "フォンテーヌブロー近郊の私有林、グラン・サパン私有地で大規模な森林火災が私有林を焼き払った。この火災は犯罪と考えられており、今回が初めてではない。5月以降、多くの火災や未遂があったが、犯人は一度も見つかっていない。この私有林はOkonjo Insuranceの保険に入っている。\n\n2026年11月29日だ。火災はフォンテーヌブローの南で始まった。",
+    "text": "フォンテーヌブロー近郊の私有林、Grands Sapinsの敷地が大規模な森林火災で焼けた。この火災は放火とみられ、今回が初めてではない。5月以降、多くの火災や未遂があったが、犯人は一度も見つかっていない。この私有林はOkonjo Insuranceの保険に入っている。\n\n2026年11月29日だ。火災はフォンテーヌブローの南で始まった。",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · the dossier's own pitchMarkdown",
     "rev": "a663bf75ca96"
   },
   {
     "id": "",
     "field": "rulesMarkdown",
-    "source": "3 tables.\n\n`forest_fires` is every fire the forest office found since 2024. It gives when it was found (`found_at`). `burnt_cells` lists every square it burnt. `spread_m` is how far it ran, `ran_min` for how long. The last 2 columns are the wind when it was found. `wind_direction` is where the wind blew: the fire ran that way.\n\n`dispatch_log` is the Paris Emergency Switchboard. `source` is who called. A vehicle sent is a `unit`, with its `plate` and its `station`. `back_at` is when it came back.\n\n`plate_reads` is every car the forest's 20 plate cameras read since 1 April. It gives the camera and its square (`cell`). `in_at` is when the car came in, `out_at` when it left.",
-    "text": "3つのテーブル。\n\n`forest_fires`は森林管理局が2024年以降に確認したすべての火災を記録している。確認時刻は`found_at`。`burnt_cells`は延焼したすべての区画を記録している。`spread_m`は延焼距離（メートル）、`ran_min`は継続時間。最後の2列は火災確認時の風向と風速。`wind_direction`は風向を示し、火災はその方向へ燃え広がった。\n\n`dispatch_log`はパリ緊急通報センターの記録。`source`は通報者。出動した車両は`unit`で、ナンバー（`plate`）と所属署（`station`）を記録している。`back_at`は帰署時刻。\n\n`plate_reads`は4月1日以降、森のナンバー読取カメラ20基が記録したすべての車両。カメラと所在区画（`cell`）を記録している。`in_at`は進入時刻、`out_at`は退出時刻。",
+    "source": "3 tables.\n\n`forest_fires` is every fire the forest office found since 2024. It gives when it was found (`found_at`). `burnt_cells` lists every square it burnt. `spread_m` is how far it ran, `ran_min` for how long. The last 2 columns are the wind when it was found. `wind_blows_to` is where the wind blew: the fire ran that way.\n\n`dispatch_log` is the Paris Emergency Switchboard. `source` is who called. A vehicle sent is a `unit`, with its `plate` and its `station`. `back_at` is when it came back.\n\n`plate_reads` is every car the forest's 20 plate cameras read since 1 April. It gives the camera and its square (`cell`). `in_at` is when the car came in, `out_at` when it left.",
+    "text": "3つのテーブル。\n\n`forest_fires`は森林局が2024年以降に確認したすべての火災だ。確認時刻は`found_at`。`burnt_cells`には燃えたマスがすべて載っている。`spread_m`は延焼距離（メートル）、`ran_min`は継続時間。最後の2列は火災確認時の風。`wind_blows_to`は風が吹いていった先、つまり風下の方角だ。火はその方角へ燃え広がった。\n\n`dispatch_log`はパリ緊急通報センターの記録。`source`は通報者。出動した車両は`unit`で、ナンバー（`plate`）と所属署（`station`）も載っている。`back_at`は帰署時刻。\n\n`plate_reads`は4月1日以降、森のナンバー読取カメラ20台が記録したすべての車両。カメラとそのマス（`cell`）も載っている。`in_at`は進入時刻、`out_at`は退出時刻。",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · the dossier's own rulesMarkdown",
-    "rev": "4543edbd2fc7"
+    "rev": "5d930e2762ae"
   },
   {
     "id": "",
@@ -75,7 +75,7 @@
     "id": "newsletter",
     "field": "subheadline",
     "source": "Nobody Saw It for an Hour",
-    "text": "1時間、誰もそれを見ず",
+    "text": "1時間、誰も気づかず",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · the gazette's subheadline",
     "rev": "0c5e72c24ea0"
   },
@@ -83,7 +83,7 @@
     "id": "newsletter",
     "field": "editorialArticle",
     "source": "A huge forest fire burnt a private forest near Fontainebleau. The fire ran 5 km before it stopped at the road. This fire is thought to be criminal, and it is not the first time. Since May, there have been many fires or attempts, and the criminal has never been found. This private forest is insured by Okonjo Insurance.",
-    "text": "フォンテーヌブロー近郊の私有林で大規模な森林火災が私有林を焼き払った。火災は道路で止まる前に5 km燃え広がった。この火災は犯罪と考えられており、今回が初めてではない。5月以降、多くの火災や未遂があったが、犯人は一度も見つかっていない。この私有林はOkonjo Insuranceの保険に入っている。",
+    "text": "フォンテーヌブロー近郊の私有林が大規模な森林火災で焼けた。火は5 km燃え広がり、道路で止まった。この火災は放火とみられ、今回が初めてではない。5月以降、多くの火災や未遂があったが、犯人は一度も見つかっていない。この私有林はOkonjo Insuranceの保険に入っている。",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · the gazette's editorialArticle",
     "rev": "3c539aae9e3f"
   },
@@ -115,7 +115,7 @@
     "id": "documents[metro-1122-lead]",
     "field": "contentMarkdown",
     "source": "A huge forest fire burnt a private forest, the Grands Sapins estate, near Fontainebleau. This fire is thought to be criminal, and it is not the first time. Since May, there have been many fires or attempts, and the criminal has never been found. This private forest is insured by Okonjo Insurance.",
-    "text": "フォンテーヌブロー近郊の私有林、グラン・サパン私有地で大規模な森林火災が私有林を焼き払った。この火災は犯罪と考えられており、今回が初めてではない。5月以降、多くの火災や未遂があったが、犯人は一度も見つかっていない。この私有林はOkonjo Insuranceの保険に入っている。",
+    "text": "フォンテーヌブロー近郊の私有林、Grands Sapinsの敷地が大規模な森林火災で焼けた。この火災は放火とみられ、今回が初めてではない。5月以降、多くの火災や未遂があったが、犯人は一度も見つかっていない。この私有林はOkonjo Insuranceの保険に入っている。",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · document `metro-1122-lead` — contentMarkdown",
     "rev": "4eb6dac18c05"
   },
@@ -131,7 +131,7 @@
     "id": "documents[metro-1122-captain]",
     "field": "contentMarkdown",
     "source": "Captain Lea Morel works at the Fontainebleau fire station. Last night, the forest called at 21:54. She says: \"Every time we go to Paris and we are overwhelmed, the forest burns behind us. It is like someone is watching us.\"",
-    "text": "Lea Morel隊長はフォンテーヌブロー消防署で働いている。昨夜、森から21:54に電話があった。彼女は言う。「私たちがパリに行って圧倒されるたびに、背後の森が燃える。まるで誰かが私たちを見ているかのようだ」",
+    "text": "Lea Morel隊長はフォンテーヌブロー消防署に勤めている。昨夜21:54、森から通報が入った。隊長は言う。「私たちがパリに出動して手一杯になるたびに、背後の森が燃える。まるで誰かに見張られているようだ」",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · document `metro-1122-captain` — contentMarkdown",
     "rev": "43e77dffc9c8"
   },
@@ -147,9 +147,25 @@
     "id": "documents[metro-1122-keeper]",
     "field": "contentMarkdown",
     "source": "Bernard Rault keeps the Grands Sapins estate. \"I saw the smoke from my house just before 22:00. When I got to the car park, the trees were already burning down to the road. I couldn't do anything to save my forest. Such a tragedy. I don't know how Paris will find Christmas trees this year.\"",
-    "text": "Bernard Raultはグラン・サパン私有地を管理している。「22:00直前に自宅から煙が見えた。駐車場に着いたときには、木々はすでに道路まで燃え広がっていた。私の森を救うためにできることは何もなかった。なんという惨事だ。今年パリがどうやってクリスマスツリーを見つけるのか私には分からない」",
+    "text": "Bernard RaultはGrands Sapinsの敷地を管理している。「22:00の直前に、家から煙が見えた。駐車場に着いたときには、木々はもう道路のところまで燃えていた。私の森なのに、何もしてやれなかった。ひどい話だ。今年、パリはクリスマスツリーをどうやって手に入れるんだろう」",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · document `metro-1122-keeper` — contentMarkdown",
     "rev": "0f6cf07dd3ac"
+  },
+  {
+    "id": "documents[metro-1122-regular]",
+    "field": "title",
+    "source": "The Regular: \"Trapped by the Fire\"",
+    "text": "常連：「火に閉じ込められる」",
+    "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · document `metro-1122-regular` — title",
+    "rev": "f75711c47cb3"
+  },
+  {
+    "id": "documents[metro-1122-regular]",
+    "field": "contentMarkdown",
+    "source": "One regular talked to us during our investigation in the forest. \"I've come here for years. But for some time now, somebody has tried to start fires again and again. If this goes on, regulars like me won't come back. We'll be too afraid of being trapped by the fire!\"",
+    "text": "森での捜査中、常連の1人が私たちに話をしてくれた。「もう何年もここに通っている。だが、しばらく前から、誰かが何度も何度も火をつけようとしている。このままでは、私のような常連はもう来なくなる。火に閉じ込められるかと思うと、怖くてとても来られない！」",
+    "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · document `metro-1122-regular` — contentMarkdown",
+    "rev": "c42a089813a3"
   },
   {
     "id": "documents[metro-1122-mutefone]",
@@ -163,7 +179,7 @@
     "id": "documents[metro-1122-mutefone]",
     "field": "contentMarkdown",
     "source": "Your own number. Inside, everything is coded and encrypted.",
-    "text": "お前自身の番号。内部では、すべてがコード化され暗号化されている。",
+    "text": "あなただけの番号。中身はすべてコード化され、暗号化されています。",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · document `metro-1122-mutefone` — contentMarkdown",
     "rev": "c892c3abef3a"
   },
@@ -171,7 +187,7 @@
     "id": "documents[forest-plan]",
     "field": "title",
     "source": "THE FOREST, SQUARE BY SQUARE",
-    "text": "森、区画ごとに",
+    "text": "森、マスごとに",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · document `forest-plan` — title",
     "rev": "dd56c91d5041"
   },
@@ -179,23 +195,23 @@
     "id": "csvFiles[dispatch_log]",
     "field": "description",
     "source": "The Paris Emergency Switchboard, October 2024 to November 2026. Every call, and every vehicle sent to answer it: its `unit`, `plate`, `station`, and the hour it came back (`back_at`).",
-    "text": "パリ緊急通報センター、2024年10月から2026年11月。すべての通報と、対応に出動したすべての車両：`unit`、`plate`、`station`、帰投時刻（`back_at`）。",
+    "text": "パリ緊急通報センター、2024年10月から2026年11月。すべての通報と、対応に出動したすべての車両：`unit`、`plate`、`station`、帰署時刻（`back_at`）。",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · the `dispatch_log` table — description",
     "rev": "73ffcc8290c2"
   },
   {
     "id": "csvFiles[forest_fires]",
     "field": "description",
-    "source": "Every fire the forest office found since 2024: where and when it was found, the squares it burnt, how far it ran and for how long, and the wind.",
-    "text": "2024年以降に森林事務所が発見したすべての火災：発見日時と場所、焼失区画、延焼距離と継続時間、風。",
+    "source": "Every fire the forest office found since 2024: where and when it was found, the squares it burnt, how far it ran and for how long, and where the wind blew (`wind_blows_to`).",
+    "text": "2024年以降に森林局が発見したすべての火災：発見日時と場所、焼けたマス、延焼距離と継続時間、風が吹いていった先の方角（`wind_blows_to`）。",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · the `forest_fires` table — description",
-    "rev": "88afbbb57d8f"
+    "rev": "c545959cc681"
   },
   {
     "id": "csvFiles[plate_reads]",
     "field": "description",
     "source": "Every car the 20 plate cameras around the forest read since 1 April 2026: the camera and its square, when the car came in (`in_at`) and when it left (`out_at`).",
-    "text": "2026年4月1日以降に森の周辺のナンバー認識カメラ20台が記録したすべての車両：カメラとその区画、進入時刻（`in_at`）と退出時刻（`out_at`）。",
+    "text": "2026年4月1日以降に森の周辺のナンバー読取カメラ20台が記録したすべての車両：カメラとそのマス、進入時刻（`in_at`）と退出時刻（`out_at`）。",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · the `plate_reads` table — description",
     "rev": "d0292efb140a"
   },
@@ -234,16 +250,16 @@
   {
     "id": "steps[the-match]",
     "field": "afterText",
-    "source": "You found it! We arrested the owner of the car. It held a lot of petrol, which matches the way the fire started.",
-    "text": "見つけたな！俺たちはその車の持ち主を逮捕した。そこには大量のガソリンが入っており、それは火のつき方と一致している。",
+    "source": "We arrested the owner of the car. It held a lot of petrol, which matches the way the fire started.",
+    "text": "車の持ち主を逮捕した。車には大量のガソリンが積んであった。火のつき方とも合う。",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · checkpoint 1/1 \"The *Match*\" — afterText",
-    "rev": "dfe4187ede84"
+    "rev": "6dc314f16b59"
   },
   {
     "id": "steps[the-match]",
     "field": "lead",
     "source": "Check `dispatch_log`: every time the firefighters are overwhelmed, a fire starts at Fontainebleau. Also, don't focus on the regulars.",
-    "text": "`dispatch_log`を確認しろ：消防士たちが圧倒されるたびに、フォンテーヌブローで火災が始まる。また、常連に焦点を当てるな。",
+    "text": "`dispatch_log`を確認しろ。消防が手一杯になるたびに、フォンテーヌブローで火災が始まる。それと、常連には構うな。",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · checkpoint 1/1 \"The *Match*\" — lead",
     "rev": "1af81cc9c04a"
   },
@@ -258,25 +274,25 @@
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "High number of engines sent to Paris → `dispatch_log` → 24 evenings with 2 engines in the forest.",
-    "text": "パリに送られた多数の消防車 → `dispatch_log` → 森に2台の消防車がいた24回の夜。",
+    "source": "In `dispatch_log`, many engines were sent to Paris on 24 evenings. Only 2 engines stayed for the forest.",
+    "text": "`dispatch_log`によると、多くの消防車がパリに送られた夜が24回ある。森に残った消防車は2台だけ。",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · the cleared sheet's chain, step 1/3 — text",
-    "rev": "a32df6298776"
+    "rev": "cc336a9637e1"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "Each fire on those evenings, minus its run → `forest_fires` → 15 fires lit.",
-    "text": "それらの夜の各火災、その延焼時間を引く → `forest_fires` → 点火された火災15件。",
+    "source": "In `forest_fires`, 15 fires were found while the other engines were away. The time found, minus the time the fire ran, is when it was lit.",
+    "text": "`forest_fires`では、ほかの消防車がいない間に15件の火災が見つかっている。発見時刻から延焼時間を引くと、点火された時刻になる。",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · the cleared sheet's chain, step 2/3 — text",
-    "rev": "1e700be9abce"
+    "rev": "3df64a8efa10"
   },
   {
     "id": "explanation[step-3]",
     "field": "text",
-    "source": "The car parked at each of those times → `plate_reads` → `EK-419-RD`.",
-    "text": "該当する各時刻に駐車されていた車両 → `plate_reads` → `EK-419-RD`。",
+    "source": "In `plate_reads`, 1 car was parked in the forest at each of those times: `EK-419-RD`.",
+    "text": "`plate_reads`によると、そのすべての時刻に森に駐車していた車は1台：`EK-419-RD`。",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · the cleared sheet's chain, step 3/3 — text",
-    "rev": "088d731584cc"
+    "rev": "304154483a22"
   }
 ]

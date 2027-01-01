@@ -27,7 +27,7 @@
     "id": "",
     "field": "pitchMarkdown",
     "source": "Before the table: 6 robberies, and the table of every bank in Paris.\n\n1 minute, no typing. Reyes names the 6 robberies and hands over the bank table.",
-    "text": "Перед таблицей: 6 ограблений и таблица всех банков Парижа.\n\n1 минута, без ввода. Рейес называет 6 ограблений и передаёт таблицу банков.",
+    "text": "Перед таблицей: 6 ограблений и таблица всех банков Парижа.\n\n1 минута, вводить ничего не нужно. Рейес называет 6 ограблений и передаёт таблицу банков.",
     "note": "dossier \"Six Banks\" · the dossier's own pitchMarkdown",
     "rev": "c327d8b9da0d"
   },
@@ -35,7 +35,7 @@
     "id": "newsletter",
     "field": "date",
     "source": "NOVEMBER 7, 2026",
-    "text": "7 НОЯБРЯ 2026",
+    "text": "7 НОЯБРЯ 2026 ГОДА",
     "note": "dossier \"Six Banks\" · the gazette's date",
     "rev": "7a3c5be67383"
   },

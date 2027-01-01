@@ -10,10 +10,10 @@
   {
     "id": "",
     "field": "subject",
-    "source": "HOW IT WAS FOUND",
-    "text": "CÓMO SE ENCONTRÓ",
+    "source": "How it was found",
+    "text": "Cómo se encontró",
     "note": "reel school-epilogue · the line beside the chapter head · chapter: Chapter One",
-    "rev": "a7eec5c84683"
+    "rev": "2f422afa2340"
   },
   {
     "id": "table",
@@ -66,10 +66,10 @@
   {
     "id": "E1-call",
     "field": "subject",
-    "source": "HOW IT WAS FOUND",
-    "text": "CÓMO SE ENCONTRÓ",
+    "source": "How it was found",
+    "text": "Cómo se encontró",
     "note": "reel school-epilogue, beat 1/16 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "a7eec5c84683"
+    "rev": "2f422afa2340"
   },
   {
     "id": "E2-room",
@@ -90,10 +90,10 @@
   {
     "id": "E2-room",
     "field": "subject",
-    "source": "HOW IT WAS FOUND",
-    "text": "CÓMO SE ENCONTRÓ",
+    "source": "How it was found",
+    "text": "Cómo se encontró",
     "note": "reel school-epilogue, beat 2/16 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "a7eec5c84683"
+    "rev": "2f422afa2340"
   },
   {
     "id": "E3-pell",
@@ -114,10 +114,10 @@
   {
     "id": "E3-pell",
     "field": "subject",
-    "source": "HOW IT WAS FOUND",
-    "text": "CÓMO SE ENCONTRÓ",
+    "source": "How it was found",
+    "text": "Cómo se encontró",
     "note": "reel school-epilogue, beat 3/16 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "a7eec5c84683"
+    "rev": "2f422afa2340"
   },
   {
     "id": "E3-abasi",
@@ -131,17 +131,17 @@
     "id": "E3-abasi",
     "field": "text",
     "source": "Ruth Abasi went into the `Lodge` at 21:05. After the call.",
-    "text": "Ruth Abasi entró en la `Lodge` a las 21:05. Después de la llamada.",
+    "text": "Ruth Abasi entró en la conserjería (`Lodge`) a las 21:05. Después de la llamada.",
     "note": "reel school-epilogue, beat 4/16 · the line itself · speaker Detective Reyes",
     "rev": "60cbedc44628"
   },
   {
     "id": "E3-abasi",
     "field": "subject",
-    "source": "HOW IT WAS FOUND",
-    "text": "CÓMO SE ENCONTRÓ",
+    "source": "How it was found",
+    "text": "Cómo se encontró",
     "note": "reel school-epilogue, beat 4/16 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "a7eec5c84683"
+    "rev": "2f422afa2340"
   },
   {
     "id": "E3-said",
@@ -162,10 +162,10 @@
   {
     "id": "E3-said",
     "field": "subject",
-    "source": "HOW IT WAS FOUND",
-    "text": "CÓMO SE ENCONTRÓ",
+    "source": "How it was found",
+    "text": "Cómo se encontró",
     "note": "reel school-epilogue, beat 5/16 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "a7eec5c84683"
+    "rev": "2f422afa2340"
   },
   {
     "id": "E3-boiler",
@@ -186,10 +186,10 @@
   {
     "id": "E3-boiler",
     "field": "subject",
-    "source": "HOW IT WAS FOUND",
-    "text": "CÓMO SE ENCONTRÓ",
+    "source": "How it was found",
+    "text": "Cómo se encontró",
     "note": "reel school-epilogue, beat 6/16 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "a7eec5c84683"
+    "rev": "2f422afa2340"
   },
   {
     "id": "E4-confessed",
@@ -210,10 +210,10 @@
   {
     "id": "E4-confessed",
     "field": "subject",
-    "source": "WHAT HE SAID",
-    "text": "LO QUE DIJO",
+    "source": "What he said",
+    "text": "Lo que dijo",
     "note": "reel school-epilogue, beat 7/16 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "199d9af22e6c"
+    "rev": "a5f18b497e3c"
   },
   {
     "id": "E4-envelope",
@@ -227,17 +227,17 @@
     "id": "E4-envelope",
     "field": "text",
     "source": "He said: \"A man came to the lodge on Monday morning and he left an envelope of cash with a message.\"",
-    "text": "Dijo: «Un hombre vino a la conserjería el lunes por la mañana y dejó un sobre con dinero en efectivo y un mensaje.»",
+    "text": "Dijo: «Un hombre vino a la conserjería el lunes por la mañana y dejó un sobre con dinero en efectivo y un mensaje».",
     "note": "reel school-epilogue, beat 8/16 · the line itself · speaker Detective Reyes",
     "rev": "69e163ddebbe"
   },
   {
     "id": "E4-envelope",
     "field": "subject",
-    "source": "WHAT HE SAID",
-    "text": "LO QUE DIJO",
+    "source": "What he said",
+    "text": "Lo que dijo",
     "note": "reel school-epilogue, beat 8/16 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "199d9af22e6c"
+    "rev": "a5f18b497e3c"
   },
   {
     "id": "E4-photos",
@@ -251,17 +251,17 @@
     "id": "E4-photos",
     "field": "text",
     "source": "\"There were photos of my daughter in it. If I refused, who knows what could happen to her?\"",
-    "text": "«Dentro había fotos de mi hija. Si me negaba, ¿quién sabe lo que podía pasarle?»",
+    "text": "«Dentro había fotos de mi hija. Si me negaba, ¿quién sabe lo que podía pasarle?».",
     "note": "reel school-epilogue, beat 9/16 · the line itself · speaker Detective Reyes",
     "rev": "a73f0f753219"
   },
   {
     "id": "E4-photos",
     "field": "subject",
-    "source": "WHAT HE SAID",
-    "text": "LO QUE DIJO",
+    "source": "What he said",
+    "text": "Lo que dijo",
     "note": "reel school-epilogue, beat 9/16 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "199d9af22e6c"
+    "rev": "a5f18b497e3c"
   },
   {
     "id": "E4-job",
@@ -275,17 +275,17 @@
     "id": "E4-job",
     "field": "text",
     "source": "\"Burn the science wing at night, wait for it to be empty. I want nobody to get hurt, just destruction. That was what he wrote.\"",
-    "text": "«Quema el ala de ciencias de noche, espera a que esté vacía. No quiero heridos, solo destrozos. Eso fue lo que escribió.»",
+    "text": "«Quema el ala de ciencias de noche, espera a que esté vacía. No quiero heridos, solo destrozos. Eso fue lo que escribió».",
     "note": "reel school-epilogue, beat 10/16 · the line itself · speaker Detective Reyes",
     "rev": "4c350ff1635b"
   },
   {
     "id": "E4-job",
     "field": "subject",
-    "source": "WHAT HE SAID",
-    "text": "LO QUE DIJO",
+    "source": "What he said",
+    "text": "Lo que dijo",
     "note": "reel school-epilogue, beat 10/16 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "199d9af22e6c"
+    "rev": "a5f18b497e3c"
   },
   {
     "id": "E4-spirit",
@@ -299,17 +299,17 @@
     "id": "E4-spirit",
     "field": "text",
     "source": "\"Then I took the school's white spirit, and you know the rest.\"",
-    "text": "«Luego cogí el aguarrás del colegio y lo demás ya lo saben.»",
+    "text": "«Luego cogí el aguarrás del colegio y lo demás ya lo saben».",
     "note": "reel school-epilogue, beat 11/16 · the line itself · speaker Detective Reyes",
     "rev": "5bde3b0710b6"
   },
   {
     "id": "E4-spirit",
     "field": "subject",
-    "source": "WHAT HE SAID",
-    "text": "LO QUE DIJO",
+    "source": "What he said",
+    "text": "Lo que dijo",
     "note": "reel school-epilogue, beat 11/16 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "199d9af22e6c"
+    "rev": "a5f18b497e3c"
   },
   {
     "id": "E4-call",
@@ -323,17 +323,17 @@
     "id": "E4-call",
     "field": "text",
     "source": "\"But I realised that if I called the emergency services before anyone saw the fire, the damage would be limited, so I called first. That wasn't part of the deal. Please don't let anyone know that. I want to protect my family.\"",
-    "text": "«Pero me di cuenta de que, si llamaba a emergencias antes de que nadie viera el fuego, los daños serían menores, así que llamé primero. Eso no entraba en el trato. Se lo ruego, que nadie se entere. Quiero proteger a mi familia.»",
+    "text": "«Pero me di cuenta de que, si llamaba a emergencias antes de que nadie viera el fuego, los daños serían menores, así que llamé primero. Eso no entraba en el trato. Se lo ruego, que nadie se entere. Quiero proteger a mi familia».",
     "note": "reel school-epilogue, beat 12/16 · the line itself · speaker Detective Reyes",
     "rev": "b45c59a08342"
   },
   {
     "id": "E4-call",
     "field": "subject",
-    "source": "WHAT HE SAID",
-    "text": "LO QUE DIJO",
+    "source": "What he said",
+    "text": "Lo que dijo",
     "note": "reel school-epilogue, beat 12/16 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "199d9af22e6c"
+    "rev": "a5f18b497e3c"
   },
   {
     "id": "E4-why",
@@ -347,17 +347,17 @@
     "id": "E4-why",
     "field": "text",
     "source": "\"I promise, I didn't want to kill anyone.\"",
-    "text": "«Se lo juro, no quería matar a nadie.»",
+    "text": "«Se lo juro, no quería matar a nadie».",
     "note": "reel school-epilogue, beat 13/16 · the line itself · speaker Detective Reyes",
     "rev": "a5324c3f0002"
   },
   {
     "id": "E4-why",
     "field": "subject",
-    "source": "WHAT HE SAID",
-    "text": "LO QUE DIJO",
+    "source": "What he said",
+    "text": "Lo que dijo",
     "note": "reel school-epilogue, beat 13/16 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "199d9af22e6c"
+    "rev": "a5f18b497e3c"
   },
   {
     "id": "E5-insurer",
@@ -378,10 +378,10 @@
   {
     "id": "E5-insurer",
     "field": "subject",
-    "source": "WHAT HE SAID",
-    "text": "LO QUE DIJO",
+    "source": "What he said",
+    "text": "Lo que dijo",
     "note": "reel school-epilogue, beat 14/16 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "199d9af22e6c"
+    "rev": "a5f18b497e3c"
   },
   {
     "id": "E6-okonjo",
@@ -402,10 +402,10 @@
   {
     "id": "E6-okonjo",
     "field": "subject",
-    "source": "WHAT HE SAID",
-    "text": "LO QUE DIJO",
+    "source": "What he said",
+    "text": "Lo que dijo",
     "note": "reel school-epilogue, beat 15/16 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "199d9af22e6c"
+    "rev": "a5f18b497e3c"
   },
   {
     "id": "E7-name",
@@ -426,9 +426,9 @@
   {
     "id": "E7-name",
     "field": "subject",
-    "source": "WHAT HE SAID",
-    "text": "LO QUE DIJO",
+    "source": "What he said",
+    "text": "Lo que dijo",
     "note": "reel school-epilogue, beat 16/16 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "199d9af22e6c"
+    "rev": "a5f18b497e3c"
   }
 ]

@@ -34,10 +34,10 @@
   {
     "id": "casefile.open",
     "field": "",
-    "source": "Still open:",
-    "text": "미해결:",
+    "source": "Still open",
+    "text": "미해결",
     "note": "Before the question this dossier exists to answer.",
-    "rev": "18bf9be03475"
+    "rev": "ccde2b49c256"
   },
   {
     "id": "casefile.more",
@@ -67,7 +67,7 @@
     "id": "casefile.checkpoints",
     "field": "",
     "source": "Checkpoints cleared",
-    "text": "완료된 체크포인트",
+    "text": "검증된 체크포인트",
     "note": "The heading over the cleared checkpoints and the query that cleared each.",
     "rev": "6895ec6df020"
   },
@@ -75,7 +75,7 @@
     "id": "casefile.allCleared",
     "field": "",
     "source": "Every checkpoint is cleared.",
-    "text": "모든 체크포인트가 완료되었습니다.",
+    "text": "모든 체크포인트가 검증되었습니다.",
     "note": "In the column, in place of the checkpoint, once every one of them is cleared.",
     "rev": "027c0fea13b3"
   },
@@ -107,7 +107,7 @@
     "id": "collection.crime-unit.title",
     "field": "",
     "source": "PARIS CRIME UNIT",
-    "text": "파리 범죄수사대",
+    "text": "파리 강력반",
     "note": "group collection: The shipped collections' mastheads, keyed by the id in data/collections. Titles only.",
     "rev": "c75b8746b334"
   },
@@ -248,30 +248,6 @@
     "rev": "6eb00b4b2614"
   },
   {
-    "id": "credits.translations",
-    "field": "",
-    "source": "Translations",
-    "text": "번역",
-    "note": "The translators, one row per language, under the name the language gives itself. `byAi` stands where nobody has claimed a language yet; and `improvable` follows the English translator's name in brackets.",
-    "rev": "266a41b90d4f"
-  },
-  {
-    "id": "credits.byAi",
-    "field": "",
-    "source": "AI",
-    "text": "AI",
-    "note": "group credits: The colophon: who made it, who is thanked, and what the tools were. A page of the same paper as the rest, so it is written the way a masthead colophon is written — flat statements of fact, no thank-you speech.",
-    "rev": "11fb682be0a0"
-  },
-  {
-    "id": "credits.improvable",
-    "field": "",
-    "source": "can be improved",
-    "text": "개선 여지 있음",
-    "note": "group credits: The colophon: who made it, who is thanked, and what the tools were. A page of the same paper as the rest, so it is written the way a masthead colophon is written — flat statements of fact, no thank-you speech.",
-    "rev": "0a773da4898a"
-  },
-  {
     "id": "credits.aiLabel",
     "field": "",
     "source": "Use of AI",
@@ -358,14 +334,6 @@
     "text": "사건 {n}: 기밀",
     "note": "group levelSelect: The newsstand: the run of gazettes, one per case, and the rack they sit in. Two things to know before translating a word of it.",
     "rev": "ec3c9eb43eae"
-  },
-  {
-    "id": "levelSelect.solvedTitle",
-    "field": "",
-    "source": "{solved} of {total} checkpoints cleared",
-    "text": "총 {total}개 체크포인트 중 {solved}개 완료됨",
-    "note": "group levelSelect: The newsstand: the run of gazettes, one per case, and the rack they sit in. Two things to know before translating a word of it.",
-    "rev": "088c858cef2b"
   },
   {
     "id": "levelSelect.found",
@@ -459,7 +427,7 @@
     "id": "levelSelect.readersFullGame",
     "field": "",
     "source": "In the full game",
-    "text": "정식 게임에서",
+    "text": "정식판에서",
     "note": "The readers' column, open in the full game: the Steam Workshop. The same column in the demo, which has no Workshop. Also the foot of a standalone card the demo does not ship (`TeaserCard`): the file is shown, and these words say why it does not open here.",
     "rev": "d8dc44893bbf"
   },
@@ -522,10 +490,10 @@
   {
     "id": "levelSelect.coldDispatchBody",
     "field": "",
-    "source": "Thank you for playing, and the game goes on! The cold cases are still being written and need more feedback from players. They will be ready by the end of 2026, or early 2027 at the latest.",
-    "text": "플레이해 주셔서 감사합니다. 게임은 계속됩니다! 미제 사건은 아직 제작 중이며 플레이어 여러분의 의견이 더 필요합니다. 2026년 말, 늦어도 2027년 초까지 공개됩니다.",
+    "source": "Thank you for playing, and the game goes on! The cold cases are still being written and need more feedback from players. They will be ready between January and February 2027.",
+    "text": "플레이해 주셔서 감사합니다. 게임은 계속됩니다! 미제 사건은 아직 제작 중이며 플레이어 여러분의 의견이 더 필요합니다. 2027년 1월에서 2월 사이에 공개됩니다.",
     "note": "group levelSelect: The newsstand: the run of gazettes, one per case, and the rack they sit in. Two things to know before translating a word of it.",
-    "rev": "599a5f12ac13"
+    "rev": "091b4da71b33"
   },
   {
     "id": "levelSelect.locked",
@@ -555,7 +523,7 @@
     "id": "levelSelect.placeholderB",
     "field": "",
     "source": "3 registers, 1 wrong signature",
-    "text": "장부 3개, 잘못된 서명 1개",
+    "text": "장부 3개, 잘못된 서명 1건",
     "note": "group levelSelect: The newsstand: the run of gazettes, one per case, and the rack they sit in. Two things to know before translating a word of it.",
     "rev": "896f19056960"
   },
@@ -595,7 +563,7 @@
     "id": "levelSelect.lessonSolo",
     "field": "",
     "source": "But if you don't want to continue with me and feel ready to solve cases on your own, go to the standalone cases.",
-    "text": "나랑 계속할 생각이 없고 혼자 사건을 풀 준비가 됐다면, 단독 사건으로 가라.",
+    "text": "나랑 계속할 생각이 없고 혼자 사건을 풀 준비가 됐다면, 단편 사건으로 가라.",
     "note": "group levelSelect: The newsstand: the run of gazettes, one per case, and the rack they sit in. Two things to know before translating a word of it.",
     "rev": "e1a1ec6b8963"
   },
@@ -608,10 +576,42 @@
     "rev": "7d577f6ca32f"
   },
   {
+    "id": "levelSelect.coldReyes",
+    "field": "",
+    "source": "This is the cold cases office. You've got some really tough cases in here that nobody's ever solved. That's above my pay grade.",
+    "text": "여기가 미제 사건 전담팀이다. 끝내 못 푼 아주 까다로운 사건들이 있지. 내 계급으로 맡을 일은 아니야.",
+    "note": "The scene the first press on Cold cases plays (ColdCasesScene), SPOKEN: Reyes, Camille twice, Reyes. She runs the cold cases, she is his equal and says `du`/`tu` to him; he answers under his breath. The rookie they talk about is the player, who is standing there.",
+    "rev": "143bf5c5706f"
+  },
+  {
+    "id": "levelSelect.coldCamille",
+    "field": "",
+    "source": "Whoa, whoa, whoa, Reyes! Two weeks in Seville at your mother's, and you're already giving up?",
+    "text": "잠깐, 잠깐, 레이에스! 세비야 어머니 댁에 2주 다녀오더니 벌써 두 손 드는 거야?",
+    "note": "group levelSelect: The newsstand: the run of gazettes, one per case, and the rack they sit in. Two things to know before translating a word of it.",
+    "rev": "1424acc337e1"
+  },
+  {
+    "id": "levelSelect.coldCamilleAsks",
+    "field": "",
+    "source": "Your rookie, though, has real promise. If they can help me, send them over! And you? You'll have to work harder if you want to get promoted!",
+    "text": "그래도 네 신입은 아주 유망해 보이던데. 날 도울 수 있으면 이쪽으로 보내! 넌 승진하고 싶으면 더 열심히 뛰어야 해!",
+    "note": "group levelSelect: The newsstand: the run of gazettes, one per case, and the rack they sit in. Two things to know before translating a word of it.",
+    "rev": "042ab570d7e3"
+  },
+  {
+    "id": "levelSelect.coldReyesEnds",
+    "field": "",
+    "source": "Tch, Camille, leave my mother out of this... I'll send them over once they've settled in a bit better.",
+    "text": "쯧, 카미유, 우리 어머니 얘기는 빼... 일이 좀 더 손에 익으면 보낼게.",
+    "note": "group levelSelect: The newsstand: the run of gazettes, one per case, and the rack they sit in. Two things to know before translating a word of it.",
+    "rev": "0fa7215de313"
+  },
+  {
     "id": "jacket.pick",
     "field": "",
     "source": "Choose a save",
-    "text": "저장 기록 선택",
+    "text": "저장 파일 선택",
     "note": "The slug over the list of saves. It used to be the noun alone — `Files`, `Boards` — heading a column beside a printing of the case. The column is the whole card now, so it says what the card is for.",
     "rev": "5805e4585905"
   },
@@ -627,33 +627,25 @@
     "id": "jacket.newBoard",
     "field": "",
     "source": "＋ New board",
-    "text": "＋ 새 수사판",
+    "text": "＋ 새 보드",
     "note": "group jacket: The case jacket: the card a player picks a save file off, in the notebook. Short labels on a paper folder — a case number, a tab, a count.",
     "rev": "65529015902d"
   },
   {
     "id": "jacket.resume",
     "field": "",
-    "source": "Resume ▸",
-    "text": "이어하기 ▸",
+    "source": "Resume",
+    "text": "이어하기",
     "note": "group jacket: The case jacket: the card a player picks a save file off, in the notebook. Short labels on a paper folder — a case number, a tab, a count.",
-    "rev": "9478036fb452"
+    "rev": "d640c7421da0"
   },
   {
     "id": "jacket.open",
     "field": "",
-    "source": "Open ▸",
-    "text": "열기 ▸",
+    "source": "Open",
+    "text": "열기",
     "note": "group jacket: The case jacket: the card a player picks a save file off, in the notebook. Short labels on a paper folder — a case number, a tab, a count.",
-    "rev": "f4921e0adde5"
-  },
-  {
-    "id": "jacket.checkpointsOf",
-    "field": "",
-    "source": "{done} of {total} checkpoints",
-    "text": "체크포인트 {total}개 중 {done}개",
-    "note": "group jacket: The case jacket: the card a player picks a save file off, in the notebook. Short labels on a paper folder — a case number, a tab, a count.",
-    "rev": "20a66abbbd5b"
+    "rev": "ed077f3d8125"
   },
   {
     "id": "desk.title",
@@ -675,7 +667,7 @@
     "id": "desk.backToBoard",
     "field": "",
     "source": "Back to board",
-    "text": "수사판으로 돌아가기",
+    "text": "보드로 돌아가기",
     "note": "group desk: The query desk and the whiteboard around it — the screen a player spends every hour of the game on.",
     "rev": "b58959bb73c4"
   },
@@ -710,14 +702,6 @@
     "text": "실행한 내역",
     "note": "The run-history panel's own words. They were English string literals in the JSX until the checkpoint log gave the panel a second tab and made the gap obvious — a French player opened a translated desk onto \"What you've run\".",
     "rev": "9acbc4be68b6"
-  },
-  {
-    "id": "desk.ranScope",
-    "field": "",
-    "source": "This checkpoint · {n}",
-    "text": "현재 체크포인트 · {n}",
-    "note": "group desk: The query desk and the whiteboard around it — the screen a player spends every hour of the game on.",
-    "rev": "76a0986532d0"
   },
   {
     "id": "desk.ranEmpty",
@@ -891,7 +875,7 @@
     "id": "desk.showMeTitle",
     "field": "",
     "source": "{clause}, step by step, on an example table",
-    "text": "예제 테이블에서 {clause} 단계별 보기",
+    "text": "예시 테이블에서 {clause} 단계별 보기",
     "note": "group desk: The query desk and the whiteboard around it — the screen a player spends every hour of the game on.",
     "rev": "4c21874a700d"
   },
@@ -930,10 +914,10 @@
   {
     "id": "desk.databases",
     "field": "",
-    "source": "Databases:",
-    "text": "데이터베이스:",
+    "source": "Tables:",
+    "text": "테이블:",
     "note": "The label beside the chips in the checkpoint panel, on one line with them, read as the first word of a sentence the chips finish. The colon is inside the string so a language can put its own space in front of it.",
-    "rev": "30ae66d3645b"
+    "rev": "0aef4f2bc409"
   },
   {
     "id": "desk.caseNotes",
@@ -970,10 +954,10 @@
   {
     "id": "desk.tableUnlocked",
     "field": "",
-    "source": "You unlocked a new database to explore!",
-    "text": "새 데이터베이스가 열렸습니다. 살펴보십시오!",
+    "source": "You unlocked a new table to explore!",
+    "text": "새 테이블이 열렸습니다. 살펴보십시오!",
     "note": "The note beside a table the moment it is unlocked, under the pencil ring (TableUnlockMoment). No name: the ring is round the chip that has it. The one exclamation mark in the interface, asked for by the project owner.",
-    "rev": "b3a5cffe5e77"
+    "rev": "1255aba18d49"
   },
   {
     "id": "desk.copyName",
@@ -1051,7 +1035,7 @@
     "id": "desk.closePin",
     "field": "",
     "source": "Close this tab. The card stays on the board.",
-    "text": "이 탭 닫기. 카드는 보드에 남는다.",
+    "text": "이 탭 닫기. 카드는 보드에 남습니다.",
     "note": "The x on a tab holding a card picked up on the board. Closing it takes the tab off the strip and never the card off the board, so it says so.",
     "rev": "9ad8558f8101"
   },
@@ -1075,7 +1059,7 @@
     "id": "desk.pinHeld",
     "field": "",
     "source": "Edit not applied. Open the tab to finish it or cancel it.",
-    "text": "변경 사항 미적용. 탭을 열어 마치거나 취소하세요.",
+    "text": "변경 사항 미적용. 탭을 열어 마치거나 취소하십시오.",
     "note": "On the tab of a card whose edit was left by changing tab: the typed text waits there and the card on the board still holds the old query.",
     "rev": "81f4a24a5f82"
   },
@@ -1134,6 +1118,22 @@
     "text": "실행 중…",
     "note": "group desk: The query desk and the whiteboard around it — the screen a player spends every hour of the game on.",
     "rev": "46c541363b02"
+  },
+  {
+    "id": "desk.stillRunning",
+    "field": "",
+    "source": "Still running",
+    "text": "아직 실행 중",
+    "note": "A query that has been running for over a second, on a strip under the editor, beside the button that stops it (`stopQuery`).",
+    "rev": "89acce558ffc"
+  },
+  {
+    "id": "desk.stopQuery",
+    "field": "",
+    "source": "Stop",
+    "text": "중지",
+    "note": "group desk: The query desk and the whiteboard around it — the screen a player spends every hour of the game on.",
+    "rev": "cae7d57bc067"
   },
   {
     "id": "desk.runWithKeys",
@@ -1298,18 +1298,18 @@
   {
     "id": "desk.endMatches",
     "field": "",
-    "source": "End of result · matches expected shape",
-    "text": "결과 끝 · 예상 형태와 일치",
+    "source": "End of result. It matches the expected shape.",
+    "text": "결과 끝. 예상 형태와 일치합니다.",
     "note": "group desk: The query desk and the whiteboard around it — the screen a player spends every hour of the game on.",
-    "rev": "2c795519de3e"
+    "rev": "afc16511fc81"
   },
   {
     "id": "desk.endRows",
     "field": "",
-    "source": "End of result · {count} rows",
-    "text": "결과 끝 · {count}행",
+    "source": "End of result",
+    "text": "결과 끝",
     "note": "group desk: The query desk and the whiteboard around it — the screen a player spends every hour of the game on.",
-    "rev": "d4c4ebecffb1"
+    "rev": "8fc609837e58"
   },
   {
     "id": "desk.rows",
@@ -1326,30 +1326,6 @@
     "text": "오류",
     "note": "group desk: The query desk and the whiteboard around it — the screen a player spends every hour of the game on.",
     "rev": "54a0e8c17ebb"
-  },
-  {
-    "id": "desk.notRun",
-    "field": "",
-    "source": "Not run",
-    "text": "실행하지 않음",
-    "note": "group desk: The query desk and the whiteboard around it — the screen a player spends every hour of the game on.",
-    "rev": "25f0c23a0878"
-  },
-  {
-    "id": "desk.resultOf",
-    "field": "",
-    "source": "Result of {name}",
-    "text": "{name} 결과",
-    "note": "The header of the result panel, naming the tab it shows: `Result of Query 1`. `{name}` is the tab's own name, which the player may have typed. It was written into ResultFocus in English and read as English in every language.",
-    "rev": "e8d8ebf5f959"
-  },
-  {
-    "id": "desk.resultOfNone",
-    "field": "",
-    "source": "Result of the query",
-    "text": "쿼리 결과",
-    "note": "What `resultOf` names when no tab is open.",
-    "rev": "2ee607356ffa"
   },
   {
     "id": "desk.expectedShape",
@@ -1387,7 +1363,7 @@
     "id": "desk.rowsTooMany",
     "field": "",
     "source": "{count} rows too many. The filter is still too wide.",
-    "text": "{count}행이 너무 많습니다. 필터 범위가 아직 너무 넓습니다.",
+    "text": "예상보다 {count}행 많습니다. 필터 범위가 아직 너무 넓습니다.",
     "note": "group desk: The query desk and the whiteboard around it — the screen a player spends every hour of the game on.",
     "rev": "4167d569e95f"
   },
@@ -1451,17 +1427,9 @@
     "id": "desk.recordReadOnly",
     "field": "",
     "source": "The query that cleared checkpoint {n}. Read only.",
-    "text": "체크포인트 {n}을 통과한 쿼리. 읽기 전용.",
+    "text": "{n}번 체크포인트를 통과한 쿼리. 읽기 전용.",
     "note": "A cleared checkpoint's record: the tab on the desk strip and the card on the board, both read only. The banner sits over the locked query.",
     "rev": "ccfda9b66d57"
-  },
-  {
-    "id": "desk.checkpointOf",
-    "field": "",
-    "source": "Checkpoint {n} of {total}",
-    "text": "체크포인트 {total}개 중 {n}",
-    "note": "group desk: The query desk and the whiteboard around it — the screen a player spends every hour of the game on.",
-    "rev": "bfaca5cb5d03"
   },
   {
     "id": "desk.checkpointN",
@@ -1483,7 +1451,7 @@
     "id": "board.touchZoom",
     "field": "",
     "source": "Pinch or spread two fingers to zoom in and out.",
-    "text": "두 손가락을 오므리거나 벌려서 확대하고 축소해라.",
+    "text": "두 손가락을 오므리거나 벌려서 확대하거나 축소해라.",
     "note": "group board: The corkboard and the HUD along its edge. Almost all of it is a TOOLTIP on an icon — a hand, a pen, an eraser, a magnifier — so the string is the only thing naming the tool, and the shortcut in parentheses is part of it.",
     "rev": "d72d05dd4afb"
   },
@@ -1499,7 +1467,7 @@
     "id": "board.padZoom",
     "field": "",
     "source": "Press the triggers to zoom in and out.",
-    "text": "트리거를 눌러 확대하고 축소해라.",
+    "text": "트리거를 눌러 확대하거나 축소해라.",
     "note": "group board: The corkboard and the HUD along its edge. Almost all of it is a TOOLTIP on an icon — a hand, a pen, an eraser, a magnifier — so the string is the only thing naming the tool, and the shortcut in parentheses is part of it.",
     "rev": "8a1237160aac"
   },
@@ -1515,7 +1483,7 @@
     "id": "board.pipsAria",
     "field": "",
     "source": "{solved} of {total} checkpoints cleared",
-    "text": "총 {total}개 체크포인트 중 {solved}개 완료됨",
+    "text": "총 {total}개 체크포인트 중 {solved}개 검증됨",
     "note": "group board: The corkboard and the HUD along its edge. Almost all of it is a TOOLTIP on an icon — a hand, a pen, an eraser, a magnifier — so the string is the only thing naming the tool, and the shortcut in parentheses is part of it.",
     "rev": "088c858cef2b"
   },
@@ -1547,7 +1515,7 @@
     "id": "board.referenceTitle",
     "field": "",
     "source": "SQL help: every clause, with a worked example",
-    "text": "SQL 도움말: 모든 절과 상세한 예제",
+    "text": "SQL 도움말: 모든 절과 풀이 예시",
     "note": "group board: The corkboard and the HUD along its edge. Almost all of it is a TOOLTIP on an icon — a hand, a pen, an eraser, a magnifier — so the string is the only thing naming the tool, and the shortcut in parentheses is part of it.",
     "rev": "a1a1bcaac0c7"
   },
@@ -1611,7 +1579,7 @@
     "id": "board.panelSwitchAria",
     "field": "",
     "source": "{name} panel: {label}, {hint}. For {next}, activate.",
-    "text": "{name} 패널: {label}, {hint}. {next} 항목을 실행하십시오.",
+    "text": "{name} 패널: {label}, {hint}. {next}(으)로 바꾸려면 실행하십시오.",
     "note": "group board: The corkboard and the HUD along its edge. Almost all of it is a TOOLTIP on an icon — a hand, a pen, an eraser, a magnifier — so the string is the only thing naming the tool, and the shortcut in parentheses is part of it.",
     "rev": "f6d5e8104ead"
   },
@@ -1630,14 +1598,6 @@
     "text": "서류철과 증거물 개봉",
     "note": "The button on the sealed case-mail letter, which is the first thing a player presses on a new board.",
     "rev": "2b7b85e06086"
-  },
-  {
-    "id": "board.evidenceTable",
-    "field": "",
-    "source": "{table} · evidence table",
-    "text": "{table} · 증거 테이블",
-    "note": "The evidence post-it the game deals for each table it opens. Its title carries the table's own name, so it is written into the card rather than read back through a key at render; the card's words are rebuilt from the dossier every time the board is opened. See utils/dealtCards.ts.",
-    "rev": "459a0ecbbc20"
   },
   {
     "id": "board.evidenceEmpty",
@@ -1963,7 +1923,7 @@
     "id": "board.finishEditFirst",
     "field": "",
     "source": "Update the card or cancel first.",
-    "text": "먼저 카드를 저장하거나 취소하십시오.",
+    "text": "먼저 카드를 갱신하거나 취소하십시오.",
     "note": "Said when a way out is refused because the edit has not been written: a click on the board, another card, Escape, the desk.",
     "rev": "0dc5ad7b3841"
   },
@@ -2227,7 +2187,7 @@
     "id": "evidence.orsayPlanAlt",
     "field": "",
     "source": "A museum floor plan. A long central hall with two rows of columns, rooms on either side, and a service corridor behind. Each room is labelled with its name, and each door is drawn with its badge reader.",
-    "text": "미술관 한 층의 평면도. 기둥이 두 줄로 늘어선 긴 중앙 홀, 양쪽의 방들, 뒤쪽의 업무용 통로가 있다. 방마다 이름이 적혀 있고, 문마다 배지 판독기가 그려져 있다.",
+    "text": "미술관 한 층의 평면도. 기둥이 두 줄로 늘어선 긴 중앙 홀, 양쪽의 방들, 뒤쪽의 업무용 통로가 있다. 방마다 이름이 적혀 있고, 문마다 출입증 리더기가 그려져 있다.",
     "note": "group evidence: The photographed exhibits, described for a player who cannot see them.",
     "rev": "88ef652fb646"
   },
@@ -2259,7 +2219,7 @@
     "id": "evidence.whiteVanBankAlt",
     "field": "",
     "source": "A press photograph: a white van parked by the kerb of a Paris street, seen from above, outside a row of old buildings.",
-    "text": "보도 사진. 파리 거리의 인도 옆에 세워진 흰색 승합차를 위에서 본 모습. 오래된 건물들이 늘어서 있다.",
+    "text": "보도 사진. 파리 거리의 인도 옆에 세워진 흰색 밴을 위에서 본 모습. 오래된 건물들이 늘어서 있다.",
     "note": "group evidence: The photographed exhibits, described for a player who cannot see them.",
     "rev": "0e29fc421561"
   },
@@ -2307,7 +2267,7 @@
     "id": "evidence.forestBurnSatAlt",
     "field": "",
     "source": "A satellite photograph of the forest south of Fontainebleau. A long, narrow burnt zone, hatched in orange, runs from north to south and ends at a road near Bourron-Marlotte.",
-    "text": "퐁텐블로 남쪽 숲의 위성사진. 주황색 빗금으로 칠해진 길고 좁은 전소 구역이 북에서 남으로 뻗어 부롱마를로트 인근 도로에서 끝난다.",
+    "text": "퐁텐블로 남쪽 숲의 위성사진. 주황색 빗금으로 칠해진 길고 좁은 불탄 구역이 북에서 남으로 뻗어 Bourron-Marlotte 인근 도로에서 끝난다.",
     "note": "forest-fires, the paper's photograph of the last burn.",
     "rev": "77354afb6fd0"
   },
@@ -2323,7 +2283,7 @@
     "id": "evidence.banksMapAlt",
     "field": "",
     "source": "A map of Paris with its 20 arrondissements, each numbered. A black dot marks each of the 100 banks, with its id beside it. The 6 robbed banks are crossed rings.",
-    "text": "20개 구에 각각 번호가 매겨진 파리 지도. 검은 점이 100개 은행을 표시하며 그 옆에 식별 번호가 적혀 있다. 강도당한 6개 은행은 빗금 친 고리로 표시되어 있다.",
+    "text": "20개 구에 각각 번호가 매겨진 파리 지도. 검은 점이 100개 은행을 표시하며 그 옆에 식별 번호가 적혀 있다. 털린 6개 은행은 빗금 친 고리로 표시되어 있다.",
     "note": "group evidence: The photographed exhibits, described for a player who cannot see them.",
     "rev": "93ad3d1e3fae"
   },
@@ -2331,7 +2291,7 @@
     "id": "evidence.hospitalPlanAlt",
     "field": "",
     "source": "A hospital floor plan. Rooms on both sides of one corridor, and 3 rooms at the end of a service corridor. The Loading Bay has a shutter to the street. Each room is labelled with its name, and each door is drawn with its badge reader. The Drug Reserve door also has a keypad.",
-    "text": "병원 한 층의 평면도. 복도 양쪽에 방들이 있고, 업무용 통로 끝에 방 3개가 있다. 하역장에는 거리 쪽으로 셔터가 있다. 방마다 이름이 적혀 있고, 문마다 배지 판독기가 그려져 있다. 약품 보관실 문에는 키패드도 있다.",
+    "text": "병원 한 층의 평면도. 복도 양쪽에 방들이 있고, 업무용 통로 끝에 방 3개가 있다. 하역장에는 거리 쪽으로 셔터가 있다. 방마다 이름이 적혀 있고, 문마다 출입증 리더기가 그려져 있다. 약품 보관실 문에는 키패드도 있다.",
     "note": "hospital-attacks, the one floor. The names on it are the `door` cells of `door_log`.",
     "rev": "a256d3f1aeda"
   },
@@ -2339,7 +2299,7 @@
     "id": "evidence.blueHousesAlt",
     "field": "",
     "source": "2 photographs side by side. On the left, a large house with an orange roof, painted bright blue up to the white window frames. On the right, a narrow town house painted blue from the roof to the garden wall.",
-    "text": "사진 2장이 나란히 놓여 있다. 왼쪽에는 주황색 지붕의 큰 주택이 있고, 흰 창틀 아래까지 밝은 파란색으로 칠해져 있다. 오른쪽에는 좁은 연립 주택이 있고, 지붕부터 화단 벽까지 파란색으로 칠해져 있다.",
+    "text": "사진 2장이 나란히 놓여 있다. 왼쪽에는 주황색 지붕의 큰 주택이 있고, 흰 창틀 가장자리까지 밝은 파란색으로 칠해져 있다. 오른쪽에는 좁은 연립 주택이 있고, 지붕부터 정원 담장까지 파란색으로 칠해져 있다.",
     "note": "blue-houses, the 2 painted houses side by side.",
     "rev": "e18db606e116"
   },
@@ -2371,7 +2331,7 @@
     "id": "evidence.elixirKeyAlt",
     "field": "",
     "source": "A lab sheet with 3 limits, typeset. A > 22. K = 29. 17 ≤ F ≤ 21.",
-    "text": "인쇄된 한계값 3개가 적힌 연구소 기록지. A > 22. K = 29. 17 ≤ F ≤ 21.",
+    "text": "기준 3개가 인쇄된 연구소 기록지. A > 22. K = 29. 17 ≤ F ≤ 21.",
     "note": "elixir-v, the key on its own lab sheet.",
     "rev": "b83c0a9c4206"
   },
@@ -2392,10 +2352,42 @@
     "rev": "43c2841a616c"
   },
   {
+    "id": "wire.camille",
+    "field": "",
+    "source": "Camille",
+    "text": "카미유",
+    "note": "First name only: she has no other in the game.",
+    "rev": "d64757106605"
+  },
+  {
+    "id": "wire.praise",
+    "field": "",
+    "source": "Good job!",
+    "text": "잘했다!",
+    "note": "What Reyes says the moment a case is solved, big and smiling, before his line about the case (casePraise.ts picks one). SPOKEN. The first is for any case, the second for a person or an answer found, the third for the room the call was made from.",
+    "rev": "50bc133e0543"
+  },
+  {
+    "id": "wire.praiseFound",
+    "field": "",
+    "source": "You found it!",
+    "text": "찾았군!",
+    "note": "group wire: The dispatch a checkpoint's `afterText` arrives on. One key, because one man answers the desk.",
+    "rev": "42aa22bdbd5b"
+  },
+  {
+    "id": "wire.praiseRoom",
+    "field": "",
+    "source": "Congrats, you found it!",
+    "text": "잘했다, 찾았군!",
+    "note": "group wire: The dispatch a checkpoint's `afterText` arrives on. One key, because one man answers the desk.",
+    "rev": "5a8c82767261"
+  },
+  {
     "id": "wire.next",
     "field": "",
     "source": "Continue",
-    "text": "다음",
+    "text": "계속",
     "note": "The button at the foot of his card, opposite the byline. A label, not a line of his: the same word as the setup's own Continue.",
     "rev": "31fbef162594"
   },
@@ -2440,22 +2432,6 @@
     "rev": "b789b31e1159"
   },
   {
-    "id": "tutorial.goal",
-    "field": "",
-    "source": "Goal",
-    "text": "목표",
-    "note": "group tutorial: The tutorial's own chrome — the rail, the coach mark, the verdict card. Not the lessons: those are authored prose and live in a per-language script overlay, keyed by beat id (see i18n/scriptText).",
-    "rev": "cdbf6975e8a3"
-  },
-  {
-    "id": "tutorial.caseClosed",
-    "field": "",
-    "source": "Case closed",
-    "text": "사건 종결",
-    "note": "group tutorial: The tutorial's own chrome — the rail, the coach mark, the verdict card. Not the lessons: those are authored prose and live in a per-language script overlay, keyed by beat id (see i18n/scriptText).",
-    "rev": "aa56ad4b2d16"
-  },
-  {
     "id": "tutorial.ready",
     "field": "",
     "source": "▸ Ready",
@@ -2475,7 +2451,7 @@
     "id": "tutorial.tabRecall",
     "field": "",
     "source": "Your own query is still open, in the tab behind this one.",
-    "text": "직접 작성한 질의문은 이 탭 뒤에 그대로 열려 있습니다.",
+    "text": "직접 작성한 쿼리는 이 탭 뒤에 그대로 열려 있습니다.",
     "note": "Shown a few seconds after Try it or Reuse opens a tab, ringed around the tab the player came from. Not a warning and not an instruction: the work was never at risk, and the only thing the player needs is to be told where it is. Say the thing, name the place, stop.",
     "rev": "01f12a1a43f0"
   },
@@ -2571,7 +2547,7 @@
     "id": "viz.noOutput",
     "field": "",
     "source": "No query output available.",
-    "text": "출력할 질의 결과가 없습니다.",
+    "text": "출력할 쿼리 결과가 없습니다.",
     "note": "group viz: The views a result can be drawn as. Read by vizTabs.",
     "rev": "14a720a336d6"
   },
@@ -2608,14 +2584,6 @@
     "rev": "1a473897aace"
   },
   {
-    "id": "log.scope",
-    "field": "",
-    "source": "{done} of {total} cleared",
-    "text": "총 {total}개 중 {done}개 검증됨",
-    "note": "group log: The cleared checkpoints, at the foot of More: what you asked, and what you wrote to ask it. Also read by the run history's \"Checkpoints\" tab.",
-    "rev": "1f96c3f614c8"
-  },
-  {
     "id": "log.whatYouWrote",
     "field": "",
     "source": "What you wrote",
@@ -2635,7 +2603,7 @@
     "id": "log.awaiting",
     "field": "",
     "source": "Waiting for your answer.",
-    "text": "답변을 기다리고 있습니다.",
+    "text": "답을 기다리고 있습니다.",
     "note": "Printed where the query would be, on the checkpoint still open. It is shown instead of an empty page, so the shape of the page is learned before there is anything on it.",
     "rev": "cf155bff46a2"
   },
@@ -2643,7 +2611,7 @@
     "id": "log.notRecorded",
     "field": "",
     "source": "Cleared before the game kept queries. This one was not kept.",
-    "text": "질의문 기록이 남기 전에 검증되었습니다. 이 질의문은 보관되지 않았습니다.",
+    "text": "쿼리 기록이 남기 전에 검증되었습니다. 이 쿼리는 보관되지 않았습니다.",
     "note": "group log: The cleared checkpoints, at the foot of More: what you asked, and what you wrote to ask it. Also read by the run history's \"Checkpoints\" tab.",
     "rev": "3b9c928967ea"
   },
@@ -2779,7 +2747,7 @@
     "id": "sheet.tryItTitle",
     "field": "",
     "source": "Runs this in a new query tab. Your own query is left alone.",
-    "text": "새 질의 탭에서 실행합니다. 작성 중인 질의는 건드리지 않습니다.",
+    "text": "새 쿼리 탭에서 실행합니다. 작성 중인 쿼리는 건드리지 않습니다.",
     "note": "group sheet: The SQL reference card.",
     "rev": "756017853649"
   },
@@ -2808,18 +2776,18 @@
     "rev": "ca794f28fbd1"
   },
   {
-    "id": "sheet.thisOne",
+    "id": "sheet.forThis",
     "field": "",
-    "source": "this one",
-    "text": "이 항목",
+    "source": "For this checkpoint",
+    "text": "이 체크포인트용",
     "note": "Pinned to the corner of the clause the current checkpoint needs. Four words at most: the card is the explanation, this only has to point.",
-    "rev": "5be1b402d626"
+    "rev": "b074fb20b8f3"
   },
   {
     "id": "walk.editHint",
     "field": "",
     "source": "You can edit this query to run your own tests.",
-    "text": "이 쿼리를 고쳐서 직접 시험해 볼 수 있습니다.",
+    "text": "이 쿼리를 고쳐서 직접 시험해 보십시오.",
     "note": "`{clause}` is the SQL keyword, never translated.",
     "rev": "5e977f8f6630"
   },
@@ -2928,14 +2896,6 @@
     "rev": "90b34fb197c5"
   },
   {
-    "id": "walk.tableMeta",
-    "field": "",
-    "source": "{rows} ROWS · {cols} COLUMNS",
-    "text": "{rows}행 · {cols}열",
-    "note": "The bar over an example table, in capitals like a reel's.",
-    "rev": "23e2ecca6345"
-  },
-  {
     "id": "walk.select.allTitle",
     "field": "",
     "source": "Every column",
@@ -2987,7 +2947,7 @@
     "id": "walk.where.text",
     "field": "",
     "source": "`WHERE` keeps the rows its condition is true for. Text goes in single quotes, with the capitals of the table.",
-    "text": "`WHERE`는 조건이 참인 행만 남깁니다. 텍스트는 작은따옴표로 감싸고, 대소문자는 표와 같게 적습니다.",
+    "text": "`WHERE`는 조건이 참인 행만 남깁니다. 텍스트는 작은따옴표로 감싸고, 대소문자는 테이블과 같게 적습니다.",
     "note": "group walk: The walkthrough \"Show me how\" opens. A full-screen sheet: the example tables on the left, the result on the right, an editor the player can type in, and one caption per step.",
     "rev": "0fd40794fca4"
   },
@@ -2995,7 +2955,7 @@
     "id": "walk.where.hourTitle",
     "field": "",
     "source": "Before an hour",
-    "text": "특정 시각 이전",
+    "text": "특정 시각 전",
     "note": "group walk: The walkthrough \"Show me how\" opens. A full-screen sheet: the example tables on the left, the result on the right, an editor the player can type in, and one caption per step.",
     "rev": "03886283ce53"
   },
@@ -3051,7 +3011,7 @@
     "id": "walk.andOr.task",
     "field": "",
     "source": "Keep only the rows where `column_1` is `Beta` and the hour is after `12:00`.",
-    "text": "`column_1`이 `Beta`이고 시각이 `12:00` 이후인 행만 남기십시오.",
+    "text": "`column_1`이 `Beta`이고 시각이 `12:00`보다 늦은 행만 남기십시오.",
     "note": "group walk: The walkthrough \"Show me how\" opens. A full-screen sheet: the example tables on the left, the result on the right, an editor the player can type in, and one caption per step.",
     "rev": "5185dce9e324"
   },
@@ -3059,7 +3019,7 @@
     "id": "walk.join.pairTitle",
     "field": "",
     "source": "2 tables side by side",
-    "text": "표 2개를 나란히",
+    "text": "테이블 2개를 나란히",
     "note": "group walk: The walkthrough \"Show me how\" opens. A full-screen sheet: the example tables on the left, the result on the right, an editor the player can type in, and one caption per step.",
     "rev": "020ec7dc1cdd"
   },
@@ -3083,7 +3043,7 @@
     "id": "walk.join.all",
     "field": "",
     "source": "`*` brings back the columns of both tables, side by side.",
-    "text": "`*`는 두 표의 열을 나란히 가져옵니다.",
+    "text": "`*`는 두 테이블의 열을 나란히 가져옵니다.",
     "note": "group walk: The walkthrough \"Show me how\" opens. A full-screen sheet: the example tables on the left, the result on the right, an editor the player can type in, and one caption per step.",
     "rev": "2462f1703021"
   },
@@ -3091,7 +3051,7 @@
     "id": "walk.join.task",
     "field": "",
     "source": "Now start from the other table: start `FROM demo_codes` and join `demo` to it. Show each `code` with its `day`.",
-    "text": "이제 다른 표에서 시작하십시오: `FROM demo_codes`로 시작하여 `demo`를 결합하십시오. 각 `code`를 해당 `day`와 함께 표시하십시오.",
+    "text": "이제 다른 테이블에서 시작하십시오: `FROM demo_codes`로 시작하여 `demo`를 조인하십시오. 각 `code`를 해당 `day`와 함께 표시하십시오.",
     "note": "group walk: The walkthrough \"Show me how\" opens. A full-screen sheet: the example tables on the left, the result on the right, an editor the player can type in, and one caption per step.",
     "rev": "38a7474f95e0"
   },
@@ -3099,7 +3059,7 @@
     "id": "walk.join.task2",
     "field": "",
     "source": "Join them again, and keep only the rows of the code `B-02`.",
-    "text": "다시 결합하여 코드 `B-02`의 행만 남기십시오.",
+    "text": "다시 조인하여 코드 `B-02`의 행만 남기십시오.",
     "note": "group walk: The walkthrough \"Show me how\" opens. A full-screen sheet: the example tables on the left, the result on the right, an editor the player can type in, and one caption per step.",
     "rev": "bb1e13bb1b75"
   },
@@ -3155,7 +3115,7 @@
     "id": "walk.like.contains",
     "field": "",
     "source": "`%` stands for any letters, or none. `'%lph%'` keeps every value with `lph` somewhere in it.",
-    "text": "`%`는 글자가 아예 없거나 어떤 글자든 올 수 있음을 나타냅니다. `'%lph%'`는 어디에든 `lph`가 포함된 모든 값을 남깁니다.",
+    "text": "`%`는 어떤 글자든 대신하며, 글자가 없어도 됩니다. `'%lph%'`는 어디에든 `lph`가 포함된 모든 값을 남깁니다.",
     "note": "group walk: The walkthrough \"Show me how\" opens. A full-screen sheet: the example tables on the left, the result on the right, an editor the player can type in, and one caption per step.",
     "rev": "0812d322008f"
   },
@@ -3219,7 +3179,7 @@
     "id": "walk.brackets.task",
     "field": "",
     "source": "Keep the rows where `column_1` is `Beta` or `Gamma`, and only after `12:00`.",
-    "text": "`column_1`이 `Beta` 또는 `Gamma`이고, `12:00` 이후인 행만 남기십시오.",
+    "text": "`column_1`이 `Beta` 또는 `Gamma`이고, `12:00`보다 늦은 행만 남기십시오.",
     "note": "group walk: The walkthrough \"Show me how\" opens. A full-screen sheet: the example tables on the left, the result on the right, an editor the player can type in, and one caption per step.",
     "rev": "0d4ed1755899"
   },
@@ -3275,7 +3235,7 @@
     "id": "walk.subquery.in",
     "field": "",
     "source": "The query in brackets runs first and returns the names seen after `22:00`. The outer query keeps every row of those names.",
-    "text": "괄호 안의 쿼리가 먼저 실행되어 `22:00` 이후에 나타난 이름을 반환합니다. 바깥쪽 쿼리는 해당 이름의 모든 행을 남깁니다.",
+    "text": "괄호 안의 쿼리가 먼저 실행되어 `22:00`보다 늦게 나타난 이름을 반환합니다. 바깥쪽 쿼리는 해당 이름의 모든 행을 남깁니다.",
     "note": "group walk: The walkthrough \"Show me how\" opens. A full-screen sheet: the example tables on the left, the result on the right, an editor the player can type in, and one caption per step.",
     "rev": "518c235d9709"
   },
@@ -3307,7 +3267,7 @@
     "id": "walk.subquery.task2",
     "field": "",
     "source": "Now keep all the rows of every `column_1` that has no row before `12:00`.",
-    "text": "이제 `12:00` 이전에 행이 없는 모든 `column_1`의 행을 남기십시오.",
+    "text": "이제 `12:00` 전에 행이 없는 모든 `column_1`의 행을 남기십시오.",
     "note": "group walk: The walkthrough \"Show me how\" opens. A full-screen sheet: the example tables on the left, the result on the right, an editor the player can type in, and one caption per step.",
     "rev": "b9f76d381a2f"
   },
@@ -3355,7 +3315,7 @@
     "id": "walk.between.task2",
     "field": "",
     "source": "Keep the night rows: `22:00` or later, or before `06:00`.",
-    "text": "야간 행을 남기십시오: `22:00` 이후이거나 `06:00` 이전입니다.",
+    "text": "야간 행을 남기십시오: `22:00`이거나 그 이후, 또는 `06:00` 전입니다.",
     "note": "group walk: The walkthrough \"Show me how\" opens. A full-screen sheet: the example tables on the left, the result on the right, an editor the player can type in, and one caption per step.",
     "rev": "0afb723a7090"
   },
@@ -3395,7 +3355,7 @@
     "id": "walk.distinct.task",
     "field": "",
     "source": "List each `column_1` that has a row before `12:00`, once.",
-    "text": "`12:00` 이전에 행이 있는 각 `column_1`을 한 번씩만 나열하십시오.",
+    "text": "`12:00` 전에 행이 있는 각 `column_1`을 한 번씩만 나열하십시오.",
     "note": "group walk: The walkthrough \"Show me how\" opens. A full-screen sheet: the example tables on the left, the result on the right, an editor the player can type in, and one caption per step.",
     "rev": "1a2dfc7a5682"
   },
@@ -3435,7 +3395,7 @@
     "id": "walk.count.task",
     "field": "",
     "source": "Count the rows after `12:00`.",
-    "text": "`12:00` 이후의 행 개수를 세십시오.",
+    "text": "`12:00`보다 늦은 행 개수를 세십시오.",
     "note": "group walk: The walkthrough \"Show me how\" opens. A full-screen sheet: the example tables on the left, the result on the right, an editor the player can type in, and one caption per step.",
     "rev": "321e9794ebf8"
   },
@@ -3483,7 +3443,7 @@
     "id": "walk.groupBy.task2",
     "field": "",
     "source": "Count the rows of each `column_1`, keeping only the rows after `12:00`.",
-    "text": "`12:00` 이후인 행만 남기고, 각 `column_1`의 행 개수를 세십시오.",
+    "text": "`12:00`보다 늦은 행만 남기고, 각 `column_1`의 행 개수를 세십시오.",
     "note": "group walk: The walkthrough \"Show me how\" opens. A full-screen sheet: the example tables on the left, the result on the right, an editor the player can type in, and one caption per step.",
     "rev": "c46010898bf5"
   },
@@ -3515,7 +3475,7 @@
     "id": "walk.sum.arithmetic",
     "field": "",
     "source": "You can calculate on the result: `* 2` doubles each total.",
-    "text": "결과값에도 연산을 적용합니다. `* 2`는 각 합계를 2배로 만듭니다.",
+    "text": "결괏값에도 연산을 적용합니다. `* 2`는 각 합계를 2배로 만듭니다.",
     "note": "group walk: The walkthrough \"Show me how\" opens. A full-screen sheet: the example tables on the left, the result on the right, an editor the player can type in, and one caption per step.",
     "rev": "44e3dbe118f1"
   },
@@ -3523,7 +3483,7 @@
     "id": "walk.sum.task",
     "field": "",
     "source": "Add up `column_2` over the whole table.",
-    "text": "표 전체에서 `column_2`의 값을 모두 더하십시오.",
+    "text": "테이블 전체에서 `column_2`의 값을 모두 더하십시오.",
     "note": "group walk: The walkthrough \"Show me how\" opens. A full-screen sheet: the example tables on the left, the result on the right, an editor the player can type in, and one caption per step.",
     "rev": "52bd5376ab84"
   },
@@ -3531,7 +3491,7 @@
     "id": "walk.sum.task2",
     "field": "",
     "source": "Add up `column_2` for each `day`.",
-    "text": "각 `day`별로 `column_2`의 값을 모두 더하십시오.",
+    "text": "`day`별로 `column_2`의 값을 모두 더하십시오.",
     "note": "group walk: The walkthrough \"Show me how\" opens. A full-screen sheet: the example tables on the left, the result on the right, an editor the player can type in, and one caption per step.",
     "rev": "be093730bcf9"
   },
@@ -3555,7 +3515,7 @@
     "id": "walk.countDistinct.wholeTitle",
     "field": "",
     "source": "Over the whole table",
-    "text": "표 전체",
+    "text": "테이블 전체",
     "note": "group walk: The walkthrough \"Show me how\" opens. A full-screen sheet: the example tables on the left, the result on the right, an editor the player can type in, and one caption per step.",
     "rev": "0005ff190743"
   },
@@ -3563,7 +3523,7 @@
     "id": "walk.countDistinct.whole",
     "field": "",
     "source": "Without `GROUP BY`, it counts over the whole table: 3 different names.",
-    "text": "`GROUP BY`가 없으면 표 전체를 대상으로 셉니다: 서로 다른 이름 3개가 나옵니다.",
+    "text": "`GROUP BY`가 없으면 테이블 전체를 대상으로 셉니다: 서로 다른 이름 3개가 나옵니다.",
     "note": "group walk: The walkthrough \"Show me how\" opens. A full-screen sheet: the example tables on the left, the result on the right, an editor the player can type in, and one caption per step.",
     "rev": "9c21e6a1a3cf"
   },
@@ -3571,7 +3531,7 @@
     "id": "walk.countDistinct.task",
     "field": "",
     "source": "For each `day`, count the different `column_1` values.",
-    "text": "각 `day`별로 서로 다른 `column_1` 값의 개수를 세십시오.",
+    "text": "`day`별로 서로 다른 `column_1` 값의 개수를 세십시오.",
     "note": "group walk: The walkthrough \"Show me how\" opens. A full-screen sheet: the example tables on the left, the result on the right, an editor the player can type in, and one caption per step.",
     "rev": "39c495f5283c"
   },
@@ -3643,7 +3603,7 @@
     "id": "walk.minMax.wholeTitle",
     "field": "",
     "source": "Over the whole table",
-    "text": "표 전체",
+    "text": "테이블 전체",
     "note": "group walk: The walkthrough \"Show me how\" opens. A full-screen sheet: the example tables on the left, the result on the right, an editor the player can type in, and one caption per step.",
     "rev": "0005ff190743"
   },
@@ -3651,7 +3611,7 @@
     "id": "walk.minMax.whole",
     "field": "",
     "source": "Without `GROUP BY`, the whole table is one group: the first day and the last.",
-    "text": "`GROUP BY`가 없으면 표 전체가 하나의 그룹이 됩니다: 첫날과 마지막 날입니다.",
+    "text": "`GROUP BY`가 없으면 테이블 전체가 하나의 그룹이 됩니다: 첫날과 마지막 날입니다.",
     "note": "group walk: The walkthrough \"Show me how\" opens. A full-screen sheet: the example tables on the left, the result on the right, an editor the player can type in, and one caption per step.",
     "rev": "0ba0da69d12a"
   },
@@ -3795,7 +3755,7 @@
     "id": "drawer.nothingMatched",
     "field": "",
     "source": "That query ran, but nothing matched.",
-    "text": "질의를 실행했으나 일치하는 결과가 없습니다.",
+    "text": "쿼리를 실행했으나 일치하는 결과가 없습니다.",
     "note": "group drawer: The console's dispatches. Only a refusal is written: a pass is the stamp.",
     "rev": "3951f9db70ec"
   },
@@ -3811,7 +3771,7 @@
     "id": "drawer.mismatchTitle",
     "field": "",
     "source": "Does not match checkpoint {n}: {title}",
-    "text": "체크포인트 {n}과 일치하지 않습니다: {title}",
+    "text": "체크포인트 {n}의 조건과 일치하지 않습니다: {title}",
     "note": "group drawer: The console's dispatches. Only a refusal is written: a pass is the stamp.",
     "rev": "9de6fa2e798b"
   },
@@ -3819,7 +3779,7 @@
     "id": "drawer.mismatchMessage",
     "field": "",
     "source": "Query output does not match the expected checkpoint criteria.",
-    "text": "질의 결과가 요구된 체크포인트 기준과 일치하지 않습니다.",
+    "text": "쿼리 결과가 요구된 체크포인트 기준과 일치하지 않습니다.",
     "note": "group drawer: The console's dispatches. Only a refusal is written: a pass is the stamp.",
     "rev": "9fed9e68f4e3"
   },
@@ -3843,7 +3803,7 @@
     "id": "verify.returns",
     "field": "",
     "source": "Your query returns",
-    "text": "질의 반환 결과",
+    "text": "쿼리 반환 결과",
     "note": "group verify: Why a verify did not pass. Short, and never blaming.",
     "rev": "95dd2cc6146b"
   },
@@ -3976,28 +3936,28 @@
     "rev": "2f422afa2340"
   },
   {
-    "id": "modal.cleared.checkpoints",
-    "field": "",
-    "source": "Checkpoints",
-    "text": "체크포인트",
-    "note": "group modal: The dispatches, the cleared front page, the create dialog, the curtain.",
-    "rev": "d76c241e62e3"
-  },
-  {
     "id": "modal.cleared.queriesRun",
     "field": "",
-    "source": "Queries run",
-    "text": "실행한 질의",
+    "source": "Queries run: {n}.",
+    "text": "실행한 쿼리: {n}개.",
     "note": "group modal: The dispatches, the cleared front page, the create dialog, the curtain.",
-    "rev": "85b392a0eb08"
+    "rev": "0160af1f27f7"
   },
   {
     "id": "modal.cleared.hintsUsed",
     "field": "",
-    "source": "Hints used",
-    "text": "사용한 힌트",
+    "source": "Hints used: {n}.",
+    "text": "사용한 힌트: {n}개.",
     "note": "The third counter, and the one that costs something. It counts reveals, not helped checkpoints: three hints on one checkpoint is three.",
-    "rev": "b18da462a474"
+    "rev": "99944979deab"
+  },
+  {
+    "id": "modal.cleared.noHint",
+    "field": "",
+    "source": "No hint used.",
+    "text": "힌트 미사용.",
+    "note": "group modal: The dispatches, the cleared front page, the create dialog, the curtain.",
+    "rev": "3e747b123fa1"
   },
   {
     "id": "modal.cleared.nextCase",
@@ -4059,7 +4019,7 @@
     "id": "modal.pause.noCase",
     "field": "",
     "source": "Investigation paused",
-    "text": "수사 일시 중지",
+    "text": "수사 일시 정지",
     "note": "group modal: The dispatches, the cleared front page, the create dialog, the curtain.",
     "rev": "767aefc82490"
   },
@@ -4088,14 +4048,6 @@
     "rev": "02fcf01edaf6"
   },
   {
-    "id": "modal.news.kicker",
-    "field": "",
-    "source": "From the Steam page",
-    "text": "Steam 페이지에서",
-    "note": "group modal.news: The Steam announcements, over the menu at launch when one is new. See NewsNotice.",
-    "rev": "757ba0ac3388"
-  },
-  {
     "id": "modal.news.title",
     "field": "",
     "source": "Latest announcements",
@@ -4120,22 +4072,6 @@
     "rev": "1b9f384c1436"
   },
   {
-    "id": "modal.news.kindMajor",
-    "field": "",
-    "source": "Announcement",
-    "text": "공지",
-    "note": "group modal.news: The Steam announcements, over the menu at launch when one is new. See NewsNotice.",
-    "rev": "028cd1c88345"
-  },
-  {
-    "id": "modal.news.kindMinor",
-    "field": "",
-    "source": "Update",
-    "text": "업데이트",
-    "note": "group modal.news: The Steam announcements, over the menu at launch when one is new. See NewsNotice.",
-    "rev": "c1c1009d3f37"
-  },
-  {
     "id": "modal.news.read",
     "field": "",
     "source": "Read on Steam",
@@ -4147,17 +4083,9 @@
     "id": "modal.news.close",
     "field": "",
     "source": "Continue",
-    "text": "다음",
+    "text": "계속",
     "note": "group modal.news: The Steam announcements, over the menu at launch when one is new. See NewsNotice.",
     "rev": "31fbef162594"
-  },
-  {
-    "id": "modal.demo.kicker",
-    "field": "",
-    "source": "Notice to readers",
-    "text": "독자 안내",
-    "note": "group modal.demo: The demo's front matter, read once on first launch — see DemoNotice. Two runs in the title: `demo` sits inside the marker block.",
-    "rev": "9a2f4a72970e"
   },
   {
     "id": "modal.demo.titleLead",
@@ -4187,7 +4115,7 @@
     "id": "modal.demo.unlock",
     "field": "",
     "source": "The course is written for someone writing their first query and for a detective who already writes SQL.",
-    "text": "이 강좌는 첫 질의를 던지는 이와 이미 SQL을 다루는 형사 모두를 위해 준비했습니다.",
+    "text": "이 강좌는 첫 쿼리를 쓰는 사람과 이미 SQL을 다루는 형사 모두를 위해 준비했습니다.",
     "note": "group modal.demo: The demo's front matter, read once on first launch — see DemoNotice. Two runs in the title: `demo` sits inside the marker block.",
     "rev": "d1132573eff8"
   },
@@ -4200,26 +4128,18 @@
     "rev": "fb814856966d"
   },
   {
-    "id": "modal.demoEnd.kicker",
-    "field": "",
-    "source": "Last edition",
-    "text": "최종판",
-    "note": "group modal.demoEnd: The sheet that closes the demo, printed once when the last reel ends and never again. See DemoEndNotice.",
-    "rev": "5eb68498c627"
-  },
-  {
     "id": "modal.demoEnd.titleLead",
     "field": "",
-    "source": "That is the end of the demo",
-    "text": "이것으로 데모가 끝납니다",
+    "source": "That is the end of the",
+    "text": "여기까지가",
     "note": "group modal.demoEnd: The sheet that closes the demo, printed once when the last reel ends and never again. See DemoEndNotice.",
-    "rev": "ce11873e8aee"
+    "rev": "50e9c54e490f"
   },
   {
     "id": "modal.demoEnd.titleAccent",
     "field": "",
     "source": "demo",
-    "text": "플레이에 감사드립니다",
+    "text": "데모입니다",
     "note": "group modal.demoEnd: The sheet that closes the demo, printed once when the last reel ends and never again. See DemoEndNotice.",
     "rev": "2a97516c354b"
   },
@@ -4234,10 +4154,10 @@
   {
     "id": "modal.demoEnd.review",
     "field": "",
-    "source": "Add the game to your wishlist so you do not miss its release on 29 October 2026. Until then, a review on the demo's Steam page is what supports us most. Thank you.",
-    "text": "2026년 10월 29일 출시를 놓치지 않도록 게임을 찜 목록에 추가하십시오. 그때까지는 데모의 Steam 페이지에 남겨주시는 평가가 가장 큰 힘이 됩니다. 감사합니다.",
+    "source": "The full game is available now on Steam, with new cases to solve. If you enjoyed the demo, a review on the demo's Steam page is what helps us most. Thank you.",
+    "text": "정식판이 지금 Steam에 출시되어 있습니다. 새로운 사건들이 기다립니다. 데모가 재미있었다면, 데모의 Steam 페이지에 남겨 주시는 평가가 가장 큰 힘이 됩니다. 감사합니다.",
     "note": "group modal.demoEnd: The sheet that closes the demo, printed once when the last reel ends and never again. See DemoEndNotice.",
-    "rev": "f2842923df93"
+    "rev": "87409201a878"
   },
   {
     "id": "modal.demoEnd.linkReview",
@@ -4250,10 +4170,10 @@
   {
     "id": "modal.demoEnd.linkWishlist",
     "field": "",
-    "source": "Wishlist",
-    "text": "찜하기",
+    "source": "Get the full game",
+    "text": "정식판 구매",
     "note": "group modal.demoEnd: The sheet that closes the demo, printed once when the last reel ends and never again. See DemoEndNotice.",
-    "rev": "edc279c643e5"
+    "rev": "31231bfa503b"
   },
   {
     "id": "modal.fullGame.body",
@@ -4339,7 +4259,7 @@
     "id": "modal.steamGate.quit",
     "field": "",
     "source": "Close the game",
-    "text": "게임 닫기",
+    "text": "게임 종료",
     "note": "group modal.steamGate: The ownership gate, drawn instead of the game when a Steam release could not confirm the copy. See electron/integrity.cjs.",
     "rev": "37dc93d4d6f5"
   },
@@ -4355,7 +4275,7 @@
     "id": "modal.saveLocked.title",
     "field": "",
     "source": "Your save could not be opened",
-    "text": "저장 파일을 열 수 없었습니다",
+    "text": "저장 파일을 열지 못했습니다",
     "note": "group modal: The dispatches, the cleared front page, the create dialog, the curtain.",
     "rev": "bd1a201d73bd"
   },
@@ -4363,7 +4283,7 @@
     "id": "modal.saveLocked.body",
     "field": "",
     "source": "The file is there, but something else is holding it. Close any backup or antivirus software and try again. Starting a new game replaces it.",
-    "text": "파일은 있지만 다른 프로그램에서 사용 중입니다. 백신 프로그램이나 백업 프로그램을 닫고 다시 시도하십시오. 새 게임을 시작하면 덮어씁니다.",
+    "text": "파일은 있지만 다른 프로그램에서 사용 중입니다. 백업 프로그램이나 백신 프로그램을 종료하고 다시 시도하십시오. 새 게임을 시작하면 덮어씁니다.",
     "note": "group modal: The dispatches, the cleared front page, the create dialog, the curtain.",
     "rev": "d9ac6de69ac9"
   },
@@ -4418,18 +4338,18 @@
   {
     "id": "modal.create.fileName",
     "field": "",
-    "source": "Save name:",
-    "text": "저장 파일 이름:",
+    "source": "Save name",
+    "text": "저장 파일 이름",
     "note": "group modal: The dispatches, the cleared front page, the create dialog, the curtain.",
-    "rev": "2685ac13dca8"
+    "rev": "b7297226fd1f"
   },
   {
     "id": "modal.create.boardName",
     "field": "",
-    "source": "Board name:",
-    "text": "보드 이름:",
+    "source": "Board name",
+    "text": "보드 이름",
     "note": "group modal: The dispatches, the cleared front page, the create dialog, the curtain.",
-    "rev": "fd879a534f83"
+    "rev": "6fec762b2016"
   },
   {
     "id": "modal.create.open",
@@ -4451,7 +4371,7 @@
     "id": "app.quit.title",
     "field": "",
     "source": "Close the game",
-    "text": "게임 닫기",
+    "text": "게임 종료",
     "note": "group app: App's own copy: the dispatches it raises, and the names it gives a board and the two cards it deals onto one.",
     "rev": "37dc93d4d6f5"
   },
@@ -4483,7 +4403,7 @@
     "id": "app.destroyBoard.body",
     "field": "",
     "source": "Everything on \"{name}\" is lost: the sketches, the notes and every result pinned to it. Solved checkpoints stay solved.",
-    "text": "「{name}」에 있는 모든 것이 사라집니다. 스케치, 메모, 고정한 결과도 사라집니다. 해결한 체크포인트는 그대로 남습니다.",
+    "text": "“{name}”에 있는 모든 것이 사라집니다. 스케치, 메모, 고정한 결과도 사라집니다. 해결한 체크포인트는 그대로 남습니다.",
     "note": "group app: App's own copy: the dispatches it raises, and the names it gives a board and the two cards it deals onto one.",
     "rev": "d34630a73940"
   },
@@ -4499,7 +4419,7 @@
     "id": "app.fileNotFound.title",
     "field": "",
     "source": "File not found",
-    "text": "사건철을 찾을 수 없음",
+    "text": "사건 서류철을 찾을 수 없음",
     "note": "group app: App's own copy: the dispatches it raises, and the names it gives a board and the two cards it deals onto one.",
     "rev": "3521021a2e87"
   },
@@ -4539,7 +4459,7 @@
     "id": "app.briefingCard",
     "field": "",
     "source": "Case Briefing",
-    "text": "사건 브리핑",
+    "text": "사건 개요",
     "note": "group app: App's own copy: the dispatches it raises, and the names it gives a board and the two cards it deals onto one.",
     "rev": "2d05f73ba611"
   },
@@ -4547,7 +4467,7 @@
     "id": "app.mailCard",
     "field": "",
     "source": "TOP SECRET CASE MAIL",
-    "text": "극비 사건 우편물",
+    "text": "극비 사건 봉투",
     "note": "group app: App's own copy: the dispatches it raises, and the names it gives a board and the two cards it deals onto one.",
     "rev": "fa5ceb8ac8ae"
   },
@@ -4558,14 +4478,6 @@
     "text": "사건 서류철 및 증거 테이블 봉인 해제",
     "note": "group app: App's own copy: the dispatches it raises, and the names it gives a board and the two cards it deals onto one.",
     "rev": "2037fa761fa6"
-  },
-  {
-    "id": "setup.kicker",
-    "field": "",
-    "source": "Before the first case",
-    "text": "첫 사건 시작 전",
-    "note": "group setup: The options panel, which is a page torn out of the detective's own manual. Every row is now a `label` and its control, and nothing else.",
-    "rev": "35ced3bfd17f"
   },
   {
     "id": "setup.title",
@@ -4579,7 +4491,7 @@
     "id": "setup.note",
     "field": "",
     "source": "Every setting here is also in Options.",
-    "text": "여기 있는 설정은 모두 설정 메뉴에서도 바꿀 수 있습니다.",
+    "text": "여기 있는 설정은 모두 설정 메뉴에도 있습니다.",
     "note": "group setup: The options panel, which is a page torn out of the detective's own manual. Every row is now a `label` and its control, and nothing else.",
     "rev": "f76bc2bb7672"
   },
@@ -4620,7 +4532,7 @@
     "field": "",
     "source": "Listen",
     "text": "듣기",
-    "note": "Plays 3 seconds of the menu music at the chosen volume.",
+    "note": "Plays 5 seconds of the menu music at the chosen volume.",
     "rev": "225d29f6201e"
   },
   {
@@ -4667,7 +4579,7 @@
     "id": "setup.padCheck",
     "field": "",
     "source": "Press any button on your controller to check it.",
-    "text": "확인하려면 컨트롤러의 아무 버튼이나 누르세요.",
+    "text": "확인하려면 컨트롤러의 아무 버튼이나 누르십시오.",
     "note": "The live check: the player presses a button and its icon lights.",
     "rev": "c618cc052723"
   },
@@ -4691,7 +4603,7 @@
     "id": "setup.next",
     "field": "",
     "source": "Continue",
-    "text": "다음",
+    "text": "계속",
     "note": "The language step's one button, before the rest of the page.",
     "rev": "31fbef162594"
   },
@@ -4840,6 +4752,30 @@
     "rev": "6eb00b4b2614"
   },
   {
+    "id": "options.musicStyle.label",
+    "field": "",
+    "source": "Music style",
+    "text": "음악 스타일",
+    "note": "group options.musicStyle: Which of the two scores plays, under the music volume. `label` names the setting; the other two are the names of the styles, as a record shop would write them on a shelf.",
+    "rev": "f89d28d8c13f"
+  },
+  {
+    "id": "options.musicStyle.funkJazz",
+    "field": "",
+    "source": "Funk jazz",
+    "text": "펑크 재즈",
+    "note": "group options.musicStyle: Which of the two scores plays, under the music volume. `label` names the setting; the other two are the names of the styles, as a record shop would write them on a shelf.",
+    "rev": "555e52606459"
+  },
+  {
+    "id": "options.musicStyle.lofi",
+    "field": "",
+    "source": "Lofi",
+    "text": "로파이",
+    "note": "group options.musicStyle: Which of the two scores plays, under the music volume. `label` names the setting; the other two are the names of the styles, as a record shop would write them on a shelf.",
+    "rev": "575b665e5a16"
+  },
+  {
     "id": "options.streamer.label",
     "field": "",
     "source": "Streamer mode",
@@ -4850,10 +4786,10 @@
   {
     "id": "options.streamer.note",
     "field": "",
-    "source": "(no music)",
-    "text": "(음악 없음)",
+    "source": "No music.",
+    "text": "음악 없음.",
     "note": "group options.streamer: Holds the score silent for a broadcast, and leaves the effects alone. Translators: `label` names the person, not the act.",
-    "rev": "7df596e165a3"
+    "rev": "e05ec9b0ef74"
   },
   {
     "id": "options.coaching.label",
@@ -4870,6 +4806,22 @@
     "text": "테이블 및 열 이름 제안",
     "note": "group options.suggestions: The list of table and column names that opens under the query box as the player types. A label naming what the switch turns off.",
     "rev": "e3d5b4639b2b"
+  },
+  {
+    "id": "options.closeQuotes.label",
+    "field": "",
+    "source": "Close quotes automatically",
+    "text": "따옴표 자동 닫기",
+    "note": "group options.closeQuotes: The second quote the query box adds when the player types one. A label, and one line under it saying what the setting does.",
+    "rev": "93c54c35a99b"
+  },
+  {
+    "id": "options.closeQuotes.note",
+    "field": "",
+    "source": "Type one quote and the game adds the second. Enter moves past it.",
+    "text": "따옴표 하나를 입력하면 나머지 하나가 자동으로 들어갑니다. Enter를 누르면 그 뒤로 넘어갑니다.",
+    "note": "group options.closeQuotes: The second quote the query box adds when the player types one. A label, and one line under it saying what the setting does.",
+    "rev": "9490ba7e6244"
   },
   {
     "id": "options.parallax.label",
@@ -4939,7 +4891,7 @@
     "id": "options.controls.pressKey",
     "field": "",
     "source": "Press a key",
-    "text": "키를 누르세요",
+    "text": "키를 누르십시오",
     "note": "group options.controls: The controls page: a row in the options that opens it, then two tabs, the keyboard and mouse, and the controller. Labels, nobody speaks.",
     "rev": "f7e2c9829392"
   },
@@ -4947,7 +4899,7 @@
     "id": "options.controls.pressButton",
     "field": "",
     "source": "Press a button",
-    "text": "버튼을 누르세요",
+    "text": "버튼을 누르십시오",
     "note": "group options.controls: The controls page: a row in the options that opens it, then two tabs, the keyboard and mouse, and the controller. Labels, nobody speaks.",
     "rev": "e84cd85b66a9"
   },
@@ -5003,7 +4955,7 @@
     "id": "options.controls.actions.find",
     "field": "",
     "source": "Find on the board or the desk",
-    "text": "보드 또는 데스크에서 찾기",
+    "text": "보드 또는 쿼리 데스크에서 찾기",
     "note": "group options.controls: The controls page: a row in the options that opens it, then two tabs, the keyboard and mouse, and the controller. Labels, nobody speaks.",
     "rev": "2d58efd53a10"
   },
@@ -5179,7 +5131,7 @@
     "id": "options.controls.fixed.editNote",
     "field": "",
     "source": "Write on a note",
-    "text": "메모에 쓰기",
+    "text": "붙임쪽지에 쓰기",
     "note": "group options.controls.fixed: What the mouse does, which cannot be changed: an action, then how.",
     "rev": "fbb3406756ca"
   },
@@ -5291,7 +5243,7 @@
     "id": "diagnosis.aggregateBrackets",
     "field": "",
     "source": "{fn} is a function, so it needs brackets: {fn}(*) or {fn}(column).",
-    "text": "{fn}은 함수이므로 괄호가 필요하다: {fn}(*) 또는 {fn}(column).",
+    "text": "{fn}은(는) 함수이므로 괄호가 필요합니다: {fn}(*) 또는 {fn}(column).",
     "note": "Fires on `no such column: count`, which is what SQLite says about a bare `COUNT` — so the sentence has to undo that reading before a beginner goes looking through the table for a column named count.",
     "rev": "ceba46af4974"
   },
@@ -5299,7 +5251,7 @@
     "id": "diagnosis.noColumn",
     "field": "",
     "source": "{token} is not a column in this table. Check the table card for the real names.",
-    "text": "{token}은 이 테이블의 열이 아닙니다. 테이블 카드에서 실제 이름을 확인하십시오.",
+    "text": "{token}은(는) 이 테이블의 열이 아닙니다. 테이블 카드에서 실제 이름을 확인하십시오.",
     "note": "group diagnosis: What SQLite said, in the player's terms.",
     "rev": "678d23fff1f5"
   },
@@ -5307,7 +5259,7 @@
     "id": "diagnosis.noColumnIn",
     "field": "",
     "source": "{token} is not a column in {table}. Check the table card for the real names.",
-    "text": "{token}은 {table}의 열이 아닙니다. 테이블 카드에서 실제 이름을 확인하십시오.",
+    "text": "{token}은(는) {table}의 열이 아닙니다. 테이블 카드에서 실제 이름을 확인하십시오.",
     "note": "The same fault with the table named, which is only possible when the query reads one. Worth its own key: \"in this table\" is a sentence about a table it never names, and the schema panel is showing four of them.",
     "rev": "cf5bf384e016"
   },
@@ -5315,7 +5267,7 @@
     "id": "diagnosis.noTable",
     "field": "",
     "source": "{token} is not a table.",
-    "text": "{token}은 테이블이 아니다.",
+    "text": "{token}은(는) 테이블이 아닙니다.",
     "note": "group diagnosis: What SQLite said, in the player's terms.",
     "rev": "4d387c7bdf5a"
   },
@@ -5323,7 +5275,7 @@
     "id": "diagnosis.syntaxFrom",
     "field": "",
     "source": "From {token} onward, SQL cannot read the query. Something before it is unfinished.",
-    "text": "{token}부터는 SQL이 질의를 읽지 못한다. 그 앞부분이 완성되지 않았다.",
+    "text": "{token}부터는 SQL이 쿼리를 읽지 못합니다. 그 앞부분이 완성되지 않았습니다.",
     "note": "group diagnosis: What SQLite said, in the player's terms.",
     "rev": "a22dd36a5e69"
   },
@@ -5331,7 +5283,7 @@
     "id": "diagnosis.noFunction",
     "field": "",
     "source": "{token} is not a function SQL knows.",
-    "text": "{token}은 SQL에 없는 함수다.",
+    "text": "{token}은(는) SQL에 없는 함수입니다.",
     "note": "group diagnosis: What SQLite said, in the player's terms.",
     "rev": "489015c08794"
   },
@@ -5339,7 +5291,7 @@
     "id": "diagnosis.aggregateGroupBy",
     "field": "",
     "source": "{token} counts a group, so the query needs a GROUP BY to say which rows go together.",
-    "text": "{token}은 그룹을 집계하므로, 어떤 행을 묶을지 지정하는 GROUP BY가 질의에 필요하다.",
+    "text": "{token}은(는) 그룹을 집계하므로, 어떤 행을 묶을지 지정하는 GROUP BY가 쿼리에 필요합니다.",
     "note": "group diagnosis: What SQLite said, in the player's terms.",
     "rev": "79b757b43f0f"
   },
@@ -5347,7 +5299,7 @@
     "id": "diagnosis.ambiguousColumn",
     "field": "",
     "source": "{token} appears in both tables, so SQL cannot tell which you mean. Put the table in front of it: table.{token}.",
-    "text": "{token}이 두 테이블 모두에 있어서 SQL이 어느 쪽인지 구분하지 못합니다. 그 앞에 테이블을 붙이십시오: table.{token}.",
+    "text": "{token}이(가) 두 테이블 모두에 있어서 SQL이 어느 쪽인지 구분하지 못합니다. 그 앞에 테이블을 붙이십시오: table.{token}.",
     "note": "group diagnosis: What SQLite said, in the player's terms.",
     "rev": "58a6d60a3975"
   },
@@ -5355,7 +5307,7 @@
     "id": "diagnosis.unreadableToken",
     "field": "",
     "source": "{token} cannot be read by SQL. Most often an opening quote lacks a closing one.",
-    "text": "{token}은 SQL이 읽지 못한다. 대부분 여는 따옴표에 닫는 따옴표가 빠진 탓이다.",
+    "text": "SQL이 {token}을(를) 읽지 못합니다. 대부분 여는 따옴표에 닫는 따옴표가 빠진 탓입니다.",
     "note": "group diagnosis: What SQLite said, in the player's terms.",
     "rev": "98199ec7c60b"
   },
@@ -5363,7 +5315,7 @@
     "id": "diagnosis.incomplete",
     "field": "",
     "source": "The query stops before it finishes. The last clause is still waiting for something: a column, a value, or a closing bracket.",
-    "text": "질의가 끝나기 전에 끊겼다. 마지막 절이 열, 값 또는 닫는 괄호를 아직 기다리고 있다.",
+    "text": "쿼리가 끝나기 전에 끊겼습니다. 마지막 절에 열, 값 또는 닫는 괄호가 빠져 있습니다.",
     "note": "group diagnosis: What SQLite said, in the player's terms.",
     "rev": "741fbbef16fb"
   },
@@ -5371,23 +5323,23 @@
     "id": "diagnosis.generic",
     "field": "",
     "source": "SQL cannot read this query. Look for a missing quote, comma or bracket, or a clause that stops halfway.",
-    "text": "SQL이 이 질의를 읽지 못한다. 빠진 따옴표, 쉼표, 괄호가 있는지, 혹은 중간에 끊긴 절이 있는지 확인하십시오.",
+    "text": "SQL이 이 쿼리를 읽지 못합니다. 빠진 따옴표, 쉼표, 괄호가 있는지, 혹은 중간에 끊긴 절이 있는지 확인하십시오.",
     "note": "Said when SQLite's own words cannot be trusted: its parser quotes whatever it was holding when it gave up, which is not always something the player wrote. An error describing code you did not write is worse than none.",
     "rev": "6ad6f5a73734"
   },
   {
     "id": "diagnosis.didYouMean",
     "field": "",
-    "source": " Did you mean {near}?",
-    "text": "{near}을 뜻하셨습니까?",
-    "note": "Appended to the sentence above it, so it opens with a space and every language's version has to as well.",
-    "rev": "3594beb055dc"
+    "source": "Did you mean {near}?",
+    "text": "혹시 {near}입니까?",
+    "note": "Said after the sentence above it. `afterSentence` puts the space between the two, in the languages that want one, so write none here.",
+    "rev": "a606032e25cd"
   },
   {
     "id": "diagnosis.emptyValue",
     "field": "",
     "source": "'{value}' matched nothing. Perhaps you meant '{real}'. Capitals count inside quotes.",
-    "text": "'{value}'와 일치하는 항목이 없다. 혹시 '{real}'을 뜻하셨습니까? 따옴표 안에서는 대소문자를 구분한다.",
+    "text": "'{value}'와(과) 일치하는 항목이 없습니다. 혹시 '{real}'입니까? 따옴표 안에서는 대소문자를 구분합니다.",
     "note": "The hardest failure in the game: a query that compiled, ran, and found nothing, because `'criminal'` is not `'Criminal'` to SQLite and no error is raised. Only ever offered with a spelling the table really holds, so the quotes around both values are part of the sentence.",
     "rev": "5243e1908f72"
   },
@@ -5395,7 +5347,7 @@
     "id": "diagnosis.readOnly",
     "field": "",
     "source": "The console only reads. A query starts with SELECT. Nothing here can change the evidence.",
-    "text": "흰색 패널은 읽기만 한다. 질의는 SELECT로 시작한다. 이곳의 어떤 것도 증거를 변경하지 못한다.",
+    "text": "콘솔은 읽기만 합니다. 쿼리는 SELECT로 시작합니다. 여기서는 무엇을 해도 증거가 바뀌지 않습니다.",
     "note": "The console reads, never writes. A player who typed DELETE or UPDATE is not making a mistake so much as asking for something the game does not do, and the sentence says so without scolding.",
     "rev": "042876ad4d78"
   },
@@ -5403,7 +5355,7 @@
     "id": "diagnosis.oneStatement",
     "field": "",
     "source": "One query at a time. Nothing ran: remove the \";\" in the middle, or run each query on its own.",
-    "text": "질의는 한 번에 하나씩입니다. 아무것도 실행되지 않았습니다: 중간의 “;”을 지우거나 각 질의를 따로 실행하십시오.",
+    "text": "쿼리는 한 번에 하나씩 실행합니다. 아무것도 실행되지 않았습니다: 중간의 “;”을 지우거나 각 쿼리를 따로 실행하십시오.",
     "note": "Two queries in the box, or one cut in two by a stray `;`. Nothing was run. It used to say `readOnly`, which told a player whose query began with SELECT that a query begins with SELECT. The error strip prints plain text, so the semicolon is quoted the way the language quotes, never in a code span: a backtick would be printed as one.",
     "rev": "73e4315efb02"
   },
@@ -5411,15 +5363,31 @@
     "id": "diagnosis.tooManyRows",
     "field": "",
     "source": "More than 1,000,000 rows. Each table after FROM multiplies the rows by its own count. Link the tables with JOIN … ON, or add a WHERE.",
-    "text": "결과가 1,000,000행을 넘는다. FROM 뒤의 테이블마다 행 수가 곱해진다. JOIN … ON으로 테이블을 연결하거나 WHERE 절을 추가하십시오.",
+    "text": "결과가 1,000,000행을 넘습니다. FROM 뒤에 테이블을 더할 때마다 행 수가 곱해집니다. JOIN … ON으로 테이블을 연결하거나 WHERE 절을 추가하십시오.",
     "note": "A result too large to hold: every table listed in FROM multiplies the rows by its own count, and five copies of a 52-row table is 380 million. `sqlEngine` stops at a million and throws a marker; this is what the player reads.",
     "rev": "808819cc0bd4"
+  },
+  {
+    "id": "diagnosis.tooManyCombinations",
+    "field": "",
+    "source": "This query makes too many combinations. Add a condition between your tables, or use fewer of them.",
+    "text": "이 쿼리는 조합을 너무 많이 만듭니다. 테이블 사이에 조건을 추가하거나 테이블 수를 줄이십시오.",
+    "note": "The game stopped a query after 15 seconds, or it ran out of memory. Nearly always several tables listed after FROM with nothing linking them, so every row of one is paired with every row of the others.",
+    "rev": "1365c554fff0"
+  },
+  {
+    "id": "diagnosis.queryStopped",
+    "field": "",
+    "source": "Query stopped.",
+    "text": "쿼리를 중지했습니다.",
+    "note": "The player pressed Stop on a slow query. A plain fact, not a fault.",
+    "rev": "780cbbac3752"
   },
   {
     "id": "diagnosis.tableSealed",
     "field": "",
     "source": "{table} is sealed. Clear checkpoint {number}, {title}, and it is yours.",
-    "text": "{table}은 봉인되어 있다. 체크포인트 {number}, {title}을 해결하면 열린다.",
+    "text": "{table}은(는) 봉인되어 있습니다. 체크포인트 {number}, {title}을(를) 해결하면 열립니다.",
     "note": "A table the case holds but the player has not earned. SQLite calls it \"no such table\", which is indistinguishable from a typo, and the schema panel is listing the name by which the player found it. `{number}` is the checkpoint that opens it and `{title}` is that checkpoint's own title.",
     "rev": "7ea645197047"
   },
@@ -5427,7 +5395,7 @@
     "id": "diagnosis.tableSealedNoGate",
     "field": "",
     "source": "{table} is sealed. You have not requisitioned it yet.",
-    "text": "{table}은 봉인되어 있다. 아직 열람을 요청하지 않았습니다.",
+    "text": "{table}은(는) 봉인되어 있습니다. 아직 열람을 요청하지 않았습니다.",
     "note": "group diagnosis: What SQLite said, in the player's terms.",
     "rev": "fa98f9a1bd98"
   },
@@ -5435,7 +5403,7 @@
     "id": "lint.unbalancedParenClose",
     "field": "",
     "source": "This bracket closes one that was never opened.",
-    "text": "이 괄호는 열린 적 없는 괄호를 닫고 있다.",
+    "text": "이 괄호에는 짝이 되는 여는 괄호가 없습니다.",
     "note": "",
     "rev": "ec3acbb81977"
   },
@@ -5443,7 +5411,7 @@
     "id": "lint.unbalancedParenOpen",
     "field": "",
     "source": "This bracket is never closed. Every ( needs a ).",
-    "text": "이 괄호는 닫히지 않았다. 모든 “(”에는 “)”가 필요하다.",
+    "text": "이 괄호는 닫히지 않았습니다. 모든 “(”에는 “)”가 필요합니다.",
     "note": "",
     "rev": "ab597f5796b8"
   },
@@ -5451,7 +5419,7 @@
     "id": "lint.unterminatedString",
     "field": "",
     "source": "This text never closes. A value in quotes needs one at each end: 'Fire'.",
-    "text": "이 문자열은 닫히지 않았다. 따옴표로 감싼 값은 양 끝에 하나씩 있어야 한다: 'Fire'.",
+    "text": "이 문자열은 닫히지 않았습니다. 따옴표로 감싼 값은 양 끝에 따옴표가 하나씩 있어야 합니다: 'Fire'.",
     "note": "",
     "rev": "3eda3f7da3c8"
   },
@@ -5459,7 +5427,7 @@
     "id": "lint.twoStatements",
     "field": "",
     "source": "The semicolon ends the query. Everything after it is a second query, and the console runs one at a time.",
-    "text": "세미콜론은 질의를 끝낸다. 그 뒤에 오는 것은 모두 두 번째 질의이며, 콘솔은 한 번에 하나씩만 실행한다.",
+    "text": "세미콜론은 쿼리를 끝냅니다. 그 뒤에 오는 것은 모두 두 번째 쿼리이며, 콘솔은 한 번에 하나씩만 실행합니다.",
     "note": "",
     "rev": "b7b3360059bd"
   },
@@ -5467,7 +5435,7 @@
     "id": "lint.gluedKeyword",
     "field": "",
     "source": "{keyword} and {rest} need a space between them. As one word it reads as a name, and there is nothing by that name.",
-    "text": "{keyword}와 {rest} 사이에 공백이 필요하다. 한 단어로 붙여 쓰면 이름으로 인식되며, 그런 이름은 존재하지 않는다.",
+    "text": "{keyword}와(과) {rest} 사이에 공백이 필요합니다. 붙여 쓰면 이름으로 인식되는데, 그런 이름은 없습니다.",
     "note": "Two halves of one word the player typed without a space — `SELECTcity`.",
     "rev": "fde7e1003211"
   },
@@ -5475,7 +5443,7 @@
     "id": "lint.gluedLiteral",
     "field": "",
     "source": "A space is missing between {left} and {right}. SQLite reads it anyway and answers, so nothing looks wrong.",
-    "text": "{left}와 {right} 사이에 공백이 빠졌다. SQLite는 그대로 읽고 결과를 내놓으므로 겉보기에는 문제가 없어 보인다.",
+    "text": "{left}와(과) {right} 사이에 공백이 빠졌습니다. SQLite는 그대로 읽고 결과를 내놓으므로 겉보기에는 문제가 없어 보입니다.",
     "note": "A closing quote run straight into the next word — `'2026-03-02'AND`. SQLite accepts it and answers, which is why this one is worth a sentence: the player is not told the query failed, they are handed rows.",
     "rev": "bf86e7ba7413"
   },
@@ -5483,7 +5451,7 @@
     "id": "lint.misspelledKeyword",
     "field": "",
     "source": "{token} looks like {near}, misspelled.",
-    "text": "{token}은 {near}의 오타로 보인다.",
+    "text": "{token}은(는) {near}의 오타로 보입니다.",
     "note": "",
     "rev": "a27dbe3bc9e5"
   },
@@ -5491,7 +5459,7 @@
     "id": "lint.doubleComma",
     "field": "",
     "source": "2 commas in a row. There is nothing between them.",
-    "text": "쉼표 2개가 연달아 붙어 있다. 둘 사이에 아무것도 없다.",
+    "text": "쉼표 2개가 연달아 붙어 있습니다. 둘 사이에 아무것도 없습니다.",
     "note": "",
     "rev": "0af31580547b"
   },
@@ -5499,7 +5467,7 @@
     "id": "lint.trailingComma",
     "field": "",
     "source": "A comma with nothing after it. A list separates its items. It does not end with a separator.",
-    "text": "뒤에 아무것도 없는 쉼표다. 목록은 항목 사이를 구분할 뿐이며, 구분 기호로 끝나지 않는다.",
+    "text": "쉼표 뒤에 아무것도 없습니다. 쉼표는 항목 사이에만 쓰고, 목록 끝에는 쓰지 않습니다.",
     "note": "",
     "rev": "b2d7d0bfdca2"
   },
@@ -5507,7 +5475,7 @@
     "id": "lint.clauseOrder",
     "field": "",
     "source": "{clause} belongs before {after}, and here it comes after. The order is fixed: SELECT, FROM, WHERE, GROUP BY, HAVING, ORDER BY, LIMIT.",
-    "text": "여기서 {clause}은 {after} 뒤에 나오지만, 그 앞에 와야 한다. 순서는 고정되어 있다: SELECT, FROM, WHERE, GROUP BY, HAVING, ORDER BY, LIMIT.",
+    "text": "여기서 {clause}은(는) {after} 뒤에 나오지만, 그 앞에 와야 합니다. 순서는 고정되어 있습니다: SELECT, FROM, WHERE, GROUP BY, HAVING, ORDER BY, LIMIT.",
     "note": "`{clause}` is a SQL keyword — WHERE, GROUP BY — and the list after it is the order itself, so neither is translated.",
     "rev": "963a1f1a0eea"
   },
@@ -5515,7 +5483,7 @@
     "id": "lint.emptyLiteral",
     "field": "",
     "source": "There is nothing between those quotes, so nothing can match. Put the value inside them.",
-    "text": "따옴표 사이에 아무것도 없어서 어떤 것도 일치하지 않는다. 따옴표 안에 값을 넣으십시오.",
+    "text": "따옴표 사이에 아무것도 없어서 어떤 것도 일치하지 않습니다. 따옴표 안에 값을 넣으십시오.",
     "note": "Two quotes with nothing between them. It compiles, it runs and it returns nothing, so the desk said \"no rows matched\" and the player read that as an answer about the data. Fourteen Russian sessions submitted one on the same checkpoint: the identifiers are typed in Latin and the values are Cyrillic, so a filter costs a keyboard layout switch in the middle of the line, and a switch that does not ta…",
     "rev": "79acd5e13191"
   },
@@ -5523,7 +5491,7 @@
     "id": "lint.equalsNull",
     "field": "",
     "source": "Nothing is ever equal to NULL, not even NULL. The test is always false. Say IS NULL instead.",
-    "text": "어떤 것도 NULL과 같지 않으며, NULL 자신도 마찬가지다. 그 비교는 항상 거짓이다. 대신 IS NULL을 쓰십시오.",
+    "text": "어떤 것도 NULL과 같지 않으며, NULL 자신도 마찬가지입니다. 그 비교는 항상 거짓입니다. 대신 IS NULL을 쓰십시오.",
     "note": "",
     "rev": "e57df4edcb41"
   },
@@ -5531,7 +5499,7 @@
     "id": "lint.betweenBrackets",
     "field": "",
     "source": "BETWEEN takes its 2 ends joined by AND, with no brackets and no comma. Write {fix}.",
-    "text": "BETWEEN은 괄호나 쉼표 없이 AND로 양 끝 값 2개를 연결한다. {fix}와 같이 작성하십시오.",
+    "text": "BETWEEN은 괄호나 쉼표 없이 AND로 양 끝 값 2개를 연결합니다. 이렇게 쓰십시오: {fix}.",
     "note": "`BETWEEN ('17:31', '17:38')`, the two ends written as a list. `{fix}` is the same query rebuilt from the player's own two values, `BETWEEN '17:31' AND '17:38'`, and is SQL: never translated.",
     "rev": "ef4aab0b16e5"
   },
@@ -5539,7 +5507,7 @@
     "id": "lint.unquotedValueNear",
     "field": "",
     "source": "There is no column called {token}. Did you mean {near}? If {token} is a value, it needs quotes: '{token}'.",
-    "text": "{token}이라는 열은 없다. {near}을 뜻하셨습니까? {token}이 값이라면 따옴표가 필요하다: '{token}'.",
+    "text": "{token}(이)라는 열은 없습니다. 혹시 {near}입니까? {token}이(가) 값이라면 따옴표가 필요합니다: '{token}'.",
     "note": "Two forms of the same fault: with a column close enough to suggest, and without. The suggestion is only offered when it can be proved.",
     "rev": "60445c638f53"
   },
@@ -5547,7 +5515,7 @@
     "id": "lint.unquotedValue",
     "field": "",
     "source": "{token} has no quotes, so SQL reads it as a column name. A text value needs them: '{token}'.",
-    "text": "{token}에 따옴표가 없어서 SQL이 이를 열 이름으로 읽는다. 텍스트 값에는 따옴표가 필요하다: '{token}'.",
+    "text": "{token}에 따옴표가 없어서 SQL이 열 이름으로 읽습니다. 텍스트 값에는 따옴표가 필요합니다: '{token}'.",
     "note": "",
     "rev": "6517949e00ff"
   },
@@ -5555,7 +5523,7 @@
     "id": "lint.unquotedDate",
     "field": "",
     "source": "Without quotes, SQL reads {token} as a subtraction and compares with {result}. A date needs quotes. Did you mean '{token}'?",
-    "text": "따옴표가 없어서 SQL이 {token}을 뺄셈으로 읽고 {result}와 비교한다. 날짜에는 따옴표가 필요하다. '{token}'을 뜻하셨습니까?",
+    "text": "따옴표가 없어서 SQL이 {token}을(를) 뺄셈으로 읽고 {result}와(과) 비교합니다. 날짜에는 따옴표가 필요합니다. 혹시 '{token}'입니까?",
     "note": "A date or a time typed with no quotes. `{token}` is what the player typed, `{result}` what SQL computed from it: the subtraction is the whole explanation, so it is printed rather than described.",
     "rev": "e69b1a1f12bd"
   },
@@ -5563,7 +5531,7 @@
     "id": "lint.unquotedTime",
     "field": "",
     "source": "Without quotes, SQL cannot read the colon in {token}. A time needs quotes. Did you mean '{token}'?",
-    "text": "따옴표가 없어서 SQL이 {token}의 콜론을 읽지 못한다. 시각에는 따옴표가 필요하다. '{token}'을 뜻하셨습니까?",
+    "text": "따옴표가 없어서 SQL이 {token}의 콜론을 읽지 못합니다. 시각에는 따옴표가 필요합니다. 혹시 '{token}'입니까?",
     "note": "",
     "rev": "609b86df74ef"
   },
@@ -5571,7 +5539,7 @@
     "id": "lint.inWithoutParens",
     "field": "",
     "source": "IN wants its list in brackets: IN ('one', 'two').",
-    "text": "IN은 목록을 괄호로 감싸야 한다: IN ('one', 'two').",
+    "text": "IN은 목록을 괄호로 감싸야 합니다: IN ('one', 'two').",
     "note": "",
     "rev": "55995344d3f3"
   },
@@ -5579,7 +5547,7 @@
     "id": "lint.likeWithoutWildcard",
     "field": "",
     "source": "LIKE with no % has to match the whole value. Put % where the rest of the text may be: '%fire%'.",
-    "text": "%가 없는 LIKE는 값 전체와 일치해야 한다. 나머지 텍스트가 올 수 있는 자리에 %를 넣으십시오: '%fire%'.",
+    "text": "%가 없는 LIKE는 값 전체와 일치해야 합니다. 나머지 텍스트가 올 수 있는 자리에 %를 넣으십시오: '%fire%'.",
     "note": "",
     "rev": "abf58e52989e"
   },
@@ -5587,7 +5555,7 @@
     "id": "lint.stringAsCondition",
     "field": "",
     "source": "{token} on its own is not a test. Name the column again: {clause} column = {token}.",
-    "text": "{token}만으로는 조건식이 되지 않는다. 열 이름을 다시 지정하십시오: {clause} column = {token}.",
+    "text": "{token}만으로는 조건식이 되지 않습니다. 열 이름을 다시 지정하십시오: {clause} column = {token}.",
     "note": "`{clause}` is WHERE or HAVING, and `column` in the example is the word the player should replace — a placeholder, not a column of any table.",
     "rev": "0ca860481767"
   },
@@ -5595,7 +5563,7 @@
     "id": "lint.doubleQuotedValue",
     "field": "",
     "source": "Double quotes mean a column name, and there is no column called {inner}. Text values take single quotes: '{inner}'.",
-    "text": "큰따옴표는 열 이름을 뜻하지만, {inner}이라는 열은 없다. 텍스트 값에는 작은따옴표를 쓰십시오: '{inner}'.",
+    "text": "큰따옴표는 열 이름을 뜻하지만, {inner}(이)라는 열은 없습니다. 텍스트 값에는 작은따옴표를 쓰십시오: '{inner}'.",
     "note": "",
     "rev": "a847543234f1"
   },
@@ -5603,7 +5571,7 @@
     "id": "lint.missingComma",
     "field": "",
     "source": "A comma is missing before {token}. Without one, SQL reads it as a nickname for {prev} and returns a single column.",
-    "text": "{token} 앞에 쉼표가 빠졌다. 쉼표가 없으면 SQL이 이를 {prev}의 별칭으로 읽어 하나의 열만 반환한다.",
+    "text": "{token} 앞에 쉼표가 빠졌습니다. 쉼표가 없으면 SQL이 이를 {prev}의 별칭으로 읽어 열을 하나만 반환합니다.",
     "note": "The commonest fault in the game, and the reason `nickname` is the word: an alias is what SQL calls it, and a beginner does not know the word yet.",
     "rev": "d6a82caee0a4"
   },
@@ -5611,7 +5579,7 @@
     "id": "lint.missingCommaCall",
     "field": "",
     "source": "A comma is missing before {token}. A name and a function cannot sit side by side. SQL stops at the bracket and refuses the whole query.",
-    "text": "{token} 앞에 쉼표가 빠졌다. 이름과 함수는 나란히 올 수 없다. SQL은 괄호에서 멈추고 질의 전체를 거부한다.",
+    "text": "{token} 앞에 쉼표가 빠졌습니다. 이름과 함수는 나란히 올 수 없습니다. SQL은 괄호에서 멈추고 쿼리 전체를 거부합니다.",
     "note": "",
     "rev": "0d1adf9a3e65"
   },
@@ -5619,7 +5587,7 @@
     "id": "lint.missingCommaTypo",
     "field": "",
     "source": "A comma is missing before {token}, and there is no column called {token}. Did you mean {prev}, {near}?",
-    "text": "{token} 앞에 쉼표가 빠졌으며, {token}이라는 열은 없다. {prev}, {near}을 뜻하셨습니까?",
+    "text": "{token} 앞에 쉼표가 빠졌고, {token}(이)라는 열도 없습니다. 혹시 {prev}, {near}입니까?",
     "note": "The missing comma with a misspelling on top of it, which is why it names three words: what was typed, what it was typed after, and the column it is one keystroke from. Without the comma the query runs and returns one column, so nothing else in the game will mention it.",
     "rev": "0533bb5c3b4e"
   },
@@ -5627,7 +5595,7 @@
     "id": "lint.aggregateInWhere",
     "field": "",
     "source": "WHERE chooses the rows, and {fn} counts the rows WHERE chose, so there is nothing there yet. Filter a total in HAVING, after the GROUP BY.",
-    "text": "WHERE는 행을 고르고 {fn}은 WHERE가 고른 행을 집계하므로, 아직 그 자리에는 아무것도 없다. 집계 결과는 GROUP BY 뒤의 HAVING에서 거르십시오.",
+    "text": "WHERE는 행을 고르고 {fn}은(는) WHERE가 고른 행을 집계하므로, 그 시점에는 아직 집계할 행이 없습니다. 집계 결과는 GROUP BY 뒤의 HAVING에서 거르십시오.",
     "note": "WHERE and HAVING are keywords and stay as they are. `{fn}` arrives upper-cased, the way the player has to type it.",
     "rev": "9bb74b1fa6d8"
   },
@@ -5635,7 +5603,7 @@
     "id": "lint.selectAliasInWhere",
     "field": "",
     "source": "{alias} is the name given in the SELECT, and WHERE is read first, so the name does not exist yet. Write the column out again here, or filter it in HAVING.",
-    "text": "{alias}은 SELECT에서 지정한 이름인데, WHERE가 먼저 처리되므로 아직 그 이름이 존재하지 않는다. 여기에 열을 다시 적거나 HAVING에서 거르십시오.",
+    "text": "{alias}은(는) SELECT에서 지정한 이름인데, WHERE가 먼저 처리되므로 아직 그 이름이 존재하지 않습니다. 여기에 열을 다시 적거나 HAVING에서 거르십시오.",
     "note": "",
     "rev": "b2f9459d318f"
   },
@@ -5643,7 +5611,7 @@
     "id": "lint.columnOtherTable",
     "field": "",
     "source": "{token} is a column of {other}, and this query only reads {table}. Requisition {other} and join it, or read the column from there.",
-    "text": "{token}은 {other}의 열이며, 이 질의는 {table}만 읽는다. {other}을 요청하여 조인하거나, 해당 테이블에서 열을 읽으십시오.",
+    "text": "{token}은(는) {other}의 열이며, 이 쿼리는 {table}만 읽습니다. {other}을(를) 요청하여 조인하거나, 해당 테이블에서 열을 확인하십시오.",
     "note": "`{table}` is what the FROM reads, `{other}` the table that has the column. Both are identifiers the player types.",
     "rev": "123be7931d72"
   },
@@ -5651,7 +5619,7 @@
     "id": "lint.missingCommaFrom",
     "field": "",
     "source": "2 tables with nothing between them. {token} is being read as a nickname for {prev}. A JOIN needs the word JOIN and an ON.",
-    "text": "테이블 2개 사이에 아무것도 없다. {token}이 {prev}의 별칭으로 읽히고 있다. JOIN에는 JOIN이라는 단어와 ON이 필요하다.",
+    "text": "테이블 2개 사이에 아무것도 없습니다. {token}이(가) {prev}의 별칭으로 읽히고 있습니다. JOIN에는 JOIN이라는 단어와 ON이 필요합니다.",
     "note": "",
     "rev": "a74fb17d5092"
   },
@@ -5659,7 +5627,7 @@
     "id": "lint.bareAggregate",
     "field": "",
     "source": "Counting collapses every row into one, so only one {column} can come back, and SQL picks it at random. Add GROUP BY {column} to count per {column}.",
-    "text": "집계하면 모든 행이 하나로 합쳐지므로 {column}은 하나만 반환되며, SQL은 이를 무작위로 선택한다. {column}별로 집계하려면 GROUP BY {column}을 추가하십시오.",
+    "text": "집계하면 모든 행이 하나로 합쳐지므로 {column}은(는) 하나만 반환되며, SQL은 이를 무작위로 고릅니다. {column}별로 집계하려면 GROUP BY {column}을(를) 추가하십시오.",
     "note": "",
     "rev": "a753601ad224"
   },
@@ -5667,7 +5635,7 @@
     "id": "lint.selectNotGrouped",
     "field": "",
     "source": "{column} is not in the GROUP BY, so each group shows whichever {column} SQL happened to read last. Group by it too, or leave it out.",
-    "text": "{column}이 GROUP BY에 없으므로, 각 그룹은 SQL이 우연히 마지막으로 읽은 {column}을 표시한다. 이 열도 그룹화하거나 목록에서 빼십시오.",
+    "text": "{column}이(가) GROUP BY에 없으므로, 각 그룹은 SQL이 우연히 마지막으로 읽은 {column}을(를) 표시합니다. 이 열도 그룹화하거나 목록에서 빼십시오.",
     "note": "",
     "rev": "d2d35d21a15d"
   },
@@ -5675,7 +5643,7 @@
     "id": "lint.havingNoGroup",
     "field": "",
     "source": "HAVING filters groups, and without a GROUP BY there is only one group. To filter rows, use WHERE.",
-    "text": "HAVING은 그룹을 거르고, GROUP BY가 없으면 그룹은 하나뿐이다. 행을 거르려면 WHERE를 쓰십시오.",
+    "text": "HAVING은 그룹을 거르고, GROUP BY가 없으면 그룹은 하나뿐입니다. 행을 거르려면 WHERE를 쓰십시오.",
     "note": "",
     "rev": "8fc3116568c0"
   },
@@ -5683,7 +5651,7 @@
     "id": "lint.missingFrom",
     "field": "",
     "source": "There is no table to read from here. Add FROM and the table name.",
-    "text": "여기서 읽을 테이블이 없다. FROM과 테이블 이름을 추가하십시오.",
+    "text": "읽을 테이블이 없습니다. FROM과 테이블 이름을 추가하십시오.",
     "note": "",
     "rev": "0555225c58ef"
   },
@@ -5691,7 +5659,7 @@
     "id": "lint.joinSameTableNamed",
     "field": "",
     "source": "{table} is already in the FROM, so this joins it to itself. Join the other table: FROM {other} JOIN {table} ON …",
-    "text": "{table}이 이미 FROM에 있으므로 자기 자신과 조인된다. 다른 테이블을 조인하십시오: FROM {other} JOIN {table} ON …",
+    "text": "{table} 테이블이 이미 FROM에 있으므로 자기 자신과 조인됩니다. 다른 테이블을 조인하십시오: FROM {other} JOIN {table} ON …",
     "note": "The same table on both sides of a JOIN, with no nickname to tell them apart. `{table}` is what the player typed; `{other}` the case's other table. Schema names, never translated.",
     "rev": "0f902212ced5"
   },
@@ -5699,7 +5667,7 @@
     "id": "lint.joinSameTable",
     "field": "",
     "source": "{table} is already in the FROM, so this joins it to itself. Join the other table instead.",
-    "text": "{table}이 이미 FROM에 있으므로 자기 자신과 조인된다. 대신 다른 테이블을 조인하십시오.",
+    "text": "{table} 테이블이 이미 FROM에 있으므로 자기 자신과 조인됩니다. 대신 다른 테이블을 조인하십시오.",
     "note": "",
     "rev": "1ce4c40aac2d"
   },
@@ -5707,7 +5675,7 @@
     "id": "lint.joinWithoutOn",
     "field": "",
     "source": "This JOIN has no matching columns, so it pairs every row with every row. Add ON table_a.column = table_b.column.",
-    "text": "이 JOIN은 일치시킬 열이 없어 모든 행을 서로 짝짓는다. ON table_a.column = table_b.column을 추가하십시오.",
+    "text": "이 JOIN은 일치시킬 열이 없어 모든 행을 서로 짝짓습니다. ON table_a.column = table_b.column을 추가하십시오.",
     "note": "",
     "rev": "881c51c5710b"
   },
@@ -5715,7 +5683,7 @@
     "id": "lint.undefinedAliasNear",
     "field": "",
     "source": "Nothing in this query is called {prefix}. Did you mean {near}?",
-    "text": "이 질의에는 {prefix}이라는 이름이 없다. {near}을 뜻하셨습니까?",
+    "text": "이 쿼리에는 {prefix}(이)라는 이름이 없습니다. 혹시 {near}입니까?",
     "note": "",
     "rev": "4c89f5ed0e1f"
   },
@@ -5723,7 +5691,7 @@
     "id": "lint.undefinedAlias",
     "field": "",
     "source": "Nothing in this query is called {prefix}. A prefix has to be a table in the FROM, or a nickname given to one.",
-    "text": "이 질의에는 {prefix}이라는 이름이 없다. 접두사는 FROM에 있는 테이블이거나, 그 테이블에 붙인 별칭이어야 한다.",
+    "text": "이 쿼리에는 {prefix}(이)라는 이름이 없습니다. 접두사는 FROM에 있는 테이블이거나, 그 테이블에 붙인 별칭이어야 합니다.",
     "note": "",
     "rev": "78f19c89bb67"
   },
@@ -5731,7 +5699,7 @@
     "id": "lint.limitWithoutOrder",
     "field": "",
     "source": "LIMIT takes the first rows, and with no ORDER BY it is SQL's choice which those are. Sort first to take the biggest, or the earliest.",
-    "text": "LIMIT은 첫 행들을 가져오는데, ORDER BY가 없으면 어떤 행을 가져올지는 SQL 마음대로 결정된다. 가장 큰 값이나 가장 이른 값을 가져오려면 먼저 정렬하십시오.",
+    "text": "LIMIT은 첫 행들을 가져오는데, ORDER BY가 없으면 어떤 행을 가져올지는 SQL이 임의로 정합니다. 가장 큰 값이나 가장 이른 값을 가져오려면 먼저 정렬하십시오.",
     "note": "",
     "rev": "402e67b43234"
   },
@@ -5739,7 +5707,7 @@
     "id": "verdict.wrongColumnCount",
     "field": "",
     "source": "Expected {want} columns, but got {got}.",
-    "text": "{want}개 열을 예상했으나 {got}개를 가져왔다.",
+    "text": "열이 {want}개여야 하는데 {got}개입니다.",
     "note": "group verdict: The verdict on a Run: why the answer was refused. These are read at the moment a player thought they were finished, so they say what is different and — where there is one — the fix.",
     "rev": "07cbe12c03e8"
   },
@@ -5747,7 +5715,7 @@
     "id": "verdict.wrongColumnName",
     "field": "",
     "source": "Column names do not match. Expected \"{want}\", but got \"{got}\".",
-    "text": "열 이름이 일치하지 않는다. “{want}”을 예상했으나 “{got}”을 가져왔다.",
+    "text": "열 이름이 일치하지 않습니다. 필요한 이름은 “{want}”, 가져온 이름은 “{got}”입니다.",
     "note": "group verdict: The verdict on a Run: why the answer was refused. These are read at the moment a player thought they were finished, so they say what is different and — where there is one — the fix.",
     "rev": "7aae8fb02b83"
   },
@@ -5755,7 +5723,7 @@
     "id": "verdict.wrongRowCount",
     "field": "",
     "source": "Expected {want} rows of results, but got {got}.",
-    "text": "{want}개 결과 행을 예상했으나 {got}개를 가져왔다.",
+    "text": "결과가 {want}행이어야 하는데 {got}행입니다.",
     "note": "group verdict: The verdict on a Run: why the answer was refused. These are read at the moment a player thought they were finished, so they say what is different and — where there is one — the fix.",
     "rev": "ae595b483c5f"
   },
@@ -5763,7 +5731,7 @@
     "id": "verdict.wrongOrder",
     "field": "",
     "source": "Right rows, wrong order. Add an ORDER BY at the end of the query, and DESC after it to count downwards.",
-    "text": "행은 맞지만 순서가 잘못되었다. 질의 끝에 ORDER BY를 추가하고, 내림차순으로 정렬하려면 그 뒤에 DESC를 붙이십시오.",
+    "text": "행은 맞지만 순서가 잘못되었습니다. 쿼리 끝에 ORDER BY를 추가하고, 내림차순으로 정렬하려면 그 뒤에 DESC를 붙이십시오.",
     "note": "group verdict: The verdict on a Run: why the answer was refused. These are read at the moment a player thought they were finished, so they say what is different and — where there is one — the fix.",
     "rev": "c4d68b4a6d3b"
   },
@@ -5771,7 +5739,7 @@
     "id": "verdict.wrongValues",
     "field": "",
     "source": "The query returned the wrong result values.",
-    "text": "질의가 잘못된 결과값을 반환했다.",
+    "text": "쿼리가 반환한 값이 틀렸습니다.",
     "note": "group verdict: The verdict on a Run: why the answer was refused. These are read at the moment a player thought they were finished, so they say what is different and — where there is one — the fix.",
     "rev": "b4e62347893c"
   },
@@ -5779,7 +5747,7 @@
     "id": "shape.missingBefore",
     "field": "",
     "source": "{name} belongs just before this.",
-    "text": "{name}은 바로 이 앞에 와야 한다.",
+    "text": "바로 이 앞에 와야 할 것: {name}.",
     "note": "",
     "rev": "381ed299228b"
   },
@@ -5787,7 +5755,7 @@
     "id": "shape.oneTooMany",
     "field": "",
     "source": "This {name} is one more than the answer needs.",
-    "text": "이 {name}은 정답에 필요한 개수보다 하나 더 많다.",
+    "text": "이 {name}는 정답에 필요한 개수보다 하나 더 많습니다.",
     "note": "",
     "rev": "93d1764a2312"
   },
@@ -5859,7 +5827,7 @@
     "id": "shape.dotSubject",
     "field": "",
     "source": "A dot",
-    "text": "마침표",
+    "text": "점",
     "note": "",
     "rev": "0221c3464d22"
   },
@@ -5867,7 +5835,7 @@
     "id": "shape.dotObject",
     "field": "",
     "source": "dot",
-    "text": "마침표",
+    "text": "점",
     "note": "",
     "rev": "e392dad8b085"
   },
@@ -5888,18 +5856,10 @@
     "rev": "6afd1bf313ab"
   },
   {
-    "id": "checkpoint.titleCase",
-    "field": "",
-    "source": "lower",
-    "text": "소문자",
-    "note": "Whether a title runs into the sentence in lower case. `lower` for English and French; leave it as anything else for German, where the nouns in a title are capitalised and lowercasing them is a spelling mistake.",
-    "rev": "8c6fb1e9e37a"
-  },
-  {
     "id": "checkpoint.confirmedTitled",
     "field": "",
     "source": "{title}. Confirmed.",
-    "text": "{title}. 확인됨.",
+    "text": "{title}. 검증됨.",
     "note": "group checkpoint: The line under the checkpoint stamp. Eight sentences rather than four fragments to glue, because the glue only ever worked in English — see `checkpointCopy`.",
     "rev": "0e62dce4a081"
   },
@@ -5907,7 +5867,7 @@
     "id": "checkpoint.confirmed",
     "field": "",
     "source": "Checkpoint confirmed.",
-    "text": "체크포인트 확인됨.",
+    "text": "체크포인트 검증됨.",
     "note": "group checkpoint: The line under the checkpoint stamp. Eight sentences rather than four fragments to glue, because the glue only ever worked in English — see `checkpointCopy`.",
     "rev": "eed037df7185"
   },
@@ -6002,18 +5962,10 @@
   {
     "id": "hint.rail.solvedHelped",
     "field": "",
-    "source": "Cleared. {n} of {total} revealed.",
-    "text": "검증됨. {total}개 중 {n}개 공개됨.",
+    "source": "Cleared with hints.",
+    "text": "검증됨. 힌트 사용.",
     "note": "group hint.rail: One line under each checkpoint of the left rail.",
-    "rev": "d8d403b4248f"
-  },
-  {
-    "id": "hint.rail.current",
-    "field": "",
-    "source": "Current. {n} of {total} revealed.",
-    "text": "진행 중. {total}개 중 {n}개 공개됨.",
-    "note": "group hint.rail: One line under each checkpoint of the left rail.",
-    "rev": "71410ec94c2f"
+    "rev": "6af890c8d1f5"
   },
   {
     "id": "hint.rail.locked",
@@ -6024,44 +5976,12 @@
     "rev": "2e93e29eebde"
   },
   {
-    "id": "hint.tier.chip",
-    "field": "",
-    "source": "Hint {n}",
-    "text": "힌트 {n}",
-    "note": "group hint: The hint panel: the way out of a checkpoint nobody can finish. NONE OF THESE IS A HINT.",
-    "rev": "545e1cbd7fa4"
-  },
-  {
-    "id": "hint.tier.leadChip",
-    "field": "",
-    "source": "Lead",
-    "text": "단서",
-    "note": "The tier before hint 1, on a checkpoint whose answer is a deduction: how to find the value, written by hand in the case file as `lead`.",
-    "rev": "645978287991"
-  },
-  {
-    "id": "hint.tier.answerChip",
-    "field": "",
-    "source": "Answer",
-    "text": "정답",
-    "note": "The chip over the answer on a deduction, where it comes straight after the lead and is not \"hint 3\" of anything.",
-    "rev": "b2a3aa602762"
-  },
-  {
     "id": "hint.tier.lead",
     "field": "",
     "source": "Where to look",
     "text": "찾아볼 곳",
     "note": "group hint: The hint panel: the way out of a checkpoint nobody can finish. NONE OF THESE IS A HINT.",
     "rev": "2ae4d501a5e4"
-  },
-  {
-    "id": "hint.tier.needsLead",
-    "field": "",
-    "source": "Read the lead first.",
-    "text": "단서부터 읽으십시오.",
-    "note": "group hint: The hint panel: the way out of a checkpoint nobody can finish. NONE OF THESE IS A HINT.",
-    "rev": "1e5066602e69"
   },
   {
     "id": "hint.tier.one",
@@ -6088,22 +6008,6 @@
     "rev": "f6c2c97e47a2"
   },
   {
-    "id": "hint.tier.revealed",
-    "field": "",
-    "source": "Revealed",
-    "text": "공개됨",
-    "note": "group hint: The hint panel: the way out of a checkpoint nobody can finish. NONE OF THESE IS A HINT.",
-    "rev": "17376ee4cfe2"
-  },
-  {
-    "id": "hint.tier.locked",
-    "field": "",
-    "source": "Locked",
-    "text": "잠김",
-    "note": "group hint: The hint panel: the way out of a checkpoint nobody can finish. NONE OF THESE IS A HINT.",
-    "rev": "a424e33d9093"
-  },
-  {
     "id": "hint.tier.reveal",
     "field": "",
     "source": "Reveal",
@@ -6112,12 +6016,12 @@
     "rev": "36b830bdb447"
   },
   {
-    "id": "hint.tier.needsPrevious",
+    "id": "hint.tier.needsAbove",
     "field": "",
-    "source": "Read hint {n} first.",
-    "text": "힌트 {n}부터 읽으십시오.",
+    "source": "Read the hint above first.",
+    "text": "위의 힌트부터 읽으십시오.",
     "note": "Refused because the tier above it is still sealed.",
-    "rev": "d976284b3fef"
+    "rev": "4f8685c15d55"
   },
   {
     "id": "hint.two.caption",
@@ -6155,7 +6059,7 @@
     "id": "hint.plain.fromTake",
     "field": "",
     "source": "From the table {table}, take {items}.",
-    "text": "{table} 테이블에서 {items}을(를) 가져온다.",
+    "text": "{table} 테이블에서 {items}을(를) 가져옵니다.",
     "note": "group hint.plain: One clause of the query, said out loud.",
     "rev": "915934a60d73"
   },
@@ -6163,7 +6067,7 @@
     "id": "hint.plain.fromAliasTake",
     "field": "",
     "source": "From the table {table}, called {alias} here, take {items}.",
-    "text": "여기서 {alias}라 부르는 {table} 테이블에서 {items}을(를) 가져온다.",
+    "text": "여기서 {alias}(이)라 부르는 {table} 테이블에서 {items}을(를) 가져옵니다.",
     "note": "group hint.plain: One clause of the query, said out loud.",
     "rev": "04f606c0fbd4"
   },
@@ -6171,7 +6075,7 @@
     "id": "hint.plain.take",
     "field": "",
     "source": "Take {items}.",
-    "text": "{items}을(를) 가져온다.",
+    "text": "{items}을(를) 가져옵니다.",
     "note": "group hint.plain: One clause of the query, said out loud.",
     "rev": "a4d3bc4d3cc2"
   },
@@ -6179,7 +6083,7 @@
     "id": "hint.plain.join",
     "field": "",
     "source": "Bring in {table}, matched on {on}.",
-    "text": "{on} 조건으로 일치시켜 {table} 테이블을 불러온다.",
+    "text": "{on} 조건으로 일치시켜 {table} 테이블을 불러옵니다.",
     "note": "group hint.plain: One clause of the query, said out loud.",
     "rev": "ca733c3c2e57"
   },
@@ -6187,7 +6091,7 @@
     "id": "hint.plain.joinAlias",
     "field": "",
     "source": "Bring in {table}, called {alias} here, matched on {on}.",
-    "text": "{on} 조건으로 일치시켜, 여기서 {alias}라 부르는 {table} 테이블을 불러온다.",
+    "text": "{on} 조건으로 일치시켜, 여기서 {alias}(이)라 부르는 {table} 테이블을 불러옵니다.",
     "note": "group hint.plain: One clause of the query, said out loud.",
     "rev": "afe5b29c9363"
   },
@@ -6195,7 +6099,7 @@
     "id": "hint.plain.leftJoin",
     "field": "",
     "source": "Bring in {table}, matched on {on}. Rows with nothing to match stay, with the new columns empty.",
-    "text": "{on} 조건으로 일치시켜 {table} 테이블을 불러온다. 일치하는 항목이 없는 행은 그대로 남고, 새 열은 비워 둔다.",
+    "text": "{on} 조건으로 일치시켜 {table} 테이블을 불러옵니다. 일치하는 항목이 없는 행은 그대로 남고, 새 열은 비워 둡니다.",
     "note": "The one join whose behaviour has to be said, because it is the reason a player picks it over an inner join.",
     "rev": "f207715660ab"
   },
@@ -6203,7 +6107,7 @@
     "id": "hint.plain.leftJoinAlias",
     "field": "",
     "source": "Bring in {table}, called {alias} here, matched on {on}. Rows with nothing to match stay, with the new columns empty.",
-    "text": "{on} 조건으로 일치시켜, 여기서 {alias}라 부르는 {table} 테이블을 불러온다. 일치하는 항목이 없는 행은 그대로 남고, 새 열은 비워 둔다.",
+    "text": "{on} 조건으로 일치시켜, 여기서 {alias}(이)라 부르는 {table} 테이블을 불러옵니다. 일치하는 항목이 없는 행은 그대로 남고, 새 열은 비워 둡니다.",
     "note": "group hint.plain: One clause of the query, said out loud.",
     "rev": "8cc30f2f082f"
   },
@@ -6211,7 +6115,7 @@
     "id": "hint.plain.crossJoin",
     "field": "",
     "source": "Pair every row with every row of {table}.",
-    "text": "모든 행을 {table} 테이블의 모든 행과 짝짓는다.",
+    "text": "모든 행을 {table} 테이블의 모든 행과 짝짓습니다.",
     "note": "group hint.plain: One clause of the query, said out loud.",
     "rev": "a42d1cad1762"
   },
@@ -6219,7 +6123,7 @@
     "id": "hint.plain.keepRows",
     "field": "",
     "source": "Keep only the rows where {conditions}.",
-    "text": "{conditions} 조건에 맞는 행만 남긴다.",
+    "text": "{conditions} 조건에 맞는 행만 남깁니다.",
     "note": "group hint.plain: One clause of the query, said out loud.",
     "rev": "e2d8611c885c"
   },
@@ -6227,7 +6131,7 @@
     "id": "hint.plain.keepGroups",
     "field": "",
     "source": "Keep only the groups where {conditions}.",
-    "text": "{conditions} 조건에 맞는 그룹만 남긴다.",
+    "text": "{conditions} 조건에 맞는 그룹만 남깁니다.",
     "note": "group hint.plain: One clause of the query, said out loud.",
     "rev": "52aa89e5e225"
   },
@@ -6235,7 +6139,7 @@
     "id": "hint.plain.groupBy",
     "field": "",
     "source": "Collapse them by {columns}.",
-    "text": "{columns} 기준으로 묶는다.",
+    "text": "{columns} 기준으로 묶습니다.",
     "note": "group hint.plain: One clause of the query, said out loud.",
     "rev": "7d68668e1bfc"
   },
@@ -6243,7 +6147,7 @@
     "id": "hint.plain.orderBy",
     "field": "",
     "source": "Order by {items}.",
-    "text": "{items} 순서로 정렬한다.",
+    "text": "{items} 순서로 정렬합니다.",
     "note": "group hint.plain: One clause of the query, said out loud.",
     "rev": "7e97c7c9e9d6"
   },
@@ -6251,7 +6155,7 @@
     "id": "hint.plain.limit",
     "field": "",
     "source": "Stop after {n} rows.",
-    "text": "{n}개 행에서 멈춘다.",
+    "text": "{n}개 행에서 멈춥니다.",
     "note": "group hint.plain: One clause of the query, said out loud.",
     "rev": "95a89fc6cf80"
   },
@@ -6259,7 +6163,7 @@
     "id": "hint.plain.limitOne",
     "field": "",
     "source": "Stop after {n} row.",
-    "text": "{n}개 행에서 멈춘다.",
+    "text": "{n}개 행에서 멈춥니다.",
     "note": "Its own key because \"stop after 1 rows\" is what one frame for every count gets you, and a language cannot fix that from outside. It still carries the number: the player has to type it.",
     "rev": "5b3048c6a1b7"
   },
@@ -6267,7 +6171,7 @@
     "id": "hint.plain.skip",
     "field": "",
     "source": "Skip the first {n} rows.",
-    "text": "처음 {n}개 행을 건너뛴다.",
+    "text": "처음 {n}개 행을 건너뜁니다.",
     "note": "group hint.plain: One clause of the query, said out loud.",
     "rev": "66240960d0f0"
   },
@@ -6275,7 +6179,7 @@
     "id": "hint.plain.noJoin",
     "field": "",
     "source": "No join needed here.",
-    "text": "여기서는 테이블을 결합할 필요가 없다.",
+    "text": "여기서는 테이블을 조인할 필요가 없습니다.",
     "note": "Said last, and only when a second table is sitting on the desk unused: it is the question a player asks before they ask anything else.",
     "rev": "223a673a43fe"
   },
@@ -6283,7 +6187,7 @@
     "id": "hint.plain.fallback",
     "field": "",
     "source": "This one has a shape the desk cannot say out loud. Read the outline above, then the skeleton below.",
-    "text": "이번 건은 데스크에서 말로 풀어서 설명할 수 없는 형태입니다. 위의 개요를 읽은 뒤 아래의 뼈대를 읽으십시오.",
+    "text": "이 쿼리는 말로 풀어 설명할 수 없는 형태입니다. 위의 개요를 읽은 뒤 아래의 뼈대를 확인하십시오.",
     "note": "The whole query was unreadable. Nothing in the game reaches this today and `hints.test.ts` fails if anything starts to.",
     "rev": "51e46efd6e74"
   },
@@ -6315,7 +6219,7 @@
     "id": "hint.item.distinct",
     "field": "",
     "source": "each different {column}, once",
-    "text": "서로 다른 {column} 값을 한 번씩",
+    "text": "중복 없는 {column} 값",
     "note": "group hint.item: What a SELECT takes, and what a sort is by. Each one reads inside a frame.",
     "rev": "ada452d58ee7"
   },
@@ -6403,7 +6307,7 @@
     "id": "hint.item.named",
     "field": "",
     "source": "{item}, named {alias}",
-    "text": "{alias}라는 이름의 {item}",
+    "text": "{alias}(이)라는 이름의 {item}",
     "note": "group hint.item: What a SELECT takes, and what a sort is by. Each one reads inside a frame.",
     "rev": "a369b11af34a"
   },
@@ -6427,7 +6331,7 @@
     "id": "hint.item.groupConcat",
     "field": "",
     "source": "the {column} of each group, side by side in one text with {sep} between them",
-    "text": "각 그룹의 {column}을 {sep}(으)로 이어 한 텍스트로 붙인 것",
+    "text": "각 그룹의 {column}을(를) {sep}(으)로 이어 한 텍스트로 붙인 것",
     "note": "A construction with no descriptor, quoted rather than described.",
     "rev": "ea91ab360dfb"
   },
@@ -6435,7 +6339,7 @@
     "id": "hint.item.groupConcatOrdered",
     "field": "",
     "source": "the {column} of each group, side by side in one text with {sep} between them, in the order of {order}",
-    "text": "각 그룹의 {column}을 {order} 순서대로 {sep}(으)로 이어 한 텍스트로 붙인 것",
+    "text": "각 그룹의 {column}을(를) {order} 순서대로 {sep}(으)로 이어 한 텍스트로 붙인 것",
     "note": "group hint.item: What a SELECT takes, and what a sort is by. Each one reads inside a frame.",
     "rev": "8f993a156ba1"
   },
@@ -6451,7 +6355,7 @@
     "id": "hint.item.divide",
     "field": "",
     "source": "{column} divided by {by}, whole part only",
-    "text": "{column}을 {by}로 나눈 정수 부분",
+    "text": "{column}을(를) {by}(으)로 나눈 정수 부분",
     "note": "group hint.item: What a SELECT takes, and what a sort is by. Each one reads inside a frame.",
     "rev": "3ef9a51d4964"
   },
@@ -6459,7 +6363,7 @@
     "id": "hint.item.remainder",
     "field": "",
     "source": "what is left of {column} after dividing by {by}",
-    "text": "{column}을 {by}로 나눈 나머지",
+    "text": "{column}을(를) {by}(으)로 나눈 나머지",
     "note": "group hint.item: What a SELECT takes, and what a sort is by. Each one reads inside a frame.",
     "rev": "ef558baf0eb9"
   },
@@ -6475,7 +6379,7 @@
     "id": "hint.cond.is",
     "field": "",
     "source": "{left} is {value}",
-    "text": "{left} 값이 {value}와 일치",
+    "text": "{left} 값이 {value}와(과) 일치",
     "note": "group hint.cond: One test of a WHERE or a HAVING. `{left}` is a column or a total.",
     "rev": "350b52ac35da"
   },
@@ -6483,7 +6387,7 @@
     "id": "hint.cond.isNot",
     "field": "",
     "source": "{left} is not {value}",
-    "text": "{left} 값이 {value}와 일치하지 않음",
+    "text": "{left} 값이 {value}와(과) 일치하지 않음",
     "note": "group hint.cond: One test of a WHERE or a HAVING. `{left}` is a column or a total.",
     "rev": "782fc99ab52f"
   },
@@ -6523,7 +6427,7 @@
     "id": "hint.cond.after",
     "field": "",
     "source": "{left} is after {value}",
-    "text": "{left} 값이 {value} 이후",
+    "text": "{left} 값이 {value}보다 나중",
     "note": "group hint.cond: One test of a WHERE or a HAVING. `{left}` is a column or a total.",
     "rev": "cac3a1bdfa95"
   },
@@ -6531,7 +6435,7 @@
     "id": "hint.cond.before",
     "field": "",
     "source": "{left} is before {value}",
-    "text": "{left} 값이 {value} 이전",
+    "text": "{left} 값이 {value}보다 앞",
     "note": "group hint.cond: One test of a WHERE or a HAVING. `{left}` is a column or a total.",
     "rev": "6b9b195b31ae"
   },
@@ -6571,7 +6475,7 @@
     "id": "hint.cond.between",
     "field": "",
     "source": "{left} falls between {low} and {high}",
-    "text": "{left} 값이 {low} 및 {high} 사이",
+    "text": "{left} 값이 {low}부터 {high}까지",
     "note": "group hint.cond: One test of a WHERE or a HAVING. `{left}` is a column or a total.",
     "rev": "d587cac694ad"
   },
@@ -6587,7 +6491,7 @@
     "id": "hint.cond.startsWith",
     "field": "",
     "source": "{left} starts with {value}",
-    "text": "{left} 시작 부분이 {value}와 일치",
+    "text": "{left} 시작 부분이 {value}와(과) 일치",
     "note": "group hint.cond: One test of a WHERE or a HAVING. `{left}` is a column or a total.",
     "rev": "168d0c4d7cdc"
   },
@@ -6595,7 +6499,7 @@
     "id": "hint.cond.endsWith",
     "field": "",
     "source": "{left} ends with {value}",
-    "text": "{left} 끝 부분이 {value}와 일치",
+    "text": "{left} 끝부분이 {value}와(과) 일치",
     "note": "group hint.cond: One test of a WHERE or a HAVING. `{left}` is a column or a total.",
     "rev": "bd85cd00a97d"
   },
@@ -6603,7 +6507,7 @@
     "id": "hint.cond.unlike",
     "field": "",
     "source": "{left} does not match {value}",
-    "text": "{left} 값이 {value}와 부합하지 않음",
+    "text": "{left} 값이 {value}와(과) 부합하지 않음",
     "note": "group hint.cond: One test of a WHERE or a HAVING. `{left}` is a column or a total.",
     "rev": "511ff6c20be9"
   },
@@ -6611,7 +6515,7 @@
     "id": "hint.cond.matches",
     "field": "",
     "source": "{left} matches {value}",
-    "text": "{left} 값이 {value}와 부합함",
+    "text": "{left} 값이 {value}와(과) 부합함",
     "note": "group hint.cond: One test of a WHERE or a HAVING. `{left}` is a column or a total.",
     "rev": "d3eed56f941a"
   },
@@ -6635,7 +6539,7 @@
     "id": "hint.cond.both",
     "field": "",
     "source": "{a} and {b}",
-    "text": "{a} 및 {b}",
+    "text": "{a}, 그리고 {b}",
     "note": "group hint.cond: One test of a WHERE or a HAVING. `{left}` is a column or a total.",
     "rev": "04f767bd4e60"
   },
@@ -6723,7 +6627,7 @@
     "id": "quit.detail",
     "field": "",
     "source": "Your board is saved as you work, but anything from the last few seconds may not be.",
-    "text": "수사판은 작업 중에 계속 저장되지만, 최근 몇 초 동안의 내용은 저장되지 않았을 수 있습니다.",
+    "text": "보드는 작업 중에 계속 저장되지만, 최근 몇 초 동안의 내용은 저장되지 않았을 수 있습니다.",
     "note": "group quit: The native quit dialogue, which lives in the main process. Electron's own window chrome, not a page — that is deliberate, so it also covers Alt+F4 and the taskbar close.",
     "rev": "abc4af63b1a0"
   },
@@ -6763,7 +6667,7 @@
     "id": "crash.detail",
     "field": "",
     "source": "Your board is saved as you work. Anything from the last few seconds may not be.",
-    "text": "수사판은 작업 중에 계속 저장됩니다. 최근 몇 초 동안의 내용은 저장되지 않았을 수 있습니다.",
+    "text": "보드는 작업 중에 계속 저장됩니다. 최근 몇 초 동안의 내용은 저장되지 않았을 수 있습니다.",
     "note": "group crash: The other native dialogue: the page died and the main process is the only side left to say so.",
     "rev": "750bf4721786"
   },
@@ -6907,7 +6811,7 @@
     "id": "workshop.list.tagHint",
     "field": "",
     "source": "First click: include. Second click: exclude.",
-    "text": "첫 번째 누름: 포함. 두 번째 누름: 제외.",
+    "text": "첫 번째 클릭: 포함. 두 번째 클릭: 제외.",
     "note": "group workshop.list: The browse view: the filter rail on the left, the grid on the right.",
     "rev": "86cc03c94749"
   },
@@ -7099,7 +7003,7 @@
     "id": "workshop.list.privateHint",
     "field": "",
     "source": "Private cases do not appear here, not even to their author. Set one to Public to list it.",
-    "text": "비공개 사건은 작성자에게도 여기에 나타나지 않습니다. 목록에 올리려면 공개로 전환하십시오.",
+    "text": "비공개 사건은 작성자에게도 여기에 나타나지 않습니다. 목록에 올리려면 전체 공개로 전환하십시오.",
     "note": "Under an empty list with no filter set: why an author does not see the case they have just published privately.",
     "rev": "830c17102cb8"
   },
@@ -7227,7 +7131,7 @@
     "id": "workshop.tag.images",
     "field": "",
     "source": "With pictures",
-    "text": "사진 포함",
+    "text": "이미지 포함",
     "note": "group workshop.tag: A case's tags. The Steam tag is English; this is what the player reads.",
     "rev": "7686bb4710e2"
   },
@@ -7256,54 +7160,6 @@
     "rev": "9f088dbebd6c"
   },
   {
-    "id": "workshop.item.kicker",
-    "field": "",
-    "source": "Community case · by {author}",
-    "text": "커뮤니티 사건 · {author} 제작",
-    "note": "group workshop.item: One case's page.",
-    "rev": "66937e803bc0"
-  },
-  {
-    "id": "workshop.item.kickerAnon",
-    "field": "",
-    "source": "Community case",
-    "text": "커뮤니티 사건",
-    "note": "group workshop.item: One case's page.",
-    "rev": "f9bbf62a7fca"
-  },
-  {
-    "id": "workshop.item.subscribers",
-    "field": "",
-    "source": "Subscribers",
-    "text": "구독자",
-    "note": "group workshop.item: One case's page.",
-    "rev": "a344c89d660e"
-  },
-  {
-    "id": "workshop.item.votesFor",
-    "field": "",
-    "source": "For",
-    "text": "찬성",
-    "note": "group workshop.item: One case's page.",
-    "rev": "ca15ebc05a3c"
-  },
-  {
-    "id": "workshop.item.votesAgainst",
-    "field": "",
-    "source": "Against",
-    "text": "반대",
-    "note": "group workshop.item: One case's page.",
-    "rev": "101a944bd45f"
-  },
-  {
-    "id": "workshop.item.size",
-    "field": "",
-    "source": "File size",
-    "text": "파일 크기",
-    "note": "group workshop.item: One case's page.",
-    "rev": "ff0442941bd8"
-  },
-  {
     "id": "workshop.item.megabytes",
     "field": "",
     "source": "{n} MB",
@@ -7322,16 +7178,16 @@
   {
     "id": "workshop.item.downloading",
     "field": "",
-    "source": "Downloading · {pct}%",
-    "text": "다운로드 중 · {pct}%",
+    "source": "Downloading: {pct}%",
+    "text": "다운로드 중: {pct}%",
     "note": "group workshop.item: One case's page.",
-    "rev": "3afac4c1e110"
+    "rev": "c4c9ca99ad26"
   },
   {
     "id": "workshop.item.subscribing",
     "field": "",
     "source": "Subscribing",
-    "text": "구독 중",
+    "text": "구독하는 중",
     "note": "The bar's own label while there is no byte count yet.",
     "rev": "80c9fcf32cba"
   },
@@ -7339,7 +7195,7 @@
     "id": "workshop.item.waiting",
     "field": "",
     "source": "Waiting for Steam",
-    "text": "Steam 대기 중",
+    "text": "Steam 응답 대기 중",
     "note": "group workshop.item: One case's page.",
     "rev": "7d52a80f687c"
   },
@@ -7440,20 +7296,28 @@
     "rev": "4668f9d2808e"
   },
   {
+    "id": "workshop.item.votes",
+    "field": "",
+    "source": "{up} votes for, {down} against",
+    "text": "찬성 {up}표, 반대 {down}표",
+    "note": "group workshop.item: One case's page.",
+    "rev": "77eed2cea6f8"
+  },
+  {
     "id": "workshop.desk.tabPublished",
     "field": "",
-    "source": "Published · {n}",
-    "text": "게시됨 · {n}",
+    "source": "Published",
+    "text": "게시됨",
     "note": "group workshop.desk: The creator's desk: published items and local drafts.",
-    "rev": "db8d554bbb86"
+    "rev": "2ef42ec21d93"
   },
   {
     "id": "workshop.desk.tabDrafts",
     "field": "",
-    "source": "Drafts · {n}",
-    "text": "초안 · {n}",
+    "source": "Drafts",
+    "text": "초안",
     "note": "group workshop.desk: The creator's desk: published items and local drafts.",
-    "rev": "6dc0cb11871c"
+    "rev": "f592e6a4db3c"
   },
   {
     "id": "workshop.desk.newLevel",
@@ -7506,18 +7370,26 @@
   {
     "id": "workshop.desk.colAudience",
     "field": "",
-    "source": "Subscribers · votes",
-    "text": "구독자 · 투표",
+    "source": "Subscribers and votes",
+    "text": "구독자와 투표",
     "note": "group workshop.desk: The creator's desk: published items and local drafts.",
-    "rev": "e5101ba62c91"
+    "rev": "bf2f22ebf8c3"
   },
   {
     "id": "workshop.desk.publishedMeta",
     "field": "",
-    "source": "Published {created} · updated {updated}",
-    "text": "{created} 게시됨 · {updated} 업데이트됨",
+    "source": "Updated {updated}",
+    "text": "{updated} 업데이트됨",
     "note": "group workshop.desk: The creator's desk: published items and local drafts.",
-    "rev": "10fa4488e944"
+    "rev": "b0dabd492144"
+  },
+  {
+    "id": "workshop.desk.votes",
+    "field": "",
+    "source": "{up} for, {down} against",
+    "text": "찬성 {up}, 반대 {down}",
+    "note": "group workshop.desk: The creator's desk: published items and local drafts.",
+    "rev": "73a20b0a9a51"
   },
   {
     "id": "workshop.desk.stats",
@@ -7538,10 +7410,10 @@
   {
     "id": "workshop.desk.colDraft",
     "field": "",
-    "source": "Draft · kept on this computer",
-    "text": "초안 · 이 컴퓨터에 보관됨",
+    "source": "Draft",
+    "text": "초안",
     "note": "group workshop.desk: The creator's desk: published items and local drafts.",
-    "rev": "0c3034487a59"
+    "rev": "ebf12ef47cf5"
   },
   {
     "id": "workshop.desk.colReady",
@@ -7552,12 +7424,28 @@
     "rev": "c056e02b87d5"
   },
   {
-    "id": "workshop.desk.checksOf",
+    "id": "workshop.desk.fixSql",
     "field": "",
-    "source": "{n} checks of {total}",
-    "text": "{total}개 중 {n}개 확인됨",
+    "source": "A solution to correct",
+    "text": "고쳐야 할 해답이 있음",
     "note": "group workshop.desk: The creator's desk: published items and local drafts.",
-    "rev": "fecd5761e673"
+    "rev": "7da9a0ad69da"
+  },
+  {
+    "id": "workshop.desk.fixCsv",
+    "field": "",
+    "source": "A table to correct",
+    "text": "고쳐야 할 테이블이 있음",
+    "note": "group workshop.desk: The creator's desk: published items and local drafts.",
+    "rev": "e592d6689d03"
+  },
+  {
+    "id": "workshop.desk.fixIds",
+    "field": "",
+    "source": "An identifier to correct",
+    "text": "고쳐야 할 식별자가 있음",
+    "note": "group workshop.desk: The creator's desk: published items and local drafts.",
+    "rev": "927722a8b55e"
   },
   {
     "id": "workshop.desk.test",
@@ -7954,10 +7842,10 @@
   {
     "id": "workshop.versions.restored",
     "field": "",
-    "source": "Version {n} restored in the draft · {shortcut} to undo",
-    "text": "버전 {n}이(가) 초안으로 복원됨 · 되돌리려면 {shortcut}",
+    "source": "Version {n} restored in the draft. {shortcut} to undo",
+    "text": "버전 {n}이(가) 초안으로 복원됨. 되돌리려면 {shortcut}",
     "note": "",
-    "rev": "ae68aee68353"
+    "rev": "2d92ffac7cec"
   },
   {
     "id": "workshop.update.note",
@@ -8008,36 +7896,28 @@
     "rev": "7d9eb7acb13e"
   },
   {
-    "id": "workshop.editor.savedNow",
-    "field": "",
-    "source": "Local draft · saved just now",
-    "text": "로컬 초안 · 방금 저장됨",
-    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "f93d89fc4051"
-  },
-  {
-    "id": "workshop.editor.savedAt",
-    "field": "",
-    "source": "Local draft · saved {when}",
-    "text": "로컬 초안 · {when} 저장됨",
-    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "75c411eebde7"
-  },
-  {
     "id": "workshop.editor.saving",
     "field": "",
-    "source": "Local draft · saving",
-    "text": "로컬 초안 · 저장 중",
+    "source": "Saving",
+    "text": "저장 중",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "8fc97ca19be4"
+    "rev": "096b73624b09"
+  },
+  {
+    "id": "workshop.editor.saved",
+    "field": "",
+    "source": "Saved",
+    "text": "저장됨",
+    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
+    "rev": "b5c120b316c2"
   },
   {
     "id": "workshop.editor.saveFailed",
     "field": "",
-    "source": "Local draft · not saved",
-    "text": "로컬 초안 · 저장되지 않음",
+    "source": "Not saved",
+    "text": "저장되지 않음",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "b4508aeab52d"
+    "rev": "22b3467c1ba9"
   },
   {
     "id": "workshop.editor.test",
@@ -8122,10 +8002,10 @@
   {
     "id": "workshop.editor.language",
     "field": "",
-    "source": "Editing",
-    "text": "편집 중",
+    "source": "Translate",
+    "text": "번역",
     "note": "The row of language buttons: which language the fields are showing.",
-    "rev": "fab4539d26e0"
+    "rev": "8fe147696fbf"
   },
   {
     "id": "workshop.editor.source",
@@ -8219,7 +8099,7 @@
     "id": "workshop.editor.pitch",
     "field": "",
     "source": "Pitch",
-    "text": "한 줄 소개",
+    "text": "사건 개요",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
     "rev": "6af11cc59404"
   },
@@ -8282,16 +8162,16 @@
   {
     "id": "workshop.editor.briefingAlways",
     "field": "",
-    "source": "always first",
-    "text": "항상 맨 처음",
+    "source": "First",
+    "text": "맨 처음",
     "note": "The case briefing, pinned first in the Documents tab.",
-    "rev": "3a11e5107798"
+    "rev": "a151ceb1711a"
   },
   {
     "id": "workshop.editor.briefingHint",
     "field": "",
     "source": "The first card on the board. It shows the title and the summary from the Steam page, then this pitch.",
-    "text": "보드의 첫 번째 카드입니다. Steam 페이지의 제목과 요약 다음에 이 도입부가 나옵니다.",
+    "text": "보드의 첫 번째 카드입니다. Steam 페이지의 제목과 요약 다음에 이 사건 개요가 나옵니다.",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
     "rev": "edfc9e76685e"
   },
@@ -8302,14 +8182,6 @@
     "text": "플레이어가 첫 쿼리 전에 읽는 이야기로, 누가, 언제, 어떤 말을 했는지를 다룹니다.",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
     "rev": "e3d50c977701"
-  },
-  {
-    "id": "workshop.editor.markdown",
-    "field": "",
-    "source": "Markdown",
-    "text": "Markdown",
-    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "0e52f6b9d025"
   },
   {
     "id": "workshop.editor.markdownHelp",
@@ -8338,10 +8210,10 @@
   {
     "id": "workshop.editor.previewHint",
     "field": "",
-    "source": "16:9 · 1 MB max.",
-    "text": "16:9 · 최대 1 MB",
+    "source": "1 MB at most",
+    "text": "최대 1 MB",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "f04faf6ac24c"
+    "rev": "ad8a8f5a4ed4"
   },
   {
     "id": "workshop.editor.tags",
@@ -8458,10 +8330,10 @@
   {
     "id": "workshop.editor.docImage",
     "field": "",
-    "source": "Image · optional",
-    "text": "이미지 · 선택 사항",
+    "source": "Image",
+    "text": "이미지",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "392b154175d6"
+    "rev": "1aa4cb0bcca7"
   },
   {
     "id": "workshop.editor.docBackground",
@@ -8568,14 +8440,6 @@
     "rev": "e3fe2a3fe52c"
   },
   {
-    "id": "workshop.editor.rows",
-    "field": "",
-    "source": "{n} rows",
-    "text": "{n}행",
-    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "e5d1c0250904"
-  },
-  {
     "id": "workshop.editor.importCsv",
     "field": "",
     "source": "Import a CSV",
@@ -8590,14 +8454,6 @@
     "text": "CSV는 표를 일반 텍스트로 저장한 것입니다. 한 줄이 한 행이고, 열은 쉼표로 나누며, 첫 줄에 열 이름을 씁니다. CSV 하나가 플레이어가 조회하는 테이블 하나가 됩니다.",
     "note": "What a CSV is, for an author who has never saved one.",
     "rev": "c309f6755950"
-  },
-  {
-    "id": "workshop.editor.csvHint",
-    "field": "",
-    "source": "Made in Excel, Numbers or Google Sheets: File, then Save as or Download, then CSV.",
-    "text": "Excel, Numbers, Google 스프레드시트로 만들 수 있습니다. 파일 → 다른 이름으로 저장 또는 다운로드 → CSV.",
-    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "d05f2d91b6a4"
   },
   {
     "id": "workshop.editor.tableName",
@@ -8618,18 +8474,18 @@
   {
     "id": "workshop.editor.previewRows",
     "field": "",
-    "source": "Preview · first 20 rows of {n}",
-    "text": "미리보기 · 전체 {n}행 중 처음 20행",
+    "source": "First {n} rows",
+    "text": "처음 {n}행",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "d961226dd86d"
+    "rev": "46e96b451fb0"
   },
   {
-    "id": "workshop.editor.typesHint",
+    "id": "workshop.editor.allRows",
     "field": "",
-    "source": "Types are taken from the values. The schema and the values are the same in every language.",
-    "text": "데이터 유형은 값에 따라 결정됩니다. 스키마와 값은 모든 언어에서 동일합니다.",
+    "source": "All the rows",
+    "text": "모든 행",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "751440cf21d4"
+    "rev": "c32d1fa28847"
   },
   {
     "id": "workshop.editor.badTableName",
@@ -8658,10 +8514,10 @@
   {
     "id": "workshop.editor.renamedTable",
     "field": "",
-    "source": "Table renamed to {table} · {shortcut} to undo",
-    "text": "테이블 이름이 {table}(으)로 변경되었습니다 · 실행 취소는 {shortcut}",
+    "source": "Table renamed to {table}. {shortcut} to undo",
+    "text": "테이블 이름이 {table}(으)로 변경되었습니다. 되돌리려면 {shortcut}",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "738d2bb59fb8"
+    "rev": "f466bf173718"
   },
   {
     "id": "workshop.editor.noTables",
@@ -8694,14 +8550,6 @@
     "text": "체크포인트 추가",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
     "rev": "491e095f80f4"
-  },
-  {
-    "id": "workshop.editor.final",
-    "field": "",
-    "source": "Final",
-    "text": "최종",
-    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "f4ed8fa656b7"
   },
   {
     "id": "workshop.editor.instructions",
@@ -8794,18 +8642,18 @@
   {
     "id": "workshop.editor.runRow",
     "field": "",
-    "source": "1 row · {ms} ms",
-    "text": "1행 · {ms} ms",
+    "source": "1 row, {ms} ms",
+    "text": "1행, {ms} ms",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "b25117ea545c"
+    "rev": "39d68d22c0cd"
   },
   {
     "id": "workshop.editor.runRows",
     "field": "",
-    "source": "{n} rows · {ms} ms",
-    "text": "{n}행 · {ms} ms",
+    "source": "{n} rows, {ms} ms",
+    "text": "{n}행, {ms} ms",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "21bfd8733548"
+    "rev": "ef2dfc334ab7"
   },
   {
     "id": "workshop.editor.expectedShape",
@@ -8814,14 +8662,6 @@
     "text": "예상 형태",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
     "rev": "f0ed7f6ae032"
-  },
-  {
-    "id": "workshop.editor.derived",
-    "field": "",
-    "source": "derived from the result",
-    "text": "결과에서 도출됨",
-    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "0e07324ba471"
   },
   {
     "id": "workshop.editor.orderFixed",
@@ -8922,10 +8762,10 @@
   {
     "id": "workshop.editor.sampleRows",
     "field": "",
-    "source": "{table} · rows {from} to {to}",
-    "text": "{table} · {from}행부터 {to}행까지",
+    "source": "{table}, rows {from} to {to}",
+    "text": "{table}, {from}행부터 {to}행까지",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "e81c14bf426c"
+    "rev": "28fdfe9878c8"
   },
   {
     "id": "workshop.editor.background",
@@ -8962,18 +8802,10 @@
   {
     "id": "workshop.editor.stageHint",
     "field": "",
-    "source": "Click a row to highlight it, fade it or clear it · Beat {n} of {total}",
-    "text": "행을 클릭하면 강조, 흐림, 해제 순으로 바뀝니다 · 비트 {n}/{total}",
+    "source": "Click a row to highlight it, fade it or clear it",
+    "text": "행을 클릭하면 강조, 흐림, 해제 순으로 바뀝니다",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "c0fa9fedfd9f"
-  },
-  {
-    "id": "workshop.editor.beatOf",
-    "field": "",
-    "source": "Beat {n} of {total}",
-    "text": "비트 {n}/{total}",
-    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "3d3a7a8c077d"
+    "rev": "bfe97f3c6d9a"
   },
   {
     "id": "workshop.editor.stageNoTable",
@@ -9056,12 +8888,108 @@
     "rev": "f87b04754449"
   },
   {
+    "id": "workshop.editor.size",
+    "field": "",
+    "source": "Size",
+    "text": "크기",
+    "note": "Where the speaker is on one line of the cinematic: the small framed photo on the text box, or the whole picture standing beside it.",
+    "rev": "1af851907331"
+  },
+  {
+    "id": "workshop.editor.sizeHelp",
+    "field": "",
+    "source": "Small is the framed photo on the text box. Large stands next to it, with no frame.",
+    "text": "작게는 글상자에 붙은 액자 사진입니다. 크게는 액자 없이 그 옆에 섭니다.",
+    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
+    "rev": "10a98d864516"
+  },
+  {
+    "id": "workshop.editor.sizeSmall",
+    "field": "",
+    "source": "Small",
+    "text": "작게",
+    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
+    "rev": "5263293fc202"
+  },
+  {
+    "id": "workshop.editor.sizeBig",
+    "field": "",
+    "source": "Large",
+    "text": "크게",
+    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
+    "rev": "ab80540d98d2"
+  },
+  {
+    "id": "workshop.editor.side",
+    "field": "",
+    "source": "Side",
+    "text": "위치",
+    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
+    "rev": "630ef00b7c4f"
+  },
+  {
+    "id": "workshop.editor.sideHelp",
+    "field": "",
+    "source": "The side of the screen the speaker stands on. The table and the photo move to the other side.",
+    "text": "인물이 서는 화면 쪽입니다. 테이블과 사진은 반대쪽으로 옮겨집니다.",
+    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
+    "rev": "3fbd98f624a2"
+  },
+  {
+    "id": "workshop.editor.sideLeft",
+    "field": "",
+    "source": "Left",
+    "text": "왼쪽",
+    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
+    "rev": "58eb9032e3bb"
+  },
+  {
+    "id": "workshop.editor.sideRight",
+    "field": "",
+    "source": "Right",
+    "text": "오른쪽",
+    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
+    "rev": "883361d5d682"
+  },
+  {
+    "id": "workshop.editor.face",
+    "field": "",
+    "source": "Expression",
+    "text": "표정",
+    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
+    "rev": "c67415bcff32"
+  },
+  {
+    "id": "workshop.editor.faceHelp",
+    "field": "",
+    "source": "Add other pictures of the same character, then choose one for each line.",
+    "text": "같은 인물의 다른 이미지를 추가한 다음 대사마다 하나를 고르십시오.",
+    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
+    "rev": "0c76d00ff6f1"
+  },
+  {
+    "id": "workshop.editor.faceNormal",
+    "field": "",
+    "source": "Normal",
+    "text": "기본",
+    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
+    "rev": "a7248eeb45eb"
+  },
+  {
+    "id": "workshop.editor.faceN",
+    "field": "",
+    "source": "Expression {n}",
+    "text": "표정 {n}",
+    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
+    "rev": "bad54bef91fc"
+  },
+  {
     "id": "workshop.editor.beatImage",
     "field": "",
-    "source": "Photo · optional",
-    "text": "사진 · 선택 사항",
+    "source": "Photo",
+    "text": "사진",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "3866826e5a57"
+    "rev": "d84eebada93e"
   },
   {
     "id": "workshop.editor.beatImageHelp",
@@ -9078,14 +9006,6 @@
     "text": "비트 목록",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
     "rev": "b886ee351b9c"
-  },
-  {
-    "id": "workshop.editor.beatsHelp",
-    "field": "",
-    "source": "A beat is one line on screen. The player presses Space to move to the next one.",
-    "text": "비트는 화면에 나오는 대사 하나입니다. 플레이어는 스페이스를 눌러 다음 비트로 넘어갑니다.",
-    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "c2ffae3d355a"
   },
   {
     "id": "workshop.editor.showTable",
@@ -9155,7 +9075,7 @@
     "id": "workshop.editor.highlightHelp",
     "field": "",
     "source": "Highlighted rows and columns turn yellow while this line is said. Faded rows step back. Click the table in the preview to set them.",
-    "text": "강조한 행과 열은 이 대사가 나오는 동안 노란색이 됩니다. 흐리게 한 행은 뒤로 물러납니다. 미리보기의 테이블을 클릭해 지정하십시오.",
+    "text": "강조한 행과 열은 이 대사가 나오는 동안 노란색이 됩니다. 흐리게 한 행은 옅어집니다. 미리보기의 테이블을 클릭해 지정하십시오.",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
     "rev": "6e916b1bf23a"
   },
@@ -9179,65 +9099,65 @@
     "id": "workshop.editor.noTableForScene",
     "field": "",
     "source": "No table in this case yet. Import a CSV in Data to show one.",
-    "text": "이 사건에는 아직 테이블이 없습니다. 데이터에서 CSV를 가져오면 표시할 수 있습니다.",
+    "text": "이 사건에는 아직 테이블이 없습니다. 표시하려면 데이터에서 CSV를 가져오십시오.",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
     "rev": "a86aea068954"
   },
   {
     "id": "workshop.editor.replaced",
     "field": "",
-    "source": "Table {table} replaced · {shortcut} to undo",
-    "text": "{table} 테이블 교체됨 · 실행 취소는 {shortcut}",
+    "source": "Table {table} replaced. {shortcut} to undo",
+    "text": "{table} 테이블 교체됨. 되돌리려면 {shortcut}",
     "note": "After a delete or a replaced table. One whole sentence per kind of thing, so a language can agree the participle with its noun. `{shortcut}` is the key cap, ⌘Z or Ctrl+Z, and is never translated.",
-    "rev": "7c1b806dcbf7"
+    "rev": "66a74f8d075c"
   },
   {
     "id": "workshop.editor.deletedTable",
     "field": "",
-    "source": "Table deleted · {shortcut} to undo",
-    "text": "테이블 삭제됨 · 실행 취소는 {shortcut}",
+    "source": "Table deleted. {shortcut} to undo",
+    "text": "테이블 삭제됨. 되돌리려면 {shortcut}",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "8f073790bb48"
+    "rev": "5f514e831813"
   },
   {
     "id": "workshop.editor.deletedDocument",
     "field": "",
-    "source": "Document deleted · {shortcut} to undo",
-    "text": "문서 삭제됨 · 되돌리려면 {shortcut}",
+    "source": "Document deleted. {shortcut} to undo",
+    "text": "문서 삭제됨. 되돌리려면 {shortcut}",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "c6ff9e373884"
+    "rev": "db8c6abfc924"
   },
   {
     "id": "workshop.editor.deletedCheckpoint",
     "field": "",
-    "source": "Checkpoint deleted · {shortcut} to undo",
-    "text": "체크포인트 삭제됨 · 되돌리려면 {shortcut}",
+    "source": "Checkpoint deleted. {shortcut} to undo",
+    "text": "체크포인트 삭제됨. 되돌리려면 {shortcut}",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "c1838f83ace0"
+    "rev": "c5061ba5f1d9"
   },
   {
     "id": "workshop.editor.deletedBeat",
     "field": "",
-    "source": "Beat deleted · {shortcut} to undo",
-    "text": "비트 삭제됨 · 되돌리려면 {shortcut}",
+    "source": "Beat deleted. {shortcut} to undo",
+    "text": "비트 삭제됨. 되돌리려면 {shortcut}",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "a21b88f60d6d"
+    "rev": "a5efb23ff84f"
   },
   {
     "id": "workshop.editor.deletedCharacter",
     "field": "",
-    "source": "Character deleted · {shortcut} to undo",
-    "text": "등장인물 삭제됨 · 되돌리려면 {shortcut}",
+    "source": "Character deleted. {shortcut} to undo",
+    "text": "등장인물 삭제됨. 되돌리려면 {shortcut}",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "fd7bb42122f1"
+    "rev": "764ec4c1f5ce"
   },
   {
     "id": "workshop.editor.deletedImage",
     "field": "",
-    "source": "Image removed · {shortcut} to undo",
-    "text": "이미지 제거됨 · 되돌리려면 {shortcut}",
+    "source": "Image removed. {shortcut} to undo",
+    "text": "이미지 제거됨. 되돌리려면 {shortcut}",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "6b0312f38a16"
+    "rev": "a478aabd323c"
   },
   {
     "id": "workshop.editor.characterName",
@@ -9291,7 +9211,7 @@
     "id": "workshop.validate.sql",
     "field": "",
     "source": "Every solution runs and returns at least one row",
-    "text": "모든 해법이 실행되며 최소 1개 행을 반환함",
+    "text": "모든 해답이 실행되며 최소 1개 행을 반환함",
     "note": "group workshop.validate: The \"Before publishing\" modal. Every check is one the game's own tests make.",
     "rev": "115e2ff6697d"
   },
@@ -9314,18 +9234,18 @@
   {
     "id": "workshop.validate.csvDetail",
     "field": "",
-    "source": "{tables} tables · {rows} rows",
-    "text": "테이블 {tables}개 · 행 {rows}개",
+    "source": "{tables} tables, {rows} rows",
+    "text": "테이블 {tables}개, 행 {rows}개",
     "note": "group workshop.validate: The \"Before publishing\" modal. Every check is one the game's own tests make.",
-    "rev": "f1d94434cb0d"
+    "rev": "4de5e2333f9f"
   },
   {
     "id": "workshop.validate.csvDetailOne",
     "field": "",
-    "source": "1 table · {rows} rows",
-    "text": "테이블 1개 · 행 {rows}개",
+    "source": "1 table, {rows} rows",
+    "text": "테이블 1개, 행 {rows}개",
     "note": "group workshop.validate: The \"Before publishing\" modal. Every check is one the game's own tests make.",
-    "rev": "12508b05920b"
+    "rev": "174cbeb62571"
   },
   {
     "id": "workshop.validate.ids",
@@ -9443,7 +9363,7 @@
     "id": "workshop.validate.emptyUpload",
     "field": "",
     "source": "Steam kept the title but not the files. Nobody else can see the case. Try again.",
-    "text": "Steam에 제목은 저장됐지만 파일은 저장되지 않았습니다. 다른 사람에게는 사건이 보이지 않습니다. 다시 시도하세요.",
+    "text": "Steam에 제목은 저장됐지만 파일은 저장되지 않았습니다. 다른 사람에게는 사건이 보이지 않습니다. 다시 시도하십시오.",
     "note": "Steam saved the title but not the case files or the picture, so the item is hidden. Seen under Proton on Linux.",
     "rev": "6f7d8d38772d"
   },
@@ -9616,22 +9536,6 @@
     "rev": "6852e604384c"
   },
   {
-    "id": "workshop.stats.kicker",
-    "field": "",
-    "source": "Steam statistics",
-    "text": "Steam 통계",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "f0f77686e508"
-  },
-  {
-    "id": "workshop.stats.source",
-    "field": "",
-    "source": "Source: the Workshop item statistics",
-    "text": "출처: 창작마당 항목 통계",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "7d10c4657c9f"
-  },
-  {
     "id": "workshop.stats.subscribers",
     "field": "",
     "source": "Subscribers",
@@ -9672,132 +9576,12 @@
     "rev": "93679dc73a31"
   },
   {
-    "id": "workshop.stats.unique",
-    "field": "",
-    "source": "{n} unique",
-    "text": "고유 {n}",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "721f0b34eeb1"
-  },
-  {
-    "id": "workshop.stats.onPage",
-    "field": "",
-    "source": "on the Workshop page",
-    "text": "창작마당 페이지 내",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "6d17d0ae38df"
-  },
-  {
-    "id": "workshop.stats.uniqueVisitors",
-    "field": "",
-    "source": "unique visitors",
-    "text": "고유 방문자",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "39cef0a78497"
-  },
-  {
     "id": "workshop.stats.votes",
     "field": "",
     "source": "Votes",
     "text": "투표",
     "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
     "rev": "cd8e974be238"
-  },
-  {
-    "id": "workshop.stats.positive",
-    "field": "",
-    "source": "positive votes",
-    "text": "찬성표",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "663e99c56e07"
-  },
-  {
-    "id": "workshop.stats.noVotes",
-    "field": "",
-    "source": "no votes yet",
-    "text": "아직 투표가 없습니다",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "55adcbe14c97"
-  },
-  {
-    "id": "workshop.stats.votesFor",
-    "field": "",
-    "source": "{n} for",
-    "text": "찬성 {n}",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "b65ab6218ccf"
-  },
-  {
-    "id": "workshop.stats.votesAgainst",
-    "field": "",
-    "source": "{n} against",
-    "text": "반대 {n}",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "ebf1512e1a90"
-  },
-  {
-    "id": "workshop.stats.totalUnique",
-    "field": "",
-    "source": "Total and unique",
-    "text": "전체 및 고유",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "d7a699ffdd3b"
-  },
-  {
-    "id": "workshop.stats.total",
-    "field": "",
-    "source": "Total",
-    "text": "전체",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "c9b3c38247f7"
-  },
-  {
-    "id": "workshop.stats.uniques",
-    "field": "",
-    "source": "Unique",
-    "text": "고유",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "3a7275307918"
-  },
-  {
-    "id": "workshop.stats.subscriptions",
-    "field": "",
-    "source": "Subscriptions",
-    "text": "구독",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "a151f2e912fe"
-  },
-  {
-    "id": "workshop.stats.funnel",
-    "field": "",
-    "source": "From the Workshop page to a subscription",
-    "text": "창작마당 페이지에서 구독으로",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "d33285e0d51f"
-  },
-  {
-    "id": "workshop.stats.uniqueSubscribers",
-    "field": "",
-    "source": "Unique subscribers",
-    "text": "고유 구독자",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "26083661dc36"
-  },
-  {
-    "id": "workshop.stats.uniqueFavorites",
-    "field": "",
-    "source": "Unique favourites",
-    "text": "순 즐겨찾기",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "b4ef8d2a2aa6"
-  },
-  {
-    "id": "workshop.stats.funnelHint",
-    "field": "",
-    "source": "As a share of unique web views.",
-    "text": "순 웹 조회수 대비 비율.",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "7da002cb6e47"
   },
   {
     "id": "workshop.stats.playtime",
@@ -9808,68 +9592,12 @@
     "rev": "2391dd9e868d"
   },
   {
-    "id": "workshop.stats.periodDays",
-    "field": "",
-    "source": "{n} days",
-    "text": "{n}일",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "901bac8a6572"
-  },
-  {
-    "id": "workshop.stats.lastDays",
-    "field": "",
-    "source": "Last {n} days",
-    "text": "최근 {n}일",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "e07fe51a0615"
-  },
-  {
-    "id": "workshop.stats.overall",
-    "field": "",
-    "source": "In total",
-    "text": "전체",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "b23fed688d2a"
-  },
-  {
-    "id": "workshop.stats.sessions",
-    "field": "",
-    "source": "{n} sessions",
-    "text": "세션 {n}회",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "665eeb6fe1b6"
-  },
-  {
     "id": "workshop.stats.hours",
     "field": "",
     "source": "{n} h",
     "text": "{n}시간",
     "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
     "rev": "068deca46a36"
-  },
-  {
-    "id": "workshop.stats.perSession",
-    "field": "",
-    "source": "About {n} min a session",
-    "text": "세션당 약 {n}분",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "e7f2de17dda5"
-  },
-  {
-    "id": "workshop.stats.notTracked",
-    "field": "",
-    "source": "Not tracked",
-    "text": "집계되지 않음",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "4367a6002fa7"
-  },
-  {
-    "id": "workshop.stats.notTrackedBody",
-    "field": "",
-    "source": "Steam counts play time only when the game asks it to, and this version does not ask yet.",
-    "text": "Steam은 게임이 요청할 때만 플레이 시간을 집계합니다. 현재 버전은 아직 요청하지 않습니다.",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "10b5040e1a29"
   },
   {
     "id": "workshop.stats.compare",
@@ -9880,20 +9608,28 @@
     "rev": "6929fc3ae002"
   },
   {
-    "id": "workshop.stats.compareHint",
-    "field": "",
-    "source": "Click a case to show its statistics.",
-    "text": "사건을 열어 통계를 확인하십시오.",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "1cc07d9f5ecd"
-  },
-  {
     "id": "workshop.stats.empty",
     "field": "",
     "source": "Publish a case to see its statistics.",
-    "text": "사건을 게시하여 통계를 보십시오.",
+    "text": "통계를 보려면 사건을 게시하십시오.",
     "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
     "rev": "180913bfbdcb"
+  },
+  {
+    "id": "workshop.stats.thisCase",
+    "field": "",
+    "source": "This case",
+    "text": "이 사건",
+    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
+    "rev": "3fe0d142d983"
+  },
+  {
+    "id": "workshop.stats.otherCases",
+    "field": "",
+    "source": "My other cases",
+    "text": "내 다른 사건",
+    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
+    "rev": "fe7c5e091b9d"
   },
   {
     "id": "workshop.scene.meta",
@@ -10059,7 +9795,7 @@
     "id": "tableColumns.banks.kind",
     "field": "",
     "source": "vault, or cash machines only",
-    "text": "금고 있음, 또는 ATM만",
+    "text": "금고 보유 또는 ATM 전용",
     "note": "group tableColumns: What each column of each table holds, by table then by column, in the order of the CSV header.",
     "rev": "a342a906931c"
   },
@@ -10131,7 +9867,7 @@
     "id": "tableColumns.score_requests.at_time",
     "field": "",
     "source": "hour it was opened",
-    "text": "그것이 열린 시각",
+    "text": "시트가 열린 시각",
     "note": "group tableColumns: What each column of each table holds, by table then by column, in the order of the CSV header.",
     "rev": "b5239a7d41c4"
   },
@@ -10139,7 +9875,7 @@
     "id": "tableColumns.score_requests.login",
     "field": "",
     "source": "account that opened it",
-    "text": "그것을 연 계정",
+    "text": "시트를 연 계정",
     "note": "group tableColumns: What each column of each table holds, by table then by column, in the order of the CSV header.",
     "rev": "07c49c98edd3"
   },
@@ -10307,7 +10043,7 @@
     "id": "tableColumns.dele_phone_v4.direction",
     "field": "",
     "source": "to or from Dele Okonjo",
-    "text": "Dele Okonjo에게 또는 그에게서",
+    "text": "Dele Okonjo가 보냄 또는 받음",
     "note": "group tableColumns: What each column of each table holds, by table then by column, in the order of the CSV header.",
     "rev": "8c3666a02c13"
   },
@@ -10379,7 +10115,7 @@
     "id": "tableColumns.dispatch_log.kind",
     "field": "",
     "source": "how it reached the switchboard, or the kind of vehicle sent",
-    "text": "신고센터에 들어온 방식, 또는 출동한 차량 종류",
+    "text": "파리 긴급신고센터에 들어온 방식, 또는 출동한 차량 종류",
     "note": "group tableColumns: What each column of each table holds, by table then by column, in the order of the CSV header.",
     "rev": "c6e28633ff2c"
   },
@@ -10451,7 +10187,7 @@
     "id": "tableColumns.forest_fires.burnt_cells",
     "field": "",
     "source": "every square of the map it burnt, or the one it scorched",
-    "text": "불에 탄 지도 상의 모든 구역, 또는 그을린 단일 구역",
+    "text": "불에 탄 지도상의 모든 구역, 또는 그을린 단일 구역",
     "note": "group tableColumns: What each column of each table holds, by table then by column, in the order of the CSV header.",
     "rev": "72773f2df517"
   },
@@ -10488,12 +10224,12 @@
     "rev": "607a1940fb77"
   },
   {
-    "id": "tableColumns.forest_fires.wind_direction",
+    "id": "tableColumns.forest_fires.wind_blows_to",
     "field": "",
-    "source": "where the wind blew the fire when it was found, e.g. NE",
-    "text": "발견 당시 풍향(예: NE)",
+    "source": "where the wind pushed the fire when it was found, e.g. NE",
+    "text": "발견 당시 바람이 불길을 밀어 보낸 쪽(예: NE)",
     "note": "group tableColumns: What each column of each table holds, by table then by column, in the order of the CSV header.",
-    "rev": "ff591aa135d7"
+    "rev": "8674800a7c46"
   },
   {
     "id": "tableColumns.forest_fires.wind_kmh",
@@ -10507,7 +10243,7 @@
     "id": "tableColumns.plate_reads.id",
     "field": "",
     "source": "number of the reading",
-    "text": "관측 기록 번호",
+    "text": "판독 기록 번호",
     "note": "group tableColumns: What each column of each table holds, by table then by column, in the order of the CSV header.",
     "rev": "5e6d22d1c274"
   },
@@ -10931,7 +10667,7 @@
     "id": "tableColumns.metro_validations.direction",
     "field": "",
     "source": "entry or exit",
-    "text": "입장 또는 출장",
+    "text": "들어감 또는 나감",
     "note": "group tableColumns: What each column of each table holds, by table then by column, in the order of the CSV header.",
     "rev": "a5b00259ab99"
   },
@@ -11243,7 +10979,7 @@
     "id": "tableColumns.validations.direction",
     "field": "",
     "source": "entry or exit",
-    "text": "입장 또는 출장",
+    "text": "들어감 또는 나감",
     "note": "group tableColumns: What each column of each table holds, by table then by column, in the order of the CSV header.",
     "rev": "a5b00259ab99"
   },

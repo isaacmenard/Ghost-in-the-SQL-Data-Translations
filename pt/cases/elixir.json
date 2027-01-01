@@ -19,7 +19,7 @@
     "id": "",
     "field": "pitchMarkdown",
     "source": "An unexpected fire killed Odile Vernet on 21 October, in her Paris greenhouse. She was a famous plant scientist. She worked on a very promising medicine, a prototype named Elixir V, composed of 3 flowers. But nobody knows which.\n\nFind its 3 flowers, based on the remaining documents that were saved.",
-    "text": "Um incêndio inesperado matou Odile Vernet em 21 de outubro, em sua estufa em Paris. Ela era uma botânica famosa. Ela trabalhava em um medicamento muito promissor, um protótipo chamado Elixir V, composto por 3 flores. Mas ninguém sabe quais.\n\nEncontra as suas 3 flores, com base nos documentos restantes que foram salvos.",
+    "text": "Um incêndio inesperado matou Odile Vernet em 21 de outubro, na estufa dela, em Paris. Ela era uma botânica famosa. Ela trabalhava em um medicamento muito promissor, um protótipo chamado Elixir V, composto por 3 flores. Mas ninguém sabe quais.\n\nEncontra as 3 flores do Elixir V, com base nos documentos que foram salvos.",
     "note": "dossier \"Elixir V\" · the dossier's own pitchMarkdown",
     "rev": "2479a2d41ee5"
   },
@@ -83,7 +83,7 @@
     "id": "newsletter",
     "field": "editorialArticle",
     "source": "On 21 October a fire destroyed Odile Vernet's private greenhouses in Auteuil, in Paris. She died in the fire while trying to save her work.\n\nShe had made 1 extract, Elixir V, from 3 flowers. Now talented scientists are working hard to find how to reproduce Elixir V.",
-    "text": "Em 21 de outubro, um incêndio destruiu as estufas particulares de Odile Vernet em Auteuil, em Paris. Ela morreu no incêndio enquanto tentava salvar o trabalho dela.\n\nEla tinha feito 1 extrato, Elixir V, a partir de 3 flores. Agora, cientistas talentosos trabalham duro para descobrir como reproduzir Elixir V.",
+    "text": "Em 21 de outubro, um incêndio destruiu as estufas particulares de Odile Vernet em Auteuil, em Paris. Ela morreu no incêndio enquanto tentava salvar o trabalho dela.\n\nEla tinha feito 1 extrato, o Elixir V, a partir de 3 flores. Agora, cientistas talentosos trabalham duro para descobrir como reproduzir o Elixir V.",
     "note": "dossier \"Elixir V\" · the gazette's editorialArticle",
     "rev": "bea782847246"
   },
@@ -139,7 +139,7 @@
     "id": "documents[lab-report]",
     "field": "contentMarkdown",
     "source": "An independent lab tested the bottle that was left. The combination of flowers had to meet Odile Vernet's rules and limits. The limits are on 3 figures, `A`, `K` and `F`, from the 3 flowers.\n\n**In the formulas.** 1 and 2 are the fresh flowers, 3 is the dried one. `D` is `dpph_ic50`. `N` is `nfkb_ic50`. `P` is `phenols_100g`. `h₃` is the `moisture` of flower 3.\n\n**Why (1−h₃).** The figures of the dried flower are for its dry weight, without water. In the mix, only (1−h₃) of its weight is that dry part.\n\n**The limits.** A batch passes only if all 3 hold. `F` must be 17 or more, and 21 or less.\n\n**The tests.** `A` comes from the DPPH test. `K` comes from the NF-κB test. `F` counts the phenols. `abts_ic50` is another test, and the limits do not use it.",
-    "text": "Um laboratório independente testou o frasco restante. A combinação de flores precisava cumprir as regras e os limites de Odile Vernet. Os limites se aplicam a 3 valores, `A`, `K` e `F`, das 3 flores.\n\n**Nas fórmulas.** 1 e 2 são as flores frescas, 3 é a flor seca. `D` é `dpph_ic50`. `N` é `nfkb_ic50`. `P` é `phenols_100g`. `h₃` é a `moisture` da flor 3.\n\n**Por que (1−h₃).** Os valores da flor seca são para o peso seco dela, sem água. Na mistura, apenas (1−h₃) do peso dela é essa parte seca.\n\n**Os limites.** Um lote só passa se todos os 3 forem cumpridos. `F` deve ser 17 ou mais, e 21 ou menos.\n\n**Os testes.** `A` vem do teste DPPH. `K` vem do teste NF-κB. `F` conta os fenóis. `abts_ic50` é outro teste, e os limites não o usam.",
+    "text": "Um laboratório independente testou o frasco restante. A combinação de flores precisava cumprir as regras e os limites de Odile Vernet. Os limites se aplicam a 3 valores, `A`, `K` e `F`, das 3 flores.\n\n**Nas fórmulas.** 1 e 2 são as flores frescas, 3 é a flor seca. `D` é `dpph_ic50`. `N` é `nfkb_ic50`. `P` é `phenols_100g`. `h₃` é a `moisture` da flor 3.\n\n**Por que (1−h₃).** Os valores da flor seca se referem ao peso seco dela, sem água. Na mistura, apenas (1−h₃) do peso dela é essa parte seca.\n\n**Os limites.** Um lote só passa se todos os 3 forem cumpridos. `F` deve ser 17 ou mais, e 21 ou menos.\n\n**Os testes.** `A` vem do teste DPPH. `K` vem do teste NF-κB. `F` conta os fenóis. `abts_ic50` é outro teste, e os limites não o usam.",
     "note": "dossier \"Elixir V\" · document `lab-report` — contentMarkdown",
     "rev": "2dad567e4d86"
   },
@@ -187,7 +187,7 @@
     "id": "documents[how-to-answer]",
     "field": "contentMarkdown",
     "source": "Once you have found the 3 flowers, type their names yourself. Put each one in single quotes, and name its column:\n\n```sql\nSELECT 'Flower name' AS flower_a,\n  'Flower name' AS flower_b,\n  'Flower name' AS flower_c\n```",
-    "text": "Depois de encontrar as 3 flores, digita os nomes delas você mesmo. Coloca cada um entre aspas simples e nomeia a sua coluna:\n\n```sql\nSELECT 'Flower name' AS flower_a,\n  'Flower name' AS flower_b,\n  'Flower name' AS flower_c\n```",
+    "text": "Depois de encontrar as 3 flores, digita os nomes delas à mão. Coloca cada um entre aspas simples e dá um nome à coluna:\n\n```sql\nSELECT 'Flower name' AS flower_a,\n  'Flower name' AS flower_b,\n  'Flower name' AS flower_c\n```",
     "note": "dossier \"Elixir V\" · document `how-to-answer` — contentMarkdown",
     "rev": "3b737796a635"
   },
@@ -267,7 +267,7 @@
     "id": "csvFiles[flowers]",
     "field": "description",
     "source": "Every flower Odile Vernet tested, 1 row each: its `state`, its `season`, and its lab figures. `moisture` is empty for a fresh flower.",
-    "text": "Cada flor testada por Odile Vernet, 1 linha por flor: seu `state`, sua `season` e suas medidas de laboratório. `moisture` fica vazio para uma flor fresca.",
+    "text": "Cada flor testada por Odile Vernet, 1 linha por flor: o `state`, a `season` e as medidas de laboratório. `moisture` fica vazio para uma flor fresca.",
     "note": "dossier \"Elixir V\" · the `flowers` table — description",
     "rev": "84cb6060ba76"
   },
@@ -307,17 +307,17 @@
     "id": "steps[the-elixir]",
     "field": "lead",
     "source": "You can start with the lab report, formulas and limits, then apply each rule until you have only one solution left.",
-    "text": "Você pode começar com o laudo do laboratório, fórmulas e limites, depois aplicar cada regra até sobrar só uma solução.",
+    "text": "Você pode começar com o laudo do laboratório, as fórmulas e os limites, depois aplicar cada regra até sobrar só uma solução.",
     "note": "dossier \"Elixir V\" · checkpoint 1/1 \"The Elixir\" — lead",
     "rev": "5d9cc459cd4b"
   },
   {
     "id": "closing[the-key]",
     "field": "say",
-    "source": "You found it! Your solution met the limits!",
-    "text": "Você achou! Sua solução respeitou os limites!",
+    "source": "Your solution met the limits!",
+    "text": "Sua solução respeitou os limites!",
     "note": "dossier \"Elixir V\" · Reyes's closing, shot 1/3, said after the last stamp — say",
-    "rev": "61d74bf4cb7a"
+    "rev": "63623e0df7d3"
   },
   {
     "id": "closing[july]",
@@ -331,24 +331,24 @@
     "id": "closing[the-three]",
     "field": "say",
     "source": "`Lemon Balm`, `German Chamomile`, `True Lavender`. Thanks to you, the foundation can make Elixir V again. Congrats, Scientific Detective!",
-    "text": "`Lemon Balm`, `German Chamomile`, `True Lavender`. Graças a você, a fundação pode fazer o Elixir V de novo. Parabéns, Detetive Científico!",
+    "text": "`Lemon Balm`, `German Chamomile`, `True Lavender`. Graças a você, a fundação pode fazer o Elixir V de novo. Parabéns, Detetive da Ciência!",
     "note": "dossier \"Elixir V\" · Reyes's closing, shot 3/3, said after the last stamp — say",
     "rev": "2bffc799fd99"
   },
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "The rules → `flowers`, 3 at a time → the mixes that meet them.",
-    "text": "As regras → `flowers`, 3 de cada vez → as misturas que as cumprem.",
+    "source": "The rules are tested on `flowers`, 3 flowers at a time. This gives the mixes that meet them.",
+    "text": "As regras são testadas em `flowers`, 3 flores de cada vez. Sobram as misturas que as cumprem.",
     "note": "dossier \"Elixir V\" · the cleared sheet's chain, step 1/2 — text",
-    "rev": "39132c3c00f5"
+    "rev": "0ca5c1665c79"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "Made 5 July → `flowers.season` → first fresh flower `Lamiaceae` → 1 mix: `Lemon Balm`, `German Chamomile`, `True Lavender`.",
-    "text": "Feito em 5 de julho → `flowers.season` → primeira flor fresca `Lamiaceae` → 1 mistura: `Lemon Balm`, `German Chamomile`, `True Lavender`.",
+    "source": "The mix dates from 5 July, so flowers out of season (`flowers.season`) are removed. The first fresh flower is a `Lamiaceae`. 1 mix is left: `Lemon Balm`, `German Chamomile`, `True Lavender`.",
+    "text": "A mistura foi feita em 5 de julho, então `flowers.season` descarta as flores fora de época. A primeira flor fresca é uma `Lamiaceae`. Sobra 1 mistura: `Lemon Balm`, `German Chamomile`, `True Lavender`.",
     "note": "dossier \"Elixir V\" · the cleared sheet's chain, step 2/2 — text",
-    "rev": "ab7b7edffd8d"
+    "rev": "bbb98e258c8a"
   }
 ]

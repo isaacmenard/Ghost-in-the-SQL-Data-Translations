@@ -10,10 +10,10 @@
   {
     "id": "",
     "field": "subject",
-    "source": "RUE RAMPONEAU",
-    "text": "RUE RAMPONEAU",
+    "source": "Rue Ramponeau",
+    "text": "Rue Ramponeau",
     "note": "reel ramponeau-prologue · the line beside the chapter head · chapter: Standalone",
-    "rev": "832ad82ec09a"
+    "rev": "78edc567b1ae"
   },
   {
     "id": "table",
@@ -51,7 +51,7 @@
     "id": "R1-hallway",
     "field": "subject",
     "source": "WHAT HAPPENED",
-    "text": "CE QUI S’EST PASSÉ",
+    "text": "Ce qui s’est passé",
     "note": "reel ramponeau-prologue, beat 1/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "1e3455c3f4b8"
   },
@@ -75,7 +75,7 @@
     "id": "R2-ticket",
     "field": "subject",
     "source": "WHAT HAPPENED",
-    "text": "CE QUI S’EST PASSÉ",
+    "text": "Ce qui s’est passé",
     "note": "reel ramponeau-prologue, beat 2/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "1e3455c3f4b8"
   },
@@ -99,7 +99,7 @@
     "id": "R3-network",
     "field": "subject",
     "source": "WHAT THE NETWORK WROTE DOWN",
-    "text": "CE QUE LE RÉSEAU A CONSIGNÉ",
+    "text": "Ce que le réseau a consigné",
     "note": "reel ramponeau-prologue, beat 3/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "cf071dce8c91"
   },
@@ -123,7 +123,7 @@
     "id": "R4-book",
     "field": "subject",
     "source": "WHAT THE NETWORK WROTE DOWN",
-    "text": "CE QUE LE RÉSEAU A CONSIGNÉ",
+    "text": "Ce que le réseau a consigné",
     "note": "reel ramponeau-prologue, beat 4/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "cf071dce8c91"
   },
@@ -147,7 +147,7 @@
     "id": "R6-handoff",
     "field": "subject",
     "source": "WHO YOU ARE LOOKING AT",
-    "text": "CELUI QUE TU CHERCHES",
+    "text": "Celui que tu cherches",
     "note": "reel ramponeau-prologue, beat 5/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "ffd11392eaf6"
   }

@@ -10,16 +10,16 @@
   {
     "id": "SELECT … FROM",
     "field": "note",
-    "source": "5 rows: the whole table.",
-    "text": "5行。テーブル全体。",
+    "source": "The whole table.",
+    "text": "テーブル全体。",
     "note": "the SQL reference card, entry `SELECT … FROM` · the caveat under it · its example: SELECT column_1, column_2 FROM demo",
-    "rev": "2fcc9982d940"
+    "rev": "9faf3623c1c3"
   },
   {
     "id": "WHERE",
     "field": "what",
     "source": "Keeps only the rows this condition is true for. Text goes in single quotes, and the text inside them must match capitals exactly.",
-    "text": "この条件を満たす行のみを残します。文字列はシングルクォートで囲みます。クォート内は大文字と小文字が区別されます。",
+    "text": "この条件を満たす行のみを残します。文字列は一重引用符で囲みます。引用符の中は大文字と小文字が区別されます。",
     "note": "the SQL reference card, entry `WHERE` · what the clause does, in the player's terms · its example: SELECT column_1, column_2 FROM demo WHERE column_1 = 'Alpha'",
     "rev": "33ecec56da88"
   },
@@ -42,10 +42,10 @@
   {
     "id": "LIKE",
     "field": "note",
-    "source": "2 rows. LIKE ignores upper and lower case, so `'%LPH%'` returns the same 2. That is the tool for a value somebody has typed 2 ways. `_` is the other pattern symbol. It matches exactly 1 character, so `'Al___'` is a 5-letter value beginning Al.",
-    "text": "2行。`LIKE`は大文字と小文字を区別しないため、`'%LPH%'`でも同じ2行が返されます。入力表記が2通りある値には、これが役立ちます。もう一つのワイルドカードが`_`です。正確に1文字と一致するため、`'Al___'`はAlで始まる5文字の値になります。",
+    "source": "LIKE ignores upper and lower case, so `'%LPH%'` returns the same 2. That is the tool for a value somebody has typed 2 ways. `_` is the other pattern symbol. It matches exactly 1 character, so `'Al___'` is a 5-letter value beginning Al.",
+    "text": "`LIKE`は大文字と小文字を区別しないため、`'%LPH%'`でも同じ2行が返されます。入力表記が2通りある値には、これが役立ちます。もう一つのワイルドカードが`_`です。正確に1文字と一致するため、`'Al___'`はAlで始まる5文字の値になります。",
     "note": "the SQL reference card, entry `LIKE` · the caveat under it · its example: SELECT column_1, column_2 FROM demo WHERE column_1 LIKE '%lph%'",
-    "rev": "6d6cf7401bbb"
+    "rev": "277582b2f010"
   },
   {
     "id": "AND / OR",
@@ -58,10 +58,10 @@
   {
     "id": "AND / OR",
     "field": "note",
-    "source": "1 row. Mixing both in one filter needs brackets. That has its own entry on this card: `AND (A OR B)`.",
-    "text": "1行。一つの絞り込みでこの2つを組み合わせるには、括弧が必要です。このカードに個別の項目があります：`AND (A OR B)`",
+    "source": "Mixing both in one filter needs brackets. That has its own entry on this card: `AND (A OR B)`.",
+    "text": "一つの絞り込みでこの2つを組み合わせるには、括弧が必要です。この手引きに個別の項目があります：`AND (A OR B)`。",
     "note": "the SQL reference card, entry `AND / OR` · the caveat under it · its example: SELECT column_1, at_time FROM demo WHERE column_1 = 'Alpha' AND at_time < '12:00'",
-    "rev": "47f8c60ad75e"
+    "rev": "0092dc1f7ca2"
   },
   {
     "id": "AND (A OR B)",
@@ -74,10 +74,10 @@
   {
     "id": "AND (A OR B)",
     "field": "note",
-    "source": "2 rows: the 14th, and either name. **The brackets are the whole entry.** Without them `AND` runs before `OR`, so `A AND B OR C` reads as `(A AND B) OR C`. The `OR` then splits the filter in 2 instead of offering a choice inside it. Take the brackets off the example above and it returns 3 rows instead of 2.",
-    "text": "2行。14日のデータで、名前はいずれか一方。**括弧こそがこの項目のすべてです**。括弧がない場合、`AND`は`OR`よりも強く結びつくため、`A AND B OR C`は`(A AND B) OR C`と解釈されます。これにより、`OR`は条件内で選択肢を提示するのではなく、絞り込みを2つに分断してしまいます。上記の例から括弧を外すと、2行ではなく3行が返されます。",
+    "source": "The 14th, and either name. **The brackets are the whole entry.** Without them `AND` runs before `OR`, so `A AND B OR C` reads as `(A AND B) OR C`. The `OR` then splits the filter in 2 instead of offering a choice inside it. Take the brackets off the example above and it returns 3 rows instead of 2.",
+    "text": "14日のデータで、名前はいずれか一方。**括弧こそがこの項目のすべてです**。括弧がない場合、`AND`は`OR`よりも強く結びつくため、`A AND B OR C`は`(A AND B) OR C`と解釈されます。これにより、`OR`は条件内で選択肢を提示するのではなく、絞り込みを2つに分断してしまいます。上記の例から括弧を外すと、2行ではなく3行が返されます。",
     "note": "the SQL reference card, entry `AND (A OR B)` · the caveat under it · its example: SELECT column_1, day FROM demo WHERE day = '2026-03-14' AND (column_1 = 'Alpha' OR column…",
-    "rev": "661c7768f0fa"
+    "rev": "17697185ed5d"
   },
   {
     "id": "IN (…)",
@@ -90,10 +90,10 @@
   {
     "id": "IN (…)",
     "field": "note",
-    "source": "4 rows: every row whose name is one of the 2 asked for. Commas between the values, brackets around the list. Each value is quoted, because the column is text.",
-    "text": "4行。名前が指定した2つのどちらかである行すべてです。値の間にはカンマを置き、並び全体を括弧で囲みます。列が文字列なので、各値を引用符で囲みます。",
+    "source": "Every row whose name is one of the 2 asked for. Commas between the values, brackets around the list. Each value is quoted, because the column is text.",
+    "text": "名前が指定した2つのどちらかである行すべてです。値の間にはカンマを置き、並び全体を括弧で囲みます。列が文字列なので、各値を引用符で囲みます。",
     "note": "the SQL reference card, entry `IN (…)` · the caveat under it · its example: SELECT column_1, day FROM demo WHERE column_1 IN ('Alpha', 'Beta')",
-    "rev": "c69bee4c97c6"
+    "rev": "278f979ee71e"
   },
   {
     "id": "IN (SELECT …)",
@@ -106,26 +106,42 @@
   {
     "id": "IN (SELECT …)",
     "field": "note",
-    "source": "3 rows: the 2 names with a row after 22:00, and every row with those names. The inner query runs first, on its own. Swap `IN` for `NOT IN` and the answer is the other 2 rows.",
-    "text": "3行。22:00より後の行がある2つの名前と、その名前のすべての行。内側のクエリがまず単独で実行されます。`IN`を`NOT IN`に置き換えると、結果は他の2行になります。",
+    "source": "The 2 names with a row after 22:00, and every row with those names. The inner query runs first, on its own. Swap `IN` for `NOT IN` and the answer is the other 2 rows.",
+    "text": "22:00より後の行がある2つの名前と、その名前のすべての行。内側のクエリがまず単独で実行されます。`IN`を`NOT IN`に置き換えると、結果は他の2行になります。",
     "note": "the SQL reference card, entry `IN (SELECT …)` · the caveat under it · its example: SELECT column_1, column_2 FROM demo WHERE column_1 IN ( SELECT column_1 FROM demo W…",
-    "rev": "3ab8add9c70d"
+    "rev": "a91080bb309b"
+  },
+  {
+    "id": "= (SELECT …)",
+    "field": "what",
+    "source": "Compares with the result of another query. The inner query must return 1 value.",
+    "text": "別のクエリの結果と比較します。内側のクエリは1つの値を返す必要があります。",
+    "note": "the SQL reference card, entry `= (SELECT …)` · what the clause does, in the player's terms · its example: SELECT column_1, column_2 FROM demo WHERE column_2 = (SELECT MAX(column_2) FROM demo)",
+    "rev": "1a949ef1645b"
+  },
+  {
+    "id": "= (SELECT …)",
+    "field": "note",
+    "source": "The biggest `column_2` is 30. The inner query runs first, on its own. `>` and `<` work the same way. If it returns more than 1 value, only the first is used: write `IN (SELECT …)` instead.",
+    "text": "最大の`column_2`は30です。内側のクエリがまず単独で実行されます。`>`と`<`も同じように使えます。返す値が1つより多いと、最初の値だけが使われます。その場合は代わりに`IN (SELECT …)`と書きます。",
+    "note": "the SQL reference card, entry `= (SELECT …)` · the caveat under it · its example: SELECT column_1, column_2 FROM demo WHERE column_2 = (SELECT MAX(column_2) FROM demo)",
+    "rev": "4f7e4813bfa8"
   },
   {
     "id": "-- a comment",
     "field": "what",
     "source": "2 dashes and a space, and the rest of the line is a note to yourself. Nothing after them runs. A block between `/*` and `*/` can cross lines.",
-    "text": "2つのダッシュとスペースを置くと、行の残りは自分用のメモになります。それ以降は実行されません。`/*`と`*/`の間のブロックは複数行にまたがれます。",
+    "text": "ハイフン2つとスペースを置くと、行の残りは自分用のメモになります。それ以降は実行されません。`/*`と`*/`の間のブロックは複数行にわたって書けます。",
     "note": "the SQL reference card, entry `-- a comment` · what the clause does, in the player's terms · its example: -- everything Alpha did SELECT column_1, day FROM demo WHERE column_1 = 'Alpha' -- in q…",
     "rev": "f8d89ff82246"
   },
   {
     "id": "-- a comment",
     "field": "note",
-    "source": "2 rows, the same 2 the query returns without the notes. Ignore a filter for now with `--`, or say what a query is for.",
-    "text": "2行。メモがなくてもクエリが返すのと同じ2行。今は`--`でフィルターを無効にしておくか、クエリの目的を書き留めるのに使います。",
+    "source": "The same 2 rows the query returns without the notes. Ignore a filter for now with `--`, or say what a query is for.",
+    "text": "メモがなくてもクエリが返すのと同じ2行。条件を一時的に外すときや、クエリの目的を書き留めるときに`--`を使います。",
     "note": "the SQL reference card, entry `-- a comment` · the caveat under it · its example: -- everything Alpha did SELECT column_1, day FROM demo WHERE column_1 = 'Alpha' -- in q…",
-    "rev": "e509c57f2b93"
+    "rev": "d95be5b34a16"
   },
   {
     "id": "Dates and hours",
@@ -138,26 +154,42 @@
   {
     "id": "Dates and hours",
     "field": "note",
-    "source": "3 rows.\n\n**One day.** `WHERE day = '2026-03-14'`\n\n**A range of days.** `WHERE day BETWEEN '2026-03-14' AND '2026-03-15'`, ends included\n\n**From an hour on.** `WHERE at_time >= '23:00'`\n\n**Before an hour.** `WHERE at_time < '04:00'`\n\nBoth columns are text, so `>` and `<` read as later and earlier.",
-    "text": "3行。\n\n**特定の日。** `WHERE day = '2026-03-14'`\n\n**連続する複数日。** `WHERE day BETWEEN '2026-03-14' AND '2026-03-15'`、両端を含みます\n\n**指定時刻以降。** `WHERE at_time >= '23:00'`\n\n**指定時刻より前。** `WHERE at_time < '04:00'`\n\nどちらの列も文字列であるため、`>`はより遅い日時、`<`はより早い日時として扱われます。",
+    "source": "**One day.** `WHERE day = '2026-03-14'`\n\n**A range of days.** `WHERE day BETWEEN '2026-03-14' AND '2026-03-15'`, ends included\n\n**From an hour on.** `WHERE at_time >= '23:00'`\n\n**Before an hour.** `WHERE at_time < '04:00'`\n\nBoth columns are text, so `>` and `<` read as later and earlier.",
+    "text": "**特定の日。** `WHERE day = '2026-03-14'`\n\n**連続する複数日。** `WHERE day BETWEEN '2026-03-14' AND '2026-03-15'`、両端を含みます\n\n**指定時刻以降。** `WHERE at_time >= '23:00'`\n\n**指定時刻より前。** `WHERE at_time < '04:00'`\n\nどちらの列も文字列であるため、`>`はより遅い日時、`<`はより早い日時として扱われます。",
     "note": "the SQL reference card, entry `Dates and hours` · the caveat under it · its example: SELECT day, at_time FROM demo WHERE day BETWEEN '2026-03-14' AND '2026-03-15'",
-    "rev": "aa423a31f683"
+    "rev": "993fd8d15eaa"
   },
   {
     "id": "BETWEEN … AND …",
     "field": "what",
     "source": "Keeps the values from one end to the other, both ends included. The 2 ends are joined by `AND`.",
-    "text": "一方の端から他方の端まで、両端を含めて値を残します。2つの端は`AND`でつなぎます。",
+    "text": "一方の端から他方の端まで、両端を含めて値を残します。両端の2つの値は`AND`でつなぎます。",
     "note": "the SQL reference card, entry `BETWEEN … AND …` · what the clause does, in the player's terms · its example: SELECT day, at_time FROM demo WHERE day BETWEEN '2026-03-14' AND '2026-03-15'",
     "rev": "06380d381084"
   },
   {
     "id": "BETWEEN … AND …",
     "field": "note",
-    "source": "3 rows: the 14th and the 15th, both ends in. No brackets and no comma around the ends: `BETWEEN ('09:00', '15:00')` is refused. Hours and numbers work the same way.",
-    "text": "3行。14日と15日、両端を含みます。端の前後に括弧やカンマは使いません。`BETWEEN ('09:00', '15:00')`はエラーになります。時刻や数値も同じです。",
+    "source": "The 14th and the 15th, both ends in. No brackets and no comma around the ends: `BETWEEN ('09:00', '15:00')` is refused. Hours and numbers work the same way.",
+    "text": "14日と15日、両端を含みます。端の前後に括弧やカンマは使いません。`BETWEEN ('09:00', '15:00')`はエラーになります。時刻や数値も同じです。",
     "note": "the SQL reference card, entry `BETWEEN … AND …` · the caveat under it · its example: SELECT day, at_time FROM demo WHERE day BETWEEN '2026-03-14' AND '2026-03-15'",
-    "rev": "13e9e4fe0970"
+    "rev": "4fb2d64ca86c"
+  },
+  {
+    "id": "Add minutes",
+    "field": "what",
+    "source": "Moves an hour forward or back. `'%H:%M'` keeps the result as hours and minutes.",
+    "text": "時刻を先へ進めるか、前へ戻します。`'%H:%M'`を指定すると、結果は時と分の形のままになります。",
+    "note": "the SQL reference card, entry `Add minutes` · what the clause does, in the player's terms · its example: SELECT column_1, at_time, strftime('%H:%M', at_time, '+5 minutes') AS later FROM demo",
+    "rev": "11b3250c7292"
+  },
+  {
+    "id": "Add minutes",
+    "field": "note",
+    "source": "`'-5 minutes'` goes back.\n\n**Minutes from a column.** Join the text with `||`: `'-' || column_2 || ' minutes'`.",
+    "text": "`'-5 minutes'`で前へ戻ります。\n\n**列の値を分として使う。** `||`で文字列をつなぎます：`'-' || column_2 || ' minutes'`。",
+    "note": "the SQL reference card, entry `Add minutes` · the caveat under it · its example: SELECT column_1, at_time, strftime('%H:%M', at_time, '+5 minutes') AS later FROM demo",
+    "rev": "6634b46b64de"
   },
   {
     "id": "DISTINCT",
@@ -170,10 +202,10 @@
   {
     "id": "DISTINCT",
     "field": "note",
-    "source": "3 rows out of 5. The quickest way to see which values a column holds before you filter on it.",
-    "text": "5行中3行。絞り込みを行う前に、その列に含まれる値の一覧を把握する最短の方法です。",
+    "source": "The quickest way to see which values a column holds before you filter on it.",
+    "text": "絞り込みを行う前に、その列に含まれる値の一覧を把握する最短の方法です。",
     "note": "the SQL reference card, entry `DISTINCT` · the caveat under it · its example: SELECT DISTINCT column_1 FROM demo",
-    "rev": "c902720d2524"
+    "rev": "48ead37f0b1b"
   },
   {
     "id": "IS NULL",
@@ -186,10 +218,10 @@
   {
     "id": "IS NULL",
     "field": "note",
-    "source": "5 rows: every cell in the example table is filled, and that is the point. The test is about whether there is a value, never about what it is.\n\n**Empty.** `WHERE column_2 IS NULL`\n\n**Filled.** `WHERE column_2 IS NOT NULL`\n\n`!= NULL` is wrong the same way `= NULL` is, and neither is an error. They just return nothing.",
-    "text": "5行。例のテーブルではすべてのセルが埋まっており、それこそが要点です。判定しているのは値が存在するかどうかであり、値の内容ではありません。\n\n**空。** `WHERE column_2 IS NULL`\n\n**値あり。** `WHERE column_2 IS NOT NULL`\n\n`!= NULL`も`= NULL`と同じく誤りですが、エラーにはなりません。単に何も返されません。",
+    "source": "Every cell in the example table is filled, and that is the point. The test is about whether there is a value, never about what it is.\n\n**Empty.** `WHERE column_2 IS NULL`\n\n**Filled.** `WHERE column_2 IS NOT NULL`\n\n`!= NULL` is wrong the same way `= NULL` is, and neither is an error. They just return nothing.",
+    "text": "例のテーブルではすべてのセルが埋まっており、それこそが要点です。判定しているのは値が存在するかどうかであり、値の内容ではありません。\n\n**空。** `WHERE column_2 IS NULL`\n\n**値あり。** `WHERE column_2 IS NOT NULL`\n\n`!= NULL`も`= NULL`と同じく誤りですが、エラーにはなりません。単に何も返されません。",
     "note": "the SQL reference card, entry `IS NULL` · the caveat under it · its example: SELECT column_1, column_2 FROM demo WHERE column_2 IS NOT NULL",
-    "rev": "0d5a51ab84f5"
+    "rev": "474d1c20d1ed"
   },
   {
     "id": "JOIN",
@@ -202,10 +234,10 @@
   {
     "id": "JOIN",
     "field": "note",
-    "source": "4 rows out of 5. `Gamma` has no code in `demo_codes`, so it is dropped, like any row with no match.",
-    "text": "5行中4行。`Gamma`は`demo_codes`にコードがないので除外されます。対応する行がなければ、どの行も同じように除外されます。",
+    "source": "`Gamma` has no code in `demo_codes`, so it is dropped, like any row with no match.",
+    "text": "`Gamma`は`demo_codes`にコードがないので除外されます。対応する行がなければ、どの行も同じように除外されます。",
     "note": "the SQL reference card, entry `JOIN` · the caveat under it · its example: SELECT column_1, code, at_time FROM demo JOIN demo_codes ON column_1 = label",
-    "rev": "80d75fc7ed01"
+    "rev": "4cc333c230e0"
   },
   {
     "id": "GROUP_CONCAT(…)",
@@ -218,10 +250,26 @@
   {
     "id": "GROUP_CONCAT(…)",
     "field": "note",
-    "source": "4 rows, one per day. On the 14th, Beta comes first because its `at_time` is earlier. With `''` as the second value, nothing goes between them. One letter per row then makes a word.",
-    "text": "4行。1日に1行です。14日は、`at_time`が早いためBetaが先頭になります。2つ目の値を`''`にすると、間には何も入りません。1行に1文字なら、単語になります。",
+    "source": "One row per day. On the 14th, Beta comes first because its `at_time` is earlier. With `''` as the second value, nothing goes between them. One letter per row then makes a word.",
+    "text": "1日に1行です。14日は、`at_time`が早いためBetaが先頭になります。2つ目の値を`''`にすると、間には何も入りません。1行に1文字なら、単語になります。",
     "note": "the SQL reference card, entry `GROUP_CONCAT(…)` · the caveat under it · its example: SELECT day, GROUP_CONCAT(column_1, '+' ORDER BY at_time) AS names FROM demo GROUP BY day",
-    "rev": "48b95431edd0"
+    "rev": "404d2866dce3"
+  },
+  {
+    "id": "Text: ||, REPLACE, UPPER",
+    "field": "what",
+    "source": "`||` joins 2 texts. `REPLACE` changes every match in a text. `UPPER` writes it in capitals.",
+    "text": "`||`は2つの文字列をつなぎます。`REPLACE`は文字列の中で一致した部分をすべて置き換えます。`UPPER`は大文字にします。",
+    "note": "the SQL reference card, entry `Text: ||, REPLACE, UPPER` · what the clause does, in the player's terms · its example: SELECT REPLACE(day, '-', '') || '/' || UPPER(column_1) AS code FROM demo",
+    "rev": "c0c4f833b0de"
+  },
+  {
+    "id": "Text: ||, REPLACE, UPPER",
+    "field": "note",
+    "source": "`REPLACE` takes the text, what to find, and what to put there. With `''` last, what it finds is removed.",
+    "text": "`REPLACE`には、元の文字列、探す部分、代わりに入れる部分をこの順に書きます。最後を`''`にすると、見つかった部分は削除されます。",
+    "note": "the SQL reference card, entry `Text: ||, REPLACE, UPPER` · the caveat under it · its example: SELECT REPLACE(day, '-', '') || '/' || UPPER(column_1) AS code FROM demo",
+    "rev": "e8d655043dcf"
   },
   {
     "id": "Calculation AS name",
@@ -234,26 +282,26 @@
   {
     "id": "Calculation AS name",
     "field": "note",
-    "source": "5 rows, 1 new column. `score` exists only in this result: the table does not change. A whole number divided by a whole number drops the decimals: `1/2` is `0`, `1.0/2` is `0.5`.",
-    "text": "5行、新しい列が1つ。`score`はこの結果の中にだけあり、テーブルは変わりません。整数を整数で割ると、小数点以下が切り捨てられます。`1/2`は`0`、`1.0/2`は`0.5`です。",
+    "source": "`score` exists only in this result: the table does not change. A whole number divided by a whole number drops the decimals: `1/2` is `0`, `1.0/2` is `0.5`.",
+    "text": "`score`はこの結果の中にだけあり、テーブルは変わりません。整数を整数で割ると、小数点以下が切り捨てられます。`1/2`は`0`、`1.0/2`は`0.5`です。",
     "note": "the SQL reference card, entry `Calculation AS name` · the caveat under it · its example: SELECT column_1, column_2, column_2 * 2 + 1 AS score FROM demo",
-    "rev": "f79793d9716c"
+    "rev": "1ddd9e108280"
   },
   {
     "id": "CASE WHEN … THEN … END",
     "field": "what",
     "source": "A new column whose value depends on a condition. The first `WHEN` that holds gives the value. `ELSE` gives it for every other row.",
-    "text": "条件によって値が決まる新しい列。最初に条件を満たした`WHEN`が値を与える。それ以外のすべての行には`ELSE`が値を与える。",
+    "text": "条件によって値が決まる新しい列。最初に成り立った`WHEN`の値になります。それ以外の行はすべて`ELSE`の値になります。",
     "note": "the SQL reference card, entry `CASE WHEN … THEN … END` · what the clause does, in the player's terms · its example: SELECT column_1, column_2, CASE WHEN column_2 < 15 THEN 'small' ELSE 'big' END A…",
     "rev": "c7360b2ea0cd"
   },
   {
     "id": "CASE WHEN … THEN … END",
     "field": "note",
-    "source": "5 rows, 1 new column. `CASE` stops at the first `WHEN` that holds, so write the narrow condition first. With no `ELSE`, a row that matches nothing gets an empty cell.",
-    "text": "5行、新しい1列。`CASE`は最初に条件を満たした`WHEN`で止まるため、狭い条件を先に書きます。`ELSE`がない場合、一致するものがない行は空のセルになります。",
+    "source": "`CASE` stops at the first `WHEN` that holds, so write the narrow condition first. With no `ELSE`, a row that matches nothing gets an empty cell.",
+    "text": "`CASE`は最初に条件を満たした`WHEN`で止まるため、狭い条件を先に書きます。`ELSE`がない場合、一致するものがない行は空のセルになります。",
     "note": "the SQL reference card, entry `CASE WHEN … THEN … END` · the caveat under it · its example: SELECT column_1, column_2, CASE WHEN column_2 < 15 THEN 'small' ELSE 'big' END A…",
-    "rev": "30a4d247c127"
+    "rev": "b2ee8701691a"
   },
   {
     "id": "FROM, twice",
@@ -266,10 +314,10 @@
   {
     "id": "FROM, twice",
     "field": "note",
-    "source": "1 row: Alpha and Gamma, 2 + 8 = 10. `a.label < b.label` drops a box paired with itself, and keeps each pair once. Add `, demo_boxes AS c` to use the table 3 times.",
-    "text": "1行。AlphaとGamma、2 + 8 = 10。`a.label < b.label`は自分自身と組んだ箱を除き、各組を1回だけ残します。`, demo_boxes AS c`を加えると、テーブルを3回使えます。",
+    "source": "Alpha and Gamma, 2 + 8 = 10. `a.label < b.label` drops a box paired with itself, and keeps each pair once. Add `, demo_boxes AS c` to use the table 3 times.",
+    "text": "AlphaとGamma、2 + 8 = 10。`a.label < b.label`は自分自身と組んだ箱を除き、各組を1回だけ残します。`, demo_boxes AS c`を加えると、テーブルを3回使えます。",
     "note": "the SQL reference card, entry `FROM, twice` · the caveat under it · its example: SELECT a.label AS first, b.label AS second FROM demo_boxes AS a, demo_boxes AS b WHERE a.…",
-    "rev": "277243dc493a"
+    "rev": "3fbeaf207d4a"
   },
   {
     "id": "COUNT(*)",
@@ -306,10 +354,10 @@
   {
     "id": "SUM(…) and arithmetic",
     "field": "note",
-    "source": "3 rows: one per group, each the total of its own. `COUNT` says how many lines a group has. `SUM` gives their total.",
-    "text": "3行。グループごとに1行で、各グループの合計値を示します。`COUNT`はグループ内の行数を示し、`SUM`はその合計値を示します。",
+    "source": "One per group, each the total of its own. `COUNT` says how many lines a group has. `SUM` gives their total. `SUM(column_1 = 'Alpha')` counts the rows where it is true.",
+    "text": "グループごとに1行で、各グループの合計値を示します。`COUNT`はグループ内の行数を示し、`SUM`はその合計値を示します。`SUM(column_1 = 'Alpha')`は、この条件が真になる行を数えます。",
     "note": "the SQL reference card, entry `SUM(…) and arithmetic` · the caveat under it · its example: SELECT column_1, SUM(column_2) AS total FROM demo GROUP BY column_1",
-    "rev": "cc4e00386a52"
+    "rev": "ca9c3455cc7d"
   },
   {
     "id": "AVG(…)",
@@ -322,10 +370,10 @@
   {
     "id": "AVG(…)",
     "field": "note",
-    "source": "3 rows. Alpha has 10 and 20, so 15. Put 2 groups side by side to see which one is higher.",
-    "text": "3行。Alphaが10と20なら、15です。2つのグループを並べて、どちらが高いか見比べます。",
+    "source": "Alpha has 10 and 20, so 15. Put 2 groups side by side to see which one is higher.",
+    "text": "Alphaは10と20なので、15です。2つのグループを並べて、どちらが高いか見比べます。",
     "note": "the SQL reference card, entry `AVG(…)` · the caveat under it · its example: SELECT column_1, AVG(column_2) AS average FROM demo GROUP BY column_1",
-    "rev": "2ea9877e9eec"
+    "rev": "8f0c053c7bb1"
   },
   {
     "id": "COUNT(DISTINCT …)",
@@ -338,10 +386,10 @@
   {
     "id": "COUNT(DISTINCT …)",
     "field": "note",
-    "source": "3 rows: one per group. Compare it with `COUNT(*)`: Alpha's 2 lines fall on 2 different days, so both counts say 2. Add a second line on one of those days, and the 2 counts differ.",
-    "text": "3行。グループごとに1行。`COUNT(*)`と比較すると、Alphaの2行は異なる2日に記録されているため、どちらの集計結果も2になります。その日のいずれかに2行目が追加されると、2つの集計結果は一致しなくなります。",
+    "source": "One per group. Compare it with `COUNT(*)`: Alpha's 2 lines fall on 2 different days, so both counts say 2. Add a second line on one of those days, and the 2 counts differ.",
+    "text": "グループごとに1行。`COUNT(*)`と比較すると、Alphaの2行は異なる2日に記録されているため、どちらの集計結果も2になります。その2日のどちらかに2行目が加わると、2つの集計結果は一致しなくなります。",
     "note": "the SQL reference card, entry `COUNT(DISTINCT …)` · the caveat under it · its example: SELECT column_1, COUNT(DISTINCT day) AS days FROM demo GROUP BY column_1",
-    "rev": "76c660a3ec64"
+    "rev": "a29e1c8b66fe"
   },
   {
     "id": "HAVING",
@@ -354,10 +402,10 @@
   {
     "id": "HAVING",
     "field": "note",
-    "source": "2 rows: Gamma appears once and is dropped. Use it to keep only the values that occur more often than a number you choose.",
-    "text": "2行。Gammaは1回しか現れないため除外されます。指定した回数より多く現れる値だけを残すのに使います。",
+    "source": "Gamma appears once and is dropped. Use it to keep only the values that occur more often than a number you choose.",
+    "text": "Gammaは1回しか現れないため除外されます。指定した回数より多く現れる値だけを残すのに使います。",
     "note": "the SQL reference card, entry `HAVING` · the caveat under it · its example: SELECT column_1, COUNT(*) AS rows_in_group FROM demo GROUP BY column_1 HAVING COUNT(*) > 1",
-    "rev": "1e85d3a715a6"
+    "rev": "3f500a08e65c"
   },
   {
     "id": "MIN(…) and MAX(…)",
@@ -370,10 +418,10 @@
   {
     "id": "MIN(…) and MAX(…)",
     "field": "note",
-    "source": "3 rows. A group of 1 gives the same answer twice. That is correct: it happened once. Side by side, the 2 columns give each row a beginning and an end.",
-    "text": "3行。1件のみのグループでは、同じ値が2回返されます。これで合っています。1回しか起きなかったということです。この2つの列が並ぶことで、各行に始まりと終わりが与えられます。",
+    "source": "A group of 1 gives the same answer twice. That is correct: it happened once. Side by side, the 2 columns give each row a beginning and an end.",
+    "text": "1件のみのグループでは、同じ値が2回返されます。これで合っています。1回しか起きなかったということです。2つの列を並べると、各行の始まりと終わりがわかります。",
     "note": "the SQL reference card, entry `MIN(…) and MAX(…)` · the caveat under it · its example: SELECT column_1, MIN(at_time) AS first_seen, MAX(at_time) AS last_seen FROM demo GROUP BY…",
-    "rev": "1cdc71ea8307"
+    "rev": "b479bd141c93"
   },
   {
     "id": "ORDER BY … ASC / DESC",
@@ -398,5 +446,21 @@
     "text": "先頭のN行のみを残します。末尾に記述します。先に並べ替えてから、上位を取得します。",
     "note": "the SQL reference card, entry `LIMIT` · what the clause does, in the player's terms · its example: SELECT column_1, column_2 FROM demo ORDER BY column_2 DESC LIMIT 1",
     "rev": "a89fe47141e5"
+  },
+  {
+    "id": "WITH … AS",
+    "field": "what",
+    "source": "Gives a name to a query, so the next one can read it like a table. With `VALUES`, you type the rows yourself.",
+    "text": "クエリに名前を付けます。次のクエリは、それをテーブルのように読み取れます。`VALUES`を使うと、行を自分で入力できます。",
+    "note": "the SQL reference card, entry `WITH … AS` · what the clause does, in the player's terms · its example: WITH totals AS ( SELECT column_1, COUNT(*) AS n FROM demo GROUP BY column_1 ) SELEC…",
+    "rev": "8a6bc02310a8"
+  },
+  {
+    "id": "WITH … AS",
+    "field": "note",
+    "source": "`totals` exists only in this query. Put a comma after the bracket to add a second one.\n\n**Your own rows.** `WITH names (label, day) AS (VALUES ('Alpha', '2026-03-12'), ('Beta', '2026-03-14'))` makes a table of 2 rows and 2 columns.",
+    "text": "`totals`はこのクエリの中にだけあります。2つ目を追加するには、括弧の後にカンマを置きます。\n\n**自分で入力した行。** `WITH names (label, day) AS (VALUES ('Alpha', '2026-03-12'), ('Beta', '2026-03-14'))`で、2行2列のテーブルができます。",
+    "note": "the SQL reference card, entry `WITH … AS` · the caveat under it · its example: WITH totals AS ( SELECT column_1, COUNT(*) AS n FROM demo GROUP BY column_1 ) SELEC…",
+    "rev": "c57806c41ac2"
   }
 ]

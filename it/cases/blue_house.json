@@ -115,7 +115,7 @@
     "id": "documents[evidence-tag]",
     "field": "contentMarkdown",
     "source": "**Found:** Sunday 28 June, 06:10, in the hedge of 12 `Villa Godin`.\n\n**Object:** 1 pot of `Blue Paint`.\n\n**Brand on the label:** `Brikoko`.\n\n**Price sticker on the lid:** the Brikoko shop's, dated June 2026.",
-    "text": "**Trovato:** domenica 28 giugno, 06:10, nella siepe del 12 `Villa Godin`.\n\n**Oggetto:** 1 barattolo di vernice blu (`Blue Paint`).\n\n**Marca sull’etichetta:** `Brikoko`.\n\n**Cartellino del prezzo sul coperchio:** quella del negozio Brikoko, datata giugno 2026.",
+    "text": "**Trovato:** domenica 28 giugno, 06:10, nella siepe del 12 `Villa Godin`.\n\n**Oggetto:** 1 barattolo di vernice blu (`Blue Paint`).\n\n**Marca sull’etichetta:** `Brikoko`.\n\n**Cartellino del prezzo sul coperchio:** quello del negozio Brikoko, datato giugno 2026.",
     "note": "dossier \"The Blue Houses\" · document `evidence-tag` — contentMarkdown",
     "rev": "947b533d4a6a"
   },
@@ -171,7 +171,7 @@
     "id": "documents[metro-0701]",
     "field": "title",
     "source": "Wednesday 1 July 2026",
-    "text": "Mercoledì 1 luglio 2026",
+    "text": "Mercoledì 1º luglio 2026",
     "note": "dossier \"The Blue Houses\" · document `metro-0701` — title",
     "rev": "c77097286629"
   },
@@ -179,7 +179,7 @@
     "id": "documents[metro-0701-fair]",
     "field": "title",
     "source": "Paris Insurance Fair: 3 Days, 40 Insurers",
-    "text": "Salone delle assicurazioni di Parigi: 3 giorni, 40 assicuratori",
+    "text": "Fiera delle assicurazioni di Parigi: 3 giorni, 40 assicuratori",
     "note": "dossier \"The Blue Houses\" · document `metro-0701-fair` — title",
     "rev": "a66e37de2fd3"
   },
@@ -298,10 +298,10 @@
   {
     "id": "closing[his-quarter]",
     "field": "say",
-    "source": "You found it! Miles Greaves lives in `Saint Fargeau`, like the 5 houses.",
-    "text": "L’hai trovato! Miles Greaves abita a `Saint Fargeau`, come le 5 case.",
+    "source": "Miles Greaves lives in `Saint Fargeau`, like the 5 houses.",
+    "text": "Miles Greaves abita a `Saint Fargeau`, come le 5 case.",
     "note": "dossier \"The Blue Houses\" · Reyes's closing, shot 1/2, said after the last stamp — say",
-    "rev": "e9b278391137"
+    "rev": "6b90a4e85244"
   },
   {
     "id": "closing[the-walk]",
@@ -314,25 +314,25 @@
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "`Brikoko`, sold in June → `shop_sales` → 2 cards.",
-    "text": "`Brikoko`, venduto a giugno → `shop_sales` → 2 carte.",
+    "source": "In `shop_sales`, 2 cards bought `Brikoko` paint in June.",
+    "text": "In `shop_sales`, a giugno la vernice `Brikoko` è stata comprata con 2 carte.",
     "note": "dossier \"The Blue Houses\" · the cleared sheet's chain, step 1/3 — text",
-    "rev": "026c3b41d092"
+    "rev": "74a9cdde3b66"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "Someone who lives near `Saint Fargeau` → `loyalty_cards` → 1 of the 2 in `Saint Fargeau`.",
-    "text": "Qualcuno che abita vicino a `Saint Fargeau` → `loyalty_cards` → 1 delle 2 a `Saint Fargeau`.",
+    "source": "In `loyalty_cards`, 1 of the 2 holders lives in `Saint Fargeau`.",
+    "text": "In `loyalty_cards`, 1 dei 2 titolari abita a `Saint Fargeau`.",
     "note": "dossier \"The Blue Houses\" · the cleared sheet's chain, step 2/3 — text",
-    "rev": "6efa53beea3a"
+    "rev": "542c8358ab16"
   },
   {
     "id": "explanation[step-3]",
     "field": "text",
-    "source": "`LC-0147` → Miles Greaves.",
-    "text": "`LC-0147` → Miles Greaves.",
+    "source": "`LC-0147` is the card of Miles Greaves.",
+    "text": "`LC-0147` è la carta di Miles Greaves.",
     "note": "dossier \"The Blue Houses\" · the cleared sheet's chain, step 3/3 — text",
-    "rev": "dd7131b4b05d"
+    "rev": "3b2fd9461eff"
   }
 ]

@@ -3,17 +3,17 @@
     "id": "",
     "field": "chapter",
     "source": "Standalone",
-    "text": "獨立調查",
+    "text": "獨立案件",
     "note": "reel final-cipher-epilogue · the chapter head, top left · chapter: Standalone",
     "rev": "c697bed3453e"
   },
   {
     "id": "",
     "field": "subject",
-    "source": "THE MAP",
+    "source": "The map",
     "text": "地圖",
     "note": "reel final-cipher-epilogue · the line beside the chapter head · chapter: Standalone",
-    "rev": "330a58d99dfb"
+    "rev": "dc711bb38f50"
   },
   {
     "id": "table",
@@ -43,17 +43,17 @@
     "id": "E1-route",
     "field": "text",
     "source": "There are 3 banks on the van's route; they really like money! But this time they don't want to steal anything, just to make the Paris police panic.",
-    "text": "廂型車的路線上有3家銀行；他們真愛錢！但這次他們什麼都不想偷，只是要讓巴黎警方恐慌。",
+    "text": "押運車的路線上有3家銀行；他們真愛錢！但這次他們什麼都不想偷，只是要讓巴黎警方恐慌。",
     "note": "reel final-cipher-epilogue, beat 1/5 · the line itself · speaker Detective Reyes",
     "rev": "1d7e4f86f07c"
   },
   {
     "id": "E1-route",
     "field": "subject",
-    "source": "THE MAP",
+    "source": "The map",
     "text": "地圖",
     "note": "reel final-cipher-epilogue, beat 1/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "330a58d99dfb"
+    "rev": "dc711bb38f50"
   },
   {
     "id": "E1-chaos",
@@ -67,17 +67,17 @@
     "id": "E1-chaos",
     "field": "text",
     "source": "Because of that, the van is able to reach the Tribunal alone.",
-    "text": "正因為那樣，廂型車才能單獨抵達法院。",
+    "text": "因為這樣，押運車才能單獨抵達法院。",
     "note": "reel final-cipher-epilogue, beat 2/5 · the line itself · speaker Detective Reyes",
     "rev": "a3cf81c5f20f"
   },
   {
     "id": "E1-chaos",
     "field": "subject",
-    "source": "THE MAP",
+    "source": "The map",
     "text": "地圖",
     "note": "reel final-cipher-epilogue, beat 2/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "330a58d99dfb"
+    "rev": "dc711bb38f50"
   },
   {
     "id": "E1-warn",
@@ -91,17 +91,17 @@
     "id": "E1-warn",
     "field": "text",
     "source": "But not this time. I'm warning the banks and the police right now! Congrats, Detective!",
-    "text": "但這次不行。我現在就要警告銀行和警方！恭喜，警探！",
+    "text": "但這次別想。我現在就通知銀行和警方！恭喜，警探！",
     "note": "reel final-cipher-epilogue, beat 3/5 · the line itself · speaker Detective Reyes",
     "rev": "f8dd2eef686d"
   },
   {
     "id": "E1-warn",
     "field": "subject",
-    "source": "THE MAP",
+    "source": "The map",
     "text": "地圖",
     "note": "reel final-cipher-epilogue, beat 3/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "330a58d99dfb"
+    "rev": "dc711bb38f50"
   },
   {
     "id": "E1-letter",

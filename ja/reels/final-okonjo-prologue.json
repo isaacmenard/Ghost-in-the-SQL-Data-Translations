@@ -10,10 +10,10 @@
   {
     "id": "",
     "field": "subject",
-    "source": "THE KIT",
+    "source": "The kit",
     "text": "道具一式",
     "note": "reel final-okonjo-prologue · the line beside the chapter head · chapter: Standalone",
-    "rev": "1e9f23d68b25"
+    "rev": "ecb27977ae8e"
   },
   {
     "id": "table",
@@ -27,7 +27,7 @@
     "id": "table",
     "field": "more",
     "source": "… 33 more rows",
-    "text": "…他33行",
+    "text": "…残り33行",
     "note": "reel final-okonjo-prologue · what the crew_messages sample leaves out · chapter: Standalone",
     "rev": "e70385c7e73e"
   },
@@ -43,17 +43,17 @@
     "id": "O1-two",
     "field": "text",
     "source": "The evening before each robbery, K sent the crew exactly 2 messages: one about the kit and the other about the meeting.",
-    "text": "各強盗の前夜、Kは実行犯グループにきっかり2件のメッセージを送った。1件は道具、もう1件は合流場所だ。",
+    "text": "どの強盗でも、前日の夕方、Kは一味にきっかり2件のメッセージを送った。1件は道具、もう1件は合流場所だ。",
     "note": "reel final-okonjo-prologue, beat 1/6 · the line itself · speaker Detective Reyes",
     "rev": "8234a3c31a81"
   },
   {
     "id": "O1-two",
     "field": "subject",
-    "source": "THE KIT",
+    "source": "The kit",
     "text": "道具一式",
     "note": "reel final-okonjo-prologue, beat 1/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "1e9f23d68b25"
+    "rev": "ecb27977ae8e"
   },
   {
     "id": "O1-shop",
@@ -67,17 +67,17 @@
     "id": "O1-shop",
     "field": "text",
     "source": "There's one pin in the kit's square on their map. A Brikoko shop, at Ledru-Rollin metro.",
-    "text": "奴らの地図にある道具の区画にピンが1本ある。メトロのルドリュ・ロラン駅にあるBrikokoの店だ。",
+    "text": "奴らの地図では、道具のマスにピンが1本ある。地下鉄Ledru-Rollin駅のBrikokoの店だ。",
     "note": "reel final-okonjo-prologue, beat 2/6 · the line itself · speaker Detective Reyes",
     "rev": "2b69fe399497"
   },
   {
     "id": "O1-shop",
     "field": "subject",
-    "source": "THE SHOP",
+    "source": "The shop",
     "text": "店",
     "note": "reel final-okonjo-prologue, beat 2/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "2dfbc3eef4a6"
+    "rev": "5db831d18935"
   },
   {
     "id": "O1-sales",
@@ -90,18 +90,18 @@
   {
     "id": "O1-sales",
     "field": "text",
-    "source": "So I asked Brikoko again for its sales, with the loyalty cards. I also asked for the metro database.",
-    "text": "だからBrikokoにポイントカードの売上記録を再度出させた。メトロのデータベースもだ。",
+    "source": "So I asked Brikoko again for its sales, with the loyalty cards. I also asked for the metro table.",
+    "text": "だから、Brikokoにもう一度売上記録を出させた。ポイントカードの情報も付けてだ。地下鉄のテーブルも取り寄せた。",
     "note": "reel final-okonjo-prologue, beat 3/6 · the line itself · speaker Detective Reyes",
-    "rev": "ca642bb03ab1"
+    "rev": "d19948f1dbc5"
   },
   {
     "id": "O1-sales",
     "field": "subject",
-    "source": "THE SHOP",
+    "source": "The shop",
     "text": "店",
     "note": "reel final-okonjo-prologue, beat 3/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "2dfbc3eef4a6"
+    "rev": "5db831d18935"
   },
   {
     "id": "O1-okonjo",
@@ -115,17 +115,17 @@
     "id": "O1-okonjo",
     "field": "text",
     "source": "Each of K's plans was to rob or destroy a company that Okonjo Insurance protected.",
-    "text": "Kの手口は毎回、Okonjo Insuranceが補償していた業者を襲うか、破壊することだった。",
+    "text": "Kの計画はどれも、Okonjo Insuranceが補償していた業者を襲うか、潰すものだった。",
     "note": "reel final-okonjo-prologue, beat 4/6 · the line itself · speaker Detective Reyes",
     "rev": "c0702ba209a1"
   },
   {
     "id": "O1-okonjo",
     "field": "subject",
-    "source": "OKONJO",
-    "text": "デレ・オコンジョ",
+    "source": "Okonjo",
+    "text": "Okonjo",
     "note": "reel final-okonjo-prologue, beat 4/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "9a5ad87cad0c"
+    "rev": "ccc7344b2e4b"
   },
   {
     "id": "O1-claims",
@@ -139,17 +139,17 @@
     "id": "O1-claims",
     "field": "text",
     "source": "Here are some of them: the banks, the school, the greenhouses. Okonjo Insurance had to pay the claim on each one.",
-    "text": "それらの一部がこれだ：銀行、学校、温室。Okonjo Insuranceはそのどれに対しても保険金を支払わなければならなかった。",
+    "text": "その一部がこれだ。銀行、学校、温室。Okonjo Insuranceは、そのどれにも保険金を払う羽目になった。",
     "note": "reel final-okonjo-prologue, beat 5/6 · the line itself · speaker Detective Reyes",
     "rev": "1ddb38490411"
   },
   {
     "id": "O1-claims",
     "field": "subject",
-    "source": "OKONJO",
-    "text": "デレ・オコンジョ",
+    "source": "Okonjo",
+    "text": "Okonjo",
     "note": "reel final-okonjo-prologue, beat 5/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "9a5ad87cad0c"
+    "rev": "ccc7344b2e4b"
   },
   {
     "id": "O1-order",
@@ -170,9 +170,9 @@
   {
     "id": "O1-order",
     "field": "subject",
-    "source": "THE KIT",
+    "source": "The kit",
     "text": "道具一式",
     "note": "reel final-okonjo-prologue, beat 6/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "1e9f23d68b25"
+    "rev": "ecb27977ae8e"
   }
 ]

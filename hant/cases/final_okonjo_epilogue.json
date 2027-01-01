@@ -3,7 +3,7 @@
     "id": "",
     "field": "title",
     "source": "The Last Meeting",
-    "text": "最後一次會面",
+    "text": "最後一次碰面",
     "note": "dossier \"The Last Meeting\" · the dossier's own title",
     "rev": "ac204103d9d0"
   },
@@ -11,7 +11,7 @@
     "id": "",
     "field": "arcTitle",
     "source": "The Finale",
-    "text": "終局",
+    "text": "完結篇",
     "note": "dossier \"The Last Meeting\" · the dossier's own arcTitle",
     "rev": "b460ffb71d8b"
   },
@@ -43,7 +43,7 @@
     "id": "newsletter",
     "field": "headline",
     "source": "The Last Meeting",
-    "text": "最後一次會面",
+    "text": "最後一次碰面",
     "note": "dossier \"The Last Meeting\" · the gazette's headline",
     "rev": "ac204103d9d0"
   },

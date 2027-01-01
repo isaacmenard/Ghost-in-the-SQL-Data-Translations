@@ -10,10 +10,10 @@
   {
     "id": "",
     "field": "subject",
-    "source": "HOW IT WAS FOUND",
-    "text": "如何破案",
+    "source": "How it was found",
+    "text": "查明過程",
     "note": "reel school-epilogue · the line beside the chapter head · chapter: Chapter One",
-    "rev": "a7eec5c84683"
+    "rev": "2f422afa2340"
   },
   {
     "id": "table",
@@ -66,10 +66,10 @@
   {
     "id": "E1-call",
     "field": "subject",
-    "source": "HOW IT WAS FOUND",
-    "text": "如何破案",
+    "source": "How it was found",
+    "text": "查明過程",
     "note": "reel school-epilogue, beat 1/16 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "a7eec5c84683"
+    "rev": "2f422afa2340"
   },
   {
     "id": "E2-room",
@@ -90,10 +90,10 @@
   {
     "id": "E2-room",
     "field": "subject",
-    "source": "HOW IT WAS FOUND",
-    "text": "如何破案",
+    "source": "How it was found",
+    "text": "查明過程",
     "note": "reel school-epilogue, beat 2/16 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "a7eec5c84683"
+    "rev": "2f422afa2340"
   },
   {
     "id": "E3-pell",
@@ -107,17 +107,17 @@
     "id": "E3-pell",
     "field": "text",
     "source": "The last one who entered the `Lodge` before the call was Victor Pell, the caretaker. He entered at 20:44.",
-    "text": "在該通電話之前最後進入`Lodge`的人是工友Victor Pell。他在20:44進入。",
+    "text": "那通電話之前，最後進工友室`Lodge`的人是工友Victor Pell。他在20:44進去。",
     "note": "reel school-epilogue, beat 3/16 · the line itself · speaker Detective Reyes",
     "rev": "7b666968e49b"
   },
   {
     "id": "E3-pell",
     "field": "subject",
-    "source": "HOW IT WAS FOUND",
-    "text": "如何破案",
+    "source": "How it was found",
+    "text": "查明過程",
     "note": "reel school-epilogue, beat 3/16 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "a7eec5c84683"
+    "rev": "2f422afa2340"
   },
   {
     "id": "E3-abasi",
@@ -131,17 +131,17 @@
     "id": "E3-abasi",
     "field": "text",
     "source": "Ruth Abasi went into the `Lodge` at 21:05. After the call.",
-    "text": "Ruth Abasi在21:05進了`Lodge`。在那通電話之後。",
+    "text": "Ruth Abasi在21:05進了工友室`Lodge`。在那通電話之後。",
     "note": "reel school-epilogue, beat 4/16 · the line itself · speaker Detective Reyes",
     "rev": "60cbedc44628"
   },
   {
     "id": "E3-abasi",
     "field": "subject",
-    "source": "HOW IT WAS FOUND",
-    "text": "如何破案",
+    "source": "How it was found",
+    "text": "查明過程",
     "note": "reel school-epilogue, beat 4/16 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "a7eec5c84683"
+    "rev": "2f422afa2340"
   },
   {
     "id": "E3-said",
@@ -155,17 +155,17 @@
     "id": "E3-said",
     "field": "text",
     "source": "Then you found Victor Pell, but when we asked him, he said it wasn't him. He only made his usual round: the `Gym`, then the `Science Wing`.",
-    "text": "接著你找到了Victor Pell，但當我們問他時，他說不是他。他只進行了他平時的巡邏：體育館`Gym`，然後是理科大樓`Science Wing`。",
+    "text": "接著你找到了Victor Pell，但我們問他時，他說不是他。他只是照平常巡了一圈：體育館`Gym`，然後是理科大樓`Science Wing`。",
     "note": "reel school-epilogue, beat 5/16 · the line itself · speaker Detective Reyes",
     "rev": "11eae525e831"
   },
   {
     "id": "E3-said",
     "field": "subject",
-    "source": "HOW IT WAS FOUND",
-    "text": "如何破案",
+    "source": "How it was found",
+    "text": "查明過程",
     "note": "reel school-epilogue, beat 5/16 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "a7eec5c84683"
+    "rev": "2f422afa2340"
   },
   {
     "id": "E3-boiler",
@@ -179,17 +179,17 @@
     "id": "E3-boiler",
     "field": "text",
     "source": "But he lied. You managed to find that he went into the `Boiler Room` at 20:35. That's exactly where the white spirit is kept.",
-    "text": "但他撒謊。你查出他在20:35進了鍋爐室`Boiler Room`。松香水正好就放在那裡。",
+    "text": "但他說謊了。你查出他在20:35進了鍋爐室`Boiler Room`。松香水正好就放在那裡。",
     "note": "reel school-epilogue, beat 6/16 · the line itself · speaker Detective Reyes",
     "rev": "ee6b41b11b4a"
   },
   {
     "id": "E3-boiler",
     "field": "subject",
-    "source": "HOW IT WAS FOUND",
-    "text": "如何破案",
+    "source": "How it was found",
+    "text": "查明過程",
     "note": "reel school-epilogue, beat 6/16 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "a7eec5c84683"
+    "rev": "2f422afa2340"
   },
   {
     "id": "E4-confessed",
@@ -203,17 +203,17 @@
     "id": "E4-confessed",
     "field": "text",
     "source": "And after that proof, Victor Pell confessed. A man paid him in cash to burn the science wing.",
-    "text": "拿出證據後，Victor Pell招了。有人塞現金給他，要他燒了理科大樓`Science Wing`。",
+    "text": "拿出證據後，Victor Pell招了。有個男人給了他現金，要他燒掉理科大樓`Science Wing`。",
     "note": "reel school-epilogue, beat 7/16 · the line itself · speaker Detective Reyes",
     "rev": "fa82fb009e1f"
   },
   {
     "id": "E4-confessed",
     "field": "subject",
-    "source": "WHAT HE SAID",
+    "source": "What he said",
     "text": "他說了什麼",
     "note": "reel school-epilogue, beat 7/16 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "199d9af22e6c"
+    "rev": "a5f18b497e3c"
   },
   {
     "id": "E4-envelope",
@@ -227,17 +227,17 @@
     "id": "E4-envelope",
     "field": "text",
     "source": "He said: \"A man came to the lodge on Monday morning and he left an envelope of cash with a message.\"",
-    "text": "他說：「星期一早上有一名男子來到工友室，而且他留下了一個裝有現金和一張字條的信封。」",
+    "text": "他說：「星期一早上有個男人來到工友室，留下一個信封，裡面有現金和一張字條。」",
     "note": "reel school-epilogue, beat 8/16 · the line itself · speaker Detective Reyes",
     "rev": "69e163ddebbe"
   },
   {
     "id": "E4-envelope",
     "field": "subject",
-    "source": "WHAT HE SAID",
+    "source": "What he said",
     "text": "他說了什麼",
     "note": "reel school-epilogue, beat 8/16 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "199d9af22e6c"
+    "rev": "a5f18b497e3c"
   },
   {
     "id": "E4-photos",
@@ -258,10 +258,10 @@
   {
     "id": "E4-photos",
     "field": "subject",
-    "source": "WHAT HE SAID",
+    "source": "What he said",
     "text": "他說了什麼",
     "note": "reel school-epilogue, beat 9/16 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "199d9af22e6c"
+    "rev": "a5f18b497e3c"
   },
   {
     "id": "E4-job",
@@ -275,17 +275,17 @@
     "id": "E4-job",
     "field": "text",
     "source": "\"Burn the science wing at night, wait for it to be empty. I want nobody to get hurt, just destruction. That was what he wrote.\"",
-    "text": "「夜間燒毀理科大樓，等裡面空無一人。我要沒有人受傷，只要破壞。這就是他寫的內容。」",
+    "text": "「夜裡燒掉理科大樓，等裡面沒有人。我不要有人受傷，燒掉就好。他就是這樣寫的。」",
     "note": "reel school-epilogue, beat 10/16 · the line itself · speaker Detective Reyes",
     "rev": "4c350ff1635b"
   },
   {
     "id": "E4-job",
     "field": "subject",
-    "source": "WHAT HE SAID",
+    "source": "What he said",
     "text": "他說了什麼",
     "note": "reel school-epilogue, beat 10/16 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "199d9af22e6c"
+    "rev": "a5f18b497e3c"
   },
   {
     "id": "E4-spirit",
@@ -306,10 +306,10 @@
   {
     "id": "E4-spirit",
     "field": "subject",
-    "source": "WHAT HE SAID",
+    "source": "What he said",
     "text": "他說了什麼",
     "note": "reel school-epilogue, beat 11/16 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "199d9af22e6c"
+    "rev": "a5f18b497e3c"
   },
   {
     "id": "E4-call",
@@ -323,17 +323,17 @@
     "id": "E4-call",
     "field": "text",
     "source": "\"But I realised that if I called the emergency services before anyone saw the fire, the damage would be limited, so I called first. That wasn't part of the deal. Please don't let anyone know that. I want to protect my family.\"",
-    "text": "「但我意識到，如果我在任何人看到火災前撥打緊急服務，損失將會有限，所以我先打了電話。那不是交易的一部分。別讓任何人知道那件事。我想保護我的家人。」",
+    "text": "「可是我想到，要是在有人看到火之前就打電話報案，損失就不會那麼大，所以我先打了電話。這不在約定裡。拜託，別讓任何人知道這件事。我想保護我的家人。」",
     "note": "reel school-epilogue, beat 12/16 · the line itself · speaker Detective Reyes",
     "rev": "b45c59a08342"
   },
   {
     "id": "E4-call",
     "field": "subject",
-    "source": "WHAT HE SAID",
+    "source": "What he said",
     "text": "他說了什麼",
     "note": "reel school-epilogue, beat 12/16 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "199d9af22e6c"
+    "rev": "a5f18b497e3c"
   },
   {
     "id": "E4-why",
@@ -347,17 +347,17 @@
     "id": "E4-why",
     "field": "text",
     "source": "\"I promise, I didn't want to kill anyone.\"",
-    "text": "「我保證，我不想殺死任何人。」",
+    "text": "「我保證，我沒想過要害死人。」",
     "note": "reel school-epilogue, beat 13/16 · the line itself · speaker Detective Reyes",
     "rev": "a5324c3f0002"
   },
   {
     "id": "E4-why",
     "field": "subject",
-    "source": "WHAT HE SAID",
+    "source": "What he said",
     "text": "他說了什麼",
     "note": "reel school-epilogue, beat 13/16 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "199d9af22e6c"
+    "rev": "a5f18b497e3c"
   },
   {
     "id": "E5-insurer",
@@ -371,17 +371,17 @@
     "id": "E5-insurer",
     "field": "text",
     "source": "He doesn't know the name of the man who sent the letter, but it was signed 'Okonjo'.",
-    "text": "他不知道寄信男子的名字，但上面署名為「Okonjo」。",
+    "text": "他不知道寫信的人叫什麼名字，但信上署名「Okonjo」。",
     "note": "reel school-epilogue, beat 14/16 · the line itself · speaker Detective Reyes",
     "rev": "d429b4bcbe40"
   },
   {
     "id": "E5-insurer",
     "field": "subject",
-    "source": "WHAT HE SAID",
+    "source": "What he said",
     "text": "他說了什麼",
     "note": "reel school-epilogue, beat 14/16 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "199d9af22e6c"
+    "rev": "a5f18b497e3c"
   },
   {
     "id": "E6-okonjo",
@@ -402,10 +402,10 @@
   {
     "id": "E6-okonjo",
     "field": "subject",
-    "source": "WHAT HE SAID",
+    "source": "What he said",
     "text": "他說了什麼",
     "note": "reel school-epilogue, beat 15/16 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "199d9af22e6c"
+    "rev": "a5f18b497e3c"
   },
   {
     "id": "E7-name",
@@ -419,16 +419,16 @@
     "id": "E7-name",
     "field": "text",
     "source": "I know that name...",
-    "text": "我知道這個名字…",
+    "text": "我知道這個名字。",
     "note": "reel school-epilogue, beat 16/16 · the line itself · speaker Detective Reyes",
     "rev": "5532b599e9ec"
   },
   {
     "id": "E7-name",
     "field": "subject",
-    "source": "WHAT HE SAID",
+    "source": "What he said",
     "text": "他說了什麼",
     "note": "reel school-epilogue, beat 16/16 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "199d9af22e6c"
+    "rev": "a5f18b497e3c"
   }
 ]

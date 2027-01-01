@@ -59,7 +59,7 @@
     "id": "C5-zoom",
     "field": "coach",
     "source": "To zoom in and out, hold `Ctrl` and scroll. On a trackpad, pinch.",
-    "text": "Per ingrandire e rimpicciolire, tieni premuto `Ctrl` e scorri. Sul trackpad, pizzica.",
+    "text": "Per ingrandire e rimpicciolire, tieni premuto `Ctrl` e scorri. Sul trackpad, allarga o avvicina due dita.",
     "note": "lesson board-tour, beat 5/11 · difficulty 2 · goal: Zoom in and out.",
     "rev": "bbcfba0c75dd"
   },

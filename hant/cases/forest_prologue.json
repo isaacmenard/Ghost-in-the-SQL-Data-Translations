@@ -11,7 +11,7 @@
     "id": "",
     "field": "arcTitle",
     "source": "Fontainebleau Forest on Fire Before Christmas",
-    "text": "聖誕節前楓丹白露森林大火",
+    "text": "聖誕節前Fontainebleau森林大火",
     "note": "dossier \"Fire After Fire\" · the dossier's own arcTitle",
     "rev": "56d2cc4364a8"
   },
@@ -27,7 +27,7 @@
     "id": "",
     "field": "pitchMarkdown",
     "source": "Before the tables: the burnt forest, the plan of the forest and its cameras.\n\n1 minute, no typing. Reyes shows the burn, the plan and the car parks.",
-    "text": "看資料表之前：燒毀的森林、森林地圖與監視器。\n\n1分鐘，不必打字。雷耶斯展示起火區域、地圖與停車場。",
+    "text": "看資料表之前：燒毀的森林、森林地圖與攝影機。\n\n1分鐘，不用打字。雷耶斯展示燒毀的區域、地圖與停車場。",
     "note": "dossier \"Fire After Fire\" · the dossier's own pitchMarkdown",
     "rev": "4b236700f89e"
   },
@@ -51,7 +51,7 @@
     "id": "newsletter",
     "field": "subheadline",
     "source": "Fontainebleau",
-    "text": "楓丹白露",
+    "text": "Fontainebleau",
     "note": "dossier \"Fire After Fire\" · the gazette's subheadline",
     "rev": "f26d0e90a3bd"
   },

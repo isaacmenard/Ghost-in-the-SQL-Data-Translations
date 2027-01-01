@@ -11,7 +11,7 @@
     "id": "",
     "field": "arcTitle",
     "source": "The Finale",
-    "text": "終局",
+    "text": "完結篇",
     "note": "dossier \"La Sante\" · the dossier's own arcTitle",
     "rev": "b460ffb71d8b"
   },
@@ -27,7 +27,7 @@
     "id": "",
     "field": "pitchMarkdown",
     "source": "Before the tables: the 3 men in \"La Sante\" prison, and their telephone.\n\n1 minute, no typing. Reyes shows what the 3 men who robbed the banks write from prison.",
-    "text": "看資料表之前：「La Sante」監獄裡的3名男子及其電話。\n\n1分鐘，不必打字。雷耶斯展示搶銀行的3名男子從獄中寫的內容。",
+    "text": "看資料表之前：「La Sante」監獄裡的3名男子，還有他們的手機。\n\n1分鐘，不用打字。雷耶斯展示搶銀行的3名男子從獄中寫的內容。",
     "note": "dossier \"La Sante\" · the dossier's own pitchMarkdown",
     "rev": "8dcc14388056"
   },

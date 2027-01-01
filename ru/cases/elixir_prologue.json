@@ -27,7 +27,7 @@
     "id": "",
     "field": "pitchMarkdown",
     "source": "Before the flower table: a fire, a bottle, and 3 flowers nobody can name.\n\n1 minute, no typing. Reyes shows what the fire left.",
-    "text": "До таблицы цветов: пожар, флакон и 3 цветка, которые никто не может назвать.\n\n1 минута, без ввода. Reyes показывает, что оставил пожар.",
+    "text": "До таблицы цветов: пожар, флакон и 3 цветка, которые никто не может назвать.\n\n1 минута, вводить ничего не нужно. Рейес показывает, что оставил пожар.",
     "note": "dossier \"The Last Bottle\" · the dossier's own pitchMarkdown",
     "rev": "1134dfa580db"
   },
@@ -35,7 +35,7 @@
     "id": "newsletter",
     "field": "date",
     "source": "NOVEMBER 23, 2026",
-    "text": "23 НОЯБРЯ 2026",
+    "text": "23 НОЯБРЯ 2026 ГОДА",
     "note": "dossier \"The Last Bottle\" · the gazette's date",
     "rev": "940382e7453a"
   },

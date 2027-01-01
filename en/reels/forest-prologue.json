@@ -9,9 +9,9 @@
   {
     "id": "",
     "field": "subject",
-    "text": "FONTAINEBLEAU",
+    "text": "Fontainebleau",
     "note": "reel forest-prologue · the line beside the chapter head · chapter: Standalone",
-    "rev": "e89f9f6e6709"
+    "rev": "f26d0e90a3bd"
   },
   {
     "id": "table",
@@ -58,9 +58,9 @@
   {
     "id": "F1-burn",
     "field": "subject",
-    "text": "FONTAINEBLEAU",
+    "text": "Fontainebleau",
     "note": "reel forest-prologue, beat 1/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "e89f9f6e6709"
+    "rev": "f26d0e90a3bd"
   },
   {
     "id": "F1-series",
@@ -79,9 +79,9 @@
   {
     "id": "F1-series",
     "field": "subject",
-    "text": "FONTAINEBLEAU",
+    "text": "Fontainebleau",
     "note": "reel forest-prologue, beat 2/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "e89f9f6e6709"
+    "rev": "f26d0e90a3bd"
   },
   {
     "id": "F1-cells",
@@ -100,9 +100,9 @@
   {
     "id": "F1-cells",
     "field": "subject",
-    "text": "FONTAINEBLEAU",
+    "text": "Fontainebleau",
     "note": "reel forest-prologue, beat 3/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "e89f9f6e6709"
+    "rev": "f26d0e90a3bd"
   },
   {
     "id": "F1-plates",
@@ -121,9 +121,9 @@
   {
     "id": "F1-plates",
     "field": "subject",
-    "text": "THE CAR PARKS",
+    "text": "The car parks",
     "note": "reel forest-prologue, beat 4/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "971af6aa8a3b"
+    "rev": "3954f3d85872"
   },
   {
     "id": "F1-end",
@@ -142,8 +142,8 @@
   {
     "id": "F1-end",
     "field": "subject",
-    "text": "THE CAR PARKS",
+    "text": "The car parks",
     "note": "reel forest-prologue, beat 5/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "971af6aa8a3b"
+    "rev": "3954f3d85872"
   }
 ]

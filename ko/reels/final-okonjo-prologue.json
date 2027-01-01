@@ -10,10 +10,10 @@
   {
     "id": "",
     "field": "subject",
-    "source": "THE KIT",
+    "source": "The kit",
     "text": "장비",
     "note": "reel final-okonjo-prologue · the line beside the chapter head · chapter: Standalone",
-    "rev": "1e9f23d68b25"
+    "rev": "ecb27977ae8e"
   },
   {
     "id": "table",
@@ -27,7 +27,7 @@
     "id": "table",
     "field": "more",
     "source": "… 33 more rows",
-    "text": "… 외 33행",
+    "text": "… 33행 더 있음",
     "note": "reel final-okonjo-prologue · what the crew_messages sample leaves out · chapter: Standalone",
     "rev": "e70385c7e73e"
   },
@@ -50,10 +50,10 @@
   {
     "id": "O1-two",
     "field": "subject",
-    "source": "THE KIT",
+    "source": "The kit",
     "text": "장비",
     "note": "reel final-okonjo-prologue, beat 1/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "1e9f23d68b25"
+    "rev": "ecb27977ae8e"
   },
   {
     "id": "O1-shop",
@@ -67,17 +67,17 @@
     "id": "O1-shop",
     "field": "text",
     "source": "There's one pin in the kit's square on their map. A Brikoko shop, at Ledru-Rollin metro.",
-    "text": "놈들의 지도에서 장비 구역에 핀이 하나 꽂혀 있다. Ledru-Rollin 지하철역 Brikoko 매장이다.",
+    "text": "놈들의 지도에서 장비 칸에 핀이 하나 꽂혀 있다. Ledru-Rollin 지하철역 Brikoko 가게다.",
     "note": "reel final-okonjo-prologue, beat 2/6 · the line itself · speaker Detective Reyes",
     "rev": "2b69fe399497"
   },
   {
     "id": "O1-shop",
     "field": "subject",
-    "source": "THE SHOP",
+    "source": "The shop",
     "text": "가게",
     "note": "reel final-okonjo-prologue, beat 2/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "2dfbc3eef4a6"
+    "rev": "5db831d18935"
   },
   {
     "id": "O1-sales",
@@ -90,18 +90,18 @@
   {
     "id": "O1-sales",
     "field": "text",
-    "source": "So I asked Brikoko again for its sales, with the loyalty cards. I also asked for the metro database.",
-    "text": "그래서 나는 포인트 카드와 함께, Brikoko에 매출을 다시 요청했다. 나는 지하철 데이터베이스도 요청했다.",
+    "source": "So I asked Brikoko again for its sales, with the loyalty cards. I also asked for the metro table.",
+    "text": "그래서 Brikoko에 판매 기록과 회원 카드 목록을 다시 요청했다. 지하철 테이블도 요청했다.",
     "note": "reel final-okonjo-prologue, beat 3/6 · the line itself · speaker Detective Reyes",
-    "rev": "ca642bb03ab1"
+    "rev": "d19948f1dbc5"
   },
   {
     "id": "O1-sales",
     "field": "subject",
-    "source": "THE SHOP",
+    "source": "The shop",
     "text": "가게",
     "note": "reel final-okonjo-prologue, beat 3/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "2dfbc3eef4a6"
+    "rev": "5db831d18935"
   },
   {
     "id": "O1-okonjo",
@@ -122,10 +122,10 @@
   {
     "id": "O1-okonjo",
     "field": "subject",
-    "source": "OKONJO",
-    "text": "OKONJO",
+    "source": "Okonjo",
+    "text": "Okonjo",
     "note": "reel final-okonjo-prologue, beat 4/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "9a5ad87cad0c"
+    "rev": "ccc7344b2e4b"
   },
   {
     "id": "O1-claims",
@@ -139,17 +139,17 @@
     "id": "O1-claims",
     "field": "text",
     "source": "Here are some of them: the banks, the school, the greenhouses. Okonjo Insurance had to pay the claim on each one.",
-    "text": "그것들 중 일부가 여기 있다: 은행들, 학교, 온실들. Okonjo Insurance는 각각에 대해 보험금을 지급해야 했다.",
+    "text": "몇 가지만 대면 은행, 학교, 온실이다. 전부 Okonjo Insurance가 보험금을 물어 줬다.",
     "note": "reel final-okonjo-prologue, beat 5/6 · the line itself · speaker Detective Reyes",
     "rev": "1ddb38490411"
   },
   {
     "id": "O1-claims",
     "field": "subject",
-    "source": "OKONJO",
-    "text": "OKONJO",
+    "source": "Okonjo",
+    "text": "Okonjo",
     "note": "reel final-okonjo-prologue, beat 5/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "9a5ad87cad0c"
+    "rev": "ccc7344b2e4b"
   },
   {
     "id": "O1-order",
@@ -170,9 +170,9 @@
   {
     "id": "O1-order",
     "field": "subject",
-    "source": "THE KIT",
+    "source": "The kit",
     "text": "장비",
     "note": "reel final-okonjo-prologue, beat 6/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "1e9f23d68b25"
+    "rev": "ecb27977ae8e"
   }
 ]

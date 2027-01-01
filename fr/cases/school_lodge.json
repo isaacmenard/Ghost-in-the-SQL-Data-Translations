@@ -11,7 +11,7 @@
     "id": "",
     "field": "pitchMarkdown",
     "source": "The call on `LINE 4417` at 20:58 was made from the `Lodge`, the caretaker's room. The school keeps a record of every badge read at every door.\n\nSomebody called from the `Lodge` telephone at 20:58. That was 14 minutes before the first witness saw the fire.\n\nThe school sent its badge record: every door, up to the night of the fire.",
-    "text": "L’appel sur `LINE 4417` à 20:58 a été passé depuis la loge du gardien (`Lodge`). Le collège garde un relevé de chaque badge lu à chaque porte.\n\nQuelqu’un a appelé depuis le téléphone de la `Lodge` à 20:58. C’était 14 minutes avant que le premier témoin ne voie le feu.\n\nLe collège a transmis son relevé des badges : chaque porte, jusqu’au soir de l’incendie.",
+    "text": "L’appel sur `LINE 4417` à 20:58 a été passé depuis la loge du gardien (`Lodge`). Le collège garde un relevé de chaque badge lu à chaque porte.\n\nQuelqu’un a appelé depuis le téléphone de la loge (`Lodge`) à 20:58. C’était 14 minutes avant le premier témoin de l’incendie.\n\nLe collège a transmis son relevé des badges : chaque porte, jusqu’au soir de l’incendie.",
     "note": "dossier \"ORDER BY\" · the dossier's own pitchMarkdown",
     "rev": "32ae80f274af"
   },
@@ -179,7 +179,7 @@
     "id": "steps[the-statement]",
     "field": "title",
     "source": "His *Statement*",
-    "text": "Sa *déclaration*",
+    "text": "Sa *déposition*",
     "note": "dossier \"ORDER BY\" · checkpoint 3/3 \"His *Statement*\" — title",
     "rev": "b86c35d6082c"
   },
@@ -187,7 +187,7 @@
     "id": "steps[the-statement]",
     "field": "instructions",
     "source": "We have a suspect. Firefighters said that the fire was started with some kind of white spirit, and the head teacher said that they keep it in the `Boiler Room`. When we asked Victor Pell where he was before the fire, he said he only went to the `Gym`, then the `Science Wing`.",
-    "text": "On a un suspect. Selon les pompiers, le feu a été allumé avec du white-spirit, et le principal dit qu’on le range dans la chaufferie (`Boiler Room`). On a demandé à Victor Pell où il était avant l’incendie. Il a dit qu’il est seulement allé au gymnase (`Gym`), puis à l’aile des sciences (`Science Wing`).",
+    "text": "On a un suspect. Selon les pompiers, le feu a été allumé avec du white-spirit, et le principal dit qu’on le range dans la chaufferie (`Boiler Room`). On a demandé à Victor Pell où il était avant l’incendie. Il a dit qu’il était seulement allé au gymnase (`Gym`), puis à l’aile des sciences (`Science Wing`).",
     "note": "dossier \"ORDER BY\" · checkpoint 3/3 \"His *Statement*\" — instructions",
     "rev": "23a8e3714ce2"
   },
@@ -210,10 +210,10 @@
   {
     "id": "steps[the-statement]",
     "field": "afterText",
-    "source": "He said the `Gym` and the `Science Wing`, but he went to the `Boiler Room` at 20:35. We were right, he lied. Let's bring him back to the station. Good job!",
-    "text": "Il a parlé du gymnase (`Gym`) et de l’aile des sciences (`Science Wing`). Mais il est allé à la chaufferie (`Boiler Room`) à 20:35. On avait raison, il a menti. Ramenons-le au commissariat. Bien joué !",
+    "source": "He said the `Gym` and the `Science Wing`, but he went to the `Boiler Room` at 20:35. We were right, he lied. Let's bring him back to the station.",
+    "text": "Il a parlé du gymnase (`Gym`) et de l’aile des sciences (`Science Wing`). Mais il est allé à la chaufferie (`Boiler Room`) à 20:35. On avait raison, il a menti. Ramenons-le au commissariat.",
     "note": "dossier \"ORDER BY\" · checkpoint 3/3 \"His *Statement*\" — afterText",
-    "rev": "ad0fc8335802"
+    "rev": "5156be490fca"
   },
   {
     "id": "steps[the-statement]",
@@ -226,33 +226,33 @@
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "Flames at 21:12 → `dispatch_log` → 20:58, `LINE 4417`.",
-    "text": "Flammes à 21:12 → `dispatch_log` → 20:58, `LINE 4417`.",
+    "source": "The witness reported the flames at 21:12. In `dispatch_log`, 1 call about this fire came earlier: at 20:58, from `LINE 4417`.",
+    "text": "Le témoin a signalé les flammes à 21:12. Dans `dispatch_log`, 1 appel pour cet incendie est arrivé avant : à 20:58, depuis `LINE 4417`.",
     "note": "dossier \"ORDER BY\" · the cleared sheet's chain, step 1/4 — text",
-    "rev": "ccece4311896"
+    "rev": "17a222c08a6c"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "20:58 is between 18:00 and 22:00 → `line_register` → then `LINE 4417` is in the `Lodge`.",
-    "text": "20:58 est entre 18:00 et 22:00 → `line_register` → `LINE 4417` est alors dans la loge (`Lodge`).",
+    "source": "20:58 is between 18:00 and 22:00. In `line_register`, `LINE 4417` is in the `Lodge` at those hours.",
+    "text": "20:58 est entre 18:00 et 22:00. Dans `line_register`, `LINE 4417` est dans la loge (`Lodge`) à ces heures-là.",
     "note": "dossier \"ORDER BY\" · the cleared sheet's chain, step 2/4 — text",
-    "rev": "9aff61b4b51e"
+    "rev": "59d42e12c4bb"
   },
   {
     "id": "explanation[step-3]",
     "field": "text",
-    "source": "The last swipe at the `Lodge` door before 20:58 → `keycard_log` → Victor Pell, 20:44.",
-    "text": "Le dernier passage de badge à la porte de la `Lodge` avant 20:58 → `keycard_log` → Victor Pell, 20:44.",
+    "source": "In `keycard_log`, the last swipe at the `Lodge` door before 20:58 is Victor Pell's, at 20:44.",
+    "text": "Dans `keycard_log`, le dernier passage de badge à la porte de la loge (`Lodge`) avant 20:58 est celui de Victor Pell, à 20:44.",
     "note": "dossier \"ORDER BY\" · the cleared sheet's chain, step 3/4 — text",
-    "rev": "79b0e6af473f"
+    "rev": "9065d4236a50"
   },
   {
     "id": "explanation[step-4]",
     "field": "text",
-    "source": "Victor Pell lied: he went to the `Boiler Room`, where the white spirit is kept → `keycard_log` → Victor Pell, `Boiler Room`, 20:35.",
-    "text": "Victor Pell a menti : il est allé à la chaufferie (`Boiler Room`), où est rangé le white-spirit → `keycard_log` → Victor Pell, `Boiler Room`, 20:35.",
+    "source": "Victor Pell lied. The white spirit is kept in the `Boiler Room`. In `keycard_log`, he went in there at 20:35.",
+    "text": "Victor Pell a menti. Le white-spirit est rangé dans la chaufferie (`Boiler Room`). Dans `keycard_log`, il y est entré à 20:35.",
     "note": "dossier \"ORDER BY\" · the cleared sheet's chain, step 4/4 — text",
-    "rev": "15d061871080"
+    "rev": "283359dc187b"
   }
 ]

@@ -11,7 +11,7 @@
     "id": "",
     "field": "pitchMarkdown",
     "source": "The call on `LINE 4417` at 20:58 was made from the `Lodge`, the caretaker's room. The school keeps a record of every badge read at every door.\n\nSomebody called from the `Lodge` telephone at 20:58. That was 14 minutes before the first witness saw the fire.\n\nThe school sent its badge record: every door, up to the night of the fire.",
-    "text": "La chiamata sulla `LINE 4417` alle 20:58 è partita dalla guardiola del custode (`Lodge`). La scuola tiene un registro di ogni passaggio di badge a ogni porta.\n\nQualcuno ha chiamato dal telefono della guardiola (`Lodge`) alle 20:58. Questo avveniva 14 minuti prima che il primo testimone vedesse il fuoco.\n\nLa scuola ha trasmesso il registro dei badge: ogni porta, fino alla notte dell’incendio.",
+    "text": "La chiamata sulla `LINE 4417` alle 20:58 è partita dalla guardiola (`Lodge`) del custode. La scuola tiene un registro di ogni passaggio di badge a ogni porta.\n\nQualcuno ha chiamato dal telefono della guardiola (`Lodge`) alle 20:58. Erano 14 minuti prima che il primo testimone vedesse il fuoco.\n\nLa scuola ha trasmesso il registro dei badge: ogni porta, fino alla notte dell’incendio.",
     "note": "dossier \"ORDER BY\" · the dossier's own pitchMarkdown",
     "rev": "32ae80f274af"
   },
@@ -43,7 +43,7 @@
     "id": "newsletter",
     "field": "author",
     "source": "Chief Forensics Reporter",
-    "text": "Capocronista della scientifica",
+    "text": "Capo della cronaca nera",
     "note": "dossier \"ORDER BY\" · the gazette's author",
     "rev": "a499e29ad81a"
   },
@@ -67,7 +67,7 @@
     "id": "newsletter",
     "field": "editorialArticle",
     "source": "The first call about the school fire came from the caretaker's lodge. No witness had seen the fire yet. In the evening, that line is the lodge telephone, not the `Main Office` one.\n\nThe school keeps a record of every badge read at every door. Detectives are checking every badge read on the evening of the 14th.",
-    "text": "La prima chiamata sull’incendio della scuola proveniva dalla guardiola (`Lodge`) del custode. Nessun testimone aveva ancora visto il fuoco. La sera quella linea è il telefono della guardiola, non quello della segreteria (`Main Office`).\n\nLa scuola tiene un registro di ogni badge a ogni porta. Gli investigatori esaminano ogni passaggio di badge registrato la sera del 14.",
+    "text": "La prima chiamata sull’incendio della scuola proveniva dalla guardiola (`Lodge`) del custode. Nessun testimone aveva ancora visto il fuoco. La sera quella linea è il telefono della guardiola, non quello della segreteria (`Main Office`).\n\nLa scuola tiene un registro di ogni passaggio di badge a ogni porta. Gli investigatori esaminano ogni passaggio di badge registrato la sera del 14.",
     "note": "dossier \"ORDER BY\" · the gazette's editorialArticle",
     "rev": "ab246ab2972a"
   },
@@ -210,10 +210,10 @@
   {
     "id": "steps[the-statement]",
     "field": "afterText",
-    "source": "He said the `Gym` and the `Science Wing`, but he went to the `Boiler Room` at 20:35. We were right, he lied. Let's bring him back to the station. Good job!",
-    "text": "Ha detto la palestra (`Gym`) e l’ala scientifica (`Science Wing`), ma alle 20:35 è entrato nel locale caldaia (`Boiler Room`). Avevamo ragione: ha mentito. Riportiamolo in commissariato. Bel lavoro!",
+    "source": "He said the `Gym` and the `Science Wing`, but he went to the `Boiler Room` at 20:35. We were right, he lied. Let's bring him back to the station.",
+    "text": "Ha detto la palestra (`Gym`) e l’ala scientifica (`Science Wing`), ma alle 20:35 è entrato nel locale caldaia (`Boiler Room`). Avevamo ragione: ha mentito. Riportiamolo in commissariato.",
     "note": "dossier \"ORDER BY\" · checkpoint 3/3 \"His *Statement*\" — afterText",
-    "rev": "ad0fc8335802"
+    "rev": "5156be490fca"
   },
   {
     "id": "steps[the-statement]",
@@ -226,33 +226,33 @@
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "Flames at 21:12 → `dispatch_log` → 20:58, `LINE 4417`.",
-    "text": "Fiamme alle 21:12 → `dispatch_log` → 20:58, `LINE 4417`.",
+    "source": "The witness reported the flames at 21:12. In `dispatch_log`, 1 call about this fire came earlier: at 20:58, from `LINE 4417`.",
+    "text": "Il testimone ha segnalato le fiamme alle 21:12. In `dispatch_log`, 1 chiamata per questo incendio è arrivata prima: alle 20:58, da `LINE 4417`.",
     "note": "dossier \"ORDER BY\" · the cleared sheet's chain, step 1/4 — text",
-    "rev": "ccece4311896"
+    "rev": "17a222c08a6c"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "20:58 is between 18:00 and 22:00 → `line_register` → then `LINE 4417` is in the `Lodge`.",
-    "text": "Le 20:58 sono tra le 18:00 e le 22:00 → `line_register` → quindi `LINE 4417` è nella guardiola (`Lodge`).",
+    "source": "20:58 is between 18:00 and 22:00. In `line_register`, `LINE 4417` is in the `Lodge` at those hours.",
+    "text": "Le 20:58 sono tra le 18:00 e le 22:00. In `line_register`, a quell’ora `LINE 4417` è nella guardiola (`Lodge`).",
     "note": "dossier \"ORDER BY\" · the cleared sheet's chain, step 2/4 — text",
-    "rev": "9aff61b4b51e"
+    "rev": "59d42e12c4bb"
   },
   {
     "id": "explanation[step-3]",
     "field": "text",
-    "source": "The last swipe at the `Lodge` door before 20:58 → `keycard_log` → Victor Pell, 20:44.",
-    "text": "L’ultimo passaggio di badge alla porta della `Lodge` prima delle 20:58 → `keycard_log` → Victor Pell, 20:44.",
+    "source": "In `keycard_log`, the last swipe at the `Lodge` door before 20:58 is Victor Pell's, at 20:44.",
+    "text": "In `keycard_log`, l’ultimo passaggio di badge alla porta della guardiola (`Lodge`) prima delle 20:58 è di Victor Pell, alle 20:44.",
     "note": "dossier \"ORDER BY\" · the cleared sheet's chain, step 3/4 — text",
-    "rev": "79b0e6af473f"
+    "rev": "9065d4236a50"
   },
   {
     "id": "explanation[step-4]",
     "field": "text",
-    "source": "Victor Pell lied: he went to the `Boiler Room`, where the white spirit is kept → `keycard_log` → Victor Pell, `Boiler Room`, 20:35.",
-    "text": "Victor Pell ha mentito: è andato nel locale caldaia (`Boiler Room`), dove si tiene l’acquaragia → `keycard_log` → Victor Pell, `Boiler Room`, 20:35.",
+    "source": "Victor Pell lied. The white spirit is kept in the `Boiler Room`. In `keycard_log`, he went in there at 20:35.",
+    "text": "Victor Pell ha mentito. L’acquaragia si tiene nel locale caldaia (`Boiler Room`). In `keycard_log`, ci è entrato alle 20:35.",
     "note": "dossier \"ORDER BY\" · the cleared sheet's chain, step 4/4 — text",
-    "rev": "15d061871080"
+    "rev": "283359dc187b"
   }
 ]

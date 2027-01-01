@@ -27,17 +27,17 @@
     "id": "",
     "field": "rulesMarkdown",
     "source": "2 tables.\n\n`door_log` is every badge swipe at a staff door, Monday to Friday. One row per badge going in. The `door` is the name on the plan.\n\n`staff_badges` is the list of badges: who holds each one, and their `role`.",
-    "text": "2张表。\n\n`door_log`记录了周一到周五员工门的所有刷卡记录。每次刷卡进入记一行。`door`是平面图上的名称。\n\n`staff_badges`是门禁卡清单：记录每张卡的持有人及其`role`。",
+    "text": "2张表。\n\n`door_log`是周一到周五员工门的所有刷卡记录。每次刷卡进入记一行。`door`是平面图上的名称。\n\n`staff_badges`是门禁卡清单：记录每张卡的持有人和`role`。",
     "note": "dossier \"The Hospital Stalker\" · the dossier's own rulesMarkdown",
     "rev": "123cb58a81ac"
   },
   {
     "id": "",
     "field": "openQuestion",
-    "source": "Find who this attacker is",
-    "text": "查出袭击者是谁",
+    "source": "Find who this attacker is.",
+    "text": "查出袭击者是谁。",
     "note": "dossier \"The Hospital Stalker\" · the dossier's own openQuestion",
-    "rev": "0782feadfaf9"
+    "rev": "72d9cf092457"
   },
   {
     "id": "",
@@ -59,7 +59,7 @@
     "id": "newsletter",
     "field": "author",
     "source": "Paris Crime Newsletter",
-    "text": "《巴黎罪案快报》",
+    "text": "巴黎罪案快报",
     "note": "dossier \"The Hospital Stalker\" · the gazette's author",
     "rev": "1d123d86e62d"
   },
@@ -67,7 +67,7 @@
     "id": "newsletter",
     "field": "headline",
     "source": "Third Nurse Attacked at Hopital Lamarck",
-    "text": "Hopital Lamarck第3位护士遇袭",
+    "text": "Hopital Lamarck第三位护士遇袭",
     "note": "dossier \"The Hospital Stalker\" · the gazette's headline",
     "rev": "26b36b004f75"
   },
@@ -83,7 +83,7 @@
     "id": "newsletter",
     "field": "editorialArticle",
     "source": "This week, a third member of the Hopital Lamarck staff has been attacked and robbed. The police are searching for the attacker.\n\nWe have a serial stealer in a hospital?",
-    "text": "本周，Hopital Lamarck有第三名员工遇袭被抢。警方正在搜寻袭击者。\n\n我们在医院里有个连环小偷？",
+    "text": "本周，Hopital Lamarck有第三名员工遇袭被抢。警方正在搜寻袭击者。\n\n医院里出了连环窃贼？",
     "note": "dossier \"The Hospital Stalker\" · the gazette's editorialArticle",
     "rev": "b6606611f2bd"
   },
@@ -115,7 +115,7 @@
     "id": "documents[statements]",
     "field": "contentMarkdown",
     "source": "**Amira Saleh, Monday `2026-02-02`.** Around 15:30 I took morphine from the `Drug Reserve`. Then in the `Supply Room`, when I was alone with the morphine box, I heard someone approaching, but didn't see anything at first. Then he grabbed me, stole the box from my hand, and left laughing. He's a psychopath!\n\n**Helen Shaw, Wednesday `2026-02-04`.** Around 11:10 I also took morphine from the `Drug Reserve`. Then I wanted to take a bag to the `Waste Room` before giving that morphine. I heard the badge reader, and somebody came in after me. At first I wasn't attentive to it, but after like 3 seconds he, or she, this person pushed me into the wall and took the box. I never saw his face, and I did not recognise his voice. I don't know who could do that. But to use the badge readers, it can only be an employee.\n\n**Grace Mensah, Thursday `2026-02-05`.** Just before 16:00, I took a lot of morphine from the `Drug Reserve`. Then in the `Loading Bay`, while investigating, I noticed that the shutter to the street was down. I placed the morphine next to the door, and like, I heard someone come in. When I asked for help to fix the light, this person was already gone, with my morphine.",
-    "text": "**Amira Saleh，周一`2026-02-02`。**15:30左右，我从药品储备室（`Drug Reserve`）取出吗啡。后来在物资间（`Supply Room`），我正一个人拿着那盒吗啡，听见有人走近，起初什么也没看见。接着他抓住我，从我手里抢走药盒，笑着跑了。他就是个疯子！\n\n**Helen Shaw，周三`2026-02-04`。**11:10左右，我也从药品储备室（`Drug Reserve`）取了吗啡。把那盒吗啡送去之前，我想顺便送个袋子去垃圾房（`Waste Room`）。我听见读卡器的声音，有人跟着我进来了。起初我没太在意，但大概过了3秒，他，也可能是她，这人把我推到墙上，抢走了药盒。我没看见他的脸，也没听出他的声音。我想不出谁会干这种事。但能刷开门禁的，只能是内部员工。\n\n**Grace Mensah，周四`2026-02-05`。**快到16:00，我从药品储备室（`Drug Reserve`）取了很多吗啡。后来在卸货区（`Loading Bay`），我查看的时候发现临街的卷帘门拉着。我把吗啡放在门边，然后，就像，我听见有人进来了。我喊人来帮忙修灯的时候，这人已经拿着我的吗啡不见了。",
+    "text": "**Amira Saleh，周一`2026-02-02`。**15:30左右，我从药品储备室（`Drug Reserve`）取出吗啡。后来在物资间（`Supply Room`），我正一个人拿着那盒吗啡，听见有人走近，起初什么也没看见。接着他抓住我，从我手里抢走药盒，笑着跑了。他就是个疯子！\n\n**Helen Shaw，周三`2026-02-04`。**11:10左右，我也从药品储备室（`Drug Reserve`）取了吗啡。把那盒吗啡送去之前，我想顺便送个袋子去垃圾房（`Waste Room`）。我听见读卡器的声音，有人跟着我进来了。起初我没太在意，但大概过了3秒，他，也可能是她，这人把我推到墙上，抢走了药盒。我没看见他的脸，也没听出他的声音。我想不出谁会干这种事。但能刷开门禁的，只能是内部员工。\n\n**Grace Mensah，周四`2026-02-05`。**快到16:00，我从药品储备室（`Drug Reserve`）取了很多吗啡。后来在卸货区（`Loading Bay`），我查看的时候发现临街的卷帘门拉着。我把吗啡放在门边，然后，怎么说呢，我听见有人进来了。我喊人来帮忙修灯的时候，这人已经拿着我的吗啡不见了。",
     "note": "dossier \"The Hospital Stalker\" · document `statements` — contentMarkdown",
     "rev": "ce26b7254fda"
   },
@@ -131,7 +131,7 @@
     "id": "documents[how-to-answer]",
     "field": "contentMarkdown",
     "source": "Once you think you found the right person, send their badge.\n\nFor example, if you think the answer is Amira Saleh, type this:\n\n```sql\nSELECT *\nFROM staff_badges\nWHERE holder = 'Amira Saleh'\n```",
-    "text": "只要你觉得找到了对的人，就返回此人的门禁卡。\n\n比如，如果你认为答案是Amira Saleh，就这样写：\n\n```sql\nSELECT *\nFROM staff_badges\nWHERE holder = 'Amira Saleh'\n```",
+    "text": "只要你觉得找到了对的人，就返回这个人的门禁卡。\n\n比如，如果你认为答案是Amira Saleh，就这样写：\n\n```sql\nSELECT *\nFROM staff_badges\nWHERE holder = 'Amira Saleh'\n```",
     "note": "dossier \"The Hospital Stalker\" · document `how-to-answer` — contentMarkdown",
     "rev": "a3e7f7c2a138"
   },
@@ -139,7 +139,7 @@
     "id": "documents[his-tuesday]",
     "field": "title",
     "source": "COLIN MARSH, TUESDAY",
-    "text": "COLIN MARSH，星期二",
+    "text": "COLIN MARSH，周二",
     "note": "dossier \"The Hospital Stalker\" · document `his-tuesday` — title",
     "rev": "9ee305a2cc29"
   },
@@ -179,7 +179,7 @@
     "id": "documents[the-arrest]",
     "field": "contentMarkdown",
     "source": "**16:48, `Linen Room`.** Owen Clarke goes in, alone.\n\n**16:50.** Colin Marsh badges in behind him and shuts the door, 2 officers follow him. Colin Marsh is arrested before taking the morphine. He makes no resistance.\n\n**In his coat:** one of the boxes of morphine.",
-    "text": "**16:48，`Linen Room`。**Owen Clarke独自走进去。\n\n**16:50。**Colin Marsh在他身后刷卡进门并关上门，2名警员跟着他。Colin Marsh在拿取吗啡前被捕。他未作抵抗。\n\n**在他的大衣里：**其中一盒吗啡。",
+    "text": "**16:48，被服间（`Linen Room`）。**Owen Clarke独自走进去。\n\n**16:50。**Colin Marsh在他身后刷卡进门并关上门，2名警员跟着他。Colin Marsh在拿取吗啡前被捕。他未作抵抗。\n\n**在他的大衣里：**其中一盒吗啡。",
     "note": "dossier \"The Hospital Stalker\" · document `the-arrest` — contentMarkdown",
     "rev": "923f505ab834"
   },
@@ -275,7 +275,7 @@
     "id": "steps[came-in-behind]",
     "field": "expectedResult",
     "source": "Search `door_log` and find the attacker. Return their badge from `staff_badges`.",
-    "text": "查`door_log`找出袭击者。从`staff_badges`返回此人的门禁卡。",
+    "text": "查`door_log`找出袭击者。从`staff_badges`返回这个人的门禁卡。",
     "note": "dossier \"The Hospital Stalker\" · checkpoint 1/2 \"Who Came In Behind\" — expectedResult",
     "rev": "350c8eca5178"
   },
@@ -291,7 +291,7 @@
     "id": "steps[came-in-behind]",
     "field": "afterText",
     "source": "You found Colin Marsh! Indeed, on Tuesday he badged in after Helen Shaw 9 times!",
-    "text": "你查出了Colin Marsh！确实，在周二他在Helen Shaw之后刷了9次卡！",
+    "text": "你查出了Colin Marsh！周二那天，他跟在Helen Shaw后面刷了9次卡！",
     "note": "dossier \"The Hospital Stalker\" · checkpoint 1/2 \"Who Came In Behind\" — afterText",
     "rev": "3d2cc0b34c50"
   },
@@ -299,7 +299,7 @@
     "id": "steps[came-in-behind]",
     "field": "afterTextNext",
     "source": "Here we can see who has access to the `Drug Reserve` door.",
-    "text": "这儿能看到谁能进药品储备室（`Drug Reserve`）的门。",
+    "text": "这儿能看到谁能进药品储备室（`Drug Reserve`）。",
     "note": "dossier \"The Hospital Stalker\" · checkpoint 1/2 \"Who Came In Behind\" — afterTextNext",
     "rev": "3d9bda06194c"
   },
@@ -307,7 +307,7 @@
     "id": "steps[came-in-behind]",
     "field": "lead",
     "source": "The rooms are in the `door` column. Find the victim's own swipe first, then who came in over the next few minutes. When were the victim and the attacker in the same room alone?",
-    "text": "房间在`door`列。先查受害人本人的刷卡记录，再看随后几分钟里有谁跟了进去。受害人和袭击者什么时候单独在同一个房间？",
+    "text": "房间在`door`列。先查受害者本人的刷卡记录，再看随后几分钟里有谁跟了进去。受害者和袭击者什么时候单独在同一个房间？",
     "note": "dossier \"The Hospital Stalker\" · checkpoint 1/2 \"Who Came In Behind\" — lead",
     "rev": "b03c05081eef"
   },
@@ -331,7 +331,7 @@
     "id": "steps[the-next-name]",
     "field": "expectedResult",
     "source": "Search `door_log` and find who Colin Marsh will attack next. Then return their badge row from `staff_badges`.",
-    "text": "查`door_log`找出Colin Marsh下一个要袭击的目标。然后从`staff_badges`返回此人的门禁卡记录行。",
+    "text": "查`door_log`找出Colin Marsh下一个要袭击的目标。然后从`staff_badges`返回这个人的门禁卡记录行。",
     "note": "dossier \"The Hospital Stalker\" · checkpoint 2/2 \"The Next Name\" — expectedResult",
     "rev": "9efc443727a3"
   },
@@ -347,7 +347,7 @@
     "id": "steps[the-next-name]",
     "field": "lead",
     "source": "Friday, in `door_log`: where did Colin Marsh badge in? At each of those doors, who badged in just before him? I'm pretty sure he is still following one specific person.",
-    "text": "周五，在`door_log`中：Colin Marsh在哪儿刷了卡？在那些门中的每道门那儿，谁刚好在他前面刷了卡？我差不多能肯定，他还在跟着某个特定的人。",
+    "text": "查`door_log`里的周五：Colin Marsh在哪些门刷了卡？每道门上，是谁刚好在他前面刷的卡？我差不多能肯定，他还在跟着某个特定的人。",
     "note": "dossier \"The Hospital Stalker\" · checkpoint 2/2 \"The Next Name\" — lead",
     "rev": "4728327fcd72"
   },
@@ -355,7 +355,7 @@
     "id": "closing[the-code]",
     "field": "say",
     "source": "Only a `Nurse` can open this door. Colin Marsh can't. This is why he follows them, waiting for them to take the morphine.",
-    "text": "只有护士（`Nurse`）才能开这扇门。Colin Marsh进不去。所以他才跟着她们，等她们拿出吗啡。",
+    "text": "只有护士（`Nurse`）才能开这扇门。Colin Marsh进不去。所以他才跟着他们，等他们拿出吗啡。",
     "note": "dossier \"The Hospital Stalker\" · Reyes's closing, shot 1/2, said after the last stamp — say",
     "rev": "40c6031ff6a4"
   },
@@ -363,24 +363,24 @@
     "id": "closing[the-trap]",
     "field": "say",
     "source": "Good job, I sent 2 officers who followed Owen Clarke quietly. That afternoon, Colin Marsh was indeed there to seek an opportunity. They arrested him, congrats!",
-    "text": "干得好，我派了2名警员悄悄跟着Owen Clarke。那天下午，Colin Marsh果然在那儿找机会。他们把他抓了，祝贺！",
+    "text": "干得好，我派了2名警员悄悄跟着Owen Clarke。那天下午，Colin Marsh果然在那儿找机会。他们把他抓了，恭喜！",
     "note": "dossier \"The Hospital Stalker\" · Reyes's closing, shot 2/2, said after the last stamp — say",
     "rev": "51af7a552453"
   },
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "3 statements: room, day, hour → `door_log` → the swipe after each victim: Colin Marsh.",
-    "text": "3份证词：房间、日期、时间 → `door_log` → 紧随每名受害者之后的刷卡人：Colin Marsh。",
+    "source": "The 3 statements give a room, a day and an hour. In `door_log`, the swipe after each victim is by Colin Marsh.",
+    "text": "3份证词给出了房间、日期和时间。在`door_log`里，紧随每名受害者之后刷卡的人是Colin Marsh。",
     "note": "dossier \"The Hospital Stalker\" · the cleared sheet's chain, step 1/2 — text",
-    "rev": "47a16b770af8"
+    "rev": "c1467e46854a"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "Only `Nurse` staff have the code → `door_log`, Colin Marsh on Friday → Owen Clarke.",
-    "text": "只有职务为护士（`Nurse`）的员工才有密码 → `door_log`，周五的Colin Marsh → Owen Clarke。",
+    "source": "Only `Nurse` staff have the code. On Friday, `door_log` shows Colin Marsh following Owen Clarke, a `Nurse`.",
+    "text": "只有护士（`Nurse`）才有密码。`door_log`显示，周五Colin Marsh一直跟着Owen Clarke，他也是`Nurse`。",
     "note": "dossier \"The Hospital Stalker\" · the cleared sheet's chain, step 2/2 — text",
-    "rev": "a1f13e7e7452"
+    "rev": "6250bfff8ea6"
   }
 ]

@@ -19,7 +19,7 @@
     "id": "",
     "field": "rulesMarkdown",
     "source": "Two tables, and one column in common: `card_id`.\n\n`validations` is every passage. `supports` is every card. It carries the name where there is one, and how the card was paid for.",
-    "text": "Dos tablas y una columna en común: `card_id`.\n\n`validations` recoge cada paso. `supports` describe cada tarjeta. Lleva el nombre cuando lo hay y cómo se pagó la tarjeta.",
+    "text": "Dos tablas y una columna en común: `card_id`.\n\n`validations` recoge cada paso. `supports` describe cada tarjeta. Lleva el nombre cuando lo hay e indica cómo se pagó la tarjeta.",
     "note": "dossier \"The Ticket With No Name\" · the dossier's own rulesMarkdown",
     "rev": "8899b2293bb5"
   },
@@ -155,7 +155,7 @@
     "id": "documents[the-gazette]",
     "field": "contentMarkdown",
     "source": "*To be printed in tomorrow's paper, 4 November.*\n\n**DO YOU KNOW THIS MAN?**\n\nFilmed at a ticket machine at Gare du Nord, 07:12, Monday 28 September. The police ask anyone who saw or knows him to call 01 45 00 17 17.",
-    "text": "*Para ser impreso en el periódico de mañana, 4 de noviembre.*\n\n**¿CONOCES A ESTE HOMBRE?**\n\nGrabado en una máquina de billetes en la Gare du Nord, 07:12, lunes 28 de septiembre. La policía pide a cualquiera que lo haya visto o lo conozca que llame al 01 45 00 17 17.",
+    "text": "*Se publicará en el periódico de mañana, 4 de noviembre.*\n\n**¿CONOCE A ESTE HOMBRE?**\n\nGrabado ante una máquina de billetes de la Gare du Nord, 07:12, lunes 28 de septiembre. La policía pide a cualquiera que lo haya visto o lo conozca que llame al 01 45 00 17 17.",
     "note": "dossier \"The Ticket With No Name\" · document `the-gazette` — contentMarkdown",
     "rev": "928990723d9d"
   },
@@ -171,7 +171,7 @@
     "id": "documents[the-hotline]",
     "field": "contentMarkdown",
     "source": "3 NOVEMBER · 18:02 · BUSINESS LINE · NOT TRACED\n\n**OPERATOR:** Police. Take your time. I'm listening.\n\n**CALLER:** *(a woman, very low)* The man in tomorrow morning's paper. I know him.\n\n**OPERATOR:** All right. Tell me more. How do you know him?\n\n**CALLER:** We sell papers in a kiosk, in the metro. It is in the corridor between two lines. People who change lines walk past us. But people who come in or go out never pass us, because the gates are further on.\n\n**OPERATOR:** And you see him there?\n\n**CALLER:** Yes, every morning around 07:15. He always pays in coins.\n\n**CALLER:** And the way he looks at me. Too long. I always feel like I'm not in the right place. I always look away first.\n\n**OPERATOR:** All right. Can you tell me where you are now, madame?\n\n**CALLER:** Next to the kiosk. It's at...\n\n**A MAN:** *(behind her, shouting)* Hang up. Hang up now. That man is dangerous. He can find us.\n\n*LINE DEAD · 18:03*",
-    "text": "3 DE NOVIEMBRE · 18:02 · LÍNEA PROFESIONAL · SIN LOCALIZAR\n\n**OPERADOR:** Policía. Tómese su tiempo. La escucho.\n\n**LLAMANTE:** *(una mujer, muy bajo)* El hombre del periódico de mañana por la mañana. Lo conozco.\n\n**OPERADOR:** De acuerdo. Cuénteme más. ¿Cómo lo conoce?\n\n**LLAMANTE:** Vendemos periódicos en un quiosco, en el metro. Está en el pasillo entre dos líneas. La gente que cambia de línea pasa por delante de nosotros. Pero la gente que entra o sale nunca pasa por delante de nosotros, porque los tornos están más adelante.\n\n**OPERADOR:** ¿Y lo ve allí?\n\n**LLAMANTE:** Sí, todas las mañanas hacia las 07:15. Siempre paga en monedas.\n\n**LLAMANTE:** Y la forma en que me mira. Demasiado tiempo. Siempre siento que no estoy en el lugar correcto. Siempre aparto la mirada primero.\n\n**OPERADOR:** De acuerdo. ¿Puede decirme dónde está ahora, señora?\n\n**LLAMANTE:** Al lado del quiosco. Está en...\n\n**UN HOMBRE:** *(detrás de ella, gritando)* Cuelga. Cuelga ya. Ese hombre es peligroso. Puede encontrarnos.\n\n*LÍNEA MUERTA · 18:03*",
+    "text": "3 DE NOVIEMBRE · 18:02 · LÍNEA PROFESIONAL · SIN LOCALIZAR\n\n**OPERADOR:** Policía. Tómese su tiempo. La escucho.\n\n**LLAMANTE:** *(una mujer, muy bajo)* El hombre del periódico de mañana por la mañana. Lo conozco.\n\n**OPERADOR:** De acuerdo. Cuénteme más. ¿Cómo lo conoce?\n\n**LLAMANTE:** Vendemos periódicos en un quiosco, en el metro. Está en el pasillo entre dos líneas. La gente que cambia de línea pasa por delante de nosotros. Pero la gente que entra o sale nunca pasa por delante de nosotros, porque los tornos están más adelante.\n\n**OPERADOR:** ¿Y lo ve allí?\n\n**LLAMANTE:** Sí, todas las mañanas hacia las 07:15. Siempre paga con monedas.\n\n**LLAMANTE:** Y la forma en que me mira. Demasiado tiempo. Siempre me hace sentir fuera de lugar. Siempre aparto la mirada primero.\n\n**OPERADOR:** De acuerdo. ¿Puede decirme dónde está ahora, señora?\n\n**LLAMANTE:** Al lado del quiosco. Está en...\n\n**UN HOMBRE:** *(detrás de ella, gritando)* Cuelga. Cuelga ya. Ese hombre es peligroso. Puede encontrarnos.\n\n*SE CORTA LA LÍNEA · 18:03*",
     "note": "dossier \"The Ticket With No Name\" · document `the-hotline` — contentMarkdown",
     "rev": "617cc9a9152f"
   },
@@ -187,7 +187,7 @@
     "id": "documents[her-statement]",
     "field": "contentMarkdown",
     "source": "\"Yes, that's the man in your photo. The long coat, the white hair, exactly him.\"",
-    "text": "«Sí, es el hombre de tu foto. El abrigo largo, el pelo blanco, exactamente él».",
+    "text": "«Sí, es el hombre de su foto. El abrigo largo, el pelo blanco, exactamente él».",
     "note": "dossier \"The Ticket With No Name\" · document `her-statement` — contentMarkdown",
     "rev": "b50392e7e5de"
   },
@@ -203,7 +203,7 @@
     "id": "documents[how-to-answer]",
     "field": "contentMarkdown",
     "source": "You can type the answer yourself. Put it in single quotes and name the column like this:\n\n`SELECT 'Chatelet' AS kiosk`",
-    "text": "Puedes escribir la respuesta tú mismo. Ponla entre comillas simples y nombra la columna así:\n\n`SELECT 'Chatelet' AS kiosk`",
+    "text": "Puedes escribir la respuesta directamente. Ponla entre comillas simples y nombra la columna así:\n\n`SELECT 'Chatelet' AS kiosk`",
     "note": "dossier \"The Ticket With No Name\" · document `how-to-answer` — contentMarkdown",
     "rev": "f00330c4b12e"
   },
@@ -227,7 +227,7 @@
     "id": "documents[the-report]",
     "field": "contentMarkdown",
     "source": "**07:14, `Place de Clichy`, by the kiosk.** 2 officers waited for Marcel Hautin. He offered no resistance.\n\n**In his coat pocket:** 5 paper tickets for 10 trips, from payment `V-88410`. `C-88003`, `C-88176`, `C-88903` and `C-90417` were never used. `C-87830` has 5 trips left. In `supports` it still has 10, because our records end on 30 October. He began using it after that.\n\n**In his wallet:** a library card in the name of Ilse Kessler. It was in the handbag taken from her.",
-    "text": "**07:14, `Place de Clichy`, junto al quiosco.** 2 agentes esperaban a Marcel Hautin. No ofreció resistencia.\n\n**En el bolsillo de su abrigo:** 5 billetes de papel de 10 viajes, del pago `V-88410`. `C-88003`, `C-88176`, `C-88903` y `C-90417` nunca fueron usados. `C-87830` tiene 5 viajes restantes. En `supports` todavía tiene 10, porque nuestros registros terminan el 30 de octubre. Empezó a usarlo después de eso.\n\n**En su cartera:** un carné de biblioteca a nombre de Ilse Kessler. Estaba en el bolso que le fue quitado.",
+    "text": "**07:14, `Place de Clichy`, junto al quiosco.** 2 agentes esperaban a Marcel Hautin. No ofreció resistencia.\n\n**En el bolsillo de su abrigo:** 5 billetes de papel de 10 viajes, del pago `V-88410`. `C-88003`, `C-88176`, `C-88903` y `C-90417` nunca fueron usados. A `C-87830` le quedan 5 viajes. En `supports` todavía tiene 10, porque nuestros registros terminan el 30 de octubre. Empezó a usarlo después de eso.\n\n**En su cartera:** un carné de biblioteca a nombre de Ilse Kessler. Estaba en el bolso que le robaron.",
     "note": "dossier \"The Ticket With No Name\" · document `the-report` — contentMarkdown",
     "rev": "ba5f4c315bc1"
   },
@@ -243,7 +243,7 @@
     "id": "documents[metro-1104-wanted]",
     "field": "title",
     "source": "DO YOU KNOW THIS MAN?",
-    "text": "¿CONOCES A ESTE HOMBRE?",
+    "text": "¿CONOCE A ESTE HOMBRE?",
     "note": "dossier \"The Ticket With No Name\" · document `metro-1104-wanted` — title",
     "rev": "9f41dc9348de"
   },
@@ -251,7 +251,7 @@
     "id": "documents[metro-1104-wanted]",
     "field": "contentMarkdown",
     "source": "Filmed at a ticket machine at Gare du Nord, 07:12 on Monday 28 September.\n\nPolice ask anyone who knows him to call 01 45 00 17 17.",
-    "text": "Grabado en un expendedor de billetes en la Gare du Nord, 07:12 del lunes 28 de septiembre.\n\nLa policía pide a quien lo conozca que llame al 01 45 00 17 17.",
+    "text": "Grabado ante una máquina de billetes de la Gare du Nord, 07:12 del lunes 28 de septiembre.\n\nLa policía pide a quien lo conozca que llame al 01 45 00 17 17.",
     "note": "dossier \"The Ticket With No Name\" · document `metro-1104-wanted` — contentMarkdown",
     "rev": "895f2ab11b0e"
   },
@@ -307,7 +307,7 @@
     "id": "csvFiles[supports]",
     "field": "description",
     "source": "The operator's register of cards. What each one is, the name on it if there is one, where and when it was sold, how it was paid for, and the payment it was bought in. `trips_left` is counted on 30 October.",
-    "text": "El registro de tarjetas del operador. Qué es cada una, el nombre inscrito si lo hay, dónde y cuándo se vendió, cómo se pagó y el pago en el que se compró. `trips_left` se cuenta a 30 de octubre.",
+    "text": "El registro de tarjetas del operador. Qué es cada una, el nombre que lleva, si lo hay, dónde y cuándo se vendió, cómo se pagó y el pago en el que se compró. `trips_left` se cuenta a 30 de octubre.",
     "note": "dossier \"The Ticket With No Name\" · the `supports` table — description",
     "rev": "db9fc63c923d"
   },
@@ -339,7 +339,7 @@
     "id": "steps[the-ten-bought-together]",
     "field": "expectedResult",
     "source": "Show every ticket in `supports` that the attacker owns, and when it was bought. We should be able to get a picture of him from the cameras, depending on where it was bought.",
-    "text": "Muestra cada billete en `supports` que posee el agresor, y cuándo se compró. Deberíamos poder obtener una foto de él de las cámaras, dependiendo de dónde se compró.",
+    "text": "Muestra todos los billetes de `supports` que posee el agresor, y cuándo se compraron. Deberíamos poder conseguir una foto suya con las cámaras, según dónde se compraron.",
     "note": "dossier \"The Ticket With No Name\" · checkpoint 1/2 \"The Same Payment\" — expectedResult",
     "rev": "ced9aee9589e"
   },
@@ -355,7 +355,7 @@
     "id": "steps[the-ten-bought-together]",
     "field": "afterText",
     "source": "Perfect. We managed to get an image of him when he bought the tickets. We have a face, but no name for now.",
-    "text": "Perfecto. Logramos conseguir una imagen de él cuando compró los billetes. Tenemos una cara, pero ningún nombre por ahora.",
+    "text": "Perfecto. Conseguimos una imagen de él cuando compró los billetes. Tenemos una cara, pero ningún nombre por ahora.",
     "note": "dossier \"The Ticket With No Name\" · checkpoint 1/2 \"The Same Payment\" — afterText",
     "rev": "dd76bb5b7615"
   },
@@ -363,7 +363,7 @@
     "id": "steps[the-ten-bought-together]",
     "field": "afterTextNext",
     "source": "Unfortunately, my director found the photo before me. He chose to publish his face in tomorrow's Paris Crime Newsletter, to look for evidence. Fortunately, we already got a call from a kiosk. But we didn't manage to trace where it came from.",
-    "text": "Por desgracia, mi director encontró la foto antes que yo. Eligió publicar su cara en el Boletín de sucesos de París de mañana, para buscar pruebas. Afortunadamente, ya recibimos una llamada desde un quiosco. Pero no logramos rastrear de dónde vino.",
+    "text": "Por desgracia, mi director encontró la foto antes que yo. Decidió publicar su cara en el Paris Crime Newsletter de mañana, para buscar pruebas. Afortunadamente, ya recibimos una llamada desde un quiosco. Pero no logramos rastrear de dónde vino.",
     "note": "dossier \"The Ticket With No Name\" · checkpoint 1/2 \"The Same Payment\" — afterTextNext",
     "rev": "e2eab8f9f2c9"
   },
@@ -411,7 +411,7 @@
     "id": "steps[her-kiosk]",
     "field": "lead",
     "source": "The stations are on the map. You won't be able to find any log, because he doesn't enter or exit at the kiosk's station. But look at the line connections.",
-    "text": "Las estaciones están en el mapa. No podrás encontrar ningún registro, porque no entra ni sale en la estación del quiosco. Pero mira las conexiones de las líneas.",
+    "text": "Las estaciones están en el plano. No podrás encontrar ningún registro, porque no entra ni sale en la estación del quiosco. Pero mira las conexiones de las líneas.",
     "note": "dossier \"The Ticket With No Name\" · checkpoint 2/2 \"The Kiosk\" — lead",
     "rev": "82db55dee0ac"
   },
@@ -435,7 +435,7 @@
     "id": "closing[the-arrest]",
     "field": "say",
     "source": "2 officers waited by the kiosk, and he did walk past at 07:14. They arrested him.",
-    "text": "2 agentes esperaban junto al quiosco, y él efectivamente pasó por delante a las 07:14. Lo detuvieron.",
+    "text": "2 agentes esperaban junto al quiosco, y sí, pasó por delante a las 07:14. Lo detuvieron.",
     "note": "dossier \"The Ticket With No Name\" · Reyes's closing, shot 3/6, said after the last stamp — say",
     "rev": "e1da858f8e5f"
   },
@@ -459,32 +459,32 @@
     "id": "closing[his-papers]",
     "field": "say",
     "source": "Congrats, Detective. You found the right man!",
-    "text": "¡Felicidades, detective! ¡Encontraste al hombre correcto!",
+    "text": "¡Felicidades, detective! ¡Has dado con nuestro hombre!",
     "note": "dossier \"The Ticket With No Name\" · Reyes's closing, shot 6/6, said after the last stamp — say",
     "rev": "8257e587ee50"
   },
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "The dropped ticket `C-88291` → `supports.payment_id` → 10 `book_of_10` bought with one payment.",
-    "text": "El billete caído `C-88291` → `supports.payment_id` → 10 `book_of_10` comprados en un solo pago.",
+    "source": "In `supports`, the dropped ticket `C-88291` has a `payment_id`. With that one payment, 10 `book_of_10` were bought.",
+    "text": "En `supports`, el billete caído `C-88291` tiene un `payment_id`. Con ese mismo pago se compraron 10 `book_of_10`.",
     "note": "dossier \"The Ticket With No Name\" · the cleared sheet's chain, step 1/3 — text",
-    "rev": "c3cb7f19a158"
+    "rev": "98ee7c94bddb"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "His mornings: `M2` in, `M13` out → `validations` → the map → both lines: `Place de Clichy`.",
-    "text": "Sus mañanas: entra por la `M2`, sale por la `M13` → `validations` → el plano → las dos líneas: `Place de Clichy`.",
+    "source": "In `validations`, he goes in on the `M2` and out on the `M13` in the morning. On the map, both lines meet at `Place de Clichy`.",
+    "text": "En `validations`, por la mañana entra por la `M2` y sale por la `M13`. En el plano, las dos líneas se cruzan en `Place de Clichy`.",
     "note": "dossier \"The Ticket With No Name\" · the cleared sheet's chain, step 2/3 — text",
-    "rev": "0dfc61248419"
+    "rev": "c57799eb5998"
   },
   {
     "id": "explanation[step-3]",
     "field": "text",
-    "source": "Kiosk at `Place de Clichy` → arrest at 07:14.",
-    "text": "Quiosco de `Place de Clichy` → detención a las 07:14.",
+    "source": "The kiosk is at `Place de Clichy`. He was arrested there at 07:14.",
+    "text": "El quiosco está en `Place de Clichy`. Lo detuvieron allí a las 07:14.",
     "note": "dossier \"The Ticket With No Name\" · the cleared sheet's chain, step 3/3 — text",
-    "rev": "ef5a49b8cd91"
+    "rev": "4b1adf6481ba"
   }
 ]

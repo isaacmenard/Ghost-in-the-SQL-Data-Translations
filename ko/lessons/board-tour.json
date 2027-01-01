@@ -11,7 +11,7 @@
     "id": "C1-envelope",
     "field": "coach",
     "source": "This is the case envelope. Open it.",
-    "text": "이게 사건 우편이다. 열어라.",
+    "text": "이게 사건 봉투다. 열어라.",
     "note": "lesson board-tour, beat 1/11 · difficulty 1 · goal: Open this document.",
     "rev": "77ef5f5f4e08"
   },
@@ -27,7 +27,7 @@
     "id": "C3-name-it",
     "field": "goal",
     "source": "Check what came out of the envelope.",
-    "text": "사건 우편에서 나온 것을 확인해라.",
+    "text": "사건 봉투에서 나온 것을 확인해라.",
     "note": "lesson board-tour, beat 3/11",
     "rev": "bd425b274dd5"
   },
@@ -51,7 +51,7 @@
     "id": "C5-zoom",
     "field": "goal",
     "source": "Zoom in and out.",
-    "text": "확대하고 축소하라.",
+    "text": "확대하고 축소해라.",
     "note": "lesson board-tour, beat 5/11 · difficulty 2",
     "rev": "ccc0347b824a"
   },
@@ -59,7 +59,7 @@
     "id": "C5-zoom",
     "field": "coach",
     "source": "To zoom in and out, hold `Ctrl` and scroll. On a trackpad, pinch.",
-    "text": "확대와 축소는 `Ctrl`을 누른 채 스크롤해라. 트랙패드에서는 손가락을 오므려라.",
+    "text": "확대와 축소는 `Ctrl`을 누른 채 스크롤해라. 트랙패드에서는 두 손가락을 오므리거나 펼쳐라.",
     "note": "lesson board-tour, beat 5/11 · difficulty 2 · goal: Zoom in and out.",
     "rev": "bbcfba0c75dd"
   },
@@ -75,7 +75,7 @@
     "id": "C7-brief",
     "field": "goal",
     "source": "Here is the briefing, same as before.",
-    "text": "브리핑이다. 아까와 같다.",
+    "text": "사건 개요다. 아까와 같다.",
     "note": "lesson board-tour, beat 7/11",
     "rev": "6be1d1cb5014"
   },

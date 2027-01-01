@@ -51,7 +51,7 @@
     "id": "newsletter",
     "field": "headline",
     "source": "School Fire Call Came Before Any Witness, Police Confirm",
-    "text": "Полиция подтверждает: звонок о пожаре в школе поступил раньше, чем его увидел хоть один свидетель",
+    "text": "Полиция подтверждает: звонок о пожаре в школе поступил раньше, чем кто-либо увидел огонь",
     "note": "dossier \"JOIN\" · the gazette's headline",
     "rev": "44a2bbc65338"
   },
@@ -83,7 +83,7 @@
     "id": "csvFiles[line_register]",
     "field": "description",
     "source": "Every telephone line the telephone company bills: the subscriber, the room its telephone is in and at which hours, the street and the district. A `Flat` is where a caretaker lives on site.",
-    "text": "Каждая телефонная линия, по которой телефонная компания выставляет счета: абонент, комната, где находится телефон, и в какие часы, улица и район. Служебная квартира (`Flat`): жильё смотрителя (`Caretaker`) на территории.",
+    "text": "Каждая телефонная линия, по которой телефонная компания выставляет счета: абонент, комната, где стоит телефон, часы, когда он там, улица и район. Служебная квартира (`Flat`): жильё смотрителя (`Caretaker`) на территории.",
     "note": "dossier \"JOIN\" · the `line_register` table — description",
     "rev": "d1d43a3365c6"
   },
@@ -139,7 +139,7 @@
     "id": "steps[link-the-two]",
     "field": "instructions",
     "source": "Did you notice? Both tables, `dispatch_log` and `line_register`, use the same information: the line's name. For professional numbers, some also use `hours` to describe when the line is enabled.",
-    "text": "Видишь? В обеих таблицах, `dispatch_log` и `line_register`, есть одни и те же данные: название линии. Для служебных номеров в некоторых строках есть ещё `hours`: часы, когда линия работает.",
+    "text": "Видишь? В обеих таблицах, `dispatch_log` и `line_register`, есть одни и те же данные: номер линии. Для служебных номеров в некоторых строках есть ещё `hours`: часы, когда линия работает.",
     "note": "dossier \"JOIN\" · checkpoint 2/3 \"Join the *Two*\" — instructions",
     "rev": "0978a9f78c6e"
   },
@@ -147,7 +147,7 @@
     "id": "steps[link-the-two]",
     "field": "expectedResult",
     "source": "Start with a table, like `FROM dispatch_log`. Then, to merge both tables, use `JOIN line_register ON source = line`. I only want the calls made this evening, `2025-10-14`.",
-    "text": "Начни с таблицы, например `FROM dispatch_log`. Затем, чтобы объединить обе таблицы, используй `JOIN line_register ON source = line` (`JOIN` значит «соединить», `ON` значит «по»). Мне нужны только звонки за этот вечер, `2025-10-14`.",
+    "text": "Начни с таблицы, например `FROM dispatch_log`. Затем, чтобы соединить обе таблицы, используй `JOIN line_register ON source = line` (`JOIN` значит «соединить», `ON` значит «по»). Мне нужны только звонки за этот вечер, `2025-10-14`.",
     "note": "dossier \"JOIN\" · checkpoint 2/3 \"Join the *Two*\" — expectedResult",
     "rev": "3081d3662802"
   },
@@ -187,7 +187,7 @@
     "id": "steps[which-room]",
     "field": "expectedResult",
     "source": "With the same join, can you find which room that call was made from? Return only the `room` and `at_time`.",
-    "text": "С тем же объединением таблиц сможешь найти, из какой комнаты был сделан этот звонок? Выведи только `room` и `at_time`.",
+    "text": "С тем же соединением таблиц сможешь найти, из какой комнаты был сделан этот звонок? Выведи только `room` и `at_time`.",
     "note": "dossier \"JOIN\" · checkpoint 3/3 \"Which *Room*\" — expectedResult",
     "rev": "73fb2257f045"
   },
@@ -202,10 +202,10 @@
   {
     "id": "steps[which-room]",
     "field": "afterText",
-    "source": "Congrats, you found it! The `Lodge`. Now let's ask the school who went into that room.",
-    "text": "Поздравляю, есть! Сторожка (`Lodge`). Теперь спросим у школы, кто заходил в эту комнату.",
+    "source": "The `Lodge`. Now let's ask the school who went into that room.",
+    "text": "Сторожка (`Lodge`). Теперь спросим у школы, кто заходил в эту комнату.",
     "note": "dossier \"JOIN\" · checkpoint 3/3 \"Which *Room*\" — afterText",
-    "rev": "fc94f421f313"
+    "rev": "442fad8737fb"
   },
   {
     "id": "steps[which-room]",
@@ -218,17 +218,17 @@
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "Flames at 21:12 → `dispatch_log` → one school fire call before it: 20:58, `LINE 4417`.",
-    "text": "Пламя в 21:12 → `dispatch_log` → один звонок о пожаре в школе до этого: 20:58, `LINE 4417`.",
+    "source": "The witness reported the flames at 21:12. In `dispatch_log`, 1 call about this fire came earlier: at 20:58, from `LINE 4417`.",
+    "text": "Свидетель сообщил о пламени в 21:12. В `dispatch_log` 1 звонок об этом пожаре поступил раньше: в 20:58, с `LINE 4417`.",
     "note": "dossier \"JOIN\" · the cleared sheet's chain, step 1/2 — text",
-    "rev": "d2913b0af757"
+    "rev": "17a222c08a6c"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "20:58 is between 18:00 and 22:00 → `line_register` → `Lodge`.",
-    "text": "20:58 между 18:00 и 22:00 → `line_register` → сторожка (`Lodge`).",
+    "source": "20:58 is between 18:00 and 22:00. In `line_register`, `LINE 4417` is in the `Lodge` at those hours.",
+    "text": "20:58 приходится на время между 18:00 и 22:00. По `line_register` в эти часы `LINE 4417` находится в сторожке (`Lodge`).",
     "note": "dossier \"JOIN\" · the cleared sheet's chain, step 2/2 — text",
-    "rev": "3372158b8835"
+    "rev": "59d42e12c4bb"
   }
 ]

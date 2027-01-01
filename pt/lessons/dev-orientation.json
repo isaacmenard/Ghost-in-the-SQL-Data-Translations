@@ -43,7 +43,7 @@
     "id": "V3-run",
     "field": "goal",
     "source": "Run to execute your code.",
-    "text": "Executar executa o código.",
+    "text": "Executa o código.",
     "note": "lesson dev-orientation, beat 3/5 · difficulty 1",
     "rev": "18f7bed83951"
   },

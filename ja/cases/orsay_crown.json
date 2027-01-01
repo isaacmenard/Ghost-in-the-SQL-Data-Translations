@@ -19,7 +19,7 @@
     "id": "",
     "field": "pitchMarkdown",
     "source": "Thursday 19 November, 19:00, at the Musee d'Orsay.\n\nA historic crown has been stolen from the `Reserve` on the evening of its own exhibition opening. Fortunately for us, every door of the museum has a scanner that records everyone who passes.\n\nThe ceremony was planned for 20:00.",
-    "text": "11月19日木曜日、19:00、Orsay美術館にて。\n\n自身の特別展の開幕の夜、収蔵庫（`Reserve`）から歴史ある王冠が盗まれた。我々にとって幸いなことに、美術館のすべての扉にスキャナーがあり、通過した全員を記録している。\n\n式典は20:00の予定だった。",
+    "text": "11月19日木曜日、19:00、Musee d'Orsayにて。\n\n特別展が開幕するその夜、収蔵庫（`Reserve`）から歴史ある王冠が盗まれた。幸い、美術館のすべての扉にバッジリーダーがあり、通過した全員を記録している。\n\n式典は20:00の予定だった。",
     "note": "dossier \"The Orsay Crown\" · the dossier's own pitchMarkdown",
     "rev": "903048bfd605"
   },
@@ -27,7 +27,7 @@
     "id": "",
     "field": "rulesMarkdown",
     "source": "3 tables.\n\n`badge_passages` is every swipe of the day, `'in'` and `'out'`, until 19:00. The `room` is the name on the plan.\n\n`badge_holders` says whose badge is whose.\n\n`museum_rooms` says who may open each room.",
-    "text": "3つのテーブル。\n\n`badge_passages`は、19:00までの当日の全通過、入場（`'in'`）と出場（`'out'`）を記録している。`room`は見取り図に書かれた名前だ。\n\n`badge_holders`は、どのバッジが誰のものかを示す。\n\n`museum_rooms`は、各部屋を誰が開けられるかを示す。",
+    "text": "3つのテーブル。\n\n`badge_passages`は、19:00までの当日の全通過、入室（`'in'`）と退室（`'out'`）を記録している。`room`は見取り図に書かれた名前だ。\n\n`badge_holders`は、どのバッジが誰のものかを示す。\n\n`museum_rooms`は、各部屋を誰が開けられるかを示す。",
     "note": "dossier \"The Orsay Crown\" · the dossier's own rulesMarkdown",
     "rev": "197365fc6d92"
   },
@@ -107,7 +107,7 @@
     "id": "documents[the-timetable]",
     "field": "contentMarkdown",
     "source": "Here is what happened, according to Claire Fontanel, who manages the exhibition:\n\n17:30. The crown is locked in its case in the `Reserve`. It was Claire Fontanel's last check before the ceremony.\n\n18:40. A guard discovers that the crown has been stolen.",
-    "text": "特別展を担当するClaire Fontanelによれば、経緯は次のとおりだ。\n\n17:30。王冠は収蔵庫（`Reserve`）のケースに施錠されている。式典前のClaire Fontanelによる最後の確認だった。\n\n18:40。警備員が、王冠が盗まれているのを発見する。",
+    "text": "特別展を担当するClaire Fontanelによれば、経緯は次のとおりだ。\n\n17:30。王冠は収蔵庫（`Reserve`）の、鍵のかかったケースに入っている。式典前のClaire Fontanelによる最後の確認だった。\n\n18:40。警備員が、王冠が盗まれているのを発見する。",
     "note": "dossier \"The Orsay Crown\" · document `the-timetable` — contentMarkdown",
     "rev": "980f514e95e1"
   },
@@ -123,7 +123,7 @@
     "id": "documents[vasseur-statement]",
     "field": "contentMarkdown",
     "source": "He had been fine all day until his lunch at 17:25. He took his meal from the `Kitchen` fridge at 16:48 and worked a bit before taking his break. But just after one bite, he felt very sick and had to go to the `Restrooms` from 17:30 until at least 19:00.",
-    "text": "彼はずっと、17:25の昼食までは何ともなかった。16:48に調理室（`Kitchen`）の冷蔵庫から食事を取り出し、休憩に入る前に少し仕事をした。だが一口食べた直後にひどく体調を崩し、17:30から少なくとも19:00までトイレ（`Restrooms`）に行かなければならなかった。",
+    "text": "本人は17:25の昼食まで、ずっと何ともなかった。16:48に調理室（`Kitchen`）の冷蔵庫から食事を取り出し、休憩に入る前に少し仕事をした。だが一口食べた直後にひどく体調を崩し、17:30から少なくとも19:00まで、トイレ（`Restrooms`）から出られなかった。",
     "note": "dossier \"The Orsay Crown\" · document `vasseur-statement` — contentMarkdown",
     "rev": "d1475209716f"
   },
@@ -179,7 +179,7 @@
     "id": "steps[the-reserve-door]",
     "field": "instructions",
     "source": "At 17:30 the crown was locked in the `Reserve`, but when the guard checked at 18:40, the case was already empty.",
-    "text": "17:30には王冠は収蔵庫（`Reserve`）に施錠されていたが、18:40に警備員が確認した時には、ケースはすでに空だった。",
+    "text": "17:30には王冠は鍵のかかった収蔵庫（`Reserve`）にあったが、18:40に警備員が確認した時には、ケースはすでに空だった。",
     "note": "dossier \"The Orsay Crown\" · checkpoint 1/2 \"The Reserve Door\" — instructions",
     "rev": "a82187361bd5"
   },
@@ -203,7 +203,7 @@
     "id": "steps[the-reserve-door]",
     "field": "afterText",
     "source": "Indeed, Etienne Vasseur's badge opened the door. But when I sent police officers to find him, he was very sick in the `Restrooms`. A colleague of his said he had been inside since 17:30, just after his meal. Somebody must have taken his badge. Find out who.",
-    "text": "確かに、Etienne Vasseurのバッジが扉を開けた。だが私が彼を見つけるために警官たちを送った時、彼は`Restrooms`でひどく体調を崩していた。彼の同僚の1人は、17:30から、食事の直後から彼が中にいたと言った。誰かが彼のバッジを取ったに違いない。誰か突き止めろ。",
+    "text": "確かに、扉を開けたのはEtienne Vasseurのバッジだ。だが警官を捜しにやると、本人はトイレ（`Restrooms`）でひどく具合を悪くしていた。同僚の話では、食事の直後、17:30からずっと中にいたそうだ。誰かがバッジを盗んだに違いない。誰なのか突き止めろ。",
     "note": "dossier \"The Orsay Crown\" · checkpoint 1/2 \"The Reserve Door\" — afterText",
     "rev": "27465982ea31"
   },
@@ -235,7 +235,7 @@
     "id": "steps[the-thief]",
     "field": "expectedResult",
     "source": "When he came out to talk to us, he noticed that his badge was gone. Who took the badge, and the crown?",
-    "text": "彼が我々に話をしに出てきた時、自分のバッジがなくなっていることに気づいた。バッジを、そして王冠を取ったのは誰だ？",
+    "text": "俺たちに話をしに出てきたとき、本人は自分のバッジがなくなっているのに気づいた。バッジと王冠を盗ったのは誰だ？",
     "note": "dossier \"The Orsay Crown\" · checkpoint 2/2 \"The Thief\" — expectedResult",
     "rev": "b4f7c30e7efa"
   },
@@ -251,7 +251,7 @@
     "id": "steps[the-thief]",
     "field": "lead",
     "source": "Understand why he got sick, and who could have stolen his badge inside the Restrooms. This man probably went to the Kitchen.",
-    "text": "なぜ彼が体調を崩したのか、そして誰が`Restrooms`の中で彼のバッジを盗めたのかを理解しろ。この男はおそらく`Kitchen`に行った。",
+    "text": "なぜ具合が悪くなったのか、トイレ（`Restrooms`）の中でバッジを盗めたのは誰かを考えろ。犯人はおそらく調理室（`Kitchen`）に行っている。",
     "note": "dossier \"The Orsay Crown\" · checkpoint 2/2 \"The Thief\" — lead",
     "rev": "0571d77d1dcb"
   },
@@ -259,7 +259,7 @@
     "id": "closing[his-statement]",
     "field": "say",
     "source": "Etienne Vasseur was sick from 17:30, in the `Restrooms`. His badge was on his jacket, but when he came out to us, it was already gone.",
-    "text": "Etienne Vasseurは17:30から、`Restrooms`で具合を悪くしていた。彼のバッジは上着についていたが、彼が我々のところに出てきた時には、それはすでになくなっていた。",
+    "text": "Etienne Vasseurは17:30から、トイレ（`Restrooms`）で具合を悪くしていた。バッジは上着についていたが、出てきたときには、もうなくなっていた。",
     "note": "dossier \"The Orsay Crown\" · Reyes's closing, shot 1/3, said after the last stamp — say",
     "rev": "563784eacb93"
   },
@@ -267,7 +267,7 @@
     "id": "closing[the-restrooms]",
     "field": "say",
     "source": "Hugo Delorme went into the `Restrooms` after Etienne Vasseur. After that, he never badged out of that door with his own badge. Etienne Vasseur's badge went out at 17:38, while Etienne Vasseur was still inside.",
-    "text": "Hugo DelormeはEtienne Vasseurの後に`Restrooms`に入った。その後、彼が自分のバッジであの扉からバッジで出ることは決してなかった。Etienne Vasseurのバッジは17:38に出たが、その間Etienne Vasseurはまだ中にいた。",
+    "text": "Hugo DelormeはEtienne Vasseurの後にトイレ（`Restrooms`）に入った。その後、自分のバッジであの扉を出た記録は一度もない。Etienne Vasseurのバッジは17:38に出ているが、そのときEtienne Vasseurはまだ中にいた。",
     "note": "dossier \"The Orsay Crown\" · Reyes's closing, shot 2/3, said after the last stamp — say",
     "rev": "706513906c36"
   },
@@ -275,32 +275,32 @@
     "id": "closing[the-reserve]",
     "field": "say",
     "source": "Etienne Vasseur's badge went into the `Reserve` at 17:55 and out at 18:01. So it must have been Hugo Delorme. I'm issuing a criminal wanted notice. We have to find him. Congrats, Detective!",
-    "text": "Etienne Vasseurのバッジは17:55に`Reserve`に入り、18:01に出た。だからHugo Delormeだったに違いない。私は刑事指名手配を出す。我々は彼を見つけなければならない。おめでとう、刑事！",
+    "text": "Etienne Vasseurのバッジは17:55に収蔵庫（`Reserve`）に入り、18:01に出た。だから犯人はHugo Delormeに違いない。指名手配をかける。必ず捕まえるぞ。おめでとう、刑事！",
     "note": "dossier \"The Orsay Crown\" · Reyes's closing, shot 3/3, said after the last stamp — say",
     "rev": "0fd3dca63b32"
   },
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "One badge opened the `Reserve` between 17:30 and 18:40 → `badge_passages` → `B-0218`, Etienne Vasseur's.",
-    "text": "17:30から18:40の間に収蔵庫（`Reserve`）を開けたバッジは1つ → `badge_passages` → `B-0218`、Etienne Vasseurのもの。",
+    "source": "In `badge_passages`, 1 badge opened the `Reserve` between 17:30 and 18:40. It is `B-0218`, the badge of Etienne Vasseur.",
+    "text": "`badge_passages`では、17:30から18:40の間に収蔵庫（`Reserve`）を開けたバッジは1つ。`B-0218`、Etienne Vasseurのバッジ。",
     "note": "dossier \"The Orsay Crown\" · the cleared sheet's chain, step 1/3 — text",
-    "rev": "06039397e9d4"
+    "rev": "58ad2f414ede"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "`Restrooms` after Etienne Vasseur → `badge_passages` → one badge never came out → `B-0109`.",
-    "text": "Etienne Vasseurの後のトイレ（`Restrooms`） → `badge_passages` → 1つのバッジが一度も出ていない → `B-0109`。",
+    "source": "In `badge_passages`, other badges went into the `Restrooms` after Etienne Vasseur. 1 of them never came out: `B-0109`.",
+    "text": "`badge_passages`では、Etienne Vasseurの後にもトイレ（`Restrooms`）に入ったバッジがある。そのうち1つは一度も出ていない：`B-0109`。",
     "note": "dossier \"The Orsay Crown\" · the cleared sheet's chain, step 2/3 — text",
-    "rev": "8d6120b3a0f3"
+    "rev": "7daa4fb8fc9f"
   },
   {
     "id": "explanation[step-3]",
     "field": "text",
-    "source": "`B-0109` → `badge_holders` → Hugo Delorme, `Visitor`.",
-    "text": "`B-0109` → `badge_holders` → Hugo Delorme、来館者（`Visitor`）。",
+    "source": "In `badge_holders`, `B-0109` is the badge of Hugo Delorme, a `Visitor`.",
+    "text": "`badge_holders`によると、`B-0109`は来館者（`Visitor`）Hugo Delormeのバッジ。",
     "note": "dossier \"The Orsay Crown\" · the cleared sheet's chain, step 3/3 — text",
-    "rev": "535b7d667bf0"
+    "rev": "5c8ccf5761b0"
   }
 ]

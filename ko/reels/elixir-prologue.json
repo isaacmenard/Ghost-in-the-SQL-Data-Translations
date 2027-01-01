@@ -10,10 +10,10 @@
   {
     "id": "",
     "field": "subject",
-    "source": "HER GREENHOUSES, AUTEUIL",
-    "text": "그녀의 온실, Auteuil",
+    "source": "Her greenhouses, Auteuil",
+    "text": "Odile Vernet의 온실, Auteuil",
     "note": "reel elixir-prologue · the line beside the chapter head · chapter: Standalone",
-    "rev": "76c6b77108bc"
+    "rev": "bba529dc6cb0"
   },
   {
     "id": "table",
@@ -27,7 +27,7 @@
     "id": "table",
     "field": "more",
     "source": "… 50 more rows, and 5 more columns",
-    "text": "… 외 50개 행, 5개 열",
+    "text": "… 50행, 5열 더 있음",
     "note": "reel elixir-prologue · what the flowers sample leaves out · chapter: Standalone",
     "rev": "d38671b6f5e8"
   },
@@ -43,17 +43,17 @@
     "id": "E1-fire",
     "field": "text",
     "source": "On 21 October 2026, a fire destroyed the private greenhouses of Odile Vernet and killed her. She was a famous, very talented plant scientist.",
-    "text": "2026년 10월 21일, 화재가 Odile Vernet의 개인 온실을 파괴했고 그녀를 죽였다. 그녀는 유명하고 매우 재능 있는 식물학자였다.",
+    "text": "2026년 10월 21일, Odile Vernet의 개인 온실이 화재로 무너졌고 Odile Vernet도 숨졌다. 이름난 식물학자였다. 재능이 대단했지.",
     "note": "reel elixir-prologue, beat 1/8 · the line itself · speaker Detective Reyes",
     "rev": "5d65827f670c"
   },
   {
     "id": "E1-fire",
     "field": "subject",
-    "source": "HER GREENHOUSES, AUTEUIL",
-    "text": "그녀의 온실, Auteuil",
+    "source": "Her greenhouses, Auteuil",
+    "text": "Odile Vernet의 온실, Auteuil",
     "note": "reel elixir-prologue, beat 1/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "76c6b77108bc"
+    "rev": "bba529dc6cb0"
   },
   {
     "id": "E1-died",
@@ -74,10 +74,10 @@
   {
     "id": "E1-died",
     "field": "subject",
-    "source": "HER GREENHOUSES, AUTEUIL",
-    "text": "그녀의 온실, Auteuil",
+    "source": "Her greenhouses, Auteuil",
+    "text": "Odile Vernet의 온실, Auteuil",
     "note": "reel elixir-prologue, beat 2/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "76c6b77108bc"
+    "rev": "bba529dc6cb0"
   },
   {
     "id": "E1-elixir",
@@ -91,17 +91,17 @@
     "id": "E1-elixir",
     "field": "text",
     "source": "She worked on Elixir V, a promising medicine, but still in the prototyping phase.",
-    "text": "그녀는 유망한 치료제지만 아직 시제품 단계였던 Elixir V를 연구하고 있었다.",
+    "text": "Elixir V를 연구하던 중이었다. 유망한 약이지만 아직 시제품 단계였지.",
     "note": "reel elixir-prologue, beat 3/8 · the line itself · speaker Detective Reyes",
     "rev": "c493a554cbeb"
   },
   {
     "id": "E1-elixir",
     "field": "subject",
-    "source": "HER GREENHOUSES, AUTEUIL",
-    "text": "그녀의 온실, Auteuil",
+    "source": "Her greenhouses, Auteuil",
+    "text": "Odile Vernet의 온실, Auteuil",
     "note": "reel elixir-prologue, beat 3/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "76c6b77108bc"
+    "rev": "bba529dc6cb0"
   },
   {
     "id": "E1-mix",
@@ -115,17 +115,17 @@
     "id": "E1-mix",
     "field": "text",
     "source": "She mixed 3 flowers in equal parts: 2 `fresh`, 1 `dried`.",
-    "text": "꽃 3종을 같은 비율로 섞었다. 생화(`fresh`) 2종, 말린 꽃(`dried`) 1종.",
+    "text": "꽃 3가지를 같은 비율로 섞었다. 생화(`fresh`) 2가지, 말린 꽃(`dried`) 1가지.",
     "note": "reel elixir-prologue, beat 4/8 · the line itself · speaker Detective Reyes",
     "rev": "224ab4d07db9"
   },
   {
     "id": "E1-mix",
     "field": "subject",
-    "source": "HER GREENHOUSES, AUTEUIL",
-    "text": "그녀의 온실, Auteuil",
+    "source": "Her greenhouses, Auteuil",
+    "text": "Odile Vernet의 온실, Auteuil",
     "note": "reel elixir-prologue, beat 4/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "76c6b77108bc"
+    "rev": "bba529dc6cb0"
   },
   {
     "id": "E1-lost",
@@ -139,17 +139,17 @@
     "id": "E1-lost",
     "field": "text",
     "source": "Which 3 flowers? Nobody knows.",
-    "text": "그 꽃 3종이 뭐였나? 아무도 모른다.",
+    "text": "그 꽃 3가지가 뭐였나? 아무도 모른다.",
     "note": "reel elixir-prologue, beat 5/8 · the line itself · speaker Detective Reyes",
     "rev": "1d832ad99554"
   },
   {
     "id": "E1-lost",
     "field": "subject",
-    "source": "HER GREENHOUSES, AUTEUIL",
-    "text": "그녀의 온실, Auteuil",
+    "source": "Her greenhouses, Auteuil",
+    "text": "Odile Vernet의 온실, Auteuil",
     "note": "reel elixir-prologue, beat 5/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "76c6b77108bc"
+    "rev": "bba529dc6cb0"
   },
   {
     "id": "E1-left",
@@ -163,17 +163,17 @@
     "id": "E1-left",
     "field": "text",
     "source": "But scientists weren't able to find how she made it. They found only one intact bottle and some documents. A lab tested the bottle and got some indications of how the Elixir was made.",
-    "text": "하지만 과학자들은 그녀가 그것을 어떻게 만들었는지 알아낼 수 없었다. 그들은 온전한 병 하나와 몇몇 문서만을 발견했다. 한 연구소가 그 병을 검사했고 그 Elixir가 어떻게 만들어졌는지에 대한 몇 가지 단서를 얻었다.",
+    "text": "하지만 어떻게 만들었는지 과학자들도 알아내지 못했다. 남은 건 멀쩡한 병 하나와 문서 몇 장뿐이다. 연구소에서 그 병을 검사해 제조법에 관한 단서를 몇 가지 얻었다.",
     "note": "reel elixir-prologue, beat 6/8 · the line itself · speaker Detective Reyes",
     "rev": "ca9cdaff784e"
   },
   {
     "id": "E1-left",
     "field": "subject",
-    "source": "HER GREENHOUSES, AUTEUIL",
-    "text": "그녀의 온실, Auteuil",
+    "source": "Her greenhouses, Auteuil",
+    "text": "Odile Vernet의 온실, Auteuil",
     "note": "reel elixir-prologue, beat 6/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "76c6b77108bc"
+    "rev": "bba529dc6cb0"
   },
   {
     "id": "E1-table",
@@ -186,18 +186,18 @@
   {
     "id": "E1-table",
     "field": "text",
-    "source": "Also, her foundation sent us every flower she tested, in the `flowers` database.",
-    "text": "그녀의 재단은 또 그녀가 시험한 모든 꽃을 `flowers` 데이터베이스에 담아 우리에게 보냈다.",
+    "source": "Also, her foundation sent us every flower she tested, in the `flowers` table.",
+    "text": "그리고 재단에서 Odile Vernet가 시험한 꽃을 전부 보내왔다. `flowers` 테이블이다.",
     "note": "reel elixir-prologue, beat 7/8 · the line itself · speaker Detective Reyes",
-    "rev": "1a8ee6f6b357"
+    "rev": "b8b3e3807c84"
   },
   {
     "id": "E1-table",
     "field": "subject",
-    "source": "HER FLOWERS",
-    "text": "그 여자의 꽃",
+    "source": "Her flowers",
+    "text": "Odile Vernet의 꽃",
     "note": "reel elixir-prologue, beat 7/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "6e1d76854ea8"
+    "rev": "a3caeb9319d6"
   },
   {
     "id": "E1-order",
@@ -211,16 +211,16 @@
     "id": "E1-order",
     "field": "text",
     "source": "Find the 3 flowers she used to make the Elixir. Her work's too important to be lost.",
-    "text": "그녀가 그 Elixir를 만드는 데 사용한 3가지 꽃을 찾아라. 그녀의 연구는 소실되기에는 너무 중요하다.",
+    "text": "Elixir에 들어간 꽃 3가지를 찾아라. 이대로 묻히기엔 너무 중요한 연구다.",
     "note": "reel elixir-prologue, beat 8/8 · the line itself · speaker Detective Reyes",
     "rev": "7e8311990864"
   },
   {
     "id": "E1-order",
     "field": "subject",
-    "source": "HER FLOWERS",
-    "text": "그 여자의 꽃",
+    "source": "Her flowers",
+    "text": "Odile Vernet의 꽃",
     "note": "reel elixir-prologue, beat 8/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "6e1d76854ea8"
+    "rev": "a3caeb9319d6"
   }
 ]

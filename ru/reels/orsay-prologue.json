@@ -10,10 +10,10 @@
   {
     "id": "",
     "field": "subject",
-    "source": "THE CROWN",
-    "text": "КОРОНА",
+    "source": "The crown",
+    "text": "Корона",
     "note": "reel orsay-prologue · the line beside the chapter head · chapter: Standalone",
-    "rev": "e9bae01d4061"
+    "rev": "66c7bcde4374"
   },
   {
     "id": "table",
@@ -59,17 +59,17 @@
     "id": "O1-crown",
     "field": "text",
     "source": "This evening at the Musee d'Orsay, a big exhibition opens at 20:00, with a famous crown on show.",
-    "text": "Сегодня вечером в Musee d'Orsay большая выставка открывается в 20:00, со знаменитой короной в экспозиции.",
+    "text": "Сегодня в 20:00 в Musee d'Orsay открывается большая выставка, где покажут знаменитую корону.",
     "note": "reel orsay-prologue, beat 1/5 · the line itself · speaker Detective Reyes",
     "rev": "79e920075cba"
   },
   {
     "id": "O1-crown",
     "field": "subject",
-    "source": "THE CROWN",
-    "text": "КОРОНА",
+    "source": "The crown",
+    "text": "Корона",
     "note": "reel orsay-prologue, beat 1/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "e9bae01d4061"
+    "rev": "66c7bcde4374"
   },
   {
     "id": "O1-locked",
@@ -90,10 +90,10 @@
   {
     "id": "O1-locked",
     "field": "subject",
-    "source": "THE CROWN",
-    "text": "КОРОНА",
+    "source": "The crown",
+    "text": "Корона",
     "note": "reel orsay-prologue, beat 2/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "e9bae01d4061"
+    "rev": "66c7bcde4374"
   },
   {
     "id": "O1-door",
@@ -107,17 +107,17 @@
     "id": "O1-door",
     "field": "text",
     "source": "At 17:30, the crown was still here, but at 18:40, nothing. The `Reserve` door wasn't forced, so it's probably someone from the staff.",
-    "text": "В 17:30 корона всё ещё была здесь, но в 18:40 — ничего. Дверь в запасник (`Reserve`) не взламывали, так что это, вероятно, кто-то из сотрудников.",
+    "text": "В 17:30 корона ещё была на месте, а в 18:40 её уже не было. Дверь в запасник (`Reserve`) не взламывали, так что это, вероятно, кто-то из сотрудников.",
     "note": "reel orsay-prologue, beat 3/5 · the line itself · speaker Detective Reyes",
     "rev": "a86fa889248a"
   },
   {
     "id": "O1-door",
     "field": "subject",
-    "source": "THE CROWN",
-    "text": "КОРОНА",
+    "source": "The crown",
+    "text": "Корона",
     "note": "reel orsay-prologue, beat 3/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "e9bae01d4061"
+    "rev": "66c7bcde4374"
   },
   {
     "id": "O1-log",
@@ -130,18 +130,18 @@
   {
     "id": "O1-log",
     "field": "text",
-    "source": "To confirm that, we can use the `badge_passages` database. It holds everyone's movements from one room to another, by their badges.",
-    "text": "Чтобы подтвердить это, мы можем использовать базу данных `badge_passages`. В ней хранятся перемещения каждого из одной комнаты в другую по их бейджам.",
+    "source": "To confirm that, we can use the `badge_passages` table. It holds everyone's movements from one room to another, by their badges.",
+    "text": "Чтобы подтвердить это, мы можем использовать таблицу `badge_passages`. В ней записаны перемещения всех людей из зала в зал по их пропускам.",
     "note": "reel orsay-prologue, beat 4/5 · the line itself · speaker Detective Reyes",
-    "rev": "eab269a04207"
+    "rev": "f0ee50c1f917"
   },
   {
     "id": "O1-log",
     "field": "subject",
-    "source": "THE BADGES",
-    "text": "БЕЙДЖИ",
+    "source": "The badges",
+    "text": "Пропуска",
     "note": "reel orsay-prologue, beat 4/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "ae0092f0db83"
+    "rev": "31806a16d01d"
   },
   {
     "id": "O1-order",
@@ -155,16 +155,16 @@
     "id": "O1-order",
     "field": "text",
     "source": "`badge_holders` says whose badge is whose. Now, find the badge that opened the `Reserve` and stole the crown.",
-    "text": "В `badge_holders` записано, чей какой бейдж. Теперь найди бейдж, который открыл запасник (`Reserve`) и украл корону.",
+    "text": "В `badge_holders` записано, кому принадлежит каждый пропуск. Теперь найди пропуск, которым открыли запасник (`Reserve`), чтобы украсть корону.",
     "note": "reel orsay-prologue, beat 5/5 · the line itself · speaker Detective Reyes",
     "rev": "905ffbadc0db"
   },
   {
     "id": "O1-order",
     "field": "subject",
-    "source": "THE BADGES",
-    "text": "БЕЙДЖИ",
+    "source": "The badges",
+    "text": "Пропуска",
     "note": "reel orsay-prologue, beat 5/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "ae0092f0db83"
+    "rev": "31806a16d01d"
   }
 ]

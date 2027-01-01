@@ -9,9 +9,9 @@
   {
     "id": "",
     "field": "subject",
-    "text": "6 BANKS",
+    "text": "6 banks",
     "note": "reel banks-prologue · the line beside the chapter head · chapter: Standalone",
-    "rev": "3c5002929acd"
+    "rev": "130746e7c851"
   },
   {
     "id": "table",
@@ -44,9 +44,9 @@
   {
     "id": "B1-six",
     "field": "subject",
-    "text": "6 BANKS",
+    "text": "6 banks",
     "note": "reel banks-prologue, beat 1/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "3c5002929acd"
+    "rev": "130746e7c851"
   },
   {
     "id": "B1-map",
@@ -65,9 +65,9 @@
   {
     "id": "B1-map",
     "field": "subject",
-    "text": "THE MAP",
+    "text": "The map",
     "note": "reel banks-prologue, beat 2/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "330a58d99dfb"
+    "rev": "dc711bb38f50"
   },
   {
     "id": "B1-zoom",
@@ -86,9 +86,9 @@
   {
     "id": "B1-zoom",
     "field": "subject",
-    "text": "THE MAP",
+    "text": "The map",
     "note": "reel banks-prologue, beat 3/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "330a58d99dfb"
+    "rev": "dc711bb38f50"
   },
   {
     "id": "B1-group",
@@ -107,9 +107,9 @@
   {
     "id": "B1-group",
     "field": "subject",
-    "text": "EVERY BANK IN PARIS",
+    "text": "Every bank in Paris",
     "note": "reel banks-prologue, beat 4/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "cf2d40902940"
+    "rev": "8c2ea816e407"
   },
   {
     "id": "B1-calc",
@@ -128,9 +128,9 @@
   {
     "id": "B1-calc",
     "field": "subject",
-    "text": "EVERY BANK IN PARIS",
+    "text": "Every bank in Paris",
     "note": "reel banks-prologue, beat 5/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "cf2d40902940"
+    "rev": "8c2ea816e407"
   },
   {
     "id": "B1-order",
@@ -149,8 +149,8 @@
   {
     "id": "B1-order",
     "field": "subject",
-    "text": "EVERY BANK IN PARIS",
+    "text": "Every bank in Paris",
     "note": "reel banks-prologue, beat 6/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "cf2d40902940"
+    "rev": "8c2ea816e407"
   }
 ]

@@ -59,7 +59,7 @@
     "id": "newsletter",
     "field": "author",
     "source": "Paris Crime Newsletter",
-    "text": "《巴黎罪案快报》",
+    "text": "巴黎罪案快报",
     "note": "dossier \"The Blue Houses\" · the gazette's author",
     "rev": "1d123d86e62d"
   },
@@ -187,7 +187,7 @@
     "id": "documents[metro-0701-fair]",
     "field": "contentMarkdown",
     "source": "The fair closes today at Porte de Versailles, after 3 days. The City of Paris will choose the insurer of its schools in the autumn, but we already know that Okonjo Insurance will take the deal!\n\n*Dele Okonjo, elected official of the City of Paris, with his brother Samuel Okonjo, head of Okonjo Insurance.*",
-    "text": "为期3天的博览会今天在Porte de Versailles闭幕。巴黎市要在秋季选定学校的保险公司，但大家已经知道，Okonjo Insurance会拿下这笔合同！\n\n*巴黎市的民选官员Dele Okonjo，与他的兄弟、Okonjo Insurance负责人Samuel Okonjo。*",
+    "text": "为期3天的博览会今天在Porte de Versailles闭幕。巴黎市将于秋季选定学校的保险公司，但大家已经知道，Okonjo Insurance会拿下这笔合同！\n\n*巴黎市的民选官员Dele Okonjo，与他的兄弟、Okonjo Insurance负责人Samuel Okonjo。*",
     "note": "dossier \"The Blue Houses\" · document `metro-0701-fair` — contentMarkdown",
     "rev": "df93a2ae1748"
   },
@@ -203,7 +203,7 @@
     "id": "documents[metro-0701-pell]",
     "field": "contentMarkdown",
     "source": "Victor Pell will be tried in 2027 for the fire at College Jean Moulin. The school is already almost repaired and will open in September.",
-    "text": "Victor Pell要在2027年因College Jean Moulin火灾受审。学校已经基本修好，9月开学。",
+    "text": "Victor Pell将于2027年因College Jean Moulin火灾受审。学校已经基本修好，9月开学。",
     "note": "dossier \"The Blue Houses\" · document `metro-0701-pell` — contentMarkdown",
     "rev": "d5eb45b53267"
   },
@@ -219,7 +219,7 @@
     "id": "documents[metro-0701-marsh]",
     "field": "contentMarkdown",
     "source": "There is also the morphine thief arrested in February at the hospital, who will be tried in the autumn.",
-    "text": "还有2月在医院被捕的那名吗啡窃贼，要在秋季受审。",
+    "text": "还有2月在医院被捕的那名吗啡窃贼，将于秋季受审。",
     "note": "dossier \"The Blue Houses\" · document `metro-0701-marsh` — contentMarkdown",
     "rev": "be3623dfec0f"
   },
@@ -298,10 +298,10 @@
   {
     "id": "closing[his-quarter]",
     "field": "say",
-    "source": "You found it! Miles Greaves lives in `Saint Fargeau`, like the 5 houses.",
-    "text": "你找到了！Miles Greaves住在`Saint Fargeau`，跟那5栋房子一样。",
+    "source": "Miles Greaves lives in `Saint Fargeau`, like the 5 houses.",
+    "text": "Miles Greaves住在`Saint Fargeau`，跟那5栋房子一样。",
     "note": "dossier \"The Blue Houses\" · Reyes's closing, shot 1/2, said after the last stamp — say",
-    "rev": "e9b278391137"
+    "rev": "6b90a4e85244"
   },
   {
     "id": "closing[the-walk]",
@@ -314,25 +314,25 @@
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "`Brikoko`, sold in June → `shop_sales` → 2 cards.",
-    "text": "`Brikoko`，6月售出 → `shop_sales` → 2张卡。",
+    "source": "In `shop_sales`, 2 cards bought `Brikoko` paint in June.",
+    "text": "在`shop_sales`里，6月有2张卡买过`Brikoko`油漆。",
     "note": "dossier \"The Blue Houses\" · the cleared sheet's chain, step 1/3 — text",
-    "rev": "026c3b41d092"
+    "rev": "74a9cdde3b66"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "Someone who lives near `Saint Fargeau` → `loyalty_cards` → 1 of the 2 in `Saint Fargeau`.",
-    "text": "住在`Saint Fargeau`附近的人 → `loyalty_cards` → 2张卡里有1张在`Saint Fargeau`。",
+    "source": "In `loyalty_cards`, 1 of the 2 holders lives in `Saint Fargeau`.",
+    "text": "在`loyalty_cards`里，2位持卡人中有1位住在`Saint Fargeau`。",
     "note": "dossier \"The Blue Houses\" · the cleared sheet's chain, step 2/3 — text",
-    "rev": "6efa53beea3a"
+    "rev": "542c8358ab16"
   },
   {
     "id": "explanation[step-3]",
     "field": "text",
-    "source": "`LC-0147` → Miles Greaves.",
-    "text": "`LC-0147` → Miles Greaves。",
+    "source": "`LC-0147` is the card of Miles Greaves.",
+    "text": "`LC-0147`是Miles Greaves的卡。",
     "note": "dossier \"The Blue Houses\" · the cleared sheet's chain, step 3/3 — text",
-    "rev": "dd7131b4b05d"
+    "rev": "3b2fd9461eff"
   }
 ]

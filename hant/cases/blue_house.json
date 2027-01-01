@@ -3,7 +3,7 @@
     "id": "",
     "field": "title",
     "source": "The Blue Houses",
-    "text": "藍色房屋",
+    "text": "藍色房子",
     "note": "dossier \"The Blue Houses\" · the dossier's own title",
     "rev": "d31d5f782c22"
   },
@@ -11,7 +11,7 @@
     "id": "",
     "field": "arcTitle",
     "source": "The Blue Houses",
-    "text": "藍色房屋",
+    "text": "藍色房子",
     "note": "dossier \"The Blue Houses\" · the dossier's own arcTitle",
     "rev": "d31d5f782c22"
   },
@@ -27,7 +27,7 @@
     "id": "",
     "field": "rulesMarkdown",
     "source": "2 tables.\n\n`shop_sales` is every sale at the neighbourhood hardware shop, April to June. It is the only shop near the street that sells `Brikoko`. One row per sale. `card` is the loyalty card the customer paid with, and is empty when they had none.\n\n`loyalty_cards` is the list of cards. One row per `card`: who holds it, and the part of town they live in.",
-    "text": "2個資料表。\n\n`shop_sales`是這家社區五金行4月到6月的每一筆銷售紀錄。這是那條街附近唯一賣`Brikoko`的店。一列一筆銷售。`card`是顧客付款用的會員卡，當他們沒有卡時為空。\n\n`loyalty_cards`是會員卡清單。一列一張`card`：持有人是誰，以及住在城裡哪個區。",
+    "text": "2張資料表。\n\n`shop_sales`是這家社區五金行4月到6月的每一筆銷售紀錄。這是那條街附近唯一賣`Brikoko`的店。一列一筆銷售。`card`是顧客付款用的會員卡，沒有卡就是空的。\n\n`loyalty_cards`是會員卡清單。一列一張`card`：持有人是誰，以及住在城裡哪個區。",
     "note": "dossier \"The Blue Houses\" · the dossier's own rulesMarkdown",
     "rev": "4306baec1d9d"
   },
@@ -67,7 +67,7 @@
     "id": "newsletter",
     "field": "headline",
     "source": "A 5th House Painted Blue on Villa Godin",
-    "text": "戈丹別墅第5間房屋漆成藍色",
+    "text": "Villa Godin第5棟房子被漆成藍色",
     "note": "dossier \"The Blue Houses\" · the gazette's headline",
     "rev": "f82074368171"
   },
@@ -91,7 +91,7 @@
     "id": "newsletter",
     "field": "leadQuote",
     "source": "\"It was only a raclette party, just a bit of cheese and music, and today... I never thought such a tragedy could happen to us.\"",
-    "text": "「那只是一場起司鍋派對，就一點起司和音樂，結果今天…我從沒想過這種災禍會落到我們頭上。」",
+    "text": "「那只是一場烤起司派對，就一點起司和音樂，結果今天…我從沒想過這種災禍會落到我們頭上。」",
     "note": "dossier \"The Blue Houses\" · the gazette's leadQuote",
     "rev": "df5faa6a0df6"
   },
@@ -99,7 +99,7 @@
     "id": "documents[the-houses]",
     "field": "title",
     "source": "2 OF THE 5 HOUSES",
-    "text": "5間房屋中的2間",
+    "text": "5棟房子中的2棟",
     "note": "dossier \"The Blue Houses\" · document `the-houses` — title",
     "rev": "e77272562acd"
   },
@@ -123,7 +123,7 @@
     "id": "documents[the-five]",
     "field": "title",
     "source": "THE 5 HOUSES",
-    "text": "這5間房屋",
+    "text": "這5棟房子",
     "note": "dossier \"The Blue Houses\" · document `the-five` — title",
     "rev": "1fc8ad46c224"
   },
@@ -131,7 +131,7 @@
     "id": "documents[the-five]",
     "field": "contentMarkdown",
     "source": "All 5 are on Villa Godin, in `Saint Fargeau`. The criminal painted all of them during the night, after each noisy party.",
-    "text": "5棟全在Villa Godin，位於`Saint Fargeau`。犯人在夜間漆了所有房子，在每次吵鬧的派對之後。",
+    "text": "5棟全在Villa Godin，位於`Saint Fargeau`。每次吵鬧的派對之後，犯人都在夜裡漆了房子。",
     "note": "dossier \"The Blue Houses\" · document `the-five` — contentMarkdown",
     "rev": "20b10076ad32"
   },
@@ -147,7 +147,7 @@
     "id": "documents[the-neighbour]",
     "field": "contentMarkdown",
     "source": "28 June, 03:00\n\n\"A man came out of my neighbour's garden with a ladder. His hands were blue. He ran away along the street. I had already seen him at the neighbourhood party, but I've never spoken to him.\"",
-    "text": "6月28日03:00\n\n「一名男子拿著梯子從我鄰居的花園走出來。他的雙手是藍色的。他沿著街道跑掉了。我之前在鄰舍節見過他，但從沒跟他說過話。」",
+    "text": "6月28日03:00\n\n「一名男子拿著梯子從我鄰居的花園走出來。他的雙手是藍色的。他沿著街道跑掉了。我之前在社區派對見過他，但從沒跟他說過話。」",
     "note": "dossier \"The Blue Houses\" · document `the-neighbour` — contentMarkdown",
     "rev": "d4d163f80a7d"
   },
@@ -163,7 +163,7 @@
     "id": "documents[how-to-answer]",
     "field": "contentMarkdown",
     "source": "Once you have found the loyalty card of our criminal, return its row.\n\nFor example, if you think the answer is card `LC-0001`, type this:\n\n```sql\nSELECT *\nFROM loyalty_cards\nWHERE card = 'LC-0001'\n```",
-    "text": "查出我們犯人的會員卡之後，傳回那一列。\n\n例如，如果你認為答案是會員卡`LC-0001`，輸入這段：\n\n```sql\nSELECT *\nFROM loyalty_cards\nWHERE card = 'LC-0001'\n```",
+    "text": "查出犯人的會員卡之後，傳回那一列。\n\n例如，如果你認為答案是會員卡`LC-0001`，輸入這段：\n\n```sql\nSELECT *\nFROM loyalty_cards\nWHERE card = 'LC-0001'\n```",
     "note": "dossier \"The Blue Houses\" · document `how-to-answer` — contentMarkdown",
     "rev": "92c754e7b52a"
   },
@@ -187,7 +187,7 @@
     "id": "documents[metro-0701-fair]",
     "field": "contentMarkdown",
     "source": "The fair closes today at Porte de Versailles, after 3 days. The City of Paris will choose the insurer of its schools in the autumn, but we already know that Okonjo Insurance will take the deal!\n\n*Dele Okonjo, elected official of the City of Paris, with his brother Samuel Okonjo, head of Okonjo Insurance.*",
-    "text": "這場展覽在Porte de Versailles展出3天後，於今天閉幕。巴黎市政府將在秋季選定各級學校的保險承包商，但我們已經知道Okonjo Insurance會拿下這筆合約！\n\n*巴黎市議員Dele Okonjo，與其兄Okonjo Insurance負責人Samuel Okonjo。*",
+    "text": "保險展在Porte de Versailles展出3天，今天閉幕。巴黎市政府將在秋季選定各級學校的保險公司，但我們已經知道Okonjo Insurance會拿下這筆合約！\n\n*巴黎市議員Dele Okonjo，與兄弟、Okonjo Insurance負責人Samuel Okonjo。*",
     "note": "dossier \"The Blue Houses\" · document `metro-0701-fair` — contentMarkdown",
     "rev": "df93a2ae1748"
   },
@@ -275,7 +275,7 @@
     "id": "steps[who-painted]",
     "field": "expectedResult",
     "source": "Find the criminal who painted them. Return one row from `loyalty_cards`.",
-    "text": "找出漆了它們的犯人。傳回`loyalty_cards`裡的一列。",
+    "text": "找出漆房子的犯人。傳回`loyalty_cards`裡的一列。",
     "note": "dossier \"The Blue Houses\" · checkpoint 1/1 \"Who Painted\" — expectedResult",
     "rev": "9026852f783b"
   },
@@ -291,48 +291,48 @@
     "id": "steps[who-painted]",
     "field": "lead",
     "source": "Look in `shop_sales` for the paint, brand included. Then check for the right neighbourhood.",
-    "text": "在`shop_sales`查油漆，包含品牌。然後確認對的行政區。",
+    "text": "在`shop_sales`查油漆，包含品牌。然後確認住的社區對不對。",
     "note": "dossier \"The Blue Houses\" · checkpoint 1/1 \"Who Painted\" — lead",
     "rev": "328661e2f45c"
   },
   {
     "id": "closing[his-quarter]",
     "field": "say",
-    "source": "You found it! Miles Greaves lives in `Saint Fargeau`, like the 5 houses.",
-    "text": "你找到了！Miles Greaves住在`Saint Fargeau`，就像那5間房子一樣。",
+    "source": "Miles Greaves lives in `Saint Fargeau`, like the 5 houses.",
+    "text": "Miles Greaves住在`Saint Fargeau`，就像那5棟房子一樣。",
     "note": "dossier \"The Blue Houses\" · Reyes's closing, shot 1/2, said after the last stamp — say",
-    "rev": "e9b278391137"
+    "rev": "6b90a4e85244"
   },
   {
     "id": "closing[the-walk]",
     "field": "say",
     "source": "His card gave us his address, and we were able to find and arrest him, with a lot of blue paint at his house. Well done!",
-    "text": "他的卡給了我們他的地址，我們得以找到並逮捕他，他的家裡還有大量的藍色油漆。幹得好！",
+    "text": "他的卡給了我們地址，我們找到他，把他逮捕了。他家裡還有大量藍色油漆。幹得好！",
     "note": "dossier \"The Blue Houses\" · Reyes's closing, shot 2/2, said after the last stamp — say",
     "rev": "d4cbc357ae05"
   },
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "`Brikoko`, sold in June → `shop_sales` → 2 cards.",
-    "text": "`Brikoko`，6月售出 → `shop_sales` → 2張卡。",
+    "source": "In `shop_sales`, 2 cards bought `Brikoko` paint in June.",
+    "text": "在`shop_sales`裡，6月有2張卡買過`Brikoko`油漆。",
     "note": "dossier \"The Blue Houses\" · the cleared sheet's chain, step 1/3 — text",
-    "rev": "026c3b41d092"
+    "rev": "74a9cdde3b66"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "Someone who lives near `Saint Fargeau` → `loyalty_cards` → 1 of the 2 in `Saint Fargeau`.",
-    "text": "住在`Saint Fargeau`附近的人 → `loyalty_cards` → 2張裡有1張在`Saint Fargeau`。",
+    "source": "In `loyalty_cards`, 1 of the 2 holders lives in `Saint Fargeau`.",
+    "text": "在`loyalty_cards`裡，2位持卡人中有1位住在`Saint Fargeau`。",
     "note": "dossier \"The Blue Houses\" · the cleared sheet's chain, step 2/3 — text",
-    "rev": "6efa53beea3a"
+    "rev": "542c8358ab16"
   },
   {
     "id": "explanation[step-3]",
     "field": "text",
-    "source": "`LC-0147` → Miles Greaves.",
-    "text": "`LC-0147` → Miles Greaves。",
+    "source": "`LC-0147` is the card of Miles Greaves.",
+    "text": "`LC-0147`是Miles Greaves的卡。",
     "note": "dossier \"The Blue Houses\" · the cleared sheet's chain, step 3/3 — text",
-    "rev": "dd7131b4b05d"
+    "rev": "3b2fd9461eff"
   }
 ]

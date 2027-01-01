@@ -19,7 +19,7 @@
     "id": "",
     "field": "pitchMarkdown",
     "source": "This is the fifth house painted blue on Villa Godin, in `Saint Fargeau`, during the night. Every time, it's after a noisy party.\n\nIt is 1 July. The criminal left a pot in the hedge. It comes from the `Brikoko` shop.",
-    "text": "Das ist das fünfte Haus in der Villa Godin, in `Saint Fargeau`, das nachts blau gestrichen wurde. Jedes Mal nach einer lauten Feier.\n\nEs ist der 1. Juli. Der Täter hat einen Topf in der Hecke zurückgelassen. Der Topf stammt aus dem Laden `Brikoko`.",
+    "text": "Das ist das fünfte Haus in der Straße Villa Godin, in `Saint Fargeau`, das nachts blau gestrichen wurde. Jedes Mal nach einer lauten Feier.\n\nEs ist der 1. Juli. Der Täter hat einen Farbtopf in der Hecke zurückgelassen. Er stammt aus dem Laden `Brikoko`.",
     "note": "dossier \"The Blue Houses\" · the dossier's own pitchMarkdown",
     "rev": "fbd8276abc2f"
   },
@@ -27,7 +27,7 @@
     "id": "",
     "field": "rulesMarkdown",
     "source": "2 tables.\n\n`shop_sales` is every sale at the neighbourhood hardware shop, April to June. It is the only shop near the street that sells `Brikoko`. One row per sale. `card` is the loyalty card the customer paid with, and is empty when they had none.\n\n`loyalty_cards` is the list of cards. One row per `card`: who holds it, and the part of town they live in.",
-    "text": "2 Tabellen.\n\n`shop_sales` enthält jeden Verkauf in der Eisenwarenhandlung des Viertels, von April bis Juni. Es ist das einzige Geschäft nahe der Straße, das `Brikoko` verkauft. Eine Zeile pro Verkauf. `card` ist die Kundenkarte, mit der bezahlt wurde, und bleibt leer, wenn keine vorlag.\n\n`loyalty_cards` ist die Liste der Karten. Eine Zeile pro `card`: wer sie besitzt und der Stadtteil dazu.",
+    "text": "2 Tabellen.\n\n`shop_sales` enthält jeden Verkauf im Eisenwarenladen des Viertels, von April bis Juni. Es ist der einzige Laden nahe der Straße, der `Brikoko` verkauft. Eine Zeile pro Verkauf. `card` ist die Kundenkarte, mit der bezahlt wurde, und bleibt leer, wenn keine vorlag.\n\n`loyalty_cards` ist die Liste der Karten. Eine Zeile pro `card`: wer sie besitzt und das Viertel dazu.",
     "note": "dossier \"The Blue Houses\" · the dossier's own rulesMarkdown",
     "rev": "4306baec1d9d"
   },
@@ -91,7 +91,7 @@
     "id": "newsletter",
     "field": "leadQuote",
     "source": "\"It was only a raclette party, just a bit of cheese and music, and today... I never thought such a tragedy could happen to us.\"",
-    "text": "„Es war nur ein Raclette-Abend, ein bisschen Käse und Musik, und heute... Ich hätte nie gedacht, dass uns so ein Unglück passieren kann.“",
+    "text": "„Es war nur ein Raclette-Abend, ein bisschen Käse und Musik, und heute … Ich hätte nie gedacht, dass uns so ein Unglück passieren kann.“",
     "note": "dossier \"The Blue Houses\" · the gazette's leadQuote",
     "rev": "df5faa6a0df6"
   },
@@ -115,7 +115,7 @@
     "id": "documents[evidence-tag]",
     "field": "contentMarkdown",
     "source": "**Found:** Sunday 28 June, 06:10, in the hedge of 12 `Villa Godin`.\n\n**Object:** 1 pot of `Blue Paint`.\n\n**Brand on the label:** `Brikoko`.\n\n**Price sticker on the lid:** the Brikoko shop's, dated June 2026.",
-    "text": "**Gefunden:** Sonntag, 28. Juni, 06:10, in der Hecke der `Villa Godin` 12.\n\n**Gegenstand:** 1 Topf `Blue Paint`.\n\n**Marke auf dem Etikett:** `Brikoko`.\n\n**Preisaufkleber auf dem Deckel:** der des Brikoko-Ladens, datiert auf Juni 2026.",
+    "text": "**Gefunden:** Sonntag, 28. Juni, 06:10, in der Hecke der `Villa Godin` 12.\n\n**Gegenstand:** 1 Farbtopf `Blue Paint`.\n\n**Marke auf dem Etikett:** `Brikoko`.\n\n**Preisaufkleber auf dem Deckel:** der des Brikoko-Ladens, datiert auf Juni 2026.",
     "note": "dossier \"The Blue Houses\" · document `evidence-tag` — contentMarkdown",
     "rev": "947b533d4a6a"
   },
@@ -187,7 +187,7 @@
     "id": "documents[metro-0701-fair]",
     "field": "contentMarkdown",
     "source": "The fair closes today at Porte de Versailles, after 3 days. The City of Paris will choose the insurer of its schools in the autumn, but we already know that Okonjo Insurance will take the deal!\n\n*Dele Okonjo, elected official of the City of Paris, with his brother Samuel Okonjo, head of Okonjo Insurance.*",
-    "text": "Die Messe an der Porte de Versailles schließt heute nach 3 Tagen. Die Stadt Paris wählt im Herbst den Versicherer ihrer Schulen, aber wir wissen schon, dass Okonjo Insurance den Zuschlag bekommt!\n\n*Dele Okonjo, Stadtrat von Paris, mit seinem Bruder Samuel Okonjo, Chef der Okonjo Insurance.*",
+    "text": "Die Messe an der Porte de Versailles schließt heute nach 3 Tagen. Die Stadt Paris wählt im Herbst den Versicherer ihrer Schulen, aber wir wissen schon, dass Okonjo Insurance den Zuschlag bekommt!\n\n*Dele Okonjo, Stadtrat von Paris, mit seinem Bruder Samuel Okonjo, Chef von Okonjo Insurance.*",
     "note": "dossier \"The Blue Houses\" · document `metro-0701-fair` — contentMarkdown",
     "rev": "df93a2ae1748"
   },
@@ -219,7 +219,7 @@
     "id": "documents[metro-0701-marsh]",
     "field": "contentMarkdown",
     "source": "There is also the morphine thief arrested in February at the hospital, who will be tried in the autumn.",
-    "text": "Auch der Morphiumdieb, der im Februar im Krankenhaus festgenommen wurde, steht im Herbst vor Gericht.",
+    "text": "Auch der Morphindieb, der im Februar im Krankenhaus festgenommen wurde, steht im Herbst vor Gericht.",
     "note": "dossier \"The Blue Houses\" · document `metro-0701-marsh` — contentMarkdown",
     "rev": "be3623dfec0f"
   },
@@ -243,7 +243,7 @@
     "id": "csvFiles[shop_sales]",
     "field": "description",
     "source": "Every sale at the neighbourhood hardware shop, 1 April to 30 June. One row per sale, with the `card` the customer paid with.",
-    "text": "Alle Verkäufe in der Eisenwarenhandlung des Viertels, vom 1. April bis 30. Juni. Eine Zeile pro Verkauf mit der `card`, mit der bezahlt wurde.",
+    "text": "Alle Verkäufe im Eisenwarenladen des Viertels, vom 1. April bis 30. Juni. Eine Zeile pro Verkauf mit der `card`, mit der bezahlt wurde.",
     "note": "dossier \"The Blue Houses\" · the `shop_sales` table — description",
     "rev": "52cb7bade1b7"
   },
@@ -251,7 +251,7 @@
     "id": "csvFiles[loyalty_cards]",
     "field": "description",
     "source": "The 260 loyalty cards of the shop. One row per card: the `card`, its `holder`, the `house` number and the `neighbourhood` they live in.",
-    "text": "Die 260 Kundenkarten des Geschäfts. Eine Zeile pro Karte: die `card`, ihr Inhaber (`holder`) sowie die Hausnummer `house` und das Viertel `neighbourhood`, in dem er wohnt.",
+    "text": "Die 260 Kundenkarten des Ladens. Eine Zeile pro Karte: die `card`, ihr Inhaber (`holder`) sowie die Hausnummer `house` und das Viertel `neighbourhood`, in dem er wohnt.",
     "note": "dossier \"The Blue Houses\" · the `loyalty_cards` table — description",
     "rev": "3cb246d2311b"
   },
@@ -267,7 +267,7 @@
     "id": "steps[who-painted]",
     "field": "instructions",
     "source": "This is the fifth house painted blue on Villa Godin, in `Saint Fargeau`, during the night. Every time, it's after a noisy party.",
-    "text": "Das ist das fünfte Haus in der Villa Godin, in `Saint Fargeau`, das nachts blau gestrichen wurde. Jedes Mal nach einer lauten Feier.",
+    "text": "Das ist das fünfte Haus in der Straße Villa Godin, in `Saint Fargeau`, das nachts blau gestrichen wurde. Jedes Mal nach einer lauten Feier.",
     "note": "dossier \"The Blue Houses\" · checkpoint 1/1 \"Who Painted\" — instructions",
     "rev": "222ea7bbb5ae"
   },
@@ -283,7 +283,7 @@
     "id": "steps[who-painted]",
     "field": "expectedShapeNote",
     "source": "1 row of `loyalty_cards`. The card, name and part of town of the painter.",
-    "text": "1 Zeile aus `loyalty_cards`. Karte, Name und Stadtteil des Malers.",
+    "text": "1 Zeile aus `loyalty_cards`. Karte, Name und Viertel des Malers.",
     "note": "dossier \"The Blue Houses\" · checkpoint 1/1 \"Who Painted\" — expectedShapeNote",
     "rev": "bb4268f33f7d"
   },
@@ -298,10 +298,10 @@
   {
     "id": "closing[his-quarter]",
     "field": "say",
-    "source": "You found it! Miles Greaves lives in `Saint Fargeau`, like the 5 houses.",
-    "text": "Du hast es gefunden! Miles Greaves wohnt in `Saint Fargeau`, wo auch die 5 Häuser stehen.",
+    "source": "Miles Greaves lives in `Saint Fargeau`, like the 5 houses.",
+    "text": "Miles Greaves wohnt in `Saint Fargeau`, wo auch die 5 Häuser stehen.",
     "note": "dossier \"The Blue Houses\" · Reyes's closing, shot 1/2, said after the last stamp — say",
-    "rev": "e9b278391137"
+    "rev": "6b90a4e85244"
   },
   {
     "id": "closing[the-walk]",
@@ -314,25 +314,25 @@
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "`Brikoko`, sold in June → `shop_sales` → 2 cards.",
-    "text": "`Brikoko`, verkauft im Juni → `shop_sales` → 2 Karten.",
+    "source": "In `shop_sales`, 2 cards bought `Brikoko` paint in June.",
+    "text": "In `shop_sales` wurde im Juni mit 2 Karten Farbe von `Brikoko` gekauft.",
     "note": "dossier \"The Blue Houses\" · the cleared sheet's chain, step 1/3 — text",
-    "rev": "026c3b41d092"
+    "rev": "74a9cdde3b66"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "Someone who lives near `Saint Fargeau` → `loyalty_cards` → 1 of the 2 in `Saint Fargeau`.",
-    "text": "Jemand, der in der Nähe von `Saint Fargeau` wohnt → `loyalty_cards` → 1 der 2 in `Saint Fargeau`.",
+    "source": "In `loyalty_cards`, 1 of the 2 holders lives in `Saint Fargeau`.",
+    "text": "Laut `loyalty_cards` wohnt 1 der 2 Inhaber in `Saint Fargeau`.",
     "note": "dossier \"The Blue Houses\" · the cleared sheet's chain, step 2/3 — text",
-    "rev": "6efa53beea3a"
+    "rev": "542c8358ab16"
   },
   {
     "id": "explanation[step-3]",
     "field": "text",
-    "source": "`LC-0147` → Miles Greaves.",
-    "text": "`LC-0147` → Miles Greaves.",
+    "source": "`LC-0147` is the card of Miles Greaves.",
+    "text": "`LC-0147` ist die Karte von Miles Greaves.",
     "note": "dossier \"The Blue Houses\" · the cleared sheet's chain, step 3/3 — text",
-    "rev": "dd7131b4b05d"
+    "rev": "3b2fd9461eff"
   }
 ]

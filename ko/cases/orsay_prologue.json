@@ -27,7 +27,7 @@
     "id": "",
     "field": "pitchMarkdown",
     "source": "Before the badge log: a crown gone from the `Reserve`. Then the table that recorded every badge.\n\n1 minute, no typing. Reyes names the crown, the hours and the door, and hands over the badge log.",
-    "text": "출입 기록에 앞서: 수장고(`Reserve`)에서 사라진 왕관. 이어 모든 출입을 기록한 테이블.\n\n1분, 입력 없음. 레이에스가 왕관과 시간대, 문을 언급하고 출입 기록을 건넨다.",
+    "text": "출입 기록에 앞서: 수장고(`Reserve`)에서 사라진 왕관. 이어 모든 출입증 태그를 기록한 테이블.\n\n1분, 입력 없음. 레이에스가 왕관과 시간대, 문을 언급하고 출입 기록을 건넨다.",
     "note": "dossier \"An Empty Case\" · the dossier's own pitchMarkdown",
     "rev": "0626dcb47578"
   },
@@ -51,7 +51,7 @@
     "id": "newsletter",
     "field": "subheadline",
     "source": "Musee d'Orsay",
-    "text": "Orsay 미술관",
+    "text": "Musee d'Orsay",
     "note": "dossier \"An Empty Case\" · the gazette's subheadline",
     "rev": "50d93856fa86"
   },

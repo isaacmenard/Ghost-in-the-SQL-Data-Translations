@@ -10,10 +10,10 @@
   {
     "id": "",
     "field": "subject",
-    "source": "HER GREENHOUSES, AUTEUIL",
-    "text": "ЕЁ ТЕПЛИЦЫ, AUTEUIL",
+    "source": "Her greenhouses, Auteuil",
+    "text": "Её теплицы, Auteuil",
     "note": "reel elixir-prologue · the line beside the chapter head · chapter: Standalone",
-    "rev": "76c6b77108bc"
+    "rev": "bba529dc6cb0"
   },
   {
     "id": "table",
@@ -50,10 +50,10 @@
   {
     "id": "E1-fire",
     "field": "subject",
-    "source": "HER GREENHOUSES, AUTEUIL",
-    "text": "ЕЁ ТЕПЛИЦЫ, AUTEUIL",
+    "source": "Her greenhouses, Auteuil",
+    "text": "Её теплицы, Auteuil",
     "note": "reel elixir-prologue, beat 1/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "76c6b77108bc"
+    "rev": "bba529dc6cb0"
   },
   {
     "id": "E1-died",
@@ -74,10 +74,10 @@
   {
     "id": "E1-died",
     "field": "subject",
-    "source": "HER GREENHOUSES, AUTEUIL",
-    "text": "ЕЁ ТЕПЛИЦЫ, AUTEUIL",
+    "source": "Her greenhouses, Auteuil",
+    "text": "Её теплицы, Auteuil",
     "note": "reel elixir-prologue, beat 2/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "76c6b77108bc"
+    "rev": "bba529dc6cb0"
   },
   {
     "id": "E1-elixir",
@@ -91,17 +91,17 @@
     "id": "E1-elixir",
     "field": "text",
     "source": "She worked on Elixir V, a promising medicine, but still in the prototyping phase.",
-    "text": "Она работала над Elixir V, многообещающим лекарством, но всё ещё на стадии разработки прототипа.",
+    "text": "Она работала над Elixir V. Это многообещающее лекарство, но дальше прототипа дело пока не дошло.",
     "note": "reel elixir-prologue, beat 3/8 · the line itself · speaker Detective Reyes",
     "rev": "c493a554cbeb"
   },
   {
     "id": "E1-elixir",
     "field": "subject",
-    "source": "HER GREENHOUSES, AUTEUIL",
-    "text": "ЕЁ ТЕПЛИЦЫ, AUTEUIL",
+    "source": "Her greenhouses, Auteuil",
+    "text": "Её теплицы, Auteuil",
     "note": "reel elixir-prologue, beat 3/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "76c6b77108bc"
+    "rev": "bba529dc6cb0"
   },
   {
     "id": "E1-mix",
@@ -122,10 +122,10 @@
   {
     "id": "E1-mix",
     "field": "subject",
-    "source": "HER GREENHOUSES, AUTEUIL",
-    "text": "ЕЁ ТЕПЛИЦЫ, AUTEUIL",
+    "source": "Her greenhouses, Auteuil",
+    "text": "Её теплицы, Auteuil",
     "note": "reel elixir-prologue, beat 4/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "76c6b77108bc"
+    "rev": "bba529dc6cb0"
   },
   {
     "id": "E1-lost",
@@ -146,10 +146,10 @@
   {
     "id": "E1-lost",
     "field": "subject",
-    "source": "HER GREENHOUSES, AUTEUIL",
-    "text": "ЕЁ ТЕПЛИЦЫ, AUTEUIL",
+    "source": "Her greenhouses, Auteuil",
+    "text": "Её теплицы, Auteuil",
     "note": "reel elixir-prologue, beat 5/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "76c6b77108bc"
+    "rev": "bba529dc6cb0"
   },
   {
     "id": "E1-left",
@@ -163,17 +163,17 @@
     "id": "E1-left",
     "field": "text",
     "source": "But scientists weren't able to find how she made it. They found only one intact bottle and some documents. A lab tested the bottle and got some indications of how the Elixir was made.",
-    "text": "Но учёные не смогли найти, как она его сделала. Они нашли только один неповреждённый флакон и некоторые документы. Лаборатория протестировала флакон и получила некоторые указания на то, как был сделан Elixir.",
+    "text": "Но учёные не смогли выяснить, как она его сделала. Они нашли только один неповреждённый флакон и несколько документов. Лаборатория исследовала флакон и получила кое-какие данные о том, как готовили Elixir.",
     "note": "reel elixir-prologue, beat 6/8 · the line itself · speaker Detective Reyes",
     "rev": "ca9cdaff784e"
   },
   {
     "id": "E1-left",
     "field": "subject",
-    "source": "HER GREENHOUSES, AUTEUIL",
-    "text": "ЕЁ ТЕПЛИЦЫ, AUTEUIL",
+    "source": "Her greenhouses, Auteuil",
+    "text": "Её теплицы, Auteuil",
     "note": "reel elixir-prologue, beat 6/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "76c6b77108bc"
+    "rev": "bba529dc6cb0"
   },
   {
     "id": "E1-table",
@@ -186,18 +186,18 @@
   {
     "id": "E1-table",
     "field": "text",
-    "source": "Also, her foundation sent us every flower she tested, in the `flowers` database.",
-    "text": "Ещё её фонд прислал нам каждый цветок, который она тестировала, в базе данных `flowers`.",
+    "source": "Also, her foundation sent us every flower she tested, in the `flowers` table.",
+    "text": "Ещё её фонд прислал нам данные о каждом цветке, который она проверяла. Они в таблице `flowers`.",
     "note": "reel elixir-prologue, beat 7/8 · the line itself · speaker Detective Reyes",
-    "rev": "1a8ee6f6b357"
+    "rev": "b8b3e3807c84"
   },
   {
     "id": "E1-table",
     "field": "subject",
-    "source": "HER FLOWERS",
-    "text": "ЕЁ ЦВЕТЫ",
+    "source": "Her flowers",
+    "text": "Её цветы",
     "note": "reel elixir-prologue, beat 7/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "6e1d76854ea8"
+    "rev": "a3caeb9319d6"
   },
   {
     "id": "E1-order",
@@ -211,16 +211,16 @@
     "id": "E1-order",
     "field": "text",
     "source": "Find the 3 flowers she used to make the Elixir. Her work's too important to be lost.",
-    "text": "Найди 3 цветка, которые она использовала, чтобы сделать Elixir. Её работа слишком важна, чтобы быть потерянной.",
+    "text": "Найди 3 цветка, из которых она сделала Elixir. Её работа слишком важна, нельзя дать ей пропасть.",
     "note": "reel elixir-prologue, beat 8/8 · the line itself · speaker Detective Reyes",
     "rev": "7e8311990864"
   },
   {
     "id": "E1-order",
     "field": "subject",
-    "source": "HER FLOWERS",
-    "text": "ЕЁ ЦВЕТЫ",
+    "source": "Her flowers",
+    "text": "Её цветы",
     "note": "reel elixir-prologue, beat 8/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "6e1d76854ea8"
+    "rev": "a3caeb9319d6"
   }
 ]

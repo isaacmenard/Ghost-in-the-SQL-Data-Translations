@@ -27,7 +27,7 @@
     "id": "",
     "field": "pitchMarkdown",
     "source": "Before the badge log: a crown gone from the `Reserve`. Then the table that recorded every badge.\n\n1 minute, no typing. Reyes names the crown, the hours and the door, and hands over the badge log.",
-    "text": "バッジ台帳の前に、収蔵庫（`Reserve`）から消えた王冠。次に、すべてのバッジを記録したテーブル。\n\n1分、入力なし。Reyesは王冠、時間、扉を挙げ、バッジ台帳を手渡す。",
+    "text": "バッジの記録の前に、収蔵庫（`Reserve`）から消えた王冠。次に、すべてのバッジを記録したテーブル。\n\n1分、入力なし。レイエスが王冠、時刻、扉を挙げ、バッジの記録を手渡す。",
     "note": "dossier \"An Empty Case\" · the dossier's own pitchMarkdown",
     "rev": "0626dcb47578"
   },
@@ -51,7 +51,7 @@
     "id": "newsletter",
     "field": "subheadline",
     "source": "Musee d'Orsay",
-    "text": "Orsay美術館",
+    "text": "Musee d'Orsay",
     "note": "dossier \"An Empty Case\" · the gazette's subheadline",
     "rev": "50d93856fa86"
   },

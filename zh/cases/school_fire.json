@@ -67,7 +67,7 @@
     "id": "newsletter",
     "field": "editorialArticle",
     "source": "The science wing of College Jean Moulin burned last night. Nobody was hurt. A passer-by saw flames at 21:12, and the firefighters were there a minute later. By the next morning the district said somebody started it on purpose. There was a chemistry store, and no system to put out a fire.\n\nThe police have no suspects and one file. It holds a year of calls from the Paris Emergency Switchboard. Detectives have to find one night in a year of calls. Then they have to find the time of that call.",
-    "text": "College Jean Moulin的理科楼（`Science Wing`）昨晚起火焚毁。没人受伤。路人在21:12看到了火光，消防队一分钟后赶到了现场。到了第二天早上，街区里就传开了纵火的说法。楼里有化学品储藏室，却没有灭火系统。\n\n警方没有嫌疑人，只有一份案卷。里面是巴黎紧急呼叫中心整整一年的电话记录。警探们得在一整年的电话里找出那个夜晚。随后还得查清那通电话的具体拨打时刻。",
+    "text": "College Jean Moulin的理科楼（`Science Wing`）昨晚起火焚毁。没人受伤。路人在21:12看到了火光，消防队一分钟后赶到了现场。到了第二天早上，街区里就传开了纵火的说法。楼里有化学品储藏室，却没有灭火系统。\n\n警方没有嫌疑人，只有一份案卷。里面是巴黎紧急呼叫中心整整一年的电话记录。警探们需要从一整年的电话记录中找出案发当晚，再查明那通电话的时间。",
     "note": "dossier \"Intro\" · the gazette's editorialArticle",
     "rev": "373db2f3dbdb"
   },
@@ -202,9 +202,9 @@
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "Flames at 21:12 → `dispatch_log` → the row at 20:58, `LINE 4417`.",
-    "text": "21:12的火光 → `dispatch_log` → 20:58那一行，`LINE 4417`。",
+    "source": "The witness reported the flames at 21:12. In `dispatch_log`, 1 call about this fire came earlier: at 20:58, from `LINE 4417`.",
+    "text": "目击者21:12报告了火光。在`dispatch_log`里，有1通关于这场火灾的电话更早：20:58，来自`LINE 4417`。",
     "note": "dossier \"Intro\" · the cleared sheet's chain, step 1/1 — text",
-    "rev": "39537ad7fdfc"
+    "rev": "17a222c08a6c"
   }
 ]

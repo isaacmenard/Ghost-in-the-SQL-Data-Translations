@@ -9,9 +9,9 @@
   {
     "id": "",
     "field": "subject",
-    "text": "THE CROWN",
+    "text": "The crown",
     "note": "reel orsay-prologue · the line beside the chapter head · chapter: Standalone",
-    "rev": "e9bae01d4061"
+    "rev": "66c7bcde4374"
   },
   {
     "id": "table",
@@ -58,9 +58,9 @@
   {
     "id": "O1-crown",
     "field": "subject",
-    "text": "THE CROWN",
+    "text": "The crown",
     "note": "reel orsay-prologue, beat 1/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "e9bae01d4061"
+    "rev": "66c7bcde4374"
   },
   {
     "id": "O1-locked",
@@ -79,9 +79,9 @@
   {
     "id": "O1-locked",
     "field": "subject",
-    "text": "THE CROWN",
+    "text": "The crown",
     "note": "reel orsay-prologue, beat 2/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "e9bae01d4061"
+    "rev": "66c7bcde4374"
   },
   {
     "id": "O1-door",
@@ -100,9 +100,9 @@
   {
     "id": "O1-door",
     "field": "subject",
-    "text": "THE CROWN",
+    "text": "The crown",
     "note": "reel orsay-prologue, beat 3/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "e9bae01d4061"
+    "rev": "66c7bcde4374"
   },
   {
     "id": "O1-log",
@@ -114,16 +114,16 @@
   {
     "id": "O1-log",
     "field": "text",
-    "text": "To confirm that, we can use the `badge_passages` database. It holds everyone's movements from one room to another, by their badges.",
+    "text": "To confirm that, we can use the `badge_passages` table. It holds everyone's movements from one room to another, by their badges.",
     "note": "reel orsay-prologue, beat 4/5 · the line itself · speaker Detective Reyes",
-    "rev": "eab269a04207"
+    "rev": "f0ee50c1f917"
   },
   {
     "id": "O1-log",
     "field": "subject",
-    "text": "THE BADGES",
+    "text": "The badges",
     "note": "reel orsay-prologue, beat 4/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "ae0092f0db83"
+    "rev": "31806a16d01d"
   },
   {
     "id": "O1-order",
@@ -142,8 +142,8 @@
   {
     "id": "O1-order",
     "field": "subject",
-    "text": "THE BADGES",
+    "text": "The badges",
     "note": "reel orsay-prologue, beat 5/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "ae0092f0db83"
+    "rev": "31806a16d01d"
   }
 ]

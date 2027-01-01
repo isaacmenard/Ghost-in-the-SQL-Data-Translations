@@ -75,7 +75,7 @@
     "id": "newsletter",
     "field": "leadQuote",
     "source": "\"One call reached us 14 minutes before anyone on the street saw a flame.\"",
-    "text": "“Uma chamada chegou 14 minutos antes de qualquer pessoa na rua ver uma labareda.”",
+    "text": "“Uma chamada chegou até nós 14 minutos antes de qualquer pessoa na rua ver uma labareda.”",
     "note": "dossier \"Intro\" · the gazette's leadQuote",
     "rev": "2a67c4aa556e"
   },
@@ -202,9 +202,9 @@
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "Flames at 21:12 → `dispatch_log` → the row at 20:58, `LINE 4417`.",
-    "text": "Chamas às 21:12 → `dispatch_log` → a linha das 20:58, `LINE 4417`.",
+    "source": "The witness reported the flames at 21:12. In `dispatch_log`, 1 call about this fire came earlier: at 20:58, from `LINE 4417`.",
+    "text": "A testemunha avisou das chamas às 21:12. Em `dispatch_log`, 1 chamada sobre este incêndio chegou antes: às 20:58, de `LINE 4417`.",
     "note": "dossier \"Intro\" · the cleared sheet's chain, step 1/1 — text",
-    "rev": "39537ad7fdfc"
+    "rev": "17a222c08a6c"
   }
 ]

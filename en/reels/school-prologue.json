@@ -9,9 +9,9 @@
   {
     "id": "",
     "field": "subject",
-    "text": "WHAT HAPPENED",
+    "text": "What happened",
     "note": "reel school-prologue · the line beside the chapter head · chapter: Chapter One",
-    "rev": "1e3455c3f4b8"
+    "rev": "483bd49023ae"
   },
   {
     "id": "table",
@@ -44,9 +44,9 @@
   {
     "id": "S1-fire",
     "field": "subject",
-    "text": "WHAT HAPPENED",
+    "text": "What happened",
     "note": "reel school-prologue, beat 1/4 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "1e3455c3f4b8"
+    "rev": "483bd49023ae"
   },
   {
     "id": "S1-unit",
@@ -65,9 +65,9 @@
   {
     "id": "S1-unit",
     "field": "subject",
-    "text": "WHAT HAPPENED",
+    "text": "What happened",
     "note": "reel school-prologue, beat 2/4 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "1e3455c3f4b8"
+    "rev": "483bd49023ae"
   },
   {
     "id": "S1-room",
@@ -86,9 +86,9 @@
   {
     "id": "S1-room",
     "field": "subject",
-    "text": "WHAT HAPPENED",
+    "text": "What happened",
     "note": "reel school-prologue, beat 3/4 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "1e3455c3f4b8"
+    "rev": "483bd49023ae"
   },
   {
     "id": "S1-handoff",
@@ -107,8 +107,8 @@
   {
     "id": "S1-handoff",
     "field": "subject",
-    "text": "WHAT TO DO NEXT",
+    "text": "What to do next",
     "note": "reel school-prologue, beat 4/4 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "9cdf97745e26"
+    "rev": "6164ad73de30"
   }
 ]

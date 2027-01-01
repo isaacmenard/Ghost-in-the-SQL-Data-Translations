@@ -9,9 +9,9 @@
   {
     "id": "",
     "field": "subject",
-    "text": "LA SANTE",
+    "text": "La Sante",
     "note": "reel final-cipher-prologue · the line beside the chapter head · chapter: Standalone",
-    "rev": "6d4fc7829b13"
+    "rev": "1166e675e989"
   },
   {
     "id": "table",
@@ -44,9 +44,9 @@
   {
     "id": "F1-prison",
     "field": "subject",
-    "text": "LA SANTE",
+    "text": "La Sante",
     "note": "reel final-cipher-prologue, beat 1/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "6d4fc7829b13"
+    "rev": "1166e675e989"
   },
   {
     "id": "F1-phone",
@@ -65,9 +65,9 @@
   {
     "id": "F1-phone",
     "field": "subject",
-    "text": "THE CELL",
+    "text": "The cell",
     "note": "reel final-cipher-prologue, beat 2/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "c2176dcc201d"
+    "rev": "079d5ddc8d8d"
   },
   {
     "id": "F1-left",
@@ -86,9 +86,9 @@
   {
     "id": "F1-left",
     "field": "subject",
-    "text": "THE CELL",
+    "text": "The cell",
     "note": "reel final-cipher-prologue, beat 3/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "c2176dcc201d"
+    "rev": "079d5ddc8d8d"
   },
   {
     "id": "F1-leak",
@@ -107,9 +107,9 @@
   {
     "id": "F1-leak",
     "field": "subject",
-    "text": "THE CELL",
+    "text": "The cell",
     "note": "reel final-cipher-prologue, beat 4/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "c2176dcc201d"
+    "rev": "079d5ddc8d8d"
   },
   {
     "id": "F1-k",
@@ -128,9 +128,9 @@
   {
     "id": "F1-k",
     "field": "subject",
-    "text": "THE CELL",
+    "text": "The cell",
     "note": "reel final-cipher-prologue, beat 5/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "c2176dcc201d"
+    "rev": "079d5ddc8d8d"
   },
   {
     "id": "F1-map",
@@ -149,9 +149,9 @@
   {
     "id": "F1-map",
     "field": "subject",
-    "text": "THE CELL",
+    "text": "The cell",
     "note": "reel final-cipher-prologue, beat 6/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "c2176dcc201d"
+    "rev": "079d5ddc8d8d"
   },
   {
     "id": "F1-order",
@@ -170,8 +170,8 @@
   {
     "id": "F1-order",
     "field": "subject",
-    "text": "THE CELL",
+    "text": "The cell",
     "note": "reel final-cipher-prologue, beat 7/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "c2176dcc201d"
+    "rev": "079d5ddc8d8d"
   }
 ]

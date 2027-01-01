@@ -11,7 +11,7 @@
     "id": "",
     "field": "arcTitle",
     "source": "The Blue Houses",
-    "text": "藍色房屋",
+    "text": "藍色房子",
     "note": "dossier \"Blue on Sunday\" · the dossier's own arcTitle",
     "rev": "d31d5f782c22"
   },
@@ -27,7 +27,7 @@
     "id": "",
     "field": "pitchMarkdown",
     "source": "Before the shop's sales: 5 houses painted blue, and 1 pot.\n\n1 minute, no typing. Reyes shows 2 of the 5 houses, and the pot.",
-    "text": "查店內銷售紀錄之前：5棟漆成藍色的房子，和1罐油漆。\n\n1分鐘，不用打字。雷耶斯展示5棟房子裡的其中2棟，以及那罐油漆。",
+    "text": "查店內銷售紀錄之前：5棟漆成藍色的房子，和1罐油漆。\n\n1分鐘，不用打字。雷耶斯展示這5棟房子裡的2棟，以及那罐油漆。",
     "note": "dossier \"Blue on Sunday\" · the dossier's own pitchMarkdown",
     "rev": "6065bada30b7"
   },
@@ -51,7 +51,7 @@
     "id": "newsletter",
     "field": "subheadline",
     "source": "5 Houses on One Street",
-    "text": "一條街上的5間房屋",
+    "text": "一條街上的5棟房子",
     "note": "dossier \"Blue on Sunday\" · the gazette's subheadline",
     "rev": "e9c9cc6bd5f4"
   },

@@ -10,10 +10,10 @@
   {
     "id": "",
     "field": "subject",
-    "source": "HER GREENHOUSES, AUTEUIL",
+    "source": "Her greenhouses, Auteuil",
     "text": "彼女の温室、Auteuil",
     "note": "reel elixir-prologue · the line beside the chapter head · chapter: Standalone",
-    "rev": "76c6b77108bc"
+    "rev": "bba529dc6cb0"
   },
   {
     "id": "table",
@@ -43,17 +43,17 @@
     "id": "E1-fire",
     "field": "text",
     "source": "On 21 October 2026, a fire destroyed the private greenhouses of Odile Vernet and killed her. She was a famous, very talented plant scientist.",
-    "text": "2026年10月21日、火災がOdile Vernetの個人温室を破壊し、彼女を死に至らしめた。彼女は高名で、非常に才能ある植物学者だった。",
+    "text": "2026年10月21日、Odile Vernetの個人温室が火事で焼け、本人も死んだ。名の知れた、腕のいい植物学者だった。",
     "note": "reel elixir-prologue, beat 1/8 · the line itself · speaker Detective Reyes",
     "rev": "5d65827f670c"
   },
   {
     "id": "E1-fire",
     "field": "subject",
-    "source": "HER GREENHOUSES, AUTEUIL",
+    "source": "Her greenhouses, Auteuil",
     "text": "彼女の温室、Auteuil",
     "note": "reel elixir-prologue, beat 1/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "76c6b77108bc"
+    "rev": "bba529dc6cb0"
   },
   {
     "id": "E1-died",
@@ -74,10 +74,10 @@
   {
     "id": "E1-died",
     "field": "subject",
-    "source": "HER GREENHOUSES, AUTEUIL",
+    "source": "Her greenhouses, Auteuil",
     "text": "彼女の温室、Auteuil",
     "note": "reel elixir-prologue, beat 2/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "76c6b77108bc"
+    "rev": "bba529dc6cb0"
   },
   {
     "id": "E1-elixir",
@@ -91,17 +91,17 @@
     "id": "E1-elixir",
     "field": "text",
     "source": "She worked on Elixir V, a promising medicine, but still in the prototyping phase.",
-    "text": "彼女は有望な薬であるElixir Vに取り組んでいたが、まだ試作段階にあった。",
+    "text": "Elixir Vという有望な薬を研究していたが、まだ試作段階だった。",
     "note": "reel elixir-prologue, beat 3/8 · the line itself · speaker Detective Reyes",
     "rev": "c493a554cbeb"
   },
   {
     "id": "E1-elixir",
     "field": "subject",
-    "source": "HER GREENHOUSES, AUTEUIL",
+    "source": "Her greenhouses, Auteuil",
     "text": "彼女の温室、Auteuil",
     "note": "reel elixir-prologue, beat 3/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "76c6b77108bc"
+    "rev": "bba529dc6cb0"
   },
   {
     "id": "E1-mix",
@@ -122,10 +122,10 @@
   {
     "id": "E1-mix",
     "field": "subject",
-    "source": "HER GREENHOUSES, AUTEUIL",
+    "source": "Her greenhouses, Auteuil",
     "text": "彼女の温室、Auteuil",
     "note": "reel elixir-prologue, beat 4/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "76c6b77108bc"
+    "rev": "bba529dc6cb0"
   },
   {
     "id": "E1-lost",
@@ -139,17 +139,17 @@
     "id": "E1-lost",
     "field": "text",
     "source": "Which 3 flowers? Nobody knows.",
-    "text": "どの3種の花か？ 誰も知らない。",
+    "text": "どの3種の花か？　誰も知らない。",
     "note": "reel elixir-prologue, beat 5/8 · the line itself · speaker Detective Reyes",
     "rev": "1d832ad99554"
   },
   {
     "id": "E1-lost",
     "field": "subject",
-    "source": "HER GREENHOUSES, AUTEUIL",
+    "source": "Her greenhouses, Auteuil",
     "text": "彼女の温室、Auteuil",
     "note": "reel elixir-prologue, beat 5/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "76c6b77108bc"
+    "rev": "bba529dc6cb0"
   },
   {
     "id": "E1-left",
@@ -163,17 +163,17 @@
     "id": "E1-left",
     "field": "text",
     "source": "But scientists weren't able to find how she made it. They found only one intact bottle and some documents. A lab tested the bottle and got some indications of how the Elixir was made.",
-    "text": "だが科学者たちは、彼女がどうやってそれを作ったのかを見つけられなかった。彼らは無傷の瓶1本といくつかの書類だけを見つけた。研究所がその瓶を検査し、そのElixirがどう作られたかに関するいくつかの手がかりを得た。",
+    "text": "だが科学者たちは、作り方を突き止められなかった。無事に残っていたのは瓶1本と書類が少しだけだ。研究所がその瓶を調べて、Elixirの作り方の手がかりをいくつかつかんだ。",
     "note": "reel elixir-prologue, beat 6/8 · the line itself · speaker Detective Reyes",
     "rev": "ca9cdaff784e"
   },
   {
     "id": "E1-left",
     "field": "subject",
-    "source": "HER GREENHOUSES, AUTEUIL",
+    "source": "Her greenhouses, Auteuil",
     "text": "彼女の温室、Auteuil",
     "note": "reel elixir-prologue, beat 6/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "76c6b77108bc"
+    "rev": "bba529dc6cb0"
   },
   {
     "id": "E1-table",
@@ -186,18 +186,18 @@
   {
     "id": "E1-table",
     "field": "text",
-    "source": "Also, her foundation sent us every flower she tested, in the `flowers` database.",
-    "text": "さらに彼女の財団が、彼女が試した花をすべて`flowers`データベースに入れて送ってきた。",
+    "source": "Also, her foundation sent us every flower she tested, in the `flowers` table.",
+    "text": "それと、彼女の財団が、彼女の試した花を全部`flowers`テーブルに入れて送ってきた。",
     "note": "reel elixir-prologue, beat 7/8 · the line itself · speaker Detective Reyes",
-    "rev": "1a8ee6f6b357"
+    "rev": "b8b3e3807c84"
   },
   {
     "id": "E1-table",
     "field": "subject",
-    "source": "HER FLOWERS",
+    "source": "Her flowers",
     "text": "彼女の花",
     "note": "reel elixir-prologue, beat 7/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "6e1d76854ea8"
+    "rev": "a3caeb9319d6"
   },
   {
     "id": "E1-order",
@@ -211,16 +211,16 @@
     "id": "E1-order",
     "field": "text",
     "source": "Find the 3 flowers she used to make the Elixir. Her work's too important to be lost.",
-    "text": "彼女がそのElixirを作るために使った3種の花を見つけろ。彼女の研究は、失われるには重要すぎる。",
+    "text": "Elixirを作るのに使われた3種の花を見つけろ。あの研究を失うわけにはいかない。",
     "note": "reel elixir-prologue, beat 8/8 · the line itself · speaker Detective Reyes",
     "rev": "7e8311990864"
   },
   {
     "id": "E1-order",
     "field": "subject",
-    "source": "HER FLOWERS",
+    "source": "Her flowers",
     "text": "彼女の花",
     "note": "reel elixir-prologue, beat 8/8 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "6e1d76854ea8"
+    "rev": "a3caeb9319d6"
   }
 ]

@@ -30,9 +30,9 @@
   {
     "id": "",
     "field": "openQuestion",
-    "text": "Find who this attacker is",
+    "text": "Find who this attacker is.",
     "note": "dossier \"The Hospital Stalker\" · the dossier's own openQuestion",
-    "rev": "0782feadfaf9"
+    "rev": "72d9cf092457"
   },
   {
     "id": "",
@@ -324,15 +324,15 @@
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "text": "3 statements: room, day, hour → `door_log` → the swipe after each victim: Colin Marsh.",
+    "text": "The 3 statements give a room, a day and an hour. In `door_log`, the swipe after each victim is by Colin Marsh.",
     "note": "dossier \"The Hospital Stalker\" · the cleared sheet's chain, step 1/2 — text",
-    "rev": "47a16b770af8"
+    "rev": "c1467e46854a"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "text": "Only `Nurse` staff have the code → `door_log`, Colin Marsh on Friday → Owen Clarke.",
+    "text": "Only `Nurse` staff have the code. On Friday, `door_log` shows Colin Marsh following Owen Clarke, a `Nurse`.",
     "note": "dossier \"The Hospital Stalker\" · the cleared sheet's chain, step 2/2 — text",
-    "rev": "a1f13e7e7452"
+    "rev": "6250bfff8ea6"
   }
 ]

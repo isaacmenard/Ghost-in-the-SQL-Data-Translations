@@ -19,7 +19,7 @@
     "id": "",
     "field": "pitchMarkdown",
     "source": "This week, 3 staff members have been attacked, every time alone in a room, from behind.\n\nEach victim had just taken a box of morphine from the `Drug Reserve` before, and every time he stole it.",
-    "text": "今週、3人の職員が襲われ、毎回部屋で一人で、背後からだった。\n\nどの被害者もその前に薬品庫（`Drug Reserve`）からモルヒネの箱を取ったばかりで、そして毎回あいつがそれを盗んだ。",
+    "text": "今週、職員が3人襲われた。いずれも部屋に一人でいたところを、背後からだ。\n\nどの被害者も薬品庫（`Drug Reserve`）からモルヒネの箱を持ち出したばかりで、毎回それを奪われている。",
     "note": "dossier \"The Hospital Stalker\" · the dossier's own pitchMarkdown",
     "rev": "dd1fce824db4"
   },
@@ -34,10 +34,10 @@
   {
     "id": "",
     "field": "openQuestion",
-    "source": "Find who this attacker is",
-    "text": "この襲撃者が誰か突き止めろ",
+    "source": "Find who this attacker is.",
+    "text": "この襲撃者が誰か突き止めろ。",
     "note": "dossier \"The Hospital Stalker\" · the dossier's own openQuestion",
-    "rev": "0782feadfaf9"
+    "rev": "72d9cf092457"
   },
   {
     "id": "",
@@ -83,7 +83,7 @@
     "id": "newsletter",
     "field": "editorialArticle",
     "source": "This week, a third member of the Hopital Lamarck staff has been attacked and robbed. The police are searching for the attacker.\n\nWe have a serial stealer in a hospital?",
-    "text": "今週、Hopital Lamarckの職員の3人目のメンバーが襲われ、強盗に遭った。警察は襲撃者を捜索している。\n\n病院の中に連続窃盗犯がいるのか？",
+    "text": "今週、Hopital Lamarckで職員が襲われ、持ち物を奪われた。これで3人目だ。警察は襲撃者を捜している。\n\n病院の中に連続窃盗犯がいるのか？",
     "note": "dossier \"The Hospital Stalker\" · the gazette's editorialArticle",
     "rev": "b6606611f2bd"
   },
@@ -91,7 +91,7 @@
     "id": "newsletter",
     "field": "leadQuote",
     "source": "\"He came in behind me, in the dark, when I was alone!! I never saw his face, but he said 'Thank you, HAHAHA'. I don't want to go to work anymore!\"",
-    "text": "「あいつは私の後ろから入ってきた、暗闇の中で、私が一人でいたときに！！あいつの顔は決して見えなかったけれど、『ありがとう、ハハハハ』と言ったの。もう仕事に行きたくない！」",
+    "text": "「あいつは後ろから入ってきた。暗闇の中、私が一人でいたときに！！顔は一度も見えなかったけど、『ありがとう、ハハハハ』と言ったの。もう仕事に行きたくない！」",
     "note": "dossier \"The Hospital Stalker\" · the gazette's leadQuote",
     "rev": "578a5a6c3b03"
   },
@@ -115,7 +115,7 @@
     "id": "documents[statements]",
     "field": "contentMarkdown",
     "source": "**Amira Saleh, Monday `2026-02-02`.** Around 15:30 I took morphine from the `Drug Reserve`. Then in the `Supply Room`, when I was alone with the morphine box, I heard someone approaching, but didn't see anything at first. Then he grabbed me, stole the box from my hand, and left laughing. He's a psychopath!\n\n**Helen Shaw, Wednesday `2026-02-04`.** Around 11:10 I also took morphine from the `Drug Reserve`. Then I wanted to take a bag to the `Waste Room` before giving that morphine. I heard the badge reader, and somebody came in after me. At first I wasn't attentive to it, but after like 3 seconds he, or she, this person pushed me into the wall and took the box. I never saw his face, and I did not recognise his voice. I don't know who could do that. But to use the badge readers, it can only be an employee.\n\n**Grace Mensah, Thursday `2026-02-05`.** Just before 16:00, I took a lot of morphine from the `Drug Reserve`. Then in the `Loading Bay`, while investigating, I noticed that the shutter to the street was down. I placed the morphine next to the door, and like, I heard someone come in. When I asked for help to fix the light, this person was already gone, with my morphine.",
-    "text": "**Amira Saleh、月曜 `2026-02-02`。** 15:30頃、薬品庫（`Drug Reserve`）からモルヒネを取った。それから備品室（`Supply Room`）で、モルヒネの箱を持って一人でいたとき、誰かが近づいてくるのが聞こえたが、最初は何も見えなかった。それからあいつが私を掴み、私の手から箱を盗み、笑いながら立ち去った。あいつはサイコパスよ！\n\n**Helen Shaw、水曜 `2026-02-04`。** 11:10頃、私も薬品庫（`Drug Reserve`）からモルヒネを取った。それからそのモルヒネを投与する前に、袋を廃棄物室（`Waste Room`）に持っていきたかった。バッジリーダーの音が聞こえ、誰かが私の後に入ってきた。最初はそれに対して注意を払っていなかったが、3秒くらい経った後、彼、あるいは彼女、この人物が私を壁に押しつけ、箱を取った。あいつの顔は一度も見えなかったし、あいつの声も分からなかった。誰がそんなことをできるのか分からない。でもバッジリーダーを使うには、職員であることしかあり得ないわ。\n\n**Grace Mensah、木曜 `2026-02-05`。** 16:00の直前、薬品庫（`Drug Reserve`）からたくさんのモルヒネを取った。それから搬入口（`Loading Bay`）で調査している間に、通りへのシャッターが下りているのに気づいた。扉の隣にモルヒネを置き、そして何というか、誰かが入ってくるのが聞こえた。明かりを直すのを手伝ってほしいと頼んだとき、この人物は私のモルヒネを持ってすでに立ち去っていた。",
+    "text": "**Amira Saleh、月曜 `2026-02-02`。** 15:30頃、薬品庫（`Drug Reserve`）からモルヒネを取った。それから備品室（`Supply Room`）で、モルヒネの箱を持って一人でいたとき、誰かが近づいてくるのが聞こえたけど、最初は何も見えなかった。そしたらいきなり掴まれて、手から箱を奪われて、あいつは笑いながら出ていった。あいつはサイコパスよ！\n\n**Helen Shaw、水曜 `2026-02-04`。** 11:10頃、私も薬品庫（`Drug Reserve`）からモルヒネを取った。そのモルヒネを投与する前に、袋を廃棄物室（`Waste Room`）に持っていこうと思ったの。バッジリーダーの音がして、誰かが私の後に入ってきた。最初は気に留めなかったけど、3秒くらいして、その男か女かもわからない人物が、私を壁に突き飛ばして箱を取った。顔は一度も見えなかったし、聞き覚えのない声だった。誰がそんなことをするのか、わからない。でもバッジリーダーを使えるのは、職員だけのはずよ。\n\n**Grace Mensah、木曜 `2026-02-05`。** 16:00の直前、薬品庫（`Drug Reserve`）からたくさんのモルヒネを取った。それから搬入口（`Loading Bay`）を調べていて、通り側のシャッターが下りているのに気づいた。扉の横にモルヒネを置いたら、誰かが入ってくるのが聞こえた。明かりを直すのを手伝ってほしいと頼んだときには、その人物は私のモルヒネを持って、もういなくなっていた。",
     "note": "dossier \"The Hospital Stalker\" · document `statements` — contentMarkdown",
     "rev": "ce26b7254fda"
   },
@@ -131,7 +131,7 @@
     "id": "documents[how-to-answer]",
     "field": "contentMarkdown",
     "source": "Once you think you found the right person, send their badge.\n\nFor example, if you think the answer is Amira Saleh, type this:\n\n```sql\nSELECT *\nFROM staff_badges\nWHERE holder = 'Amira Saleh'\n```",
-    "text": "正しい人物を見つけたとあなたが思ったら、そのバッジを送れ。\n\n例えば、答えがAmira Salehだと思うなら、これを入力しろ：\n\n```sql\nSELECT *\nFROM staff_badges\nWHERE holder = 'Amira Saleh'\n```",
+    "text": "犯人を突き止めたと思ったら、そのバッジを送れ。\n\n例えば、答えがAmira Salehだと思うなら、これを入力しろ：\n\n```sql\nSELECT *\nFROM staff_badges\nWHERE holder = 'Amira Saleh'\n```",
     "note": "dossier \"The Hospital Stalker\" · document `how-to-answer` — contentMarkdown",
     "rev": "a3e7f7c2a138"
   },
@@ -147,7 +147,7 @@
     "id": "documents[his-tuesday]",
     "field": "contentMarkdown",
     "source": "Tuesday `2026-02-03`: here is where Colin Marsh followed Helen Shaw. We now understand how he proceeds.\n\n| door | Helen Shaw | Colin Marsh |\n| --- | --- | --- |\n| Staff Entrance | 07:01 | 07:03 |\n| Locker Room | 07:04 | 07:06 |\n| Ward B | 11:06 | 11:08 |\n| Cafeteria | 12:05 | 12:07 |\n| Ward B | 14:37 | 14:38 |\n| Ward B | 15:02 | 15:03 |\n| Ward B | 15:59 | 16:00 |\n| Staff Room | 16:09 | 16:11 |\n| Linen Room | 16:38 | 16:40 |",
-    "text": "火曜 `2026-02-03`：ここがColin MarshがHelen Shawを追跡した場所だ。私たちは今、あいつがどう行動するのかを理解している。\n\n| door | Helen Shaw | Colin Marsh |\n| --- | --- | --- |\n| Staff Entrance | 07:01 | 07:03 |\n| Locker Room | 07:04 | 07:06 |\n| Ward B | 11:06 | 11:08 |\n| Cafeteria | 12:05 | 12:07 |\n| Ward B | 14:37 | 14:38 |\n| Ward B | 15:02 | 15:03 |\n| Ward B | 15:59 | 16:00 |\n| Staff Room | 16:09 | 16:11 |\n| Linen Room | 16:38 | 16:40 |",
+    "text": "火曜 `2026-02-03`：Colin MarshがHelen Shawをつけた場所の一覧だ。これで奴の手口がわかった。\n\n| door | Helen Shaw | Colin Marsh |\n| --- | --- | --- |\n| Staff Entrance | 07:01 | 07:03 |\n| Locker Room | 07:04 | 07:06 |\n| Ward B | 11:06 | 11:08 |\n| Cafeteria | 12:05 | 12:07 |\n| Ward B | 14:37 | 14:38 |\n| Ward B | 15:02 | 15:03 |\n| Ward B | 15:59 | 16:00 |\n| Staff Room | 16:09 | 16:11 |\n| Linen Room | 16:38 | 16:40 |",
     "note": "dossier \"The Hospital Stalker\" · document `his-tuesday` — contentMarkdown",
     "rev": "4e7496cf7746"
   },
@@ -163,7 +163,7 @@
     "id": "documents[reserve-memo]",
     "field": "contentMarkdown",
     "source": "Only a `Nurse` can open the `Drug Reserve`. The `Pharmacist` has his own key: he is the one who fills the `Drug Reserve` during the evening.",
-    "text": "`Nurse`だけが薬品庫（`Drug Reserve`）を開けることができる。`Pharmacist`は彼自身の鍵を持っている：夕方の間に薬品庫（`Drug Reserve`）を満たすのは彼だ。",
+    "text": "薬品庫（`Drug Reserve`）を開けられるのは看護師（`Nurse`）だけ。薬剤師（`Pharmacist`）は専用の鍵を持ち、夕方のうちに薬品庫（`Drug Reserve`）の薬を補充する。",
     "note": "dossier \"The Hospital Stalker\" · document `reserve-memo` — contentMarkdown",
     "rev": "b7a522ffc91a"
   },
@@ -179,7 +179,7 @@
     "id": "documents[the-arrest]",
     "field": "contentMarkdown",
     "source": "**16:48, `Linen Room`.** Owen Clarke goes in, alone.\n\n**16:50.** Colin Marsh badges in behind him and shuts the door, 2 officers follow him. Colin Marsh is arrested before taking the morphine. He makes no resistance.\n\n**In his coat:** one of the boxes of morphine.",
-    "text": "**16:48、`Linen Room`。** Owen Clarkeが入る、一人で。\n\n**16:50。** Colin Marshがあいつの後ろからバッジで入って扉を閉め、2人の警官があいつを追う。Colin Marshはモルヒネを取る前に逮捕される。あいつは抵抗しない。\n\n**あいつのコートの中：** モルヒネの箱の1つ。",
+    "text": "**16:48、`Linen Room`。** Owen Clarkeが一人で入る。\n\n**16:50。** Colin MarshがOwen Clarkeの後からバッジで入り、扉を閉める。警官2名がそれに続く。Colin Marshはモルヒネを奪う前に逮捕される。抵抗はしない。\n\n**コートの中：** モルヒネの箱のうちの1つ。",
     "note": "dossier \"The Hospital Stalker\" · document `the-arrest` — contentMarkdown",
     "rev": "923f505ab834"
   },
@@ -203,7 +203,7 @@
     "id": "documents[metro-0206-pell]",
     "field": "contentMarkdown",
     "source": "Victor Pell, caretaker of College Jean Moulin, is charged with the fire of 14 October 2025 made at his own college. He says that he was paid to do that and that the money came from Okonjo. Okonjo Insurance says it has never heard of him.",
-    "text": "College Jean Moulinの用務員Victor Pellは、自分の学校で起こされた2025年10月14日の火災の罪で起訴されている。彼はそれをするために金が支払われ、そしてその金はOkonjoから来たと述べている。Okonjo Insuranceは彼のことは一度も聞いたことがないと述べている。",
+    "text": "College Jean Moulinの用務員Victor Pellが、勤務先の学校で2025年10月14日に起きた火災をめぐり、放火の罪で起訴された。本人は、金をもらってやった、金の出所はOkonjoだと供述している。Okonjo Insuranceは、そのような人物は聞いたこともないとしている。",
     "note": "dossier \"The Hospital Stalker\" · document `metro-0206-pell` — contentMarkdown",
     "rev": "d6e71b16abc5"
   },
@@ -219,7 +219,7 @@
     "id": "documents[metro-0206-m13]",
     "field": "contentMarkdown",
     "source": "From 4 May, at rush hour, an M13 train will come every 2 minutes. Happy travels!",
-    "text": "5月4日から、ラッシュ時に、M13の列車が2分ごとに来る。良い旅を！",
+    "text": "5月4日から、ラッシュ時のM13は2分間隔で運行する。良い旅を！",
     "note": "dossier \"The Hospital Stalker\" · document `metro-0206-m13` — contentMarkdown",
     "rev": "f4ef9bf1e8e3"
   },
@@ -235,7 +235,7 @@
     "id": "documents[metro-0206-mutefone]",
     "field": "contentMarkdown",
     "source": "Your messages, encrypted in a code only your contact can read!",
-    "text": "あなたの連絡相手だけが読める暗号で暗号化された、あなたのメッセージ！",
+    "text": "あなたのメッセージを暗号に。読めるのは相手だけ！",
     "note": "dossier \"The Hospital Stalker\" · document `metro-0206-mutefone` — contentMarkdown",
     "rev": "2e0e73f2f5c0"
   },
@@ -267,7 +267,7 @@
     "id": "steps[came-in-behind]",
     "field": "instructions",
     "source": "Find who attacked the staff, and understand how this attacker proceeds.",
-    "text": "職員を襲ったのが誰かを見つけ、そしてこの襲撃者がどう行動するかを理解しろ。",
+    "text": "職員を襲ったのが誰かを突き止め、その手口をつかめ。",
     "note": "dossier \"The Hospital Stalker\" · checkpoint 1/2 \"Who Came In Behind\" — instructions",
     "rev": "f8c7e04aa118"
   },
@@ -283,7 +283,7 @@
     "id": "steps[came-in-behind]",
     "field": "expectedShapeNote",
     "source": "1 row of `staff_badges`. The attacker's badge, name and role.",
-    "text": "`staff_badges`の1行。犯人のバッジ、名前、役職。",
+    "text": "`staff_badges`の1行。襲撃者のバッジ、名前、役職。",
     "note": "dossier \"The Hospital Stalker\" · checkpoint 1/2 \"Who Came In Behind\" — expectedShapeNote",
     "rev": "3bd2f97be5a0"
   },
@@ -291,7 +291,7 @@
     "id": "steps[came-in-behind]",
     "field": "afterText",
     "source": "You found Colin Marsh! Indeed, on Tuesday he badged in after Helen Shaw 9 times!",
-    "text": "Colin Marshを見つけたな！確かに、火曜日にあいつはHelen Shawの後に9回バッジを通した！",
+    "text": "Colin Marshを見つけたな！確かに奴は火曜日、Helen Shawの後に9回バッジを通している！",
     "note": "dossier \"The Hospital Stalker\" · checkpoint 1/2 \"Who Came In Behind\" — afterText",
     "rev": "3d2cc0b34c50"
   },
@@ -299,7 +299,7 @@
     "id": "steps[came-in-behind]",
     "field": "afterTextNext",
     "source": "Here we can see who has access to the `Drug Reserve` door.",
-    "text": "ここでは誰が`Drug Reserve`の扉に入れるかが分かる。",
+    "text": "これを見れば、誰が薬品庫（`Drug Reserve`）の扉を開けられるかがわかる。",
     "note": "dossier \"The Hospital Stalker\" · checkpoint 1/2 \"Who Came In Behind\" — afterTextNext",
     "rev": "3d9bda06194c"
   },
@@ -307,7 +307,7 @@
     "id": "steps[came-in-behind]",
     "field": "lead",
     "source": "The rooms are in the `door` column. Find the victim's own swipe first, then who came in over the next few minutes. When were the victim and the attacker in the same room alone?",
-    "text": "部屋は`door`列にある。まず被害者自身のスワイプを見つけ、それからその後の数分間に入ってきた者を見つけろ。被害者と襲撃者が同じ部屋で二人きりだったのはいつだ？",
+    "text": "部屋は`door`列にある。まず被害者自身の記録を見つけ、それから数分のうちに入ってきた者を見つけろ。被害者と襲撃者が同じ部屋で二人きりだったのはいつだ？",
     "note": "dossier \"The Hospital Stalker\" · checkpoint 1/2 \"Who Came In Behind\" — lead",
     "rev": "b03c05081eef"
   },
@@ -323,7 +323,7 @@
     "id": "steps[the-next-name]",
     "field": "instructions",
     "source": "The 3 victims are each a `Nurse` in `staff_badges`.",
-    "text": "被害者3人はいずれも`staff_badges`で`Nurse`だ。",
+    "text": "被害者3人はいずれも、`staff_badges`では看護師（`Nurse`）だ。",
     "note": "dossier \"The Hospital Stalker\" · checkpoint 2/2 \"The Next Name\" — instructions",
     "rev": "b0722fe6c0bf"
   },
@@ -347,7 +347,7 @@
     "id": "steps[the-next-name]",
     "field": "lead",
     "source": "Friday, in `door_log`: where did Colin Marsh badge in? At each of those doors, who badged in just before him? I'm pretty sure he is still following one specific person.",
-    "text": "金曜日、`door_log`で：Colin Marshはどこでバッジを通した？それらの扉のそれぞれで、奴の直前にバッジを通したのは誰だ？奴が今も特定の1人をつけていると、俺はかなり確信している。",
+    "text": "金曜日の`door_log`を見ろ。Colin Marshはどこでバッジを通した？それぞれの扉で、奴の直前にバッジを通したのは誰だ？奴は今も特定の1人をつけている。まず間違いない。",
     "note": "dossier \"The Hospital Stalker\" · checkpoint 2/2 \"The Next Name\" — lead",
     "rev": "4728327fcd72"
   },
@@ -355,7 +355,7 @@
     "id": "closing[the-code]",
     "field": "say",
     "source": "Only a `Nurse` can open this door. Colin Marsh can't. This is why he follows them, waiting for them to take the morphine.",
-    "text": "その扉を開けられるのは`Nurse`だけだ。Colin Marshには開けられない。だから奴らをつけて、モルヒネを持ち出すのを待つわけだ。",
+    "text": "その扉を開けられるのは看護師（`Nurse`）だけだ。Colin Marshには開けられない。だから看護師たちをつけて、モルヒネを持ち出すのを待つわけだ。",
     "note": "dossier \"The Hospital Stalker\" · Reyes's closing, shot 1/2, said after the last stamp — say",
     "rev": "40c6031ff6a4"
   },
@@ -363,24 +363,24 @@
     "id": "closing[the-trap]",
     "field": "say",
     "source": "Good job, I sent 2 officers who followed Owen Clarke quietly. That afternoon, Colin Marsh was indeed there to seek an opportunity. They arrested him, congrats!",
-    "text": "よくやった、俺はOwen Clarkeを静かにつける2人の警官を送った。その日の午後、Colin Marshは機会をうかがうために確かにそこにいた。彼らはあいつを逮捕した、おめでとう！",
+    "text": "よくやった。Owen Clarkeに警官を2人、こっそりつけておいた。その日の午後、Colin Marshは確かに現れて、機会をうかがっていた。奴は逮捕だ。おめでとう！",
     "note": "dossier \"The Hospital Stalker\" · Reyes's closing, shot 2/2, said after the last stamp — say",
     "rev": "51af7a552453"
   },
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "3 statements: room, day, hour → `door_log` → the swipe after each victim: Colin Marsh.",
-    "text": "3つの供述: 部屋、曜日、時間 → `door_log` → 各被害者の直後の通過: Colin Marsh。",
+    "source": "The 3 statements give a room, a day and an hour. In `door_log`, the swipe after each victim is by Colin Marsh.",
+    "text": "3つの供述から、部屋と曜日と時間がわかる。`door_log`では、どの被害者の直後にもColin Marshが通過している。",
     "note": "dossier \"The Hospital Stalker\" · the cleared sheet's chain, step 1/2 — text",
-    "rev": "47a16b770af8"
+    "rev": "c1467e46854a"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "Only `Nurse` staff have the code → `door_log`, Colin Marsh on Friday → Owen Clarke.",
-    "text": "暗証番号を持つのは看護師（`Nurse`）の職員のみ → `door_log`、金曜日のColin Marsh → Owen Clarke。",
+    "source": "Only `Nurse` staff have the code. On Friday, `door_log` shows Colin Marsh following Owen Clarke, a `Nurse`.",
+    "text": "暗証番号を持つのは看護師（`Nurse`）だけ。`door_log`によると、金曜日にColin Marshは`Nurse`のOwen Clarkeの後をつけている。",
     "note": "dossier \"The Hospital Stalker\" · the cleared sheet's chain, step 2/2 — text",
-    "rev": "a1f13e7e7452"
+    "rev": "6250bfff8ea6"
   }
 ]

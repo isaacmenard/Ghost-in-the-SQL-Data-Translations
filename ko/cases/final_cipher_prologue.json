@@ -3,7 +3,7 @@
     "id": "",
     "field": "title",
     "source": "La Sante",
-    "text": "라 상테",
+    "text": "La Sante",
     "note": "dossier \"La Sante\" · the dossier's own title",
     "rev": "1166e675e989"
   },
@@ -27,7 +27,7 @@
     "id": "",
     "field": "pitchMarkdown",
     "source": "Before the tables: the 3 men in \"La Sante\" prison, and their telephone.\n\n1 minute, no typing. Reyes shows what the 3 men who robbed the banks write from prison.",
-    "text": "표를 확인하기 전: “La Sante” 교도소의 3명과 그들의 전화기.\n\n1분, 입력 없음. 은행을 턴 남자 3명이 교도소에서 무엇을 보내는지 레이에스가 보여준다.",
+    "text": "테이블을 확인하기 전: “La Sante” 교도소의 남자 3명과 전화기.\n\n1분, 입력 없음. 은행을 턴 남자 3명이 교도소에서 무엇을 써 보내는지 레이에스가 보여준다.",
     "note": "dossier \"La Sante\" · the dossier's own pitchMarkdown",
     "rev": "8dcc14388056"
   },
@@ -43,7 +43,7 @@
     "id": "newsletter",
     "field": "headline",
     "source": "La Sante",
-    "text": "라 상테",
+    "text": "La Sante",
     "note": "dossier \"La Sante\" · the gazette's headline",
     "rev": "1166e675e989"
   },

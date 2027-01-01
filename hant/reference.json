@@ -10,10 +10,10 @@
   {
     "id": "SELECT … FROM",
     "field": "note",
-    "source": "5 rows: the whole table.",
-    "text": "5列：整張資料表。",
+    "source": "The whole table.",
+    "text": "整張資料表。",
     "note": "the SQL reference card, entry `SELECT … FROM` · the caveat under it · its example: SELECT column_1, column_2 FROM demo",
-    "rev": "2fcc9982d940"
+    "rev": "9faf3623c1c3"
   },
   {
     "id": "WHERE",
@@ -42,26 +42,26 @@
   {
     "id": "LIKE",
     "field": "note",
-    "source": "2 rows. LIKE ignores upper and lower case, so `'%LPH%'` returns the same 2. That is the tool for a value somebody has typed 2 ways. `_` is the other pattern symbol. It matches exactly 1 character, so `'Al___'` is a 5-letter value beginning Al.",
-    "text": "2列。LIKE不分大小寫，所以`'%LPH%'`會傳回相同的2列。那就是適用於有人以2種方式輸入之值的工具。`_`是另一個樣式符號，剛好比對1個字元，所以`'Al___'`代表Al開頭的5個字母值。",
+    "source": "LIKE ignores upper and lower case, so `'%LPH%'` returns the same 2. That is the tool for a value somebody has typed 2 ways. `_` is the other pattern symbol. It matches exactly 1 character, so `'Al___'` is a 5-letter value beginning Al.",
+    "text": "LIKE不分大小寫，所以`'%LPH%'`會傳回相同的2列。同一個值有人打成2種寫法時，就用它。`_`是另一個樣式符號，剛好比對1個字元，所以`'Al___'`代表Al開頭、共5個字母的值。",
     "note": "the SQL reference card, entry `LIKE` · the caveat under it · its example: SELECT column_1, column_2 FROM demo WHERE column_1 LIKE '%lph%'",
-    "rev": "6d6cf7401bbb"
+    "rev": "277582b2f010"
   },
   {
     "id": "AND / OR",
     "field": "what",
     "source": "Combines conditions. `AND` needs both to be true; `OR` needs either.",
-    "text": "組合多個條件。`AND`要求兩者皆成立；`OR`只要其中一個成立即可。",
+    "text": "組合多個條件。`AND`要求兩者都成立；`OR`只要其中一個成立即可。",
     "note": "the SQL reference card, entry `AND / OR` · what the clause does, in the player's terms · its example: SELECT column_1, at_time FROM demo WHERE column_1 = 'Alpha' AND at_time < '12:00'",
     "rev": "fe1b3e1cda36"
   },
   {
     "id": "AND / OR",
     "field": "note",
-    "source": "1 row. Mixing both in one filter needs brackets. That has its own entry on this card: `AND (A OR B)`.",
-    "text": "1列。在同一個篩選條件裡混用兩者需要括號。本卡有專門的條目說明：`AND (A OR B)`。",
+    "source": "Mixing both in one filter needs brackets. That has its own entry on this card: `AND (A OR B)`.",
+    "text": "在同一個篩選條件裡混用兩者需要括號。這張卡有專門的條目說明：`AND (A OR B)`。",
     "note": "the SQL reference card, entry `AND / OR` · the caveat under it · its example: SELECT column_1, at_time FROM demo WHERE column_1 = 'Alpha' AND at_time < '12:00'",
-    "rev": "47f8c60ad75e"
+    "rev": "0092dc1f7ca2"
   },
   {
     "id": "AND (A OR B)",
@@ -74,10 +74,10 @@
   {
     "id": "AND (A OR B)",
     "field": "note",
-    "source": "2 rows: the 14th, and either name. **The brackets are the whole entry.** Without them `AND` runs before `OR`, so `A AND B OR C` reads as `(A AND B) OR C`. The `OR` then splits the filter in 2 instead of offering a choice inside it. Take the brackets off the example above and it returns 3 rows instead of 2.",
-    "text": "2列：14日，以及任一個名字。**括號就是整個條目的重點。** 沒加括號時，`AND`會先於`OR`執行，所以`A AND B OR C`會被解讀成`(A AND B) OR C`。`OR`就會把篩選條件切成2半，而不是在內部提供選擇。把上面範例裡的括號拿掉，傳回的列數就會從2列變成3列。",
+    "source": "The 14th, and either name. **The brackets are the whole entry.** Without them `AND` runs before `OR`, so `A AND B OR C` reads as `(A AND B) OR C`. The `OR` then splits the filter in 2 instead of offering a choice inside it. Take the brackets off the example above and it returns 3 rows instead of 2.",
+    "text": "14日，以及任一個名字。**括號就是整個條目的重點。** 沒加括號時，`AND`會先於`OR`執行，所以`A AND B OR C`會被解讀成`(A AND B) OR C`。`OR`就會把篩選條件切成2半，而不是在內部提供選擇。把上面範例裡的括號拿掉，傳回的列數就會從2列變成3列。",
     "note": "the SQL reference card, entry `AND (A OR B)` · the caveat under it · its example: SELECT column_1, day FROM demo WHERE day = '2026-03-14' AND (column_1 = 'Alpha' OR column…",
-    "rev": "661c7768f0fa"
+    "rev": "17697185ed5d"
   },
   {
     "id": "IN (…)",
@@ -90,74 +90,106 @@
   {
     "id": "IN (…)",
     "field": "note",
-    "source": "4 rows: every row whose name is one of the 2 asked for. Commas between the values, brackets around the list. Each value is quoted, because the column is text.",
-    "text": "4列：名字符合所要求2個值之一的每一列。值與值之間用逗號分隔，清單外加上括號。每個值都要加引號，因為這個欄位是文字。",
+    "source": "Every row whose name is one of the 2 asked for. Commas between the values, brackets around the list. Each value is quoted, because the column is text.",
+    "text": "名字符合所要求2個值之一的每一列。值與值之間用逗號分隔，清單外加上括號。每個值都要加引號，因為這個欄位是文字。",
     "note": "the SQL reference card, entry `IN (…)` · the caveat under it · its example: SELECT column_1, day FROM demo WHERE column_1 IN ('Alpha', 'Beta')",
-    "rev": "c69bee4c97c6"
+    "rev": "278f979ee71e"
   },
   {
     "id": "IN (SELECT …)",
     "field": "what",
     "source": "The list can be a query. The inner query returns one column. A row is kept when its value appears in that column, and `NOT IN` keeps the rest.",
-    "text": "清單也可以是查詢。內部查詢只傳回一個欄位。某列的值只要出現在該欄位中就會保留，而`NOT IN`則保留其餘的列。",
+    "text": "清單也可以是查詢。內層查詢只傳回一個欄位。某列的值只要出現在那個欄位裡就會保留，而`NOT IN`則保留其餘的列。",
     "note": "the SQL reference card, entry `IN (SELECT …)` · what the clause does, in the player's terms · its example: SELECT column_1, column_2 FROM demo WHERE column_1 IN ( SELECT column_1 FROM demo W…",
     "rev": "d844eb2a686e"
   },
   {
     "id": "IN (SELECT …)",
     "field": "note",
-    "source": "3 rows: the 2 names with a row after 22:00, and every row with those names. The inner query runs first, on its own. Swap `IN` for `NOT IN` and the answer is the other 2 rows.",
-    "text": "3列：在22:00之後有一列的2個名字，以及這些名字的所有列。內部查詢會單獨先執行。把`IN`換成`NOT IN`，傳回的就是另外2列。",
+    "source": "The 2 names with a row after 22:00, and every row with those names. The inner query runs first, on its own. Swap `IN` for `NOT IN` and the answer is the other 2 rows.",
+    "text": "在22:00之後有一列的2個名字，以及這些名字的所有列。內層查詢會單獨先執行。把`IN`換成`NOT IN`，傳回的就是另外2列。",
     "note": "the SQL reference card, entry `IN (SELECT …)` · the caveat under it · its example: SELECT column_1, column_2 FROM demo WHERE column_1 IN ( SELECT column_1 FROM demo W…",
-    "rev": "3ab8add9c70d"
+    "rev": "a91080bb309b"
+  },
+  {
+    "id": "= (SELECT …)",
+    "field": "what",
+    "source": "Compares with the result of another query. The inner query must return 1 value.",
+    "text": "跟另一個查詢的結果比較。內層查詢必須傳回1個值。",
+    "note": "the SQL reference card, entry `= (SELECT …)` · what the clause does, in the player's terms · its example: SELECT column_1, column_2 FROM demo WHERE column_2 = (SELECT MAX(column_2) FROM demo)",
+    "rev": "1a949ef1645b"
+  },
+  {
+    "id": "= (SELECT …)",
+    "field": "note",
+    "source": "The biggest `column_2` is 30. The inner query runs first, on its own. `>` and `<` work the same way. If it returns more than 1 value, only the first is used: write `IN (SELECT …)` instead.",
+    "text": "最大的`column_2`是30。內層查詢會單獨先執行。`>`和`<`的用法相同。如果它傳回超過1個值，只會用第一個：這時改用`IN (SELECT …)`。",
+    "note": "the SQL reference card, entry `= (SELECT …)` · the caveat under it · its example: SELECT column_1, column_2 FROM demo WHERE column_2 = (SELECT MAX(column_2) FROM demo)",
+    "rev": "4f7e4813bfa8"
   },
   {
     "id": "-- a comment",
     "field": "what",
     "source": "2 dashes and a space, and the rest of the line is a note to yourself. Nothing after them runs. A block between `/*` and `*/` can cross lines.",
-    "text": "2個破折號接一個空格，該行後續內容就全是你自己的註解。它們後面的內容全都不會執行。介於`/*`和`*/`之間的區塊可以跨多行。",
+    "text": "2個連字號接一個空格，那一行後面的內容就全是你自己的註解。它們後面的內容都不會執行。介於`/*`和`*/`之間的區塊可以跨多行。",
     "note": "the SQL reference card, entry `-- a comment` · what the clause does, in the player's terms · its example: -- everything Alpha did SELECT column_1, day FROM demo WHERE column_1 = 'Alpha' -- in q…",
     "rev": "f8d89ff82246"
   },
   {
     "id": "-- a comment",
     "field": "note",
-    "source": "2 rows, the same 2 the query returns without the notes. Ignore a filter for now with `--`, or say what a query is for.",
-    "text": "2列，跟查詢不加註解時傳回的2列完全相同。可以用`--`暫時忽略某個篩選條件，或是說明查詢的用途。",
+    "source": "The same 2 rows the query returns without the notes. Ignore a filter for now with `--`, or say what a query is for.",
+    "text": "跟查詢不加註解時傳回的2列相同。可以用`--`暫時忽略某個篩選條件，或是說明查詢的用途。",
     "note": "the SQL reference card, entry `-- a comment` · the caveat under it · its example: -- everything Alpha did SELECT column_1, day FROM demo WHERE column_1 = 'Alpha' -- in q…",
-    "rev": "e509c57f2b93"
+    "rev": "d95be5b34a16"
   },
   {
     "id": "Dates and hours",
     "field": "what",
     "source": "Stored as text, `'YYYY-MM-DD'` and `'HH:MM'`, so they compare like text. The bigger value is the later one. `BETWEEN` takes a range, ends included.",
-    "text": "以文字儲存（`'YYYY-MM-DD'`與`'HH:MM'`），所以比對方式跟文字一樣。值越大代表時間越晚。`BETWEEN`接受一個範圍，包含兩端端點。",
+    "text": "以文字儲存（`'YYYY-MM-DD'`與`'HH:MM'`），所以比對方式跟文字一樣。值越大代表時間越晚。`BETWEEN`接受一個範圍，包含兩端。",
     "note": "the SQL reference card, entry `Dates and hours` · what the clause does, in the player's terms · its example: SELECT day, at_time FROM demo WHERE day BETWEEN '2026-03-14' AND '2026-03-15'",
     "rev": "7156dd88bf66"
   },
   {
     "id": "Dates and hours",
     "field": "note",
-    "source": "3 rows.\n\n**One day.** `WHERE day = '2026-03-14'`\n\n**A range of days.** `WHERE day BETWEEN '2026-03-14' AND '2026-03-15'`, ends included\n\n**From an hour on.** `WHERE at_time >= '23:00'`\n\n**Before an hour.** `WHERE at_time < '04:00'`\n\nBoth columns are text, so `>` and `<` read as later and earlier.",
-    "text": "3列。\n\n**單日。** `WHERE day = '2026-03-14'`\n\n**日期範圍。** `WHERE day BETWEEN '2026-03-14' AND '2026-03-15'`，包含兩端端點\n\n**從某個時間起。** `WHERE at_time >= '23:00'`\n\n**在某個時間前。** `WHERE at_time < '04:00'`\n\n兩個欄位都是文字，所以`>`和`<`解讀為較晚和較早。",
+    "source": "**One day.** `WHERE day = '2026-03-14'`\n\n**A range of days.** `WHERE day BETWEEN '2026-03-14' AND '2026-03-15'`, ends included\n\n**From an hour on.** `WHERE at_time >= '23:00'`\n\n**Before an hour.** `WHERE at_time < '04:00'`\n\nBoth columns are text, so `>` and `<` read as later and earlier.",
+    "text": "**單日。** `WHERE day = '2026-03-14'`\n\n**日期範圍。** `WHERE day BETWEEN '2026-03-14' AND '2026-03-15'`，包含兩端\n\n**從某個時間起。** `WHERE at_time >= '23:00'`\n\n**在某個時間前。** `WHERE at_time < '04:00'`\n\n兩個欄位都是文字，所以`>`和`<`解讀為較晚和較早。",
     "note": "the SQL reference card, entry `Dates and hours` · the caveat under it · its example: SELECT day, at_time FROM demo WHERE day BETWEEN '2026-03-14' AND '2026-03-15'",
-    "rev": "aa423a31f683"
+    "rev": "993fd8d15eaa"
   },
   {
     "id": "BETWEEN … AND …",
     "field": "what",
     "source": "Keeps the values from one end to the other, both ends included. The 2 ends are joined by `AND`.",
-    "text": "保留從一端到另一端的值，兩端端點皆包含在內。2個端點用`AND`連接。",
+    "text": "保留從一端到另一端的值，兩端都包含在內。2個端點用`AND`連接。",
     "note": "the SQL reference card, entry `BETWEEN … AND …` · what the clause does, in the player's terms · its example: SELECT day, at_time FROM demo WHERE day BETWEEN '2026-03-14' AND '2026-03-15'",
     "rev": "06380d381084"
   },
   {
     "id": "BETWEEN … AND …",
     "field": "note",
-    "source": "3 rows: the 14th and the 15th, both ends in. No brackets and no comma around the ends: `BETWEEN ('09:00', '15:00')` is refused. Hours and numbers work the same way.",
-    "text": "3列：14日與15日，兩端端點皆包含在內。端點周圍不加括號也不加逗號：`BETWEEN ('09:00', '15:00')`會被拒絕。時間和數字的運作方式相同。",
+    "source": "The 14th and the 15th, both ends in. No brackets and no comma around the ends: `BETWEEN ('09:00', '15:00')` is refused. Hours and numbers work the same way.",
+    "text": "14日與15日，兩端都包含在內。端點周圍不加括號也不加逗號：`BETWEEN ('09:00', '15:00')`會被拒絕。時間和數字的運作方式相同。",
     "note": "the SQL reference card, entry `BETWEEN … AND …` · the caveat under it · its example: SELECT day, at_time FROM demo WHERE day BETWEEN '2026-03-14' AND '2026-03-15'",
-    "rev": "13e9e4fe0970"
+    "rev": "4fb2d64ca86c"
+  },
+  {
+    "id": "Add minutes",
+    "field": "what",
+    "source": "Moves an hour forward or back. `'%H:%M'` keeps the result as hours and minutes.",
+    "text": "把時間往後或往前移。`'%H:%M'`讓結果保持小時和分鐘的格式。",
+    "note": "the SQL reference card, entry `Add minutes` · what the clause does, in the player's terms · its example: SELECT column_1, at_time, strftime('%H:%M', at_time, '+5 minutes') AS later FROM demo",
+    "rev": "11b3250c7292"
+  },
+  {
+    "id": "Add minutes",
+    "field": "note",
+    "source": "`'-5 minutes'` goes back.\n\n**Minutes from a column.** Join the text with `||`: `'-' || column_2 || ' minutes'`.",
+    "text": "`'-5 minutes'`會往前移。\n\n**從欄位取得分鐘數。** 用`||`把文字接起來：`'-' || column_2 || ' minutes'`。",
+    "note": "the SQL reference card, entry `Add minutes` · the caveat under it · its example: SELECT column_1, at_time, strftime('%H:%M', at_time, '+5 minutes') AS later FROM demo",
+    "rev": "6634b46b64de"
   },
   {
     "id": "DISTINCT",
@@ -170,10 +202,10 @@
   {
     "id": "DISTINCT",
     "field": "note",
-    "source": "3 rows out of 5. The quickest way to see which values a column holds before you filter on it.",
-    "text": "5列裡留下3列。在依欄位篩選之前，先看清它包含哪些值最快的方法。",
+    "source": "The quickest way to see which values a column holds before you filter on it.",
+    "text": "在依欄位篩選之前，先看清它包含哪些值最快的方法。",
     "note": "the SQL reference card, entry `DISTINCT` · the caveat under it · its example: SELECT DISTINCT column_1 FROM demo",
-    "rev": "c902720d2524"
+    "rev": "48ead37f0b1b"
   },
   {
     "id": "IS NULL",
@@ -186,10 +218,10 @@
   {
     "id": "IS NULL",
     "field": "note",
-    "source": "5 rows: every cell in the example table is filled, and that is the point. The test is about whether there is a value, never about what it is.\n\n**Empty.** `WHERE column_2 IS NULL`\n\n**Filled.** `WHERE column_2 IS NOT NULL`\n\n`!= NULL` is wrong the same way `= NULL` is, and neither is an error. They just return nothing.",
-    "text": "5列：範例資料表裡的每個儲存格都有填入值，這正是重點所在。測試的是有沒有值，絕非值是什麼。\n\n**為空。** `WHERE column_2 IS NULL`\n\n**有值。** `WHERE column_2 IS NOT NULL`\n\n`!= NULL`跟`= NULL`錯在同一個地方，而且兩者都不會產生錯誤，只是單純什麼都傳回不出來。",
+    "source": "Every cell in the example table is filled, and that is the point. The test is about whether there is a value, never about what it is.\n\n**Empty.** `WHERE column_2 IS NULL`\n\n**Filled.** `WHERE column_2 IS NOT NULL`\n\n`!= NULL` is wrong the same way `= NULL` is, and neither is an error. They just return nothing.",
+    "text": "範例資料表裡的每個儲存格都有填入值，這正是重點所在。測試的是有沒有值，不是值是什麼。\n\n**為空。** `WHERE column_2 IS NULL`\n\n**有值。** `WHERE column_2 IS NOT NULL`\n\n`!= NULL`跟`= NULL`錯在同一個地方，而且兩者都不會產生錯誤，只是什麼都不傳回。",
     "note": "the SQL reference card, entry `IS NULL` · the caveat under it · its example: SELECT column_1, column_2 FROM demo WHERE column_2 IS NOT NULL",
-    "rev": "0d5a51ab84f5"
+    "rev": "474d1c20d1ed"
   },
   {
     "id": "JOIN",
@@ -202,10 +234,10 @@
   {
     "id": "JOIN",
     "field": "note",
-    "source": "4 rows out of 5. `Gamma` has no code in `demo_codes`, so it is dropped, like any row with no match.",
-    "text": "5列裡留下4列。`Gamma`在`demo_codes`裡沒有代碼，所以跟所有對不到的列一樣，直接排除。",
+    "source": "`Gamma` has no code in `demo_codes`, so it is dropped, like any row with no match.",
+    "text": "`Gamma`在`demo_codes`裡沒有代碼，所以跟所有對不到的列一樣，直接排除。",
     "note": "the SQL reference card, entry `JOIN` · the caveat under it · its example: SELECT column_1, code, at_time FROM demo JOIN demo_codes ON column_1 = label",
-    "rev": "80d75fc7ed01"
+    "rev": "4cc333c230e0"
   },
   {
     "id": "GROUP_CONCAT(…)",
@@ -218,10 +250,26 @@
   {
     "id": "GROUP_CONCAT(…)",
     "field": "note",
-    "source": "4 rows, one per day. On the 14th, Beta comes first because its `at_time` is earlier. With `''` as the second value, nothing goes between them. One letter per row then makes a word.",
-    "text": "4列，每天一列。在14日，Beta排在最前面，因為它的`at_time`較早。第二個值若為`''`，中間就不會插入任何東西。每列一個字母就能拼成一個單字。",
+    "source": "One row per day. On the 14th, Beta comes first because its `at_time` is earlier. With `''` as the second value, nothing goes between them. One letter per row then makes a word.",
+    "text": "每天一列。在14日，Beta排在最前面，因為它的`at_time`較早。第二個值若為`''`，中間就不會插入任何東西。每列一個字母就能拼成一個單字。",
     "note": "the SQL reference card, entry `GROUP_CONCAT(…)` · the caveat under it · its example: SELECT day, GROUP_CONCAT(column_1, '+' ORDER BY at_time) AS names FROM demo GROUP BY day",
-    "rev": "48b95431edd0"
+    "rev": "404d2866dce3"
+  },
+  {
+    "id": "Text: ||, REPLACE, UPPER",
+    "field": "what",
+    "source": "`||` joins 2 texts. `REPLACE` changes every match in a text. `UPPER` writes it in capitals.",
+    "text": "`||`把2段文字接起來。`REPLACE`會替換文字裡每個相符的部分。`UPPER`把文字改成大寫。",
+    "note": "the SQL reference card, entry `Text: ||, REPLACE, UPPER` · what the clause does, in the player's terms · its example: SELECT REPLACE(day, '-', '') || '/' || UPPER(column_1) AS code FROM demo",
+    "rev": "c0c4f833b0de"
+  },
+  {
+    "id": "Text: ||, REPLACE, UPPER",
+    "field": "note",
+    "source": "`REPLACE` takes the text, what to find, and what to put there. With `''` last, what it finds is removed.",
+    "text": "`REPLACE`依序需要：文字、要找的內容、要換上的內容。最後一項寫`''`，找到的內容就會刪掉。",
+    "note": "the SQL reference card, entry `Text: ||, REPLACE, UPPER` · the caveat under it · its example: SELECT REPLACE(day, '-', '') || '/' || UPPER(column_1) AS code FROM demo",
+    "rev": "e8d655043dcf"
   },
   {
     "id": "Calculation AS name",
@@ -234,26 +282,26 @@
   {
     "id": "Calculation AS name",
     "field": "note",
-    "source": "5 rows, 1 new column. `score` exists only in this result: the table does not change. A whole number divided by a whole number drops the decimals: `1/2` is `0`, `1.0/2` is `0.5`.",
-    "text": "5列，1個新欄位。`score`只存在於這次查詢結果中：資料表不會變動。整數除以整數會捨去小數點：`1/2`是`0`，`1.0/2`是`0.5`。",
+    "source": "`score` exists only in this result: the table does not change. A whole number divided by a whole number drops the decimals: `1/2` is `0`, `1.0/2` is `0.5`.",
+    "text": "`score`只存在於這次查詢結果中：資料表不會變動。整數除以整數會捨去小數：`1/2`是`0`，`1.0/2`是`0.5`。",
     "note": "the SQL reference card, entry `Calculation AS name` · the caveat under it · its example: SELECT column_1, column_2, column_2 * 2 + 1 AS score FROM demo",
-    "rev": "f79793d9716c"
+    "rev": "1ddd9e108280"
   },
   {
     "id": "CASE WHEN … THEN … END",
     "field": "what",
     "source": "A new column whose value depends on a condition. The first `WHEN` that holds gives the value. `ELSE` gives it for every other row.",
-    "text": "新欄位的值取決於條件。第一個成立的`WHEN`決定其值。其餘每一列則由`ELSE`決定。",
+    "text": "新欄位的值取決於條件。第一個成立的`WHEN`決定它的值。其餘每一列則由`ELSE`決定。",
     "note": "the SQL reference card, entry `CASE WHEN … THEN … END` · what the clause does, in the player's terms · its example: SELECT column_1, column_2, CASE WHEN column_2 < 15 THEN 'small' ELSE 'big' END A…",
     "rev": "c7360b2ea0cd"
   },
   {
     "id": "CASE WHEN … THEN … END",
     "field": "note",
-    "source": "5 rows, 1 new column. `CASE` stops at the first `WHEN` that holds, so write the narrow condition first. With no `ELSE`, a row that matches nothing gets an empty cell.",
-    "text": "5列，1個新欄位。`CASE`碰到第一個成立的`WHEN`就會停下來，所以要把條件最嚴苛的寫在前面。沒有`ELSE`時，什麼都對不到的列會拿到空儲存格。",
+    "source": "`CASE` stops at the first `WHEN` that holds, so write the narrow condition first. With no `ELSE`, a row that matches nothing gets an empty cell.",
+    "text": "`CASE`碰到第一個成立的`WHEN`就會停下來，所以要把最嚴格的條件寫在前面。沒有`ELSE`時，什麼都對不到的列會拿到空儲存格。",
     "note": "the SQL reference card, entry `CASE WHEN … THEN … END` · the caveat under it · its example: SELECT column_1, column_2, CASE WHEN column_2 < 15 THEN 'small' ELSE 'big' END A…",
-    "rev": "30a4d247c127"
+    "rev": "b2ee8701691a"
   },
   {
     "id": "FROM, twice",
@@ -266,10 +314,10 @@
   {
     "id": "FROM, twice",
     "field": "note",
-    "source": "1 row: Alpha and Gamma, 2 + 8 = 10. `a.label < b.label` drops a box paired with itself, and keeps each pair once. Add `, demo_boxes AS c` to use the table 3 times.",
-    "text": "1列：Alpha和Gamma，2 + 8 = 10。`a.label < b.label`排除了自己與自己配對的盒子，讓每組配對只保留一次。加上`, demo_boxes AS c`即可使用這張資料表3次。",
+    "source": "Alpha and Gamma, 2 + 8 = 10. `a.label < b.label` drops a box paired with itself, and keeps each pair once. Add `, demo_boxes AS c` to use the table 3 times.",
+    "text": "Alpha和Gamma，2 + 8 = 10。`a.label < b.label`排除了自己與自己配對的箱子，讓每組配對只保留一次。加上`, demo_boxes AS c`即可使用這張資料表3次。",
     "note": "the SQL reference card, entry `FROM, twice` · the caveat under it · its example: SELECT a.label AS first, b.label AS second FROM demo_boxes AS a, demo_boxes AS b WHERE a.…",
-    "rev": "277243dc493a"
+    "rev": "3fbeaf207d4a"
   },
   {
     "id": "COUNT(*)",
@@ -283,7 +331,7 @@
     "id": "GROUP BY",
     "field": "what",
     "source": "Counts each distinct value separately instead of all together: one row out per group. Include the column too, or you get numbers with no labels.",
-    "text": "將每個不重複的值分別計算，而不是全部算在一起：每組輸出一列。也要把該欄位放進去，否則拿到的數字會沒有標籤。",
+    "text": "將每個不重複的值分別計算，而不是全部算在一起：每組輸出一列。也要把那個欄位放進去，否則拿到的數字會沒有標籤。",
     "note": "the SQL reference card, entry `GROUP BY` · what the clause does, in the player's terms · its example: SELECT column_1, COUNT(*) AS rows_in_group FROM demo GROUP BY column_1",
     "rev": "7608b178dd01"
   },
@@ -291,7 +339,7 @@
     "id": "GROUP BY",
     "field": "note",
     "source": "Note the order: grouped, not ranked. The biggest number is not necessarily first. That is what ORDER BY is for.",
-    "text": "注意順序：分組，而非排序。最大的數字不一定排在第一位。這正是ORDER BY的用途。",
+    "text": "注意順序：是分組，不是排序。最大的數字不一定排在第一位。這正是ORDER BY的用途。",
     "note": "the SQL reference card, entry `GROUP BY` · the caveat under it · its example: SELECT column_1, COUNT(*) AS rows_in_group FROM demo GROUP BY column_1",
     "rev": "8d4a05a94caa"
   },
@@ -306,10 +354,10 @@
   {
     "id": "SUM(…) and arithmetic",
     "field": "note",
-    "source": "3 rows: one per group, each the total of its own. `COUNT` says how many lines a group has. `SUM` gives their total.",
-    "text": "3列：每組一列，各自顯示總和。`COUNT`顯示一組有幾列。`SUM`給出它們的總和。",
+    "source": "One per group, each the total of its own. `COUNT` says how many lines a group has. `SUM` gives their total. `SUM(column_1 = 'Alpha')` counts the rows where it is true.",
+    "text": "每組一列，各自顯示總和。`COUNT`顯示一組有幾列。`SUM`給出它們的總和。`SUM(column_1 = 'Alpha')`會數出條件成立的列有幾列。",
     "note": "the SQL reference card, entry `SUM(…) and arithmetic` · the caveat under it · its example: SELECT column_1, SUM(column_2) AS total FROM demo GROUP BY column_1",
-    "rev": "cc4e00386a52"
+    "rev": "ca9c3455cc7d"
   },
   {
     "id": "AVG(…)",
@@ -322,42 +370,42 @@
   {
     "id": "AVG(…)",
     "field": "note",
-    "source": "3 rows. Alpha has 10 and 20, so 15. Put 2 groups side by side to see which one is higher.",
-    "text": "3列。Alpha有10和20，所以是15。把2個組並排比較，就能看出哪一個比較高。",
+    "source": "Alpha has 10 and 20, so 15. Put 2 groups side by side to see which one is higher.",
+    "text": "Alpha有10和20，所以是15。把2個分組並排比較，就能看出哪一個比較高。",
     "note": "the SQL reference card, entry `AVG(…)` · the caveat under it · its example: SELECT column_1, AVG(column_2) AS average FROM demo GROUP BY column_1",
-    "rev": "2ea9877e9eec"
+    "rev": "8f0c053c7bb1"
   },
   {
     "id": "COUNT(DISTINCT …)",
     "field": "what",
     "source": "Counts how many *different* values a column holds, not how many rows there are. The way to count things that each wrote more than one line.",
-    "text": "計算欄位中包含多少個*不同*的值，而不是計算列數。用來計算各自產生超過一列項目的方法。",
+    "text": "計算欄位中包含多少個*不同*的值，而不是計算列數。要數的東西各有好幾列時，就用它。",
     "note": "the SQL reference card, entry `COUNT(DISTINCT …)` · what the clause does, in the player's terms · its example: SELECT column_1, COUNT(DISTINCT day) AS days FROM demo GROUP BY column_1",
     "rev": "d14b5ca9fd0f"
   },
   {
     "id": "COUNT(DISTINCT …)",
     "field": "note",
-    "source": "3 rows: one per group. Compare it with `COUNT(*)`: Alpha's 2 lines fall on 2 different days, so both counts say 2. Add a second line on one of those days, and the 2 counts differ.",
-    "text": "3列：每組一列。跟`COUNT(*)`對比一下：Alpha的2列落在2個不同的日子，所以兩邊的計數都是2。如果在其中一天再加第二列，這兩個計數就會不同。",
+    "source": "One per group. Compare it with `COUNT(*)`: Alpha's 2 lines fall on 2 different days, so both counts say 2. Add a second line on one of those days, and the 2 counts differ.",
+    "text": "每組一列。跟`COUNT(*)`比較：Alpha的2列落在2個不同的日子，所以兩邊的計數都是2。如果在其中一天再加第二列，這2個計數就會不同。",
     "note": "the SQL reference card, entry `COUNT(DISTINCT …)` · the caveat under it · its example: SELECT column_1, COUNT(DISTINCT day) AS days FROM demo GROUP BY column_1",
-    "rev": "76c660a3ec64"
+    "rev": "a29e1c8b66fe"
   },
   {
     "id": "HAVING",
     "field": "what",
     "source": "Filters the groups a GROUP BY produced, the way WHERE filters rows. WHERE runs before the grouping and cannot use a count; HAVING runs after it and can.",
-    "text": "篩選GROUP BY產生出來的群組，就像WHERE篩選列一樣。WHERE在分組前執行，不能使用計數；HAVING在分組後執行，可以使用計數。",
+    "text": "篩選GROUP BY產生出來的分組，就像WHERE篩選列一樣。WHERE在分組前執行，不能使用計數；HAVING在分組後執行，可以使用計數。",
     "note": "the SQL reference card, entry `HAVING` · what the clause does, in the player's terms · its example: SELECT column_1, COUNT(*) AS rows_in_group FROM demo GROUP BY column_1 HAVING COUNT(*) > 1",
     "rev": "5aeceafc0936"
   },
   {
     "id": "HAVING",
     "field": "note",
-    "source": "2 rows: Gamma appears once and is dropped. Use it to keep only the values that occur more often than a number you choose.",
-    "text": "2列：Gamma只出現一次，所以被排除。用它來只保留出現次數超過指定數字的值。",
+    "source": "Gamma appears once and is dropped. Use it to keep only the values that occur more often than a number you choose.",
+    "text": "Gamma只出現一次，所以被排除。用它來只保留出現次數超過指定數字的值。",
     "note": "the SQL reference card, entry `HAVING` · the caveat under it · its example: SELECT column_1, COUNT(*) AS rows_in_group FROM demo GROUP BY column_1 HAVING COUNT(*) > 1",
-    "rev": "1e85d3a715a6"
+    "rev": "3f500a08e65c"
   },
   {
     "id": "MIN(…) and MAX(…)",
@@ -370,16 +418,16 @@
   {
     "id": "MIN(…) and MAX(…)",
     "field": "note",
-    "source": "3 rows. A group of 1 gives the same answer twice. That is correct: it happened once. Side by side, the 2 columns give each row a beginning and an end.",
-    "text": "3列。只有1筆的群組會給出兩次相同的答案。沒錯：事情只發生過一次。這2個欄位並排，為每一列標出起點與終點。",
+    "source": "A group of 1 gives the same answer twice. That is correct: it happened once. Side by side, the 2 columns give each row a beginning and an end.",
+    "text": "只有1列的分組會給出兩次相同的答案。沒錯：事情只發生過一次。這2個欄位並排，為每一列標出起點與終點。",
     "note": "the SQL reference card, entry `MIN(…) and MAX(…)` · the caveat under it · its example: SELECT column_1, MIN(at_time) AS first_seen, MAX(at_time) AS last_seen FROM demo GROUP BY…",
-    "rev": "1cdc71ea8307"
+    "rev": "b479bd141c93"
   },
   {
     "id": "ORDER BY … ASC / DESC",
     "field": "what",
     "source": "Sorts the result by a column. `ASC` is smallest first, and is what you get if you say nothing. `DESC` puts the biggest on top.",
-    "text": "依某個欄位對結果排序。`ASC`由小到大排在最前面，也是你什麼都不寫時會得到的結果。`DESC`把最大的排在最上面。",
+    "text": "依某個欄位對結果排序。`ASC`把最小的排在最前面，也是你什麼都不寫時會得到的結果。`DESC`把最大的排在最上面。",
     "note": "the SQL reference card, entry `ORDER BY … ASC / DESC` · what the clause does, in the player's terms · its example: SELECT column_1, column_2 FROM demo ORDER BY column_2 DESC",
     "rev": "b53f83956f6b"
   },
@@ -398,5 +446,21 @@
     "text": "只保留前N列。它放在最後面：先排序，再取最上面的列。",
     "note": "the SQL reference card, entry `LIMIT` · what the clause does, in the player's terms · its example: SELECT column_1, column_2 FROM demo ORDER BY column_2 DESC LIMIT 1",
     "rev": "a89fe47141e5"
+  },
+  {
+    "id": "WITH … AS",
+    "field": "what",
+    "source": "Gives a name to a query, so the next one can read it like a table. With `VALUES`, you type the rows yourself.",
+    "text": "替查詢取一個名稱，下一個查詢就能像讀資料表一樣讀它。用`VALUES`時，列由你自己輸入。",
+    "note": "the SQL reference card, entry `WITH … AS` · what the clause does, in the player's terms · its example: WITH totals AS ( SELECT column_1, COUNT(*) AS n FROM demo GROUP BY column_1 ) SELEC…",
+    "rev": "8a6bc02310a8"
+  },
+  {
+    "id": "WITH … AS",
+    "field": "note",
+    "source": "`totals` exists only in this query. Put a comma after the bracket to add a second one.\n\n**Your own rows.** `WITH names (label, day) AS (VALUES ('Alpha', '2026-03-12'), ('Beta', '2026-03-14'))` makes a table of 2 rows and 2 columns.",
+    "text": "`totals`只存在於這個查詢中。在括號後面加上逗號，就能再加第二個。\n\n**你自己的列。** `WITH names (label, day) AS (VALUES ('Alpha', '2026-03-12'), ('Beta', '2026-03-14'))`會做出一張2列、2個欄位的資料表。",
+    "note": "the SQL reference card, entry `WITH … AS` · the caveat under it · its example: WITH totals AS ( SELECT column_1, COUNT(*) AS n FROM demo GROUP BY column_1 ) SELEC…",
+    "rev": "c57806c41ac2"
   }
 ]

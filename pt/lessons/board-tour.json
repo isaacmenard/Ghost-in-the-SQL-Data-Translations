@@ -35,7 +35,7 @@
     "id": "C4-pan",
     "field": "goal",
     "source": "Try to move and look around the board.",
-    "text": "Tenta se mexer pelo quadro e olhar em volta.",
+    "text": "Tenta se mover pelo quadro e olhar em volta.",
     "note": "lesson board-tour, beat 4/11 · difficulty 3",
     "rev": "b228ff4a9497"
   },
@@ -43,7 +43,7 @@
     "id": "C4-pan",
     "field": "coach",
     "source": "Move the camera by holding `Space` or the mouse wheel, and dragging.",
-    "text": "Mexe a câmera: segura `Space` ou a rodinha do mouse e arrasta.",
+    "text": "Move a câmera: segura `Space` ou a rodinha do mouse e arrasta.",
     "note": "lesson board-tour, beat 4/11 · difficulty 3 · goal: Try to move and look around the board.",
     "rev": "3a1cb0c9e648"
   },

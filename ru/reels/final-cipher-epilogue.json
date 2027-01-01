@@ -10,10 +10,10 @@
   {
     "id": "",
     "field": "subject",
-    "source": "THE MAP",
-    "text": "КАРТА",
+    "source": "The map",
+    "text": "Карта",
     "note": "reel final-cipher-epilogue · the line beside the chapter head · chapter: Standalone",
-    "rev": "330a58d99dfb"
+    "rev": "dc711bb38f50"
   },
   {
     "id": "table",
@@ -43,17 +43,17 @@
     "id": "E1-route",
     "field": "text",
     "source": "There are 3 banks on the van's route; they really like money! But this time they don't want to steal anything, just to make the Paris police panic.",
-    "text": "На маршруте фургона 3 банка; они действительно любят деньги! Но на этот раз они не хотят ничего красть, только заставить парижскую полицию паниковать.",
+    "text": "На маршруте фургона 3 банка; они очень любят деньги! Но на этот раз они не хотят ничего красть, только заставить парижскую полицию паниковать.",
     "note": "reel final-cipher-epilogue, beat 1/5 · the line itself · speaker Detective Reyes",
     "rev": "1d7e4f86f07c"
   },
   {
     "id": "E1-route",
     "field": "subject",
-    "source": "THE MAP",
-    "text": "КАРТА",
+    "source": "The map",
+    "text": "Карта",
     "note": "reel final-cipher-epilogue, beat 1/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "330a58d99dfb"
+    "rev": "dc711bb38f50"
   },
   {
     "id": "E1-chaos",
@@ -67,17 +67,17 @@
     "id": "E1-chaos",
     "field": "text",
     "source": "Because of that, the van is able to reach the Tribunal alone.",
-    "text": "Из-за этого фургон может доехать до Трибунала один.",
+    "text": "Из-за этого фургон сможет доехать до здания суда без охраны.",
     "note": "reel final-cipher-epilogue, beat 2/5 · the line itself · speaker Detective Reyes",
     "rev": "a3cf81c5f20f"
   },
   {
     "id": "E1-chaos",
     "field": "subject",
-    "source": "THE MAP",
-    "text": "КАРТА",
+    "source": "The map",
+    "text": "Карта",
     "note": "reel final-cipher-epilogue, beat 2/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "330a58d99dfb"
+    "rev": "dc711bb38f50"
   },
   {
     "id": "E1-warn",
@@ -98,10 +98,10 @@
   {
     "id": "E1-warn",
     "field": "subject",
-    "source": "THE MAP",
-    "text": "КАРТА",
+    "source": "The map",
+    "text": "Карта",
     "note": "reel final-cipher-epilogue, beat 3/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "330a58d99dfb"
+    "rev": "dc711bb38f50"
   },
   {
     "id": "E1-letter",
@@ -123,7 +123,7 @@
     "id": "E1-letter",
     "field": "subject",
     "source": "K",
-    "text": "К",
+    "text": "K",
     "note": "reel final-cipher-epilogue, beat 4/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "86be9a55762d"
   },
@@ -147,7 +147,7 @@
     "id": "E1-name",
     "field": "subject",
     "source": "K",
-    "text": "К",
+    "text": "K",
     "note": "reel final-cipher-epilogue, beat 5/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "86be9a55762d"
   }

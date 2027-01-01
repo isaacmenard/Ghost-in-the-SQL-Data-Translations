@@ -19,7 +19,7 @@
     "id": "",
     "field": "pitchMarkdown",
     "source": "This is the fifth house painted blue on Villa Godin, in `Saint Fargeau`, during the night. Every time, it's after a noisy party.\n\nIt is 1 July. The criminal left a pot in the hedge. It comes from the `Brikoko` shop.",
-    "text": "`Saint Fargeau`의 Villa Godin에서 밤사이 파랗게 칠해진 집이 이번이 다섯 번째다. 매번 시끄러운 파티가 끝난 뒤였다.\n\n7월 1일이다. 범인은 생울타리에 페인트통 하나를 남겼다. `Brikoko` 가게 물건이다.",
+    "text": "`Saint Fargeau`의 Villa Godin에서 밤사이 파랗게 칠해진 집은 이번이 다섯 번째다. 매번 시끄러운 파티가 끝난 뒤였다.\n\n7월 1일이다. 범인은 생울타리에 페인트통 하나를 남겼다. `Brikoko` 가게 물건이다.",
     "note": "dossier \"The Blue Houses\" · the dossier's own pitchMarkdown",
     "rev": "fbd8276abc2f"
   },
@@ -187,7 +187,7 @@
     "id": "documents[metro-0701-fair]",
     "field": "contentMarkdown",
     "source": "The fair closes today at Porte de Versailles, after 3 days. The City of Paris will choose the insurer of its schools in the autumn, but we already know that Okonjo Insurance will take the deal!\n\n*Dele Okonjo, elected official of the City of Paris, with his brother Samuel Okonjo, head of Okonjo Insurance.*",
-    "text": "Porte de Versailles에서 3일간 열린 박람회가 오늘 막을 내린다. 파리시는 가을에 학교 보험사를 선정하지만, Okonjo Insurance가 계약을 따낼 것은 이미 확실하다!\n\n*파리시 선출직 의원 Dele Okonjo와 그의 형제인 Okonjo Insurance 대표 Samuel Okonjo.*",
+    "text": "Porte de Versailles에서 3일간 열린 박람회가 오늘 막을 내린다. 파리시는 가을에 학교 보험사를 선정하지만, Okonjo Insurance가 계약을 따낼 것은 이미 확실하다!\n\n*파리시 선출직 의원 Dele Okonjo와 형인 Okonjo Insurance 대표 Samuel Okonjo.*",
     "note": "dossier \"The Blue Houses\" · document `metro-0701-fair` — contentMarkdown",
     "rev": "df93a2ae1748"
   },
@@ -235,7 +235,7 @@
     "id": "documents[metro-0701-mutefone]",
     "field": "contentMarkdown",
     "source": "Write it. Only your contacts can read it.",
-    "text": "쓰십시오. 연락처에 저장된 사람만 읽습니다.",
+    "text": "글로 쓰십시오. 연락처에 저장된 사람만 읽습니다.",
     "note": "dossier \"The Blue Houses\" · document `metro-0701-mutefone` — contentMarkdown",
     "rev": "0193426799d2"
   },
@@ -267,7 +267,7 @@
     "id": "steps[who-painted]",
     "field": "instructions",
     "source": "This is the fifth house painted blue on Villa Godin, in `Saint Fargeau`, during the night. Every time, it's after a noisy party.",
-    "text": "`Saint Fargeau`의 Villa Godin에서 밤사이 파랗게 칠해진 집이 이번이 다섯 번째다. 매번 시끄러운 파티가 끝난 뒤였다.",
+    "text": "`Saint Fargeau`의 Villa Godin에서 밤사이 파랗게 칠해진 집은 이번이 다섯 번째다. 매번 시끄러운 파티가 끝난 뒤였다.",
     "note": "dossier \"The Blue Houses\" · checkpoint 1/1 \"Who Painted\" — instructions",
     "rev": "222ea7bbb5ae"
   },
@@ -298,10 +298,10 @@
   {
     "id": "closing[his-quarter]",
     "field": "say",
-    "source": "You found it! Miles Greaves lives in `Saint Fargeau`, like the 5 houses.",
-    "text": "찾았군! Miles Greaves는 집 5채와 마찬가지로 `Saint Fargeau`에 산다.",
+    "source": "Miles Greaves lives in `Saint Fargeau`, like the 5 houses.",
+    "text": "Miles Greaves도 집 5채가 있는 `Saint Fargeau`에 산다.",
     "note": "dossier \"The Blue Houses\" · Reyes's closing, shot 1/2, said after the last stamp — say",
-    "rev": "e9b278391137"
+    "rev": "6b90a4e85244"
   },
   {
     "id": "closing[the-walk]",
@@ -314,25 +314,25 @@
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "`Brikoko`, sold in June → `shop_sales` → 2 cards.",
-    "text": "6월에 팔린 `Brikoko` → `shop_sales` → 카드 2장.",
+    "source": "In `shop_sales`, 2 cards bought `Brikoko` paint in June.",
+    "text": "`shop_sales`에서 6월에 `Brikoko` 페인트를 산 카드는 2장이다.",
     "note": "dossier \"The Blue Houses\" · the cleared sheet's chain, step 1/3 — text",
-    "rev": "026c3b41d092"
+    "rev": "74a9cdde3b66"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "Someone who lives near `Saint Fargeau` → `loyalty_cards` → 1 of the 2 in `Saint Fargeau`.",
-    "text": "`Saint Fargeau` 근처에 사는 사람 → `loyalty_cards` → 2장 중 1장이 `Saint Fargeau`.",
+    "source": "In `loyalty_cards`, 1 of the 2 holders lives in `Saint Fargeau`.",
+    "text": "`loyalty_cards`를 보면 카드 주인 2명 중 1명이 `Saint Fargeau`에 산다.",
     "note": "dossier \"The Blue Houses\" · the cleared sheet's chain, step 2/3 — text",
-    "rev": "6efa53beea3a"
+    "rev": "542c8358ab16"
   },
   {
     "id": "explanation[step-3]",
     "field": "text",
-    "source": "`LC-0147` → Miles Greaves.",
-    "text": "`LC-0147` → Miles Greaves.",
+    "source": "`LC-0147` is the card of Miles Greaves.",
+    "text": "`LC-0147`은 Miles Greaves의 카드다.",
     "note": "dossier \"The Blue Houses\" · the cleared sheet's chain, step 3/3 — text",
-    "rev": "dd7131b4b05d"
+    "rev": "3b2fd9461eff"
   }
 ]

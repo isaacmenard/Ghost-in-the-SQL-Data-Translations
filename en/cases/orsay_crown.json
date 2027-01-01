@@ -247,22 +247,22 @@
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "text": "One badge opened the `Reserve` between 17:30 and 18:40 → `badge_passages` → `B-0218`, Etienne Vasseur's.",
+    "text": "In `badge_passages`, 1 badge opened the `Reserve` between 17:30 and 18:40. It is `B-0218`, the badge of Etienne Vasseur.",
     "note": "dossier \"The Orsay Crown\" · the cleared sheet's chain, step 1/3 — text",
-    "rev": "06039397e9d4"
+    "rev": "58ad2f414ede"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "text": "`Restrooms` after Etienne Vasseur → `badge_passages` → one badge never came out → `B-0109`.",
+    "text": "In `badge_passages`, other badges went into the `Restrooms` after Etienne Vasseur. 1 of them never came out: `B-0109`.",
     "note": "dossier \"The Orsay Crown\" · the cleared sheet's chain, step 2/3 — text",
-    "rev": "8d6120b3a0f3"
+    "rev": "7daa4fb8fc9f"
   },
   {
     "id": "explanation[step-3]",
     "field": "text",
-    "text": "`B-0109` → `badge_holders` → Hugo Delorme, `Visitor`.",
+    "text": "In `badge_holders`, `B-0109` is the badge of Hugo Delorme, a `Visitor`.",
     "note": "dossier \"The Orsay Crown\" · the cleared sheet's chain, step 3/3 — text",
-    "rev": "535b7d667bf0"
+    "rev": "5c8ccf5761b0"
   }
 ]

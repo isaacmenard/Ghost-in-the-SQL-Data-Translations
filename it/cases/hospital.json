@@ -19,7 +19,7 @@
     "id": "",
     "field": "pitchMarkdown",
     "source": "This week, 3 staff members have been attacked, every time alone in a room, from behind.\n\nEach victim had just taken a box of morphine from the `Drug Reserve` before, and every time he stole it.",
-    "text": "Questa settimana 3 membri del personale sono stati aggrediti, ogni volta da soli in una stanza, alle spalle.\n\nOgni vittima aveva appena preso una scatola di morfina dal deposito farmaci (`Drug Reserve`) prima, e ogni volta lui l’ha rubata.",
+    "text": "Questa settimana 3 membri del personale sono stati aggrediti, ogni volta da soli in una stanza, alle spalle.\n\nOgni vittima aveva appena preso una scatola di morfina dal deposito farmaci (`Drug Reserve`), e ogni volta l’aggressore l’ha rubata.",
     "note": "dossier \"The Hospital Stalker\" · the dossier's own pitchMarkdown",
     "rev": "dd1fce824db4"
   },
@@ -34,10 +34,10 @@
   {
     "id": "",
     "field": "openQuestion",
-    "source": "Find who this attacker is",
-    "text": "Trova chi è questo aggressore",
+    "source": "Find who this attacker is.",
+    "text": "Trova chi è questo aggressore.",
     "note": "dossier \"The Hospital Stalker\" · the dossier's own openQuestion",
-    "rev": "0782feadfaf9"
+    "rev": "72d9cf092457"
   },
   {
     "id": "",
@@ -115,7 +115,7 @@
     "id": "documents[statements]",
     "field": "contentMarkdown",
     "source": "**Amira Saleh, Monday `2026-02-02`.** Around 15:30 I took morphine from the `Drug Reserve`. Then in the `Supply Room`, when I was alone with the morphine box, I heard someone approaching, but didn't see anything at first. Then he grabbed me, stole the box from my hand, and left laughing. He's a psychopath!\n\n**Helen Shaw, Wednesday `2026-02-04`.** Around 11:10 I also took morphine from the `Drug Reserve`. Then I wanted to take a bag to the `Waste Room` before giving that morphine. I heard the badge reader, and somebody came in after me. At first I wasn't attentive to it, but after like 3 seconds he, or she, this person pushed me into the wall and took the box. I never saw his face, and I did not recognise his voice. I don't know who could do that. But to use the badge readers, it can only be an employee.\n\n**Grace Mensah, Thursday `2026-02-05`.** Just before 16:00, I took a lot of morphine from the `Drug Reserve`. Then in the `Loading Bay`, while investigating, I noticed that the shutter to the street was down. I placed the morphine next to the door, and like, I heard someone come in. When I asked for help to fix the light, this person was already gone, with my morphine.",
-    "text": "**Amira Saleh, lunedì `2026-02-02`.** Verso le 15:30 ho preso morfina dal deposito farmaci (`Drug Reserve`). Poi nel magazzino forniture (`Supply Room`), quando ero sola con la scatola di morfina, ho sentito qualcuno avvicinarsi, ma all’inizio non ho visto niente. Poi mi ha afferrata, mi ha rubato la scatola di mano e se n’è andato ridendo. È uno psicopatico!\n\n**Helen Shaw, mercoledì `2026-02-04`.** Verso le 11:10 ho preso anch’io morfina dal deposito farmaci (`Drug Reserve`). Poi volevo portare un sacco nel locale rifiuti (`Waste Room`) prima di somministrare quella morfina. Ho sentito il lettore del badge, e qualcuno è entrato dopo di me. All’inizio non ci ho fatto caso, ma dopo tipo 3 secondi lui, o lei, questa persona mi ha spinta contro il muro e ha preso la scatola. Non ho mai visto la sua faccia e non ho riconosciuto la sua voce. Non so chi possa fare una cosa simile. Ma per usare i lettori di badge, può essere solo un dipendente.\n\n**Grace Mensah, giovedì `2026-02-05`.** Poco prima delle 16:00, ho preso molta morfina dal deposito farmaci (`Drug Reserve`). Poi alla banchina di carico (`Loading Bay`), mentre indagavo, ho notato che la saracinesca sulla strada era abbassata. Ho posato la morfina accanto alla porta e, tipo, ho sentito qualcuno entrare. Quando ho chiesto aiuto per riparare la luce, questa persona se n’era già andata con la mia morfina.",
+    "text": "**Amira Saleh, lunedì `2026-02-02`.** Verso le 15:30 ho preso morfina dal deposito farmaci (`Drug Reserve`). Poi nel magazzino forniture (`Supply Room`), quando ero sola con la scatola di morfina, ho sentito qualcuno avvicinarsi, ma all’inizio non ho visto niente. Poi mi ha afferrata, mi ha rubato la scatola di mano e se n’è andato ridendo. È uno psicopatico!\n\n**Helen Shaw, mercoledì `2026-02-04`.** Verso le 11:10 ho preso anch’io morfina dal deposito farmaci (`Drug Reserve`). Poi volevo portare un sacco nel locale rifiuti (`Waste Room`) prima di somministrare quella morfina. Ho sentito il lettore di badge, e qualcuno è entrato dopo di me. All’inizio non ci ho badato, ma dopo tipo 3 secondi lui, o lei, questa persona mi ha spinta contro il muro e ha preso la scatola. Non ho mai visto la sua faccia e non ho riconosciuto la sua voce. Non so chi possa fare una cosa simile. Ma per usare i lettori di badge, può essere solo un dipendente.\n\n**Grace Mensah, giovedì `2026-02-05`.** Poco prima delle 16:00, ho preso molta morfina dal deposito farmaci (`Drug Reserve`). Poi alla banchina di carico (`Loading Bay`), mentre indagavo, ho notato che la saracinesca sulla strada era abbassata. Ho posato la morfina accanto alla porta e, tipo, ho sentito qualcuno entrare. Quando ho chiesto aiuto per riparare la luce, questa persona se n’era già andata con la mia morfina.",
     "note": "dossier \"The Hospital Stalker\" · document `statements` — contentMarkdown",
     "rev": "ce26b7254fda"
   },
@@ -131,7 +131,7 @@
     "id": "documents[how-to-answer]",
     "field": "contentMarkdown",
     "source": "Once you think you found the right person, send their badge.\n\nFor example, if you think the answer is Amira Saleh, type this:\n\n```sql\nSELECT *\nFROM staff_badges\nWHERE holder = 'Amira Saleh'\n```",
-    "text": "Una volta che pensi di aver trovato la persona giusta, invia il suo badge.\n\nPer esempio, se pensi che la risposta sia Amira Saleh, scrivi questo:\n\n```sql\nSELECT *\nFROM staff_badges\nWHERE holder = 'Amira Saleh'\n```",
+    "text": "Quando pensi di aver trovato la persona giusta, invia il suo badge.\n\nPer esempio, se pensi che la risposta sia Amira Saleh, scrivi questo:\n\n```sql\nSELECT *\nFROM staff_badges\nWHERE holder = 'Amira Saleh'\n```",
     "note": "dossier \"The Hospital Stalker\" · document `how-to-answer` — contentMarkdown",
     "rev": "a3e7f7c2a138"
   },
@@ -291,7 +291,7 @@
     "id": "steps[came-in-behind]",
     "field": "afterText",
     "source": "You found Colin Marsh! Indeed, on Tuesday he badged in after Helen Shaw 9 times!",
-    "text": "Hai trovato Colin Marsh! Davvero, martedì ha passato il badge dopo Helen Shaw 9 volte!",
+    "text": "Hai trovato Colin Marsh! Infatti martedì ha passato il badge 9 volte dopo Helen Shaw!",
     "note": "dossier \"The Hospital Stalker\" · checkpoint 1/2 \"Who Came In Behind\" — afterText",
     "rev": "3d2cc0b34c50"
   },
@@ -323,7 +323,7 @@
     "id": "steps[the-next-name]",
     "field": "instructions",
     "source": "The 3 victims are each a `Nurse` in `staff_badges`.",
-    "text": "Le 3 vittime sono ciascuna infermiere (`Nurse`) in `staff_badges`.",
+    "text": "Le 3 vittime sono tutte infermiere (`Nurse`) in `staff_badges`.",
     "note": "dossier \"The Hospital Stalker\" · checkpoint 2/2 \"The Next Name\" — instructions",
     "rev": "b0722fe6c0bf"
   },
@@ -331,7 +331,7 @@
     "id": "steps[the-next-name]",
     "field": "expectedResult",
     "source": "Search `door_log` and find who Colin Marsh will attack next. Then return their badge row from `staff_badges`.",
-    "text": "Cerca in `door_log` e trova chi aggredirà Colin Marsh la prossima volta. Poi restituisci la riga del suo badge da `staff_badges`.",
+    "text": "Cerca in `door_log` e trova chi sarà la prossima vittima di Colin Marsh. Poi restituisci la riga del suo badge da `staff_badges`.",
     "note": "dossier \"The Hospital Stalker\" · checkpoint 2/2 \"The Next Name\" — expectedResult",
     "rev": "9efc443727a3"
   },
@@ -347,7 +347,7 @@
     "id": "steps[the-next-name]",
     "field": "lead",
     "source": "Friday, in `door_log`: where did Colin Marsh badge in? At each of those doors, who badged in just before him? I'm pretty sure he is still following one specific person.",
-    "text": "Venerdì, in `door_log`: dove ha timbrato Colin Marsh? A ciascuna di quelle porte, chi ha timbrato subito prima di lui? Sono quasi sicuro che stia ancora seguendo una persona precisa.",
+    "text": "Venerdì, in `door_log`: dove ha passato il badge Colin Marsh? A ciascuna di quelle porte, chi ha passato il badge subito prima di lui? Sono quasi sicuro che stia ancora seguendo una persona precisa.",
     "note": "dossier \"The Hospital Stalker\" · checkpoint 2/2 \"The Next Name\" — lead",
     "rev": "4728327fcd72"
   },
@@ -355,7 +355,7 @@
     "id": "closing[the-code]",
     "field": "say",
     "source": "Only a `Nurse` can open this door. Colin Marsh can't. This is why he follows them, waiting for them to take the morphine.",
-    "text": "Solo un `Nurse` può aprire questa porta. Colin Marsh non può. Ecco perché li segue, aspettando che prendano la morfina.",
+    "text": "Solo un infermiere (`Nurse`) può aprire questa porta. Colin Marsh non può. Ecco perché li segue, aspettando che prendano la morfina.",
     "note": "dossier \"The Hospital Stalker\" · Reyes's closing, shot 1/2, said after the last stamp — say",
     "rev": "40c6031ff6a4"
   },
@@ -363,24 +363,24 @@
     "id": "closing[the-trap]",
     "field": "say",
     "source": "Good job, I sent 2 officers who followed Owen Clarke quietly. That afternoon, Colin Marsh was indeed there to seek an opportunity. They arrested him, congrats!",
-    "text": "Ottimo lavoro, ho mandato 2 agenti che hanno seguito Owen Clarke discretamente. Quel pomeriggio, Colin Marsh era davvero lì per cercare un’opportunità. L’hanno arrestato, congratulazioni!",
+    "text": "Bel lavoro. Ho mandato 2 agenti che hanno seguito Owen Clarke con discrezione. Quel pomeriggio Colin Marsh era proprio lì, ad aspettare l’occasione. L’hanno arrestato, congratulazioni!",
     "note": "dossier \"The Hospital Stalker\" · Reyes's closing, shot 2/2, said after the last stamp — say",
     "rev": "51af7a552453"
   },
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "3 statements: room, day, hour → `door_log` → the swipe after each victim: Colin Marsh.",
-    "text": "3 deposizioni: stanza, giorno, ora → `door_log` → il passaggio subito dopo ogni vittima: Colin Marsh.",
+    "source": "The 3 statements give a room, a day and an hour. In `door_log`, the swipe after each victim is by Colin Marsh.",
+    "text": "Le 3 deposizioni danno una stanza, un giorno e un’ora. In `door_log`, il passaggio subito dopo ogni vittima è di Colin Marsh.",
     "note": "dossier \"The Hospital Stalker\" · the cleared sheet's chain, step 1/2 — text",
-    "rev": "47a16b770af8"
+    "rev": "c1467e46854a"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "Only `Nurse` staff have the code → `door_log`, Colin Marsh on Friday → Owen Clarke.",
-    "text": "Solo il personale `Nurse` ha il codice → `door_log`, Colin Marsh il venerdì → Owen Clarke.",
+    "source": "Only `Nurse` staff have the code. On Friday, `door_log` shows Colin Marsh following Owen Clarke, a `Nurse`.",
+    "text": "Solo il personale `Nurse` ha il codice. Venerdì, `door_log` mostra che Colin Marsh segue Owen Clarke, un `Nurse`.",
     "note": "dossier \"The Hospital Stalker\" · the cleared sheet's chain, step 2/2 — text",
-    "rev": "a1f13e7e7452"
+    "rev": "6250bfff8ea6"
   }
 ]

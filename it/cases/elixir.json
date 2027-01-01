@@ -19,7 +19,7 @@
     "id": "",
     "field": "pitchMarkdown",
     "source": "An unexpected fire killed Odile Vernet on 21 October, in her Paris greenhouse. She was a famous plant scientist. She worked on a very promising medicine, a prototype named Elixir V, composed of 3 flowers. But nobody knows which.\n\nFind its 3 flowers, based on the remaining documents that were saved.",
-    "text": "Un incendio inatteso ha ucciso Odile Vernet il 21 ottobre, nella sua serra a Parigi. Era una celebre botanica. Lavorava a un farmaco molto promettente, un prototipo chiamato Elixir V, composto da 3 fiori. Ma nessuno sa quali.\n\nTrova i suoi 3 fiori, in base ai documenti rimasti che sono stati salvati.",
+    "text": "Un incendio improvviso ha ucciso Odile Vernet il 21 ottobre, nella sua serra a Parigi. Era una celebre botanica. Lavorava a un farmaco molto promettente, un prototipo chiamato Elixir V, composto da 3 fiori. Ma nessuno sa quali.\n\nTrova i suoi 3 fiori, in base ai documenti che si sono salvati.",
     "note": "dossier \"Elixir V\" · the dossier's own pitchMarkdown",
     "rev": "2479a2d41ee5"
   },
@@ -91,7 +91,7 @@
     "id": "newsletter",
     "field": "leadQuote",
     "source": "\"We didn't find any documentation left of how she did it. We have 1 bottle and 2 burnt pages,\" says the director of her foundation.",
-    "text": "«Non abbiamo trovato nessuna documentazione rimasta su come l’abbia fatto. Abbiamo 1 boccetta e 2 pagine bruciate», dice il direttore della sua fondazione.",
+    "text": "«Non è rimasta nessuna documentazione su come l’ha fatto. Abbiamo 1 boccetta e 2 pagine bruciate», dice il direttore della sua fondazione.",
     "note": "dossier \"Elixir V\" · the gazette's leadQuote",
     "rev": "ac7ff97c6c9d"
   },
@@ -99,7 +99,7 @@
     "id": "documents[the-bottle]",
     "field": "title",
     "source": "THE BOTTLE",
-    "text": "La boccetta",
+    "text": "LA BOCCETTA",
     "note": "dossier \"Elixir V\" · document `the-bottle` — title",
     "rev": "7187fccad696"
   },
@@ -107,7 +107,7 @@
     "id": "documents[the-mix]",
     "field": "title",
     "source": "ELIXIR V: 3 FLOWERS",
-    "text": "Elixir V: 3 fiori",
+    "text": "ELIXIR V: 3 FIORI",
     "note": "dossier \"Elixir V\" · document `the-mix` — title",
     "rev": "819bd7897cab"
   },
@@ -139,7 +139,7 @@
     "id": "documents[lab-report]",
     "field": "contentMarkdown",
     "source": "An independent lab tested the bottle that was left. The combination of flowers had to meet Odile Vernet's rules and limits. The limits are on 3 figures, `A`, `K` and `F`, from the 3 flowers.\n\n**In the formulas.** 1 and 2 are the fresh flowers, 3 is the dried one. `D` is `dpph_ic50`. `N` is `nfkb_ic50`. `P` is `phenols_100g`. `h₃` is the `moisture` of flower 3.\n\n**Why (1−h₃).** The figures of the dried flower are for its dry weight, without water. In the mix, only (1−h₃) of its weight is that dry part.\n\n**The limits.** A batch passes only if all 3 hold. `F` must be 17 or more, and 21 or less.\n\n**The tests.** `A` comes from the DPPH test. `K` comes from the NF-κB test. `F` counts the phenols. `abts_ic50` is another test, and the limits do not use it.",
-    "text": "Un laboratorio indipendente ha analizzato la boccetta rimasta. La combinazione di fiori doveva rispettare le regole e i limiti di Odile Vernet. I limiti sono su 3 valori, `A`, `K` e `F`, dai 3 fiori.\n\n**Nelle formule.** 1 e 2 sono i fiori freschi, 3 è quello essiccato. `D` è `dpph_ic50`. `N` è `nfkb_ic50`. `P` è `phenols_100g`. `h₃` è la `moisture` del fiore 3.\n\n**Perché (1−h₃).** I valori del fiore essiccato sono per il suo peso secco, senz’acqua. Nella miscela, solo (1−h₃) del suo peso è quella parte secca.\n\n**I limiti.** Un lotto passa solo se tutti e 3 sono validi. `F` deve essere 17 o più, e 21 o meno.\n\n**I test.** `A` viene dal test DPPH. `K` viene dal test NF-κB. `F` conta i fenoli. `abts_ic50` è un altro test, e i limiti non lo usano.",
+    "text": "Un laboratorio indipendente ha analizzato la boccetta rimasta. La combinazione di fiori doveva rispettare le regole e i limiti di Odile Vernet. I limiti riguardano 3 valori, `A`, `K` e `F`, ricavati dai 3 fiori.\n\n**Nelle formule.** 1 e 2 sono i fiori freschi, 3 è quello essiccato. `D` è `dpph_ic50`. `N` è `nfkb_ic50`. `P` è `phenols_100g`. `h₃` è la `moisture` del fiore 3.\n\n**Perché (1−h₃).** I valori del fiore essiccato si riferiscono al suo peso secco, senz’acqua. Nella miscela, solo (1−h₃) del suo peso è quella parte secca.\n\n**I limiti.** Un lotto passa solo se tutti e 3 sono rispettati. `F` deve essere 17 o più, e 21 o meno.\n\n**I test.** `A` viene dal test DPPH. `K` viene dal test NF-κB. `F` conta i fenoli. `abts_ic50` è un altro test, e i limiti non lo usano.",
     "note": "dossier \"Elixir V\" · document `lab-report` — contentMarkdown",
     "rev": "2dad567e4d86"
   },
@@ -187,7 +187,7 @@
     "id": "documents[how-to-answer]",
     "field": "contentMarkdown",
     "source": "Once you have found the 3 flowers, type their names yourself. Put each one in single quotes, and name its column:\n\n```sql\nSELECT 'Flower name' AS flower_a,\n  'Flower name' AS flower_b,\n  'Flower name' AS flower_c\n```",
-    "text": "Quando hai trovato i 3 fiori, scrivi tu i loro nomi. Metti ognuno tra virgolette singole e dai un nome alla sua colonna:\n\n```sql\nSELECT 'Flower name' AS flower_a,\n  'Flower name' AS flower_b,\n  'Flower name' AS flower_c\n```",
+    "text": "Quando hai trovato i 3 fiori, scrivi tu i loro nomi. Metti ognuno tra apici singoli e dai un nome alla sua colonna:\n\n```sql\nSELECT 'Flower name' AS flower_a,\n  'Flower name' AS flower_b,\n  'Flower name' AS flower_c\n```",
     "note": "dossier \"Elixir V\" · document `how-to-answer` — contentMarkdown",
     "rev": "3b737796a635"
   },
@@ -211,7 +211,7 @@
     "id": "documents[metro-1123-auteuil]",
     "field": "contentMarkdown",
     "source": "The cause of the fire in Odile Vernet's greenhouses is still unknown. One of her coworkers said: \"She always respected the security protocols. Even if one mistake can happen, she can't be the origin of the fire.\" Again, Okonjo Insurance is handling the claim.",
-    "text": "La causa dell’incendio nelle serre di Odile Vernet è ancora ignota. Una sua collega ha dichiarato: «Rispettava sempre i protocolli di sicurezza. Anche se un errore può capitare, non può essere all’origine dell’incendio». Di nuovo, Okonjo Insurance gestisce la richiesta di risarcimento.",
+    "text": "La causa dell’incendio nelle serre di Odile Vernet è ancora ignota. Una sua collega ha dichiarato: «Rispettava sempre i protocolli di sicurezza. Anche se un errore può capitare, non può essere all’origine dell’incendio». Ancora una volta, Okonjo Insurance gestisce la richiesta di risarcimento.",
     "note": "dossier \"Elixir V\" · document `metro-1123-auteuil` — contentMarkdown",
     "rev": "a2f9b8ba849d"
   },
@@ -307,17 +307,17 @@
     "id": "steps[the-elixir]",
     "field": "lead",
     "source": "You can start with the lab report, formulas and limits, then apply each rule until you have only one solution left.",
-    "text": "Puoi cominciare con il rapporto di laboratorio, le formule e i limiti, poi applica ogni regola finché non ti resta una sola soluzione.",
+    "text": "Puoi cominciare con il rapporto di laboratorio, le formule e i limiti, poi applicare ogni regola finché non ti resta una sola soluzione.",
     "note": "dossier \"Elixir V\" · checkpoint 1/1 \"The Elixir\" — lead",
     "rev": "5d9cc459cd4b"
   },
   {
     "id": "closing[the-key]",
     "field": "say",
-    "source": "You found it! Your solution met the limits!",
-    "text": "L’hai trovato! La tua soluzione ha rispettato i limiti!",
+    "source": "Your solution met the limits!",
+    "text": "La tua soluzione ha rispettato i limiti!",
     "note": "dossier \"Elixir V\" · Reyes's closing, shot 1/3, said after the last stamp — say",
-    "rev": "61d74bf4cb7a"
+    "rev": "63623e0df7d3"
   },
   {
     "id": "closing[july]",
@@ -331,24 +331,24 @@
     "id": "closing[the-three]",
     "field": "say",
     "source": "`Lemon Balm`, `German Chamomile`, `True Lavender`. Thanks to you, the foundation can make Elixir V again. Congrats, Scientific Detective!",
-    "text": "`Lemon Balm`, `German Chamomile`, `True Lavender`. Grazie a te, la fondazione può tornare a produrre Elixir V. Complimenti, detective scientifico!",
+    "text": "`Lemon Balm`, `German Chamomile`, `True Lavender`. Grazie a te, la fondazione può tornare a produrre Elixir V. Complimenti, detective della scienza!",
     "note": "dossier \"Elixir V\" · Reyes's closing, shot 3/3, said after the last stamp — say",
     "rev": "2bffc799fd99"
   },
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "The rules → `flowers`, 3 at a time → the mixes that meet them.",
-    "text": "Le regole → `flowers`, 3 alla volta → le miscele che le rispettano.",
+    "source": "The rules are tested on `flowers`, 3 flowers at a time. This gives the mixes that meet them.",
+    "text": "Le regole si provano su `flowers`, 3 fiori alla volta. Restano le miscele che le rispettano.",
     "note": "dossier \"Elixir V\" · the cleared sheet's chain, step 1/2 — text",
-    "rev": "39132c3c00f5"
+    "rev": "0ca5c1665c79"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "Made 5 July → `flowers.season` → first fresh flower `Lamiaceae` → 1 mix: `Lemon Balm`, `German Chamomile`, `True Lavender`.",
-    "text": "Preparato il 5 luglio → `flowers.season` → primo fiore fresco `Lamiaceae` → 1 miscela: `Lemon Balm`, `German Chamomile`, `True Lavender`.",
+    "source": "The mix dates from 5 July, so flowers out of season (`flowers.season`) are removed. The first fresh flower is a `Lamiaceae`. 1 mix is left: `Lemon Balm`, `German Chamomile`, `True Lavender`.",
+    "text": "La miscela è del 5 luglio, quindi `flowers.season` esclude i fiori fuori stagione. Il primo fiore fresco è una `Lamiaceae`. Resta 1 miscela: `Lemon Balm`, `German Chamomile`, `True Lavender`.",
     "note": "dossier \"Elixir V\" · the cleared sheet's chain, step 2/2 — text",
-    "rev": "ab7b7edffd8d"
+    "rev": "bbb98e258c8a"
   }
 ]

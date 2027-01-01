@@ -27,7 +27,7 @@
     "id": "",
     "field": "rulesMarkdown",
     "source": "1 table.\n\n`flowers` is every flower Odile Vernet tested, 1 row each, with its lab figures. `state` is `'fresh'` or `'dried'`. `moisture` is the share of water in a dried flower, from 0 to 1. It is empty for a fresh one.\n\nOdile Vernet never heated her greenhouses, so a flower bloomed only in its `season`. `spring` is March to May. `summer` is June to August. `autumn` is September to November. `winter` is December to February. A flower marked `ALL` is in bloom all year.\n\nYou can use one table 3 times in one query, as 3 copies: `FROM flowers AS a, flowers AS b, flowers AS c`. That puts every flower beside every flower, itself included. Write `a.common_name`, `b.common_name` and `c.common_name` to tell the copies apart.",
-    "text": "1 Tabelle.\n\n`flowers` enthält jede Blume, die Odile Vernet getestet hat, 1 Zeile pro Blume, mit ihren Laborwerten. `state` ist `'fresh'` oder `'dried'`. `moisture` ist der Wasseranteil einer getrockneten Blume, von 0 bis 1. Bei einer frischen Blume ist dieser Wert leer.\n\nOdile Vernet heizte ihre Gewächshäuser nie: Eine Blume blühte nur in ihrer `season`. `spring` ist März bis Mai. `summer` ist Juni bis August. `autumn` ist September bis November. `winter` ist Dezember bis Februar. Eine Blume mit `ALL` blüht das ganze Jahr.\n\nDu kannst eine Tabelle in einer Abfrage 3 Mal verwenden, als 3 Kopien: `FROM flowers AS a, flowers AS b, flowers AS c`. So steht jede Blume neben jeder Blume, sich selbst eingeschlossen. Schreib `a.common_name`, `b.common_name` und `c.common_name`, um die Kopien zu unterscheiden.",
+    "text": "1 Tabelle.\n\n`flowers` enthält jede Blume, die Odile Vernet getestet hat, 1 Zeile pro Blume, mit ihren Laborwerten. `state` ist `'fresh'` oder `'dried'`. `moisture` ist der Wasseranteil einer getrockneten Blume, von 0 bis 1. Bei einer frischen Blume ist dieser Wert leer.\n\nOdile Vernet heizte ihre Gewächshäuser nie: Eine Blume blühte nur in ihrer `season`. `spring` ist März bis Mai. `summer` ist Juni bis August. `autumn` ist September bis November. `winter` ist Dezember bis Februar. Eine Blume mit `ALL` blüht das ganze Jahr.\n\nDu kannst eine Tabelle in einer Abfrage 3 Mal verwenden, als 3 Kopien: `FROM flowers AS a, flowers AS b, flowers AS c`. So steht jede Blume neben jeder Blume, auch neben sich selbst. Schreib `a.common_name`, `b.common_name` und `c.common_name`, um die Kopien zu unterscheiden.",
     "note": "dossier \"Elixir V\" · the dossier's own rulesMarkdown",
     "rev": "0e384219ec87"
   },
@@ -91,7 +91,7 @@
     "id": "newsletter",
     "field": "leadQuote",
     "source": "\"We didn't find any documentation left of how she did it. We have 1 bottle and 2 burnt pages,\" says the director of her foundation.",
-    "text": "„Wir haben keine Dokumentation darüber übrig gefunden, wie sie es gemacht hat. Wir haben 1 Flasche und 2 verbrannte Seiten“, sagt der Leiter ihrer Stiftung.",
+    "text": "„Wir haben keine Unterlagen mehr dazu gefunden, wie sie es gemacht hat. Wir haben 1 Flasche und 2 verbrannte Seiten“, sagt der Leiter ihrer Stiftung.",
     "note": "dossier \"Elixir V\" · the gazette's leadQuote",
     "rev": "ac7ff97c6c9d"
   },
@@ -123,7 +123,7 @@
     "id": "documents[odile-notebook]",
     "field": "contentMarkdown",
     "source": "**5 July 2025, 14:00.** Elixir V, the first version of the prototype Elixir V. It's composed of 2 `fresh` flowers and 1 `dried` flower, in equal parts. The first fresh flower is from the mint family, `Lamiaceae`.\n\nThis week I picked all 3 in my greenhouse while they were in bloom. The third one took 2 days to dry.",
-    "text": "**5. Juli 2025, 14:00.** Elixir V, die erste Version des Prototyps Elixir V. Er besteht zu gleichen Teilen aus 2 Blumen `fresh` und 1 Blume `dried`. Die erste frische Blume stammt aus der Familie der Lippenblütler, `Lamiaceae`.\n\nDiese Woche habe ich alle 3 in meinem Gewächshaus gepflückt, während sie blühten. Die dritte brauchte 2 Tage zum Trocknen.",
+    "text": "**5. Juli 2025, 14:00.** Elixir V, die erste Version des Prototyps Elixir V. Er besteht zu gleichen Teilen aus 2 frischen Blumen (`fresh`) und 1 getrockneten Blume (`dried`). Die erste frische Blume stammt aus der Familie der Lippenblütler, `Lamiaceae`.\n\nDiese Woche habe ich alle 3 in meinem Gewächshaus gepflückt, während sie blühten. Die dritte brauchte 2 Tage zum Trocknen.",
     "note": "dossier \"Elixir V\" · document `odile-notebook` — contentMarkdown",
     "rev": "41f808e1a2e5"
   },
@@ -139,7 +139,7 @@
     "id": "documents[lab-report]",
     "field": "contentMarkdown",
     "source": "An independent lab tested the bottle that was left. The combination of flowers had to meet Odile Vernet's rules and limits. The limits are on 3 figures, `A`, `K` and `F`, from the 3 flowers.\n\n**In the formulas.** 1 and 2 are the fresh flowers, 3 is the dried one. `D` is `dpph_ic50`. `N` is `nfkb_ic50`. `P` is `phenols_100g`. `h₃` is the `moisture` of flower 3.\n\n**Why (1−h₃).** The figures of the dried flower are for its dry weight, without water. In the mix, only (1−h₃) of its weight is that dry part.\n\n**The limits.** A batch passes only if all 3 hold. `F` must be 17 or more, and 21 or less.\n\n**The tests.** `A` comes from the DPPH test. `K` comes from the NF-κB test. `F` counts the phenols. `abts_ic50` is another test, and the limits do not use it.",
-    "text": "Ein unabhängiges Labor hat die verbliebene Flasche getestet. Die Kombination der Blumen musste die Regeln und Grenzwerte von Odile Vernet einhalten. Die Grenzwerte gelten für 3 Zahlen, `A`, `K` und `F`, aus den 3 Blumen.\n\n**In den Formeln.** 1 und 2 sind die frischen Blumen, 3 ist die getrocknete. `D` ist `dpph_ic50`. `N` ist `nfkb_ic50`. `P` ist `phenols_100g`. `h₃` ist die `moisture` von Blume 3.\n\n**Warum (1−h₃).** Die Zahlen der getrockneten Blume gelten für ihr Trockengewicht, ohne Wasser. In der Mischung ist nur (1−h₃) ihres Gewichts dieser trockene Teil.\n\n**Die Grenzwerte.** Eine Charge besteht nur, wenn alle 3 gelten. `F` muss 17 oder mehr sein, und 21 oder weniger.\n\n**Die Tests.** `A` stammt aus dem DPPH-Test. `K` stammt aus dem NF-κB-Test. `F` zählt die Phenole. `abts_ic50` ist ein anderer Test, und die Grenzwerte verwenden ihn nicht.",
+    "text": "Ein unabhängiges Labor hat die verbliebene Flasche getestet. Die Kombination der Blumen musste die Regeln und Grenzwerte von Odile Vernet einhalten. Die Grenzwerte gelten für 3 Zahlen, `A`, `K` und `F`, aus den 3 Blumen.\n\n**In den Formeln.** 1 und 2 sind die frischen Blumen, 3 ist die getrocknete. `D` ist `dpph_ic50`. `N` ist `nfkb_ic50`. `P` ist `phenols_100g`. `h₃` ist die `moisture` von Blume 3.\n\n**Warum (1−h₃).** Die Zahlen der getrockneten Blume gelten für ihr Trockengewicht, ohne Wasser. In der Mischung ist nur (1−h₃) ihres Gewichts dieser trockene Teil.\n\n**Die Grenzwerte.** Eine Charge besteht nur, wenn alle 3 gelten. `F` muss 17 oder mehr sein und 21 oder weniger.\n\n**Die Tests.** `A` stammt aus dem DPPH-Test. `K` stammt aus dem NF-κB-Test. `F` zählt die Phenole. `abts_ic50` ist ein anderer Test, und die Grenzwerte verwenden ihn nicht.",
     "note": "dossier \"Elixir V\" · document `lab-report` — contentMarkdown",
     "rev": "2dad567e4d86"
   },
@@ -163,7 +163,7 @@
     "id": "documents[three-times]",
     "field": "title",
     "source": "USE THE TABLE 3 TIMES",
-    "text": "DIE TABELLE 3-MAL NUTZEN",
+    "text": "DIE TABELLE 3 MAL NUTZEN",
     "note": "dossier \"Elixir V\" · document `three-times` — title",
     "rev": "27182212f5c5"
   },
@@ -171,7 +171,7 @@
     "id": "documents[three-times]",
     "field": "contentMarkdown",
     "source": "`FROM flowers AS a, flowers AS b, flowers AS c`\n\nEach flower is paired with every flower, itself included. Keep `a` and `b` `'fresh'`, `c` `'dried'`. `a` is her first fresh flower.",
-    "text": "`FROM flowers AS a, flowers AS b, flowers AS c`\n\nJede Blume wird mit jeder Blume kombiniert, auch mit sich selbst. Behalte `a` und `b` `'fresh'`, `c` `'dried'`. `a` ist ihre erste frische Blume.",
+    "text": "`FROM flowers AS a, flowers AS b, flowers AS c`\n\nJede Blume wird mit jeder Blume kombiniert, auch mit sich selbst. Für `a` und `b` nimm `'fresh'`, für `c` `'dried'`. `a` ist ihre erste frische Blume.",
     "note": "dossier \"Elixir V\" · document `three-times` — contentMarkdown",
     "rev": "bfdf15c063e8"
   },
@@ -211,7 +211,7 @@
     "id": "documents[metro-1123-auteuil]",
     "field": "contentMarkdown",
     "source": "The cause of the fire in Odile Vernet's greenhouses is still unknown. One of her coworkers said: \"She always respected the security protocols. Even if one mistake can happen, she can't be the origin of the fire.\" Again, Okonjo Insurance is handling the claim.",
-    "text": "Die Ursache des Feuers in den Gewächshäusern von Odile Vernet ist noch unbekannt. Eine ihrer Kolleginnen sagte: „Sie hat die Sicherheitsprotokolle immer eingehalten. Selbst wenn ein Fehler passieren kann, kann sie nicht der Ursprung des Feuers sein.“ Wieder einmal bearbeitet die Okonjo Insurance den Schadensfall.",
+    "text": "Die Ursache des Feuers in den Gewächshäusern von Odile Vernet ist noch unbekannt. Eine ihrer Kolleginnen sagte: „Sie hat die Sicherheitsvorschriften immer eingehalten. Selbst wenn ein Fehler passieren kann, kann sie das Feuer nicht verursacht haben.“ Wieder einmal bearbeitet Okonjo Insurance den Schadensfall.",
     "note": "dossier \"Elixir V\" · document `metro-1123-auteuil` — contentMarkdown",
     "rev": "a2f9b8ba849d"
   },
@@ -243,7 +243,7 @@
     "id": "documents[metro-1123-orsay]",
     "field": "contentMarkdown",
     "source": "The crown stolen on 19 November was found a few days later and is now on display again in the museum, with better security protocols.",
-    "text": "Die am 19. November gestohlene Krone wurde wenige Tage später gefunden und ist jetzt wieder im Museum ausgestellt, mit besseren Sicherheitsprotokollen.",
+    "text": "Die am 19. November gestohlene Krone wurde wenige Tage später gefunden und ist jetzt wieder im Museum ausgestellt, mit besseren Sicherheitsvorkehrungen.",
     "note": "dossier \"Elixir V\" · document `metro-1123-orsay` — contentMarkdown",
     "rev": "08515e073eed"
   },
@@ -307,23 +307,23 @@
     "id": "steps[the-elixir]",
     "field": "lead",
     "source": "You can start with the lab report, formulas and limits, then apply each rule until you have only one solution left.",
-    "text": "Du kannst mit dem Laborbericht, den Formeln und Grenzwerten beginnen, dann jede Regel anwenden, bis du nur noch eine Lösung übrig hast.",
+    "text": "Du kannst mit dem Laborbericht, den Formeln und Grenzwerten beginnen und dann jede Regel anwenden, bis nur noch eine Lösung übrig ist.",
     "note": "dossier \"Elixir V\" · checkpoint 1/1 \"The Elixir\" — lead",
     "rev": "5d9cc459cd4b"
   },
   {
     "id": "closing[the-key]",
     "field": "say",
-    "source": "You found it! Your solution met the limits!",
-    "text": "Du hast es gefunden! Deine Lösung hat die Grenzwerte eingehalten!",
+    "source": "Your solution met the limits!",
+    "text": "Deine Lösung hat die Grenzwerte eingehalten!",
     "note": "dossier \"Elixir V\" · Reyes's closing, shot 1/3, said after the last stamp — say",
-    "rev": "61d74bf4cb7a"
+    "rev": "63623e0df7d3"
   },
   {
     "id": "closing[july]",
     "field": "say",
     "source": "Odile Vernet made the batch on 5 July. So each flower had to be in bloom in July: `summer` or `ALL`. Only 1 mix meets the limits and the season.",
-    "text": "Odile Vernet hat die Charge am 5. Juli angesetzt. Jede Blume musste also im Juli blühen: `summer` oder `ALL`. Nur 1 Mischung erfüllt die Grenzwerte und die Saison.",
+    "text": "Odile Vernet hat die Charge am 5. Juli angesetzt. Jede Blume musste also im Juli blühen: `summer` oder `ALL`. Nur 1 Mischung erfüllt die Grenzwerte und passt zur Saison.",
     "note": "dossier \"Elixir V\" · Reyes's closing, shot 2/3, said after the last stamp — say",
     "rev": "d04f68c1ffde"
   },
@@ -331,24 +331,24 @@
     "id": "closing[the-three]",
     "field": "say",
     "source": "`Lemon Balm`, `German Chamomile`, `True Lavender`. Thanks to you, the foundation can make Elixir V again. Congrats, Scientific Detective!",
-    "text": "`Lemon Balm`, `German Chamomile`, `True Lavender`. Dank dir kann die Stiftung wieder Elixir V herstellen. Glückwunsch, wissenschaftlicher Detektiv!",
+    "text": "`Lemon Balm`, `German Chamomile`, `True Lavender`. Dank dir kann die Stiftung wieder Elixir V herstellen. Glückwunsch, das war Detektivarbeit im Labor!",
     "note": "dossier \"Elixir V\" · Reyes's closing, shot 3/3, said after the last stamp — say",
     "rev": "2bffc799fd99"
   },
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "The rules → `flowers`, 3 at a time → the mixes that meet them.",
-    "text": "Die Regeln → `flowers`, 3 auf einmal → die Mischungen, die sie einhalten.",
+    "source": "The rules are tested on `flowers`, 3 flowers at a time. This gives the mixes that meet them.",
+    "text": "Die Regeln werden an `flowers` geprüft, 3 Blumen auf einmal. Übrig bleiben die Mischungen, die sie einhalten.",
     "note": "dossier \"Elixir V\" · the cleared sheet's chain, step 1/2 — text",
-    "rev": "39132c3c00f5"
+    "rev": "0ca5c1665c79"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "Made 5 July → `flowers.season` → first fresh flower `Lamiaceae` → 1 mix: `Lemon Balm`, `German Chamomile`, `True Lavender`.",
-    "text": "Hergestellt am 5. Juli → `flowers.season` → erste frische Blume `Lamiaceae` → 1 Mischung: `Lemon Balm`, `German Chamomile`, `True Lavender`.",
+    "source": "The mix dates from 5 July, so flowers out of season (`flowers.season`) are removed. The first fresh flower is a `Lamiaceae`. 1 mix is left: `Lemon Balm`, `German Chamomile`, `True Lavender`.",
+    "text": "Die Mischung entstand am 5. Juli, also fallen mit `flowers.season` die Blumen anderer Jahreszeiten weg. Die erste frische Blume gehört zu den `Lamiaceae`. Es bleibt 1 Mischung: `Lemon Balm`, `German Chamomile`, `True Lavender`.",
     "note": "dossier \"Elixir V\" · the cleared sheet's chain, step 2/2 — text",
-    "rev": "ab7b7edffd8d"
+    "rev": "bbb98e258c8a"
   }
 ]

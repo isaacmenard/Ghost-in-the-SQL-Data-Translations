@@ -10,10 +10,10 @@
   {
     "id": "",
     "field": "subject",
-    "source": "WHAT WE HAVE",
-    "text": "WAS WIR HABEN",
+    "source": "What we have",
+    "text": "Was wir haben",
     "note": "reel school-line-intro · the line beside the chapter head · chapter: Chapter One",
-    "rev": "1e4db91a6818"
+    "rev": "aa53d9029495"
   },
   {
     "id": "table",
@@ -50,10 +50,10 @@
   {
     "id": "L1-call",
     "field": "subject",
-    "source": "WHAT WE HAVE",
-    "text": "WAS WIR HABEN",
+    "source": "What we have",
+    "text": "Was wir haben",
     "note": "reel school-line-intro, beat 1/3 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "1e4db91a6818"
+    "rev": "aa53d9029495"
   },
   {
     "id": "L1-register",
@@ -74,10 +74,10 @@
   {
     "id": "L1-register",
     "field": "subject",
-    "source": "WHAT WE HAVE",
-    "text": "WAS WIR HABEN",
+    "source": "What we have",
+    "text": "Was wir haben",
     "note": "reel school-line-intro, beat 2/3 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "1e4db91a6818"
+    "rev": "aa53d9029495"
   },
   {
     "id": "L1-handoff",
@@ -98,9 +98,9 @@
   {
     "id": "L1-handoff",
     "field": "subject",
-    "source": "WHAT TO DO NEXT",
-    "text": "WAS ALS NÄCHSTES ZU TUN IST",
+    "source": "What to do next",
+    "text": "Was als Nächstes zu tun ist",
     "note": "reel school-line-intro, beat 3/3 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "9cdf97745e26"
+    "rev": "6164ad73de30"
   }
 ]

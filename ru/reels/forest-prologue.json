@@ -10,10 +10,10 @@
   {
     "id": "",
     "field": "subject",
-    "source": "FONTAINEBLEAU",
-    "text": "ФОНТЕНБЛО",
+    "source": "Fontainebleau",
+    "text": "Фонтенбло",
     "note": "reel forest-prologue · the line beside the chapter head · chapter: Standalone",
-    "rev": "e89f9f6e6709"
+    "rev": "f26d0e90a3bd"
   },
   {
     "id": "table",
@@ -59,17 +59,17 @@
     "id": "F1-burn",
     "field": "text",
     "source": "Last night, a fire burnt 5 km of a private forest of Christmas trees. It was insured by Okonjo Insurance again.",
-    "text": "Вчера вечером пожар сжёг 5 км частного леса рождественских елей. Он снова был застрахован в Okonjo Insurance.",
+    "text": "Вчера вечером огонь прошёл 5 км по частному лесу, где растят рождественские ёлки. И снова страховщик — Okonjo Insurance.",
     "note": "reel forest-prologue, beat 1/5 · the line itself · speaker Detective Reyes",
     "rev": "29826bbc93a8"
   },
   {
     "id": "F1-burn",
     "field": "subject",
-    "source": "FONTAINEBLEAU",
-    "text": "ФОНТЕНБЛО",
+    "source": "Fontainebleau",
+    "text": "Фонтенбло",
     "note": "reel forest-prologue, beat 1/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "e89f9f6e6709"
+    "rev": "f26d0e90a3bd"
   },
   {
     "id": "F1-series",
@@ -83,17 +83,17 @@
     "id": "F1-series",
     "field": "text",
     "source": "But it's not the first one. Since May, the forest office has found fire after fire. A lot of them are criminal.",
-    "text": "Но это не первый. С мая лесная служба находит пожар за пожаром. Многие из них преступные.",
+    "text": "Но это не первый. С мая лесная служба находит пожар за пожаром. Многие из них — поджоги.",
     "note": "reel forest-prologue, beat 2/5 · the line itself · speaker Detective Reyes",
     "rev": "2821d2d814a1"
   },
   {
     "id": "F1-series",
     "field": "subject",
-    "source": "FONTAINEBLEAU",
-    "text": "ФОНТЕНБЛО",
+    "source": "Fontainebleau",
+    "text": "Фонтенбло",
     "note": "reel forest-prologue, beat 2/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "e89f9f6e6709"
+    "rev": "f26d0e90a3bd"
   },
   {
     "id": "F1-cells",
@@ -114,10 +114,10 @@
   {
     "id": "F1-cells",
     "field": "subject",
-    "source": "FONTAINEBLEAU",
-    "text": "ФОНТЕНБЛО",
+    "source": "Fontainebleau",
+    "text": "Фонтенбло",
     "note": "reel forest-prologue, beat 3/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "e89f9f6e6709"
+    "rev": "f26d0e90a3bd"
   },
   {
     "id": "F1-plates",
@@ -138,10 +138,10 @@
   {
     "id": "F1-plates",
     "field": "subject",
-    "source": "THE CAR PARKS",
-    "text": "ПАРКОВКИ",
+    "source": "The car parks",
+    "text": "Парковки",
     "note": "reel forest-prologue, beat 4/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "971af6aa8a3b"
+    "rev": "3954f3d85872"
   },
   {
     "id": "F1-end",
@@ -162,9 +162,9 @@
   {
     "id": "F1-end",
     "field": "subject",
-    "source": "THE CAR PARKS",
-    "text": "ПАРКОВКИ",
+    "source": "The car parks",
+    "text": "Парковки",
     "note": "reel forest-prologue, beat 5/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "971af6aa8a3b"
+    "rev": "3954f3d85872"
   }
 ]

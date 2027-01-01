@@ -324,15 +324,15 @@
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "text": "`mutefone_codes` → `JOIN leaked_key` → K's squares on the map match the robbed banks. Each one the evening before.",
+    "text": "A `JOIN` of `mutefone_codes` with `leaked_key` gives K's messages in plain text. His squares on the map are the robbed banks. Each date is the evening before the robbery.",
     "note": "dossier \"Letters From La Sante\" · the cleared sheet's chain, step 1/2 — text",
-    "rev": "efc37096a694"
+    "rev": "8675f65d82ea"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "text": "After `TRIBUNAL/20261215`, K's messages dated `20261215` → the van's route. `C4` to `C1`, 06:35 to 06:50.",
+    "text": "`TRIBUNAL/20261215` gives the day. K's messages dated `20261215` give the van's route. It goes from `C4` at 06:35 to `C1` at 06:50.",
     "note": "dossier \"Letters From La Sante\" · the cleared sheet's chain, step 2/2 — text",
-    "rev": "51a72232db13"
+    "rev": "6bc2c5f065fd"
   }
 ]

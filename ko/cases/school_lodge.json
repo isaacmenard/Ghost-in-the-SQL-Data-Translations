@@ -11,7 +11,7 @@
     "id": "",
     "field": "pitchMarkdown",
     "source": "The call on `LINE 4417` at 20:58 was made from the `Lodge`, the caretaker's room. The school keeps a record of every badge read at every door.\n\nSomebody called from the `Lodge` telephone at 20:58. That was 14 minutes before the first witness saw the fire.\n\nThe school sent its badge record: every door, up to the night of the fire.",
-    "text": "20:58에 `LINE 4417`로 걸려온 전화는 관리인의 방인 관리실(`Lodge`)에서 걸려 왔다. 학교는 모든 문의 출입증 기록을 보관한다.\n\n누군가 20:58에 관리실(`Lodge`) 전화기로 전화를 걸었다. 첫 목격자가 불길을 보기 14분 전이었다.\n\n학교는 화재 발생 당일 밤까지의 모든 문 출입 기록을 보냈다.",
+    "text": "20:58에 `LINE 4417`을 쓴 신고 전화는 관리인의 방인 관리실(`Lodge`)에서 건 것이다. 학교는 모든 문의 출입증 기록을 보관한다.\n\n누군가 20:58에 관리실(`Lodge`) 전화기로 전화를 걸었다. 첫 목격자가 불길을 보기 14분 전이었다.\n\n학교는 화재 발생 당일 밤까지의 모든 문 출입 기록을 보냈다.",
     "note": "dossier \"ORDER BY\" · the dossier's own pitchMarkdown",
     "rev": "32ae80f274af"
   },
@@ -51,7 +51,7 @@
     "id": "newsletter",
     "field": "headline",
     "source": "School Fire Call Came From the School's Own Lodge",
-    "text": "학교 화재 신고 전화, 교내 관리실에서 걸려왔다",
+    "text": "학교 화재 신고 전화, 교내 관리실에서 걸려 왔다",
     "note": "dossier \"ORDER BY\" · the gazette's headline",
     "rev": "1262701a34af"
   },
@@ -75,7 +75,7 @@
     "id": "newsletter",
     "field": "leadQuote",
     "source": "\"Somebody was in that room at 20:58.\"",
-    "text": "“20:58에 그 방에 누군가 있었다.”",
+    "text": "“20:58에 그 방에 누군가 있었습니다.”",
     "note": "dossier \"ORDER BY\" · the gazette's leadQuote",
     "rev": "2ebeb5dfa0e0"
   },
@@ -195,7 +195,7 @@
     "id": "steps[the-statement]",
     "field": "expectedResult",
     "source": "I don't think Victor Pell is telling the truth. Can you try to find a row that contradicts his statement?",
-    "text": "Victor Pell이 사실을 말하는 것 같지 않다. 그의 진술과 맞지 않는 행을 찾아볼 수 있겠나?",
+    "text": "Victor Pell이 사실을 말하는 것 같지 않다. 진술과 맞지 않는 행을 찾아볼 수 있겠나?",
     "note": "dossier \"ORDER BY\" · checkpoint 3/3 \"His *Statement*\" — expectedResult",
     "rev": "df0bb04f8cb6"
   },
@@ -210,10 +210,10 @@
   {
     "id": "steps[the-statement]",
     "field": "afterText",
-    "source": "He said the `Gym` and the `Science Wing`, but he went to the `Boiler Room` at 20:35. We were right, he lied. Let's bring him back to the station. Good job!",
-    "text": "체육관(`Gym`)과 과학관(`Science Wing`)이라고 했지만, 20:35에 보일러실(`Boiler Room`)에 갔다. 우리 생각이 맞았다. 그는 거짓말을 했다. 경찰서로 다시 데려오자. 잘했다!",
+    "source": "He said the `Gym` and the `Science Wing`, but he went to the `Boiler Room` at 20:35. We were right, he lied. Let's bring him back to the station.",
+    "text": "체육관(`Gym`)과 과학관(`Science Wing`)이라고 했지만, 20:35에 보일러실(`Boiler Room`)에 갔다. 우리 생각이 맞았다. 그는 거짓말을 했다. 경찰서로 다시 데려오자.",
     "note": "dossier \"ORDER BY\" · checkpoint 3/3 \"His *Statement*\" — afterText",
-    "rev": "ad0fc8335802"
+    "rev": "5156be490fca"
   },
   {
     "id": "steps[the-statement]",
@@ -226,33 +226,33 @@
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "Flames at 21:12 → `dispatch_log` → 20:58, `LINE 4417`.",
-    "text": "21:12의 불길 → `dispatch_log` → 20:58, `LINE 4417`.",
+    "source": "The witness reported the flames at 21:12. In `dispatch_log`, 1 call about this fire came earlier: at 20:58, from `LINE 4417`.",
+    "text": "목격자는 21:12에 불길을 신고했다. `dispatch_log`에는 이 화재에 대한 더 이른 신고가 1통 있다: 20:58, `LINE 4417`에서.",
     "note": "dossier \"ORDER BY\" · the cleared sheet's chain, step 1/4 — text",
-    "rev": "ccece4311896"
+    "rev": "17a222c08a6c"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "20:58 is between 18:00 and 22:00 → `line_register` → then `LINE 4417` is in the `Lodge`.",
-    "text": "20:58은 18:00과 22:00 사이 → `line_register` → 그때 `LINE 4417`은 관리실(`Lodge`)에 있다.",
+    "source": "20:58 is between 18:00 and 22:00. In `line_register`, `LINE 4417` is in the `Lodge` at those hours.",
+    "text": "20:58은 18:00과 22:00 사이다. `line_register`를 보면 그 시간에 `LINE 4417`은 관리실(`Lodge`)에 있다.",
     "note": "dossier \"ORDER BY\" · the cleared sheet's chain, step 2/4 — text",
-    "rev": "9aff61b4b51e"
+    "rev": "59d42e12c4bb"
   },
   {
     "id": "explanation[step-3]",
     "field": "text",
-    "source": "The last swipe at the `Lodge` door before 20:58 → `keycard_log` → Victor Pell, 20:44.",
-    "text": "20:58 이전 관리실(`Lodge`) 문에서의 마지막 출입증 태그 → `keycard_log` → Victor Pell, 20:44.",
+    "source": "In `keycard_log`, the last swipe at the `Lodge` door before 20:58 is Victor Pell's, at 20:44.",
+    "text": "`keycard_log`에서 20:58 이전 관리실(`Lodge`) 문에 마지막으로 출입증을 찍은 사람은 Victor Pell이다. 시각은 20:44.",
     "note": "dossier \"ORDER BY\" · the cleared sheet's chain, step 3/4 — text",
-    "rev": "79b0e6af473f"
+    "rev": "9065d4236a50"
   },
   {
     "id": "explanation[step-4]",
     "field": "text",
-    "source": "Victor Pell lied: he went to the `Boiler Room`, where the white spirit is kept → `keycard_log` → Victor Pell, `Boiler Room`, 20:35.",
-    "text": "Victor Pell은 거짓말을 했다: 시너를 보관하는 보일러실(`Boiler Room`)에 갔다 → `keycard_log` → Victor Pell, `Boiler Room`, 20:35.",
+    "source": "Victor Pell lied. The white spirit is kept in the `Boiler Room`. In `keycard_log`, he went in there at 20:35.",
+    "text": "Victor Pell은 거짓말을 했다. 시너는 보일러실(`Boiler Room`)에 보관한다. `keycard_log`를 보면 그는 20:35에 그곳에 들어갔다.",
     "note": "dossier \"ORDER BY\" · the cleared sheet's chain, step 4/4 — text",
-    "rev": "15d061871080"
+    "rev": "283359dc187b"
   }
 ]

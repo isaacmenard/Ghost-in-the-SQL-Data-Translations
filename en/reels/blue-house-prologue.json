@@ -9,9 +9,9 @@
   {
     "id": "",
     "field": "subject",
-    "text": "2 BLUE HOUSES",
+    "text": "2 blue houses",
     "note": "reel blue-house-prologue · the line beside the chapter head · chapter: Standalone",
-    "rev": "edf0d3d3ba12"
+    "rev": "fd0b5676ca56"
   },
   {
     "id": "table",
@@ -58,9 +58,9 @@
   {
     "id": "B1-houses",
     "field": "subject",
-    "text": "2 BLUE HOUSES",
+    "text": "2 blue houses",
     "note": "reel blue-house-prologue, beat 1/4 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "edf0d3d3ba12"
+    "rev": "fd0b5676ca56"
   },
   {
     "id": "B1-pot",
@@ -79,9 +79,9 @@
   {
     "id": "B1-pot",
     "field": "subject",
-    "text": "2 BLUE HOUSES",
+    "text": "2 blue houses",
     "note": "reel blue-house-prologue, beat 2/4 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "edf0d3d3ba12"
+    "rev": "fd0b5676ca56"
   },
   {
     "id": "B1-shop",
@@ -93,16 +93,16 @@
   {
     "id": "B1-shop",
     "field": "text",
-    "text": "Near those houses, only 1 hardware shop sells `Brikoko`. We were able to get its sales database: `shop_sales`.",
+    "text": "Near those houses, only 1 hardware shop sells `Brikoko`. We were able to get its sales table: `shop_sales`.",
     "note": "reel blue-house-prologue, beat 3/4 · the line itself · speaker Detective Reyes",
-    "rev": "9897d2ddda38"
+    "rev": "a654e942cef3"
   },
   {
     "id": "B1-shop",
     "field": "subject",
-    "text": "THE SHOP",
+    "text": "The shop",
     "note": "reel blue-house-prologue, beat 3/4 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "2dfbc3eef4a6"
+    "rev": "5db831d18935"
   },
   {
     "id": "B1-cards",
@@ -114,15 +114,15 @@
   {
     "id": "B1-cards",
     "field": "text",
-    "text": "Because there is a big promotion, most customers pay with a loyalty card. You can find each card in the card database, `loyalty_cards`.",
+    "text": "Because there is a big promotion, most customers pay with a loyalty card. You can find each card in the card table, `loyalty_cards`.",
     "note": "reel blue-house-prologue, beat 4/4 · the line itself · speaker Detective Reyes",
-    "rev": "655f5af96d9f"
+    "rev": "b5049a0dbcd4"
   },
   {
     "id": "B1-cards",
     "field": "subject",
-    "text": "THE SHOP",
+    "text": "The shop",
     "note": "reel blue-house-prologue, beat 4/4 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "2dfbc3eef4a6"
+    "rev": "5db831d18935"
   }
 ]

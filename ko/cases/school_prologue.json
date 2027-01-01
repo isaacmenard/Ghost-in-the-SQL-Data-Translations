@@ -3,7 +3,7 @@
     "id": "",
     "field": "title",
     "source": "One Year, One Table",
-    "text": "1년, 1개 테이블",
+    "text": "1년, 테이블 하나",
     "note": "dossier \"One Year, One Table\" · the dossier's own title",
     "rev": "fbe5634771da"
   },
@@ -43,7 +43,7 @@
     "id": "newsletter",
     "field": "headline",
     "source": "One Year, One Table",
-    "text": "1년, 1개 테이블",
+    "text": "1년, 테이블 하나",
     "note": "dossier \"One Year, One Table\" · the gazette's headline",
     "rev": "fbe5634771da"
   },

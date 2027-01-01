@@ -11,7 +11,7 @@
     "id": "",
     "field": "arcTitle",
     "source": "The Hospital Stalker",
-    "text": "O Perseguidor do Hospital",
+    "text": "O perseguidor do hospital",
     "note": "dossier \"Three Back Rooms\" · the dossier's own arcTitle",
     "rev": "e7c984779c57"
   },
@@ -27,7 +27,7 @@
     "id": "",
     "field": "pitchMarkdown",
     "source": "Before the door log: 3 attacks in one week, and the table that recorded every badge.\n\n1 minute, no typing. Reyes names the 3 attacks and hands over the door log.",
-    "text": "Antes do registro das portas: 3 ataques em uma semana, e a tabela que registrou cada crachá.\n\n1 minuto, sem digitar nada. Reyes cita os 3 ataques e entrega o registro das portas.",
+    "text": "Antes do registro das portas: 3 agressões em uma semana, e a tabela que registrou cada crachá.\n\n1 minuto, sem digitar nada. Reyes cita as 3 agressões e entrega o registro das portas.",
     "note": "dossier \"Three Back Rooms\" · the dossier's own pitchMarkdown",
     "rev": "bf84b908ab60"
   },

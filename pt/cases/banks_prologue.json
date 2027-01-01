@@ -3,7 +3,7 @@
     "id": "",
     "field": "title",
     "source": "Six Banks",
-    "text": "Seis Bancos",
+    "text": "Seis bancos",
     "note": "dossier \"Six Banks\" · the dossier's own title",
     "rev": "8f3bdddc80e4"
   },
@@ -11,7 +11,7 @@
     "id": "",
     "field": "arcTitle",
     "source": "The Next Bank",
-    "text": "O Próximo Banco",
+    "text": "O próximo banco",
     "note": "dossier \"Six Banks\" · the dossier's own arcTitle",
     "rev": "23cf7015df91"
   },
@@ -43,7 +43,7 @@
     "id": "newsletter",
     "field": "headline",
     "source": "Six Banks",
-    "text": "Seis Bancos",
+    "text": "Seis bancos",
     "note": "dossier \"Six Banks\" · the gazette's headline",
     "rev": "8f3bdddc80e4"
   },

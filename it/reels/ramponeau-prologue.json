@@ -3,17 +3,17 @@
     "id": "",
     "field": "chapter",
     "source": "Standalone",
-    "text": "Fascicolo autonomo",
+    "text": "Fascicolo singolo",
     "note": "reel ramponeau-prologue · the chapter head, top left · chapter: Standalone",
     "rev": "c697bed3453e"
   },
   {
     "id": "",
     "field": "subject",
-    "source": "RUE RAMPONEAU",
-    "text": "RUE RAMPONEAU",
+    "source": "Rue Ramponeau",
+    "text": "Rue Ramponeau",
     "note": "reel ramponeau-prologue · the line beside the chapter head · chapter: Standalone",
-    "rev": "832ad82ec09a"
+    "rev": "78edc567b1ae"
   },
   {
     "id": "table",
@@ -27,7 +27,7 @@
     "id": "table",
     "field": "more",
     "source": "… 5,404 more rows, and 1 more column",
-    "text": "… 5.404 righe e 1 colonna in più",
+    "text": "… altre 5.404 righe e 1 altra colonna",
     "note": "reel ramponeau-prologue · what the validations sample leaves out · chapter: Standalone",
     "rev": "1a7dcea5b317"
   },
@@ -51,7 +51,7 @@
     "id": "R1-hallway",
     "field": "subject",
     "source": "WHAT HAPPENED",
-    "text": "I FATTI",
+    "text": "I fatti",
     "note": "reel ramponeau-prologue, beat 1/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "1e3455c3f4b8"
   },
@@ -67,7 +67,7 @@
     "id": "R2-ticket",
     "field": "text",
     "source": "But during the attack, he dropped a very promising piece of evidence on the floor: a metro ticket.",
-    "text": "Ma durante l’aggressione ha fatto cadere a terra una prova molto promettente: un biglietto della metropolitana.",
+    "text": "Ma durante l’aggressione ha fatto cadere a terra un indizio molto promettente: un biglietto della metropolitana.",
     "note": "reel ramponeau-prologue, beat 2/5 · the line itself · speaker Detective Reyes",
     "rev": "fde04c5f4243"
   },
@@ -75,7 +75,7 @@
     "id": "R2-ticket",
     "field": "subject",
     "source": "WHAT HAPPENED",
-    "text": "I FATTI",
+    "text": "I fatti",
     "note": "reel ramponeau-prologue, beat 2/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "1e3455c3f4b8"
   },
@@ -99,7 +99,7 @@
     "id": "R3-network",
     "field": "subject",
     "source": "WHAT THE NETWORK WROTE DOWN",
-    "text": "COSA HA REGISTRATO LA RETE",
+    "text": "Cosa ha registrato la rete",
     "note": "reel ramponeau-prologue, beat 3/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "cf071dce8c91"
   },
@@ -123,7 +123,7 @@
     "id": "R4-book",
     "field": "subject",
     "source": "WHAT THE NETWORK WROTE DOWN",
-    "text": "COSA HA REGISTRATO LA RETE",
+    "text": "Cosa ha registrato la rete",
     "note": "reel ramponeau-prologue, beat 4/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "cf071dce8c91"
   },
@@ -147,7 +147,7 @@
     "id": "R6-handoff",
     "field": "subject",
     "source": "WHO YOU ARE LOOKING AT",
-    "text": "CHI HAI SOTTO GLI OCCHI",
+    "text": "Chi hai sotto gli occhi",
     "note": "reel ramponeau-prologue, beat 5/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "ffd11392eaf6"
   }

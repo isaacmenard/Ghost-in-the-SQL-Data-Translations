@@ -27,7 +27,7 @@
     "id": "",
     "field": "pitchMarkdown",
     "source": "Before the first query: what a turnstile records. And the ticket left in the hall.\n\n2 minutes, no typing. Reyes opens the network log.",
-    "text": "Перед первым запросом: что фиксирует турникет. И билет, оставленный в подъезде.\n\n2 минуты, ничего не вводи. Рейес открывает журнал сети.",
+    "text": "Перед первым запросом: что фиксирует турникет. И билет, оставленный в подъезде.\n\n2 минуты, вводить ничего не нужно. Рейес открывает журнал метро.",
     "note": "dossier \"Rue Ramponeau\" · the dossier's own pitchMarkdown",
     "rev": "39f0762c9c2c"
   },
@@ -51,7 +51,7 @@
     "id": "newsletter",
     "field": "subheadline",
     "source": "The network log",
-    "text": "Журнал сети",
+    "text": "Журнал метро",
     "note": "dossier \"Rue Ramponeau\" · the gazette's subheadline",
     "rev": "0d7eba8e9971"
   },

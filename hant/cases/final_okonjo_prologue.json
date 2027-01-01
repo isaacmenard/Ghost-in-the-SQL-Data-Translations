@@ -3,7 +3,7 @@
     "id": "",
     "field": "title",
     "source": "The Kit",
-    "text": "工具包",
+    "text": "裝備",
     "note": "dossier \"The Kit\" · the dossier's own title",
     "rev": "b782724af5cd"
   },
@@ -11,7 +11,7 @@
     "id": "",
     "field": "arcTitle",
     "source": "The Finale",
-    "text": "終局",
+    "text": "完結篇",
     "note": "dossier \"The Kit\" · the dossier's own arcTitle",
     "rev": "b460ffb71d8b"
   },
@@ -27,7 +27,7 @@
     "id": "",
     "field": "pitchMarkdown",
     "source": "Before the tables: the shop on the crew's map, and the claims of Okonjo Insurance.\n\n1 minute, no typing. Reyes shows where K's kit was ready, and the 2 brothers.",
-    "text": "看資料表之前：這夥人地圖上的店家，以及Okonjo Insurance的理賠案。\n\n1分鐘，不用打字。雷耶斯指出K準備工具的地方，以及那2兄弟。",
+    "text": "看資料表之前：這夥人地圖上的店家，以及Okonjo Insurance的理賠案。\n\n1分鐘，不用打字。雷耶斯指出K在哪裡備好裝備，以及那2個兄弟。",
     "note": "dossier \"The Kit\" · the dossier's own pitchMarkdown",
     "rev": "d96cc8f6271c"
   },
@@ -43,7 +43,7 @@
     "id": "newsletter",
     "field": "headline",
     "source": "The Kit",
-    "text": "工具包",
+    "text": "裝備",
     "note": "dossier \"The Kit\" · the gazette's headline",
     "rev": "b782724af5cd"
   },

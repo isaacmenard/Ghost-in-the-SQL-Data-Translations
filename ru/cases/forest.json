@@ -19,17 +19,17 @@
     "id": "",
     "field": "pitchMarkdown",
     "source": "A huge forest fire burnt a private forest, the Grands Sapins estate, near Fontainebleau. This fire is thought to be criminal, and it is not the first time. Since May, there have been many fires or attempts, and the criminal has never been found. This private forest is insured by Okonjo Insurance.\n\nIt is 29 November 2026. The fire started south of Fontainebleau.",
-    "text": "Огромный лесной пожар сжёг частный лес, владение Grands Sapins около Fontainebleau. Этот пожар считают умышленным, и такое происходит не впервые. С мая здесь случилось множество пожаров или попыток поджога, а преступника так и не нашли. Этот частный лес застрахован в Okonjo Insurance.\n\nСегодня 29 ноября 2026 года. Пожар начался к югу от Fontainebleau.",
+    "text": "Огромный лесной пожар уничтожил частный лес, владение Grands Sapins около Фонтенбло. Этот пожар считают умышленным, и такое происходит не впервые. С мая здесь случилось множество пожаров или попыток поджога, а преступника так и не нашли. Этот частный лес застрахован в Okonjo Insurance.\n\nСегодня 29 ноября 2026 года. Пожар начался к югу от Фонтенбло.",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · the dossier's own pitchMarkdown",
     "rev": "a663bf75ca96"
   },
   {
     "id": "",
     "field": "rulesMarkdown",
-    "source": "3 tables.\n\n`forest_fires` is every fire the forest office found since 2024. It gives when it was found (`found_at`). `burnt_cells` lists every square it burnt. `spread_m` is how far it ran, `ran_min` for how long. The last 2 columns are the wind when it was found. `wind_direction` is where the wind blew: the fire ran that way.\n\n`dispatch_log` is the Paris Emergency Switchboard. `source` is who called. A vehicle sent is a `unit`, with its `plate` and its `station`. `back_at` is when it came back.\n\n`plate_reads` is every car the forest's 20 plate cameras read since 1 April. It gives the camera and its square (`cell`). `in_at` is when the car came in, `out_at` when it left.",
-    "text": "3 таблицы.\n\n`forest_fires` содержит сведения о каждом пожаре, обнаруженном лесной службой с 2024 года. Таблица указывает время обнаружения (`found_at`). `burnt_cells` перечисляет каждый выгоревший квадрат. `spread_m` показывает пройденное расстояние в метрах, `ran_min` показывает длительность в минутах. Последние 2 столбца показывают ветер в момент обнаружения. `wind_direction` указывает направление ветра: огонь распространялся в ту сторону.\n\n`dispatch_log` содержит журнал Парижской службы экстренных вызовов. В столбце `source` указан звонивший. Каждый направленный автомобиль записан как `unit`, с указанием номера (`plate`) и части (`station`). Столбец `back_at` фиксирует время возвращения.\n\n`plate_reads` фиксирует каждый автомобиль, замеченный 20 камерами контроля номеров в лесу с 1 апреля. Таблица указывает камеру и её квадрат (`cell`). Время въезда записано в `in_at`, время выезда в `out_at`.",
+    "source": "3 tables.\n\n`forest_fires` is every fire the forest office found since 2024. It gives when it was found (`found_at`). `burnt_cells` lists every square it burnt. `spread_m` is how far it ran, `ran_min` for how long. The last 2 columns are the wind when it was found. `wind_blows_to` is where the wind blew: the fire ran that way.\n\n`dispatch_log` is the Paris Emergency Switchboard. `source` is who called. A vehicle sent is a `unit`, with its `plate` and its `station`. `back_at` is when it came back.\n\n`plate_reads` is every car the forest's 20 plate cameras read since 1 April. It gives the camera and its square (`cell`). `in_at` is when the car came in, `out_at` when it left.",
+    "text": "3 таблицы.\n\n`forest_fires` содержит сведения о каждом пожаре, обнаруженном лесной службой с 2024 года. Таблица указывает время обнаружения (`found_at`). `burnt_cells` перечисляет каждый выгоревший квадрат. `spread_m` показывает пройденное расстояние в метрах, `ran_min` показывает длительность в минутах. Последние 2 столбца описывают ветер в момент обнаружения. `wind_blows_to` показывает, куда дул ветер: огонь шёл в ту же сторону.\n\n`dispatch_log` содержит журнал Парижской службы экстренных вызовов. В столбце `source` указан звонивший. Каждый направленный автомобиль записан как `unit`, с указанием номера (`plate`) и части (`station`). Столбец `back_at` фиксирует время возвращения.\n\n`plate_reads` фиксирует каждый автомобиль, замеченный 20 камерами контроля номеров в лесу с 1 апреля. Таблица указывает камеру и её квадрат (`cell`). Время въезда записано в `in_at`, время выезда — в `out_at`.",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · the dossier's own rulesMarkdown",
-    "rev": "4543edbd2fc7"
+    "rev": "5d930e2762ae"
   },
   {
     "id": "",
@@ -51,7 +51,7 @@
     "id": "newsletter",
     "field": "date",
     "source": "NOVEMBER 29, 2026",
-    "text": "29 НОЯБРЯ 2026 Г.",
+    "text": "29 НОЯБРЯ 2026 ГОДА",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · the gazette's date",
     "rev": "e7d77cf14480"
   },
@@ -75,7 +75,7 @@
     "id": "newsletter",
     "field": "subheadline",
     "source": "Nobody Saw It for an Hour",
-    "text": "Никто не видел его в течение часа",
+    "text": "Целый час его никто не видел",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · the gazette's subheadline",
     "rev": "0c5e72c24ea0"
   },
@@ -83,7 +83,7 @@
     "id": "newsletter",
     "field": "editorialArticle",
     "source": "A huge forest fire burnt a private forest near Fontainebleau. The fire ran 5 km before it stopped at the road. This fire is thought to be criminal, and it is not the first time. Since May, there have been many fires or attempts, and the criminal has never been found. This private forest is insured by Okonjo Insurance.",
-    "text": "Огромный лесной пожар сжёг частный лес около Fontainebleau. Огонь прошёл 5 км, прежде чем остановился у дороги. Этот пожар считают умышленным, и такое происходит не впервые. С мая здесь случилось множество пожаров или попыток поджога, а преступника так и не нашли. Этот частный лес застрахован в Okonjo Insurance.",
+    "text": "Огромный лесной пожар сжёг частный лес около Фонтенбло. Огонь прошёл 5 км, прежде чем остановился у дороги. Этот пожар считают умышленным, и такое происходит не впервые. С мая здесь случилось множество пожаров или попыток поджога, а преступника так и не нашли. Этот частный лес застрахован в Okonjo Insurance.",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · the gazette's editorialArticle",
     "rev": "3c539aae9e3f"
   },
@@ -91,7 +91,7 @@
     "id": "newsletter",
     "field": "leadQuote",
     "source": "\"Every time we go to Paris, the forest burns behind us. That is not normal. What are the police doing?\"",
-    "text": "«Каждый раз, когда мы уезжаем в Paris, у нас за спиной горит лес. Это ненормально. Что делает полиция?»",
+    "text": "«Каждый раз, когда мы уезжаем в Париж, у нас за спиной горит лес. Это ненормально. Что делает полиция?»",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · the gazette's leadQuote",
     "rev": "24b981e54597"
   },
@@ -99,7 +99,7 @@
     "id": "documents[metro-1122]",
     "field": "title",
     "source": "Sunday 29 November 2026",
-    "text": "Воскресенье, 29 ноября 2026 г.",
+    "text": "Воскресенье, 29 ноября 2026 года",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · document `metro-1122` — title",
     "rev": "b96e8c64f855"
   },
@@ -115,7 +115,7 @@
     "id": "documents[metro-1122-lead]",
     "field": "contentMarkdown",
     "source": "A huge forest fire burnt a private forest, the Grands Sapins estate, near Fontainebleau. This fire is thought to be criminal, and it is not the first time. Since May, there have been many fires or attempts, and the criminal has never been found. This private forest is insured by Okonjo Insurance.",
-    "text": "Огромный лесной пожар сжёг частный лес, владение Grands Sapins около Fontainebleau. Этот пожар считают умышленным, и такое происходит не впервые. С мая здесь случилось множество пожаров или попыток поджога, а преступника так и не нашли. Этот частный лес застрахован в Okonjo Insurance.",
+    "text": "Огромный лесной пожар сжёг частный лес, владение Grands Sapins около Фонтенбло. Этот пожар считают умышленным, и такое происходит не впервые. С мая здесь случилось множество пожаров или попыток поджога, а преступника так и не нашли. Этот частный лес застрахован в Okonjo Insurance.",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · document `metro-1122-lead` — contentMarkdown",
     "rev": "4eb6dac18c05"
   },
@@ -123,7 +123,7 @@
     "id": "documents[metro-1122-captain]",
     "field": "title",
     "source": "The Fire Captain: \"Behind Us\"",
-    "text": "Капитан пожарной команды: «Позади нас»",
+    "text": "Капитан пожарной части: «Позади нас»",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · document `metro-1122-captain` — title",
     "rev": "b1ddfb1d176e"
   },
@@ -131,7 +131,7 @@
     "id": "documents[metro-1122-captain]",
     "field": "contentMarkdown",
     "source": "Captain Lea Morel works at the Fontainebleau fire station. Last night, the forest called at 21:54. She says: \"Every time we go to Paris and we are overwhelmed, the forest burns behind us. It is like someone is watching us.\"",
-    "text": "Капитан Lea Morel служит в пожарной части Fontainebleau. Вчера вечером лес позвонил в 21:54. Она говорит: «Каждый раз, когда мы уезжаем в Paris и мы перегружены, у нас за спиной горит лес. Словно кто-то следит за нами».",
+    "text": "Капитан Lea Morel служит в пожарной части Fontainebleau. Вчера вечером из леса позвонили в 21:54. Она говорит: «Каждый раз, когда мы уезжаем в Париж и перегружены, у нас за спиной горит лес. Словно кто-то следит за нами».",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · document `metro-1122-captain` — contentMarkdown",
     "rev": "43e77dffc9c8"
   },
@@ -147,9 +147,25 @@
     "id": "documents[metro-1122-keeper]",
     "field": "contentMarkdown",
     "source": "Bernard Rault keeps the Grands Sapins estate. \"I saw the smoke from my house just before 22:00. When I got to the car park, the trees were already burning down to the road. I couldn't do anything to save my forest. Such a tragedy. I don't know how Paris will find Christmas trees this year.\"",
-    "text": "Bernard Rault присматривает за владением Grands Sapins. «Я увидел дым из своего дома незадолго до 22:00. Когда я добрался до парковки, деревья уже горели до самой дороги. Я ничего не смог сделать, чтобы спасти свой лес. Какая трагедия. Я не знаю, как Paris найдет рождественские ели в этом году».",
+    "text": "Bernard Rault присматривает за владением Grands Sapins. «Я увидел дым из своего дома незадолго до 22:00. Когда я добрался до парковки, деревья уже горели до самой дороги. Я ничего не смог сделать, чтобы спасти свой лес. Какая трагедия. Я не знаю, где Париж в этом году найдёт рождественские ёлки».",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · document `metro-1122-keeper` — contentMarkdown",
     "rev": "0f6cf07dd3ac"
+  },
+  {
+    "id": "documents[metro-1122-regular]",
+    "field": "title",
+    "source": "The Regular: \"Trapped by the Fire\"",
+    "text": "Завсегдатай: «В огненной ловушке»",
+    "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · document `metro-1122-regular` — title",
+    "rev": "f75711c47cb3"
+  },
+  {
+    "id": "documents[metro-1122-regular]",
+    "field": "contentMarkdown",
+    "source": "One regular talked to us during our investigation in the forest. \"I've come here for years. But for some time now, somebody has tried to start fires again and again. If this goes on, regulars like me won't come back. We'll be too afraid of being trapped by the fire!\"",
+    "text": "Один из завсегдатаев поговорил с нами, когда мы вели расследование в лесу. «Я хожу сюда много лет. Но с некоторых пор кто-то снова и снова пытается устроить пожар. Если так пойдёт и дальше, такие завсегдатаи, как я, больше не придут. Мы будем слишком бояться оказаться в огненной ловушке!»",
+    "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · document `metro-1122-regular` — contentMarkdown",
+    "rev": "c42a089813a3"
   },
   {
     "id": "documents[metro-1122-mutefone]",
@@ -163,7 +179,7 @@
     "id": "documents[metro-1122-mutefone]",
     "field": "contentMarkdown",
     "source": "Your own number. Inside, everything is coded and encrypted.",
-    "text": "Твой собственный номер. Внутри всё закодировано и зашифровано.",
+    "text": "Ваш собственный номер. Внутри всё закодировано и зашифровано.",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · document `metro-1122-mutefone` — contentMarkdown",
     "rev": "c892c3abef3a"
   },
@@ -186,16 +202,16 @@
   {
     "id": "csvFiles[forest_fires]",
     "field": "description",
-    "source": "Every fire the forest office found since 2024: where and when it was found, the squares it burnt, how far it ran and for how long, and the wind.",
-    "text": "Каждый пожар, зафиксированный лесным управлением с 2024 года: где и когда обнаружен, выгоревшие квадраты, пройденное расстояние, продолжительность и ветер.",
+    "source": "Every fire the forest office found since 2024: where and when it was found, the squares it burnt, how far it ran and for how long, and where the wind blew (`wind_blows_to`).",
+    "text": "Каждый пожар, зафиксированный лесной службой с 2024 года: где и когда обнаружен, выгоревшие квадраты, пройденное расстояние, продолжительность и куда дул ветер (`wind_blows_to`).",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · the `forest_fires` table — description",
-    "rev": "88afbbb57d8f"
+    "rev": "c545959cc681"
   },
   {
     "id": "csvFiles[plate_reads]",
     "field": "description",
     "source": "Every car the 20 plate cameras around the forest read since 1 April 2026: the camera and its square, when the car came in (`in_at`) and when it left (`out_at`).",
-    "text": "Каждый автомобиль, зафиксированный 20 камерами считывания номеров вокруг леса с 1 апреля 2026 года: камера и её квадрат, время въезда (`in_at`) и время выезда (`out_at`).",
+    "text": "Каждый автомобиль, зафиксированный 20 камерами контроля номеров вокруг леса с 1 апреля 2026 года: камера и её квадрат, время въезда (`in_at`) и время выезда (`out_at`).",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · the `plate_reads` table — description",
     "rev": "d0292efb140a"
   },
@@ -234,16 +250,16 @@
   {
     "id": "steps[the-match]",
     "field": "afterText",
-    "source": "You found it! We arrested the owner of the car. It held a lot of petrol, which matches the way the fire started.",
-    "text": "Есть! Мы задержали владельца машины. В ней было много бензина, и это сходится с тем, как начался пожар.",
+    "source": "We arrested the owner of the car. It held a lot of petrol, which matches the way the fire started.",
+    "text": "Мы задержали владельца машины. В ней было много бензина, и это сходится с тем, как начался пожар.",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · checkpoint 1/1 \"The *Match*\" — afterText",
-    "rev": "dfe4187ede84"
+    "rev": "6dc314f16b59"
   },
   {
     "id": "steps[the-match]",
     "field": "lead",
     "source": "Check `dispatch_log`: every time the firefighters are overwhelmed, a fire starts at Fontainebleau. Also, don't focus on the regulars.",
-    "text": "Проверь `dispatch_log`: каждый раз, когда пожарные перегружены, в Fontainebleau начинается пожар. И не зацикливайся на завсегдатаях.",
+    "text": "Проверь `dispatch_log`: каждый раз, когда пожарные перегружены, в Фонтенбло начинается пожар. И не зацикливайся на завсегдатаях.",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · checkpoint 1/1 \"The *Match*\" — lead",
     "rev": "1af81cc9c04a"
   },
@@ -251,32 +267,32 @@
     "id": "closing[his-count]",
     "field": "say",
     "source": "He said: \"I started fires alone at first. Then a man named K offered me money to burn at set times and places. So I did it.\"",
-    "text": "Он сказал: «Сначала я устраивал пожары один. Потом человек по имени K предложил мне деньги, чтобы жечь в установленное время и в установленных местах. Так что я сделал это».",
+    "text": "Он сказал: «Сначала я устраивал пожары один. Потом человек по имени K предложил мне деньги, чтобы я поджигал в назначенное время и в назначенных местах. Так я и сделал».",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · Reyes's closing, shot 1/1, said after the last stamp — say",
     "rev": "f316cce45e82"
   },
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "High number of engines sent to Paris → `dispatch_log` → 24 evenings with 2 engines in the forest.",
-    "text": "Большое число пожарных машин отправлено в Paris → `dispatch_log` → 24 вечера с 2 машинами в лесу.",
+    "source": "In `dispatch_log`, many engines were sent to Paris on 24 evenings. Only 2 engines stayed for the forest.",
+    "text": "Судя по `dispatch_log`, в 24 вечера много пожарных машин отправили в Париж. Для леса оставалось только 2 машины.",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · the cleared sheet's chain, step 1/3 — text",
-    "rev": "a32df6298776"
+    "rev": "cc336a9637e1"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "Each fire on those evenings, minus its run → `forest_fires` → 15 fires lit.",
-    "text": "Каждый пожар в эти вечера минус время распространения → `forest_fires` → 15 зажжённых пожаров.",
+    "source": "In `forest_fires`, 15 fires were found while the other engines were away. The time found, minus the time the fire ran, is when it was lit.",
+    "text": "В `forest_fires` 15 пожаров обнаружены, пока остальные машины были в отъезде. Время обнаружения минус время распространения даёт минуту поджога.",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · the cleared sheet's chain, step 2/3 — text",
-    "rev": "1e700be9abce"
+    "rev": "3df64a8efa10"
   },
   {
     "id": "explanation[step-3]",
     "field": "text",
-    "source": "The car parked at each of those times → `plate_reads` → `EK-419-RD`.",
-    "text": "Автомобиль, припаркованный в каждый из этих моментов → `plate_reads` → `EK-419-RD`.",
+    "source": "In `plate_reads`, 1 car was parked in the forest at each of those times: `EK-419-RD`.",
+    "text": "Судя по `plate_reads`, в каждый из этих моментов в лесу стоял 1 автомобиль: `EK-419-RD`.",
     "note": "dossier \"Fontainebleau Forest on Fire Before Christmas\" · the cleared sheet's chain, step 3/3 — text",
-    "rev": "088d731584cc"
+    "rev": "304154483a22"
   }
 ]

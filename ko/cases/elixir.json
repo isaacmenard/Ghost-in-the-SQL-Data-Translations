@@ -19,7 +19,7 @@
     "id": "",
     "field": "pitchMarkdown",
     "source": "An unexpected fire killed Odile Vernet on 21 October, in her Paris greenhouse. She was a famous plant scientist. She worked on a very promising medicine, a prototype named Elixir V, composed of 3 flowers. But nobody knows which.\n\nFind its 3 flowers, based on the remaining documents that were saved.",
-    "text": "10월 21일, 파리에 있는 그녀의 온실에서 일어난 뜻밖의 화재가 Odile Vernet를 죽였다. 그녀는 유명한 식물학자였다. 그녀는 꽃 3가지로 구성된, Elixir V라는 이름의 시제품인 매우 유망한 치료제를 연구하고 있었다. 그러나 어느 것인지는 아무도 모른다.\n\n그것의 꽃 3가지를 찾아라, 구해낸 남은 문서들을 바탕으로.",
+    "text": "10월 21일, 식물학자 Odile Vernet가 파리의 자기 온실에서 난 뜻밖의 화재로 숨졌다. 이름난 학자였다. 아주 유망한 약을 연구하고 있었다. 꽃 3가지로 만든 시제품, Elixir V다. 그런데 어떤 꽃인지는 아무도 모른다.\n\n남은 문서를 바탕으로 그 꽃 3가지를 찾아라.",
     "note": "dossier \"Elixir V\" · the dossier's own pitchMarkdown",
     "rev": "2479a2d41ee5"
   },
@@ -27,7 +27,7 @@
     "id": "",
     "field": "rulesMarkdown",
     "source": "1 table.\n\n`flowers` is every flower Odile Vernet tested, 1 row each, with its lab figures. `state` is `'fresh'` or `'dried'`. `moisture` is the share of water in a dried flower, from 0 to 1. It is empty for a fresh one.\n\nOdile Vernet never heated her greenhouses, so a flower bloomed only in its `season`. `spring` is March to May. `summer` is June to August. `autumn` is September to November. `winter` is December to February. A flower marked `ALL` is in bloom all year.\n\nYou can use one table 3 times in one query, as 3 copies: `FROM flowers AS a, flowers AS b, flowers AS c`. That puts every flower beside every flower, itself included. Write `a.common_name`, `b.common_name` and `c.common_name` to tell the copies apart.",
-    "text": "테이블 1개.\n\n`flowers`에는 Odile Vernet가 시험한 꽃이 전부 들어 있다. 꽃마다 1행이고, 실험 수치가 붙어 있다. `state`는 생화(`'fresh'`) 또는 말린 꽃(`'dried'`)이다. `moisture`는 말린 꽃에 든 수분의 비율이며, 0부터 1까지다. 생화에는 비어 있다.\n\nOdile Vernet는 온실 난방을 전혀 하지 않았으므로, 꽃은 자기 `season`에만 핀다. 봄(`spring`)은 3월부터 5월이다. 여름(`summer`)은 6월부터 8월이다. 가을(`autumn`)은 9월부터 11월이다. 겨울(`winter`)은 12월부터 2월이다. 사계절(`ALL`)로 표시된 꽃은 1년 내내 핀다.\n\n한 쿼리에서 테이블 하나를 사본 3개로, 3번 쓸 수 있다: `FROM flowers AS a, flowers AS b, flowers AS c`. 그러면 모든 꽃이 자기 자신을 포함한 모든 꽃 옆에 놓인다. 사본을 구별하려면 `a.common_name`, `b.common_name`, `c.common_name`이라고 쓴다.",
+    "text": "테이블 1개.\n\n`flowers`에는 Odile Vernet가 시험한 꽃이 전부 들어 있다. 꽃마다 1행이고, 실험 수치가 붙어 있다. `state`는 생화(`'fresh'`) 또는 말린 꽃(`'dried'`)이다. `moisture`는 말린 꽃에 든 수분의 비율이며, 0부터 1까지다. 생화는 이 값이 비어 있다.\n\nOdile Vernet는 온실 난방을 전혀 하지 않았으므로, 꽃은 자기 `season`에만 핀다. 봄(`spring`)은 3월부터 5월이다. 여름(`summer`)은 6월부터 8월이다. 가을(`autumn`)은 9월부터 11월이다. 겨울(`winter`)은 12월부터 2월이다. 사계절(`ALL`)로 표시된 꽃은 1년 내내 핀다.\n\n한 쿼리에서 테이블 하나를 사본 3개로, 3번 쓸 수 있다: `FROM flowers AS a, flowers AS b, flowers AS c`. 그러면 모든 꽃이 자기 자신을 포함한 모든 꽃 옆에 놓인다. 사본을 구별하려면 `a.common_name`, `b.common_name`, `c.common_name`이라고 쓴다.",
     "note": "dossier \"Elixir V\" · the dossier's own rulesMarkdown",
     "rev": "0e384219ec87"
   },
@@ -83,7 +83,7 @@
     "id": "newsletter",
     "field": "editorialArticle",
     "source": "On 21 October a fire destroyed Odile Vernet's private greenhouses in Auteuil, in Paris. She died in the fire while trying to save her work.\n\nShe had made 1 extract, Elixir V, from 3 flowers. Now talented scientists are working hard to find how to reproduce Elixir V.",
-    "text": "10월 21일 화재가 파리 Auteuil에 있는 Odile Vernet의 개인 온실들을 파괴했다. 그녀는 자신의 연구를 구하려 노력하는 동안 그 화재 속에서 사망했다.\n\n그녀는 꽃 3가지로 1개의 추출물, Elixir V를 만들었다. 지금 재능 있는 과학자들이 Elixir V를 재현하는 방법을 찾기 위해 열심히 일하고 있다.",
+    "text": "10월 21일 화재가 파리 Auteuil에 있는 Odile Vernet의 개인 온실을 불태웠다. Odile Vernet는 연구 자료를 구하려다 불길 속에서 숨졌다.\n\nOdile Vernet는 꽃 3가지로 추출물 1개, Elixir V를 만들었다. 지금 뛰어난 과학자들이 Elixir V를 재현할 방법을 찾으려 애쓰고 있다.",
     "note": "dossier \"Elixir V\" · the gazette's editorialArticle",
     "rev": "bea782847246"
   },
@@ -91,7 +91,7 @@
     "id": "newsletter",
     "field": "leadQuote",
     "source": "\"We didn't find any documentation left of how she did it. We have 1 bottle and 2 burnt pages,\" says the director of her foundation.",
-    "text": "“우리는 그녀가 그것을 어떻게 했는지에 대해 남겨진 어떤 문서도 찾지 못했다. 우리에게는 병 1개와 불에 탄 2쪽이 있다,”라고 그녀의 재단 이사장이 말한다.",
+    "text": "“제조법을 적은 문서는 하나도 찾지 못했습니다. 남은 것은 병 1개와 불에 탄 종이 2장뿐입니다.” 재단 이사장의 말이다.",
     "note": "dossier \"Elixir V\" · the gazette's leadQuote",
     "rev": "ac7ff97c6c9d"
   },
@@ -107,7 +107,7 @@
     "id": "documents[the-mix]",
     "field": "title",
     "source": "ELIXIR V: 3 FLOWERS",
-    "text": "Elixir V: 꽃 3종",
+    "text": "Elixir V: 꽃 3가지",
     "note": "dossier \"Elixir V\" · document `the-mix` — title",
     "rev": "819bd7897cab"
   },
@@ -123,7 +123,7 @@
     "id": "documents[odile-notebook]",
     "field": "contentMarkdown",
     "source": "**5 July 2025, 14:00.** Elixir V, the first version of the prototype Elixir V. It's composed of 2 `fresh` flowers and 1 `dried` flower, in equal parts. The first fresh flower is from the mint family, `Lamiaceae`.\n\nThis week I picked all 3 in my greenhouse while they were in bloom. The third one took 2 days to dry.",
-    "text": "**2025년 7월 5일 14:00.** Elixir V, 시제품 Elixir V의 첫 번째 버전. 그것은 같은 비율의 `fresh` 꽃 2송이와 `dried` 꽃 1송이로 구성되어 있다. 첫 번째 생화는 꿀풀과(`Lamiaceae`) 출신이다.\n\n이번 주에 나는 그것들이 만발해 있는 동안 내 온실에서 3송이 모두를 땄다. 세 번째 것은 말리는 데 2일이 걸렸다.",
+    "text": "**2025년 7월 5일 14:00.** Elixir V, 시제품 Elixir V의 첫 번째 버전. 생화(`fresh`) 2가지와 말린 꽃(`dried`) 1가지를 같은 비율로 섞었다. 첫 번째 생화는 꿀풀과(`Lamiaceae`)다.\n\n이번 주, 3가지 모두 온실에 한창 피어 있을 때 땄다. 세 번째 것은 말리는 데 2일이 걸렸다.",
     "note": "dossier \"Elixir V\" · document `odile-notebook` — contentMarkdown",
     "rev": "41f808e1a2e5"
   },
@@ -139,7 +139,7 @@
     "id": "documents[lab-report]",
     "field": "contentMarkdown",
     "source": "An independent lab tested the bottle that was left. The combination of flowers had to meet Odile Vernet's rules and limits. The limits are on 3 figures, `A`, `K` and `F`, from the 3 flowers.\n\n**In the formulas.** 1 and 2 are the fresh flowers, 3 is the dried one. `D` is `dpph_ic50`. `N` is `nfkb_ic50`. `P` is `phenols_100g`. `h₃` is the `moisture` of flower 3.\n\n**Why (1−h₃).** The figures of the dried flower are for its dry weight, without water. In the mix, only (1−h₃) of its weight is that dry part.\n\n**The limits.** A batch passes only if all 3 hold. `F` must be 17 or more, and 21 or less.\n\n**The tests.** `A` comes from the DPPH test. `K` comes from the NF-κB test. `F` counts the phenols. `abts_ic50` is another test, and the limits do not use it.",
-    "text": "독립 연구소가 남겨진 병을 검사했다. 꽃들의 조합은 Odile Vernet의 규칙과 기준을 충족해야 했다. 기준은 꽃 3송이에서 나온 3가지 수치인 `A`, `K`, `F`에 있다.\n\n**공식에서.** 1과 2는 생화이고, 3은 말린 꽃이다. `D`는 `dpph_ic50`이다. `N`은 `nfkb_ic50`이다. `P`는 `phenols_100g`이다. `h₃`는 꽃 3의 `moisture`이다.\n\n**왜 (1−h₃).** 말린 꽃의 수치는 물이 없는 건조 중량에 대한 것이다. 혼합물에서, 그 무게의 (1−h₃)만이 그 건조된 부분이다.\n\n**기준.** 배치는 3가지가 모두 성립할 때만 통과한다. `F`는 17 이상, 그리고 21 이하여야 한다.\n\n**검사.** `A`는 DPPH 검사에서 나온다. `K`는 NF-κB 검사에서 나온다. `F`는 페놀을 센다. `abts_ic50`은 또 다른 검사이며, 기준은 그것을 사용하지 않는다.",
+    "text": "독립 연구소가 남은 병을 검사했다. 꽃의 배합은 Odile Vernet의 규칙과 기준을 충족해야 했다. 기준은 꽃 3가지로 계산한 수치 3개인 `A`, `K`, `F`에 적용된다.\n\n**공식에서.** 1과 2는 생화이고, 3은 말린 꽃이다. `D`는 `dpph_ic50`이다. `N`은 `nfkb_ic50`이다. `P`는 `phenols_100g`이다. `h₃`는 꽃 3의 `moisture`이다.\n\n**(1−h₃)인 이유.** 말린 꽃의 수치는 물이 없는 건조 중량에 대한 것이다. 배합에서는 말린 꽃 무게의 (1−h₃)만 건조 성분이다.\n\n**기준.** 제조분은 기준 3개를 모두 채워야 통과한다. `F`는 17 이상 21 이하여야 한다.\n\n**검사.** `A`는 DPPH 검사에서 나온다. `K`는 NF-κB 검사에서 나온다. `F`는 페놀 함량이다. `abts_ic50`은 또 다른 검사이며, 기준에는 쓰지 않는다.",
     "note": "dossier \"Elixir V\" · document `lab-report` — contentMarkdown",
     "rev": "2dad567e4d86"
   },
@@ -163,7 +163,7 @@
     "id": "documents[three-times]",
     "field": "title",
     "source": "USE THE TABLE 3 TIMES",
-    "text": "테이블을 3번 사용하라",
+    "text": "테이블을 3번 써라",
     "note": "dossier \"Elixir V\" · document `three-times` — title",
     "rev": "27182212f5c5"
   },
@@ -171,7 +171,7 @@
     "id": "documents[three-times]",
     "field": "contentMarkdown",
     "source": "`FROM flowers AS a, flowers AS b, flowers AS c`\n\nEach flower is paired with every flower, itself included. Keep `a` and `b` `'fresh'`, `c` `'dried'`. `a` is her first fresh flower.",
-    "text": "`FROM flowers AS a, flowers AS b, flowers AS c`\n\n각각의 꽃은 자기 자신을 포함하여 모든 꽃과 짝지어진다. `a`와 `b`는 `'fresh'`, `c`는 `'dried'`로 유지해라. `a`는 그녀의 첫 번째 생화다.",
+    "text": "`FROM flowers AS a, flowers AS b, flowers AS c`\n\n모든 꽃이 자기 자신을 포함한 모든 꽃과 짝을 이룬다. `a`와 `b`는 `'fresh'`, `c`는 `'dried'`로 유지해라. `a`는 Odile Vernet가 쓴 첫 번째 생화다.",
     "note": "dossier \"Elixir V\" · document `three-times` — contentMarkdown",
     "rev": "bfdf15c063e8"
   },
@@ -187,7 +187,7 @@
     "id": "documents[how-to-answer]",
     "field": "contentMarkdown",
     "source": "Once you have found the 3 flowers, type their names yourself. Put each one in single quotes, and name its column:\n\n```sql\nSELECT 'Flower name' AS flower_a,\n  'Flower name' AS flower_b,\n  'Flower name' AS flower_c\n```",
-    "text": "네가 꽃 3송이를 찾고 나면, 그것들의 이름을 직접 입력해라. 각각을 작은따옴표 안에 넣고, 그것의 열 이름을 지정해라:\n\n```sql\nSELECT 'Flower name' AS flower_a,\n  'Flower name' AS flower_b,\n  'Flower name' AS flower_c\n```",
+    "text": "꽃 3가지를 찾았으면 이름을 직접 입력해라. 이름은 각각 작은따옴표로 감싸고 열 이름을 붙여라:\n\n```sql\nSELECT 'Flower name' AS flower_a,\n  'Flower name' AS flower_b,\n  'Flower name' AS flower_c\n```",
     "note": "dossier \"Elixir V\" · document `how-to-answer` — contentMarkdown",
     "rev": "3b737796a635"
   },
@@ -211,7 +211,7 @@
     "id": "documents[metro-1123-auteuil]",
     "field": "contentMarkdown",
     "source": "The cause of the fire in Odile Vernet's greenhouses is still unknown. One of her coworkers said: \"She always respected the security protocols. Even if one mistake can happen, she can't be the origin of the fire.\" Again, Okonjo Insurance is handling the claim.",
-    "text": "Odile Vernet의 온실에서 일어난 화재의 원인은 여전히 알려지지 않았다. 그녀의 동료 중 한 명이 말했다: “그녀는 항상 보안 프로토콜을 준수했다. 하나의 실수는 일어날 수 있다 해도, 그녀가 화재의 원인일 수는 없다.” 다시 한번, Okonjo Insurance가 그 청구를 처리하고 있다.",
+    "text": "Odile Vernet의 온실에서 일어난 화재의 원인은 아직 밝혀지지 않았다. 한 동료는 이렇게 말했다: “선생님은 늘 안전 수칙을 지켰습니다. 실수야 있을 수 있지만, 선생님 때문에 불이 났을 리는 없습니다.” 이번에도 보험사는 Okonjo Insurance다.",
     "note": "dossier \"Elixir V\" · document `metro-1123-auteuil` — contentMarkdown",
     "rev": "a2f9b8ba849d"
   },
@@ -227,7 +227,7 @@
     "id": "documents[metro-1123-hautin]",
     "field": "contentMarkdown",
     "source": "The man arrested on 4 November will be tried in the spring for the attack on Ilse Kessler.",
-    "text": "11월 4일에 체포된 남성은 Ilse Kessler를 향한 공격으로 봄에 재판을 받을 것이다.",
+    "text": "11월 4일에 체포된 남성은 Ilse Kessler를 폭행한 혐의로 봄에 재판을 받는다.",
     "note": "dossier \"Elixir V\" · document `metro-1123-hautin` — contentMarkdown",
     "rev": "7a66078718b8"
   },
@@ -243,7 +243,7 @@
     "id": "documents[metro-1123-orsay]",
     "field": "contentMarkdown",
     "source": "The crown stolen on 19 November was found a few days later and is now on display again in the museum, with better security protocols.",
-    "text": "11월 19일에 도난당한 왕관은 며칠 뒤 발견되었고, 더 나은 보안 프로토콜과 함께 지금 박물관에 다시 전시되어 있다.",
+    "text": "11월 19일에 도난당한 왕관은 며칠 뒤 발견되었고, 보안을 강화한 미술관에 다시 전시되어 있다.",
     "note": "dossier \"Elixir V\" · document `metro-1123-orsay` — contentMarkdown",
     "rev": "08515e073eed"
   },
@@ -259,7 +259,7 @@
     "id": "documents[metro-1123-mutefone]",
     "field": "contentMarkdown",
     "source": "Nobody else reads it. Not even us! Secrecy is the real quality!",
-    "text": "다른 누구도 읽지 않는다. 우리조차도! 비밀 유지가 진정한 품질이다!",
+    "text": "다른 누구도 읽지 않습니다. 저희조차도요! 비밀을 지키는 것이 진짜 품질입니다!",
     "note": "dossier \"Elixir V\" · document `metro-1123-mutefone` — contentMarkdown",
     "rev": "2f6d43adc609"
   },
@@ -267,7 +267,7 @@
     "id": "csvFiles[flowers]",
     "field": "description",
     "source": "Every flower Odile Vernet tested, 1 row each: its `state`, its `season`, and its lab figures. `moisture` is empty for a fresh flower.",
-    "text": "Odile Vernet가 검사한 모든 꽃, 꽃마다 1행: `state`, `season`, 그리고 연구소 수치. 생화는 `moisture`가 비어 있다.",
+    "text": "Odile Vernet가 시험한 모든 꽃, 꽃마다 1행: `state`, `season`, 그리고 실험 수치. 생화는 `moisture`가 비어 있다.",
     "note": "dossier \"Elixir V\" · the `flowers` table — description",
     "rev": "84cb6060ba76"
   },
@@ -283,7 +283,7 @@
     "id": "steps[the-elixir]",
     "field": "instructions",
     "source": "Odile Vernet made 1 bottle of Elixir V from 3 flowers. The lab report and her notebook provide some information about how she made it.",
-    "text": "Odile Vernet는 꽃 3송이로 Elixir V 1병을 만들었다. 연구소 보고서와 그녀의 노트에 그녀가 어떻게 만들었는지에 관한 정보가 일부 나와 있다.",
+    "text": "Odile Vernet는 꽃 3가지로 Elixir V 1병을 만들었다. 어떻게 만들었는지는 연구소 보고서와 노트에 일부 나와 있다.",
     "note": "dossier \"Elixir V\" · checkpoint 1/1 \"The Elixir\" — instructions",
     "rev": "7e43d1062c5f"
   },
@@ -291,7 +291,7 @@
     "id": "steps[the-elixir]",
     "field": "expectedResult",
     "source": "First, search `flowers` and find her mix. Then give me only the 3 flowers' names.",
-    "text": "먼저 `flowers`를 검색하고 그녀의 혼합물을 찾아라. 그다음 내게 그 3가지 꽃의 이름만 줘라.",
+    "text": "먼저 `flowers`에서 배합을 찾아라. 그다음 꽃 이름 3개만 반환해라.",
     "note": "dossier \"Elixir V\" · checkpoint 1/1 \"The Elixir\" — expectedResult",
     "rev": "20ea0976e7aa"
   },
@@ -299,7 +299,7 @@
     "id": "steps[the-elixir]",
     "field": "expectedShapeNote",
     "source": "1 row: the 3 names of her mix.",
-    "text": "1행: 그녀가 섞은 꽃 이름 3개.",
+    "text": "1행: 배합에 들어간 꽃 이름 3개.",
     "note": "dossier \"Elixir V\" · checkpoint 1/1 \"The Elixir\" — expectedShapeNote",
     "rev": "551699c4d00b"
   },
@@ -307,23 +307,23 @@
     "id": "steps[the-elixir]",
     "field": "lead",
     "source": "You can start with the lab report, formulas and limits, then apply each rule until you have only one solution left.",
-    "text": "너는 연구소 보고서, 공식 및 기준부터 시작한 다음, 네게 단 하나의 해결책만 남을 때까지 각 규칙을 적용할 수 있다.",
+    "text": "연구소 보고서의 공식과 기준부터 봐라. 그다음 답이 하나만 남을 때까지 규칙을 하나씩 적용해라.",
     "note": "dossier \"Elixir V\" · checkpoint 1/1 \"The Elixir\" — lead",
     "rev": "5d9cc459cd4b"
   },
   {
     "id": "closing[the-key]",
     "field": "say",
-    "source": "You found it! Your solution met the limits!",
-    "text": "찾았군! 네 답이 기준을 통과했다!",
+    "source": "Your solution met the limits!",
+    "text": "네 답이 기준을 통과했다!",
     "note": "dossier \"Elixir V\" · Reyes's closing, shot 1/3, said after the last stamp — say",
-    "rev": "61d74bf4cb7a"
+    "rev": "63623e0df7d3"
   },
   {
     "id": "closing[july]",
     "field": "say",
     "source": "Odile Vernet made the batch on 5 July. So each flower had to be in bloom in July: `summer` or `ALL`. Only 1 mix meets the limits and the season.",
-    "text": "Odile Vernet는 7월 5일에 제조했다. 그러니 꽃마다 7월에 꽃이 피어야 했다. 여름(`summer`)이나 사계절(`ALL`). 기준치와 계절에 맞는 조합은 1개뿐이다.",
+    "text": "Odile Vernet는 7월 5일에 제조했다. 그러니 꽃마다 7월에 꽃이 피어야 했다. 여름(`summer`)이나 사계절(`ALL`). 기준과 계절에 맞는 조합은 1개뿐이다.",
     "note": "dossier \"Elixir V\" · Reyes's closing, shot 2/3, said after the last stamp — say",
     "rev": "d04f68c1ffde"
   },
@@ -338,17 +338,17 @@
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "The rules → `flowers`, 3 at a time → the mixes that meet them.",
-    "text": "규칙 → `flowers`, 한 번에 3개씩 → 그것들을 만족하는 혼합물.",
+    "source": "The rules are tested on `flowers`, 3 flowers at a time. This gives the mixes that meet them.",
+    "text": "`flowers`의 꽃을 한 번에 3개씩 묶어 규칙을 적용한다. 규칙에 맞는 배합만 남는다.",
     "note": "dossier \"Elixir V\" · the cleared sheet's chain, step 1/2 — text",
-    "rev": "39132c3c00f5"
+    "rev": "0ca5c1665c79"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "Made 5 July → `flowers.season` → first fresh flower `Lamiaceae` → 1 mix: `Lemon Balm`, `German Chamomile`, `True Lavender`.",
-    "text": "7월 5일 제조 → `flowers.season` → 첫 번째 생화 `Lamiaceae` → 혼합물 1개: `Lemon Balm`, `German Chamomile`, `True Lavender`.",
+    "source": "The mix dates from 5 July, so flowers out of season (`flowers.season`) are removed. The first fresh flower is a `Lamiaceae`. 1 mix is left: `Lemon Balm`, `German Chamomile`, `True Lavender`.",
+    "text": "7월 5일에 만들었으므로 `flowers.season`으로 제철이 아닌 꽃을 뺀다. 첫 번째 생화는 `Lamiaceae`다. 남는 배합은 1개: `Lemon Balm`, `German Chamomile`, `True Lavender`.",
     "note": "dossier \"Elixir V\" · the cleared sheet's chain, step 2/2 — text",
-    "rev": "ab7b7edffd8d"
+    "rev": "bbb98e258c8a"
   }
 ]

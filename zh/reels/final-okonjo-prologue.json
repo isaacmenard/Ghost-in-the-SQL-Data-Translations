@@ -10,10 +10,10 @@
   {
     "id": "",
     "field": "subject",
-    "source": "THE KIT",
+    "source": "The kit",
     "text": "工具包",
     "note": "reel final-okonjo-prologue · the line beside the chapter head · chapter: Standalone",
-    "rev": "1e9f23d68b25"
+    "rev": "ecb27977ae8e"
   },
   {
     "id": "table",
@@ -43,17 +43,17 @@
     "id": "O1-two",
     "field": "text",
     "source": "The evening before each robbery, K sent the crew exactly 2 messages: one about the kit and the other about the meeting.",
-    "text": "每次抢劫前一天的傍晚，K恰好给同伙发送了2条消息：一条关于装备，另一条关于碰头。",
+    "text": "每次抢劫前一天的傍晚，K都给同伙发2条消息，不多不少：一条关于工具包，另一条关于碰头。",
     "note": "reel final-okonjo-prologue, beat 1/6 · the line itself · speaker Detective Reyes",
     "rev": "8234a3c31a81"
   },
   {
     "id": "O1-two",
     "field": "subject",
-    "source": "THE KIT",
+    "source": "The kit",
     "text": "工具包",
     "note": "reel final-okonjo-prologue, beat 1/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "1e9f23d68b25"
+    "rev": "ecb27977ae8e"
   },
   {
     "id": "O1-shop",
@@ -67,17 +67,17 @@
     "id": "O1-shop",
     "field": "text",
     "source": "There's one pin in the kit's square on their map. A Brikoko shop, at Ledru-Rollin metro.",
-    "text": "地图上工具那一格扎着一枚图钉。在Ledru-Rollin地铁站，一家Brikoko门店。",
+    "text": "他们的地图上，工具包那个方格里扎着一枚图钉。是一家Brikoko门店，就在Ledru-Rollin地铁站旁边。",
     "note": "reel final-okonjo-prologue, beat 2/6 · the line itself · speaker Detective Reyes",
     "rev": "2b69fe399497"
   },
   {
     "id": "O1-shop",
     "field": "subject",
-    "source": "THE SHOP",
+    "source": "The shop",
     "text": "商店",
     "note": "reel final-okonjo-prologue, beat 2/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "2dfbc3eef4a6"
+    "rev": "5db831d18935"
   },
   {
     "id": "O1-sales",
@@ -90,18 +90,18 @@
   {
     "id": "O1-sales",
     "field": "text",
-    "source": "So I asked Brikoko again for its sales, with the loyalty cards. I also asked for the metro database.",
-    "text": "所以我就销售记录再次找Brikoko索要，附带会员卡。我还索要了地铁数据库。",
+    "source": "So I asked Brikoko again for its sales, with the loyalty cards. I also asked for the metro table.",
+    "text": "所以我又找Brikoko要了销售记录，连会员卡一起。地铁那张表也要了。",
     "note": "reel final-okonjo-prologue, beat 3/6 · the line itself · speaker Detective Reyes",
-    "rev": "ca642bb03ab1"
+    "rev": "d19948f1dbc5"
   },
   {
     "id": "O1-sales",
     "field": "subject",
-    "source": "THE SHOP",
+    "source": "The shop",
     "text": "商店",
     "note": "reel final-okonjo-prologue, beat 3/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "2dfbc3eef4a6"
+    "rev": "5db831d18935"
   },
   {
     "id": "O1-okonjo",
@@ -122,10 +122,10 @@
   {
     "id": "O1-okonjo",
     "field": "subject",
-    "source": "OKONJO",
-    "text": "OKONJO",
+    "source": "Okonjo",
+    "text": "Okonjo",
     "note": "reel final-okonjo-prologue, beat 4/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "9a5ad87cad0c"
+    "rev": "ccc7344b2e4b"
   },
   {
     "id": "O1-claims",
@@ -139,17 +139,17 @@
     "id": "O1-claims",
     "field": "text",
     "source": "Here are some of them: the banks, the school, the greenhouses. Okonjo Insurance had to pay the claim on each one.",
-    "text": "这里是其中的一部分：银行、学校、温室。Okonjo Insurance不得不为每一处支付理赔金。",
+    "text": "比如银行、学校、温室。每一起都是Okonjo Insurance赔的钱。",
     "note": "reel final-okonjo-prologue, beat 5/6 · the line itself · speaker Detective Reyes",
     "rev": "1ddb38490411"
   },
   {
     "id": "O1-claims",
     "field": "subject",
-    "source": "OKONJO",
-    "text": "OKONJO",
+    "source": "Okonjo",
+    "text": "Okonjo",
     "note": "reel final-okonjo-prologue, beat 5/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "9a5ad87cad0c"
+    "rev": "ccc7344b2e4b"
   },
   {
     "id": "O1-order",
@@ -163,16 +163,16 @@
     "id": "O1-order",
     "field": "text",
     "source": "Somebody carried that kit and planned those attacks. Find out who.",
-    "text": "有人运送了那套装备并策划了那些袭击。查出是谁。",
+    "text": "有人带走了那个工具包，策划了那些袭击。查出是谁。",
     "note": "reel final-okonjo-prologue, beat 6/6 · the line itself · speaker Detective Reyes",
     "rev": "0a2115a8bff3"
   },
   {
     "id": "O1-order",
     "field": "subject",
-    "source": "THE KIT",
+    "source": "The kit",
     "text": "工具包",
     "note": "reel final-okonjo-prologue, beat 6/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "1e9f23d68b25"
+    "rev": "ecb27977ae8e"
   }
 ]

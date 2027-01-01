@@ -387,22 +387,22 @@
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "text": "`brikoko_sales`: the company card buys the kit on the 7 evenings. `metro_validations`: 2 Navigo at `Ledru-Rollin` before each purchase. Only 1 also left the metro near every claim. `navigo_cards`: Dele Okonjo.",
+    "text": "In `brikoko_sales`, the kit is bought with the company card on the 7 evenings. In `metro_validations`, 2 Navigo cards come out at `Ledru-Rollin` before each purchase. Only 1 also left the metro near every claim, and `navigo_cards` gives its holder: Dele Okonjo.",
     "note": "dossier \"Who Is K?\" · the cleared sheet's chain, step 1/3 — text",
-    "rev": "eea69191c440"
+    "rev": "a5ee58f09f90"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "text": "`dele_phone_v4`, read backwards with `leaked_key`, each code minus 5. It names Kevin Germon and 3 meetings in `Room B` at 11:00. `fair_badges`: Bertrand Lacombe, Vigie Assurances.",
+    "text": "`dele_phone_v4` is read backwards with `leaked_key`, each code minus 5. It gives the name Kevin Germon and 3 meetings in `Room B` at 11:00. In `fair_badges`, the man he met there is Bertrand Lacombe, of Vigie Assurances.",
     "note": "dossier \"Who Is K?\" · the cleared sheet's chain, step 2/3 — text",
-    "rev": "e1ba61904d34"
+    "rev": "484f1e86acdb"
   },
   {
     "id": "explanation[step-3]",
     "field": "text",
-    "text": "`fair_badges`: Helene Marsac is Vigie's other director. She met Dele Okonjo under his own name, in `Room A` at 14:00, at a City meeting.",
+    "text": "Helene Marsac is Vigie's other director. In `fair_badges`, she met Dele Okonjo in `Room A` at 14:00. It was a City meeting, and he used his own name.",
     "note": "dossier \"Who Is K?\" · the cleared sheet's chain, step 3/3 — text",
-    "rev": "3405d18c7d9f"
+    "rev": "367ce8ded7e0"
   }
 ]

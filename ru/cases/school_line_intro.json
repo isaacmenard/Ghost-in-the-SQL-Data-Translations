@@ -3,7 +3,7 @@
     "id": "",
     "field": "title",
     "source": "Where It Came From",
-    "text": "Откуда поступил сигнал",
+    "text": "Откуда поступил звонок",
     "note": "dossier \"Where It Came From\" · the dossier's own title",
     "rev": "27adcacb1a0a"
   },
@@ -43,7 +43,7 @@
     "id": "newsletter",
     "field": "headline",
     "source": "Where It Came From",
-    "text": "Откуда поступил сигнал",
+    "text": "Откуда поступил звонок",
     "note": "dossier \"Where It Came From\" · the gazette's headline",
     "rev": "27adcacb1a0a"
   },

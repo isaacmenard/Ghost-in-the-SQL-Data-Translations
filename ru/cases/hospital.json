@@ -19,7 +19,7 @@
     "id": "",
     "field": "pitchMarkdown",
     "source": "This week, 3 staff members have been attacked, every time alone in a room, from behind.\n\nEach victim had just taken a box of morphine from the `Drug Reserve` before, and every time he stole it.",
-    "text": "На этой неделе 3 сотрудника подверглись нападению, каждый раз в комнате в одиночку, со спины.\n\nКаждая жертва перед этим только что брала коробку морфина из хранилища лекарств (`Drug Reserve`), и каждый раз он похищал её.",
+    "text": "На этой неделе напали на 3 сотрудников: каждый раз сзади, когда они были в комнате одни.\n\nКаждая жертва незадолго до этого взяла коробку морфина из хранилища лекарств (`Drug Reserve`), и каждый раз он похищал её.",
     "note": "dossier \"The Hospital Stalker\" · the dossier's own pitchMarkdown",
     "rev": "dd1fce824db4"
   },
@@ -34,10 +34,10 @@
   {
     "id": "",
     "field": "openQuestion",
-    "source": "Find who this attacker is",
-    "text": "Выясни, кто этот нападавший",
+    "source": "Find who this attacker is.",
+    "text": "Выясни, кто этот нападавший.",
     "note": "dossier \"The Hospital Stalker\" · the dossier's own openQuestion",
-    "rev": "0782feadfaf9"
+    "rev": "72d9cf092457"
   },
   {
     "id": "",
@@ -83,7 +83,7 @@
     "id": "newsletter",
     "field": "editorialArticle",
     "source": "This week, a third member of the Hopital Lamarck staff has been attacked and robbed. The police are searching for the attacker.\n\nWe have a serial stealer in a hospital?",
-    "text": "На этой неделе третий сотрудник персонала Hopital Lamarck подвергся нападению и был ограблен. Полиция разыскивает нападавшего.\n\nУ нас серийный вор в больнице?",
+    "text": "На этой неделе в Hopital Lamarck напали уже на третьего сотрудника и ограбили его. Полиция разыскивает нападавшего.\n\nУ нас серийный вор в больнице?",
     "note": "dossier \"The Hospital Stalker\" · the gazette's editorialArticle",
     "rev": "b6606611f2bd"
   },
@@ -91,7 +91,7 @@
     "id": "newsletter",
     "field": "leadQuote",
     "source": "\"He came in behind me, in the dark, when I was alone!! I never saw his face, but he said 'Thank you, HAHAHA'. I don't want to go to work anymore!\"",
-    "text": "«Он вошёл следом за мной, в темноте, когда я была одна!! Я никогда не видела его лица, но он сказал: „Спасибо, ХА-ХА-ХА“. Я больше не хочу идти на работу!»",
+    "text": "«Он вошёл следом за мной, в темноте, когда я была одна!! Лица его я так и не увидела, но он сказал: „Спасибо, ХА-ХА-ХА“. Я больше не хочу идти на работу!»",
     "note": "dossier \"The Hospital Stalker\" · the gazette's leadQuote",
     "rev": "578a5a6c3b03"
   },
@@ -115,7 +115,7 @@
     "id": "documents[statements]",
     "field": "contentMarkdown",
     "source": "**Amira Saleh, Monday `2026-02-02`.** Around 15:30 I took morphine from the `Drug Reserve`. Then in the `Supply Room`, when I was alone with the morphine box, I heard someone approaching, but didn't see anything at first. Then he grabbed me, stole the box from my hand, and left laughing. He's a psychopath!\n\n**Helen Shaw, Wednesday `2026-02-04`.** Around 11:10 I also took morphine from the `Drug Reserve`. Then I wanted to take a bag to the `Waste Room` before giving that morphine. I heard the badge reader, and somebody came in after me. At first I wasn't attentive to it, but after like 3 seconds he, or she, this person pushed me into the wall and took the box. I never saw his face, and I did not recognise his voice. I don't know who could do that. But to use the badge readers, it can only be an employee.\n\n**Grace Mensah, Thursday `2026-02-05`.** Just before 16:00, I took a lot of morphine from the `Drug Reserve`. Then in the `Loading Bay`, while investigating, I noticed that the shutter to the street was down. I placed the morphine next to the door, and like, I heard someone come in. When I asked for help to fix the light, this person was already gone, with my morphine.",
-    "text": "**Amira Saleh, понедельник `2026-02-02`.** Около 15:30 я взяла морфин из хранилища лекарств (`Drug Reserve`). Затем на складе снабжения (`Supply Room`), когда я была одна с коробкой морфина, я услышала, что кто-то приближается, но сначала ничего не увидела. Затем он схватил меня, украл коробку из моей руки и ушёл смеясь. Он психопат!\n\n**Helen Shaw, среда `2026-02-04`.** Около 11:10 я тоже взяла морфин из хранилища лекарств (`Drug Reserve`). Затем я хотела отнести мешок в помещение для отходов (`Waste Room`), перед тем как отдать этот морфин. Я услышала считыватель пропусков, и кто-то вошёл следом за мной. Сначала я не была внимательна к этому, но типа через 3 секунды он или она, этот человек толкнул меня в стену и забрал коробку. Я никогда не видела его лица и не узнала его голос. Я не знаю, кто мог это сделать. Но чтобы пользоваться считывателями пропусков, это может быть только сотрудник.\n\n**Grace Mensah, четверг `2026-02-05`.** Прямо перед 16:00 я взяла много морфина из хранилища лекарств (`Drug Reserve`). Затем в зоне разгрузки (`Loading Bay`), ведя расследование, я заметила, что рольставни на улицу опущены. Я поставила морфин рядом с дверью, и, типа, я услышала, что кто-то вошёл. Когда я попросила помощи починить свет, этот человек уже ушёл, с моим морфином.",
+    "text": "**Amira Saleh, понедельник `2026-02-02`.** Около 15:30 я взяла морфин из хранилища лекарств (`Drug Reserve`). Затем на складе снабжения (`Supply Room`), когда я была одна с коробкой морфина, я услышала, что кто-то приближается, но сначала ничего не увидела. Затем он схватил меня, выхватил коробку у меня из рук и ушёл, смеясь. Он психопат!\n\n**Helen Shaw, среда `2026-02-04`.** Около 11:10 я тоже взяла морфин из хранилища лекарств (`Drug Reserve`). Затем я хотела отнести мешок в помещение для отходов (`Waste Room`), перед тем как отдать этот морфин. Я услышала, как сработал считыватель пропусков, и кто-то вошёл следом за мной. Сначала я не обратила на это внимания, но, типа, через 3 секунды он или она, этот человек, толкнул меня в стену и забрал коробку. Лица его я так и не увидела и голос не узнала. Я не знаю, кто мог это сделать. Но считывателями пропусков может пользоваться только сотрудник.\n\n**Grace Mensah, четверг `2026-02-05`.** Прямо перед 16:00 я взяла много морфина из хранилища лекарств (`Drug Reserve`). Затем в зоне разгрузки (`Loading Bay`), пока осматривалась, я заметила, что рольставни на улицу опущены. Я поставила морфин рядом с дверью, и, типа, я услышала, что кто-то вошёл. Когда я попросила помощи починить свет, этот человек уже ушёл, с моим морфином.",
     "note": "dossier \"The Hospital Stalker\" · document `statements` — contentMarkdown",
     "rev": "ce26b7254fda"
   },
@@ -179,7 +179,7 @@
     "id": "documents[the-arrest]",
     "field": "contentMarkdown",
     "source": "**16:48, `Linen Room`.** Owen Clarke goes in, alone.\n\n**16:50.** Colin Marsh badges in behind him and shuts the door, 2 officers follow him. Colin Marsh is arrested before taking the morphine. He makes no resistance.\n\n**In his coat:** one of the boxes of morphine.",
-    "text": "**16:48, `Linen Room`.** Owen Clarke входит, один.\n\n**16:50.** Colin Marsh прикладывает пропуск следом за ним и закрывает дверь, 2 офицера следуют за ним. Colin Marsh арестован перед тем, как взять морфин. Он не оказывает сопротивления.\n\n**В его пальто:** одна из коробок морфина.",
+    "text": "**16:48, `Linen Room`.** Owen Clarke входит, один.\n\n**16:50.** Colin Marsh прикладывает пропуск следом за ним и закрывает дверь, 2 полицейских входят за ним. Colin Marsh арестован раньше, чем успел взять морфин. Он не оказывает сопротивления.\n\n**В его пальто:** одна из коробок морфина.",
     "note": "dossier \"The Hospital Stalker\" · document `the-arrest` — contentMarkdown",
     "rev": "923f505ab834"
   },
@@ -203,7 +203,7 @@
     "id": "documents[metro-0206-pell]",
     "field": "contentMarkdown",
     "source": "Victor Pell, caretaker of College Jean Moulin, is charged with the fire of 14 October 2025 made at his own college. He says that he was paid to do that and that the money came from Okonjo. Okonjo Insurance says it has never heard of him.",
-    "text": "Victor Pell, смотритель College Jean Moulin, обвиняется в поджоге 14 октября 2025 года, совершённом в собственном колледже. Он утверждает, что получил за это деньги и что деньги поступили от Okonjo. Okonjo Insurance заявляет, что никогда о нём не слышала.",
+    "text": "Victor Pell, смотритель College Jean Moulin, обвиняется в поджоге собственной школы 14 октября 2025 года. Он утверждает, что получил за это деньги и что деньги поступили от Okonjo. Okonjo Insurance заявляет, что никогда о нём не слышала.",
     "note": "dossier \"The Hospital Stalker\" · document `metro-0206-pell` — contentMarkdown",
     "rev": "d6e71b16abc5"
   },
@@ -235,7 +235,7 @@
     "id": "documents[metro-0206-mutefone]",
     "field": "contentMarkdown",
     "source": "Your messages, encrypted in a code only your contact can read!",
-    "text": "Твои сообщения, зашифрованные кодом, который сможет прочесть только твой собеседник!",
+    "text": "Ваши сообщения, зашифрованные кодом, который сможет прочесть только ваш контакт!",
     "note": "dossier \"The Hospital Stalker\" · document `metro-0206-mutefone` — contentMarkdown",
     "rev": "2e0e73f2f5c0"
   },
@@ -299,7 +299,7 @@
     "id": "steps[came-in-behind]",
     "field": "afterTextNext",
     "source": "Here we can see who has access to the `Drug Reserve` door.",
-    "text": "Здесь мы можем видеть, у кого есть доступ к двери `Drug Reserve`.",
+    "text": "Здесь видно, у кого есть доступ к хранилищу лекарств (`Drug Reserve`).",
     "note": "dossier \"The Hospital Stalker\" · checkpoint 1/2 \"Who Came In Behind\" — afterTextNext",
     "rev": "3d9bda06194c"
   },
@@ -347,7 +347,7 @@
     "id": "steps[the-next-name]",
     "field": "lead",
     "source": "Friday, in `door_log`: where did Colin Marsh badge in? At each of those doors, who badged in just before him? I'm pretty sure he is still following one specific person.",
-    "text": "Пятница, в `door_log`: где прикладывал пропуск Colin Marsh? У каждой из этих дверей: кто прикладывал пропуск прямо перед ним? Я почти уверен, что он всё ещё следит за одним конкретным человеком.",
+    "text": "Пятница, в `door_log`: где прикладывал пропуск Colin Marsh? Кто прикладывал пропуск у каждой из этих дверей прямо перед ним? Я почти уверен, что он всё ещё следит за одним конкретным человеком.",
     "note": "dossier \"The Hospital Stalker\" · checkpoint 2/2 \"The Next Name\" — lead",
     "rev": "4728327fcd72"
   },
@@ -355,7 +355,7 @@
     "id": "closing[the-code]",
     "field": "say",
     "source": "Only a `Nurse` can open this door. Colin Marsh can't. This is why he follows them, waiting for them to take the morphine.",
-    "text": "Только `Nurse` может открыть эту дверь. Colin Marsh не может. Вот почему он следует за ними, ожидая, пока они возьмут морфин.",
+    "text": "Эту дверь может открыть только медсестра (`Nurse`). Colin Marsh не может. Вот почему он следует за медсёстрами и ждёт, пока они возьмут морфин.",
     "note": "dossier \"The Hospital Stalker\" · Reyes's closing, shot 1/2, said after the last stamp — say",
     "rev": "40c6031ff6a4"
   },
@@ -363,24 +363,24 @@
     "id": "closing[the-trap]",
     "field": "say",
     "source": "Good job, I sent 2 officers who followed Owen Clarke quietly. That afternoon, Colin Marsh was indeed there to seek an opportunity. They arrested him, congrats!",
-    "text": "Хорошая работа, я отправил 2 полицейских, которые тихо следовали за Owen Clarke. В тот день после полудня Colin Marsh действительно был там, чтобы искать возможность. Они арестовали его, поздравляю!",
+    "text": "Хорошая работа, я отправил 2 полицейских, которые тихо следовали за Owen Clarke. Во второй половине дня Colin Marsh действительно был там и выжидал удобный момент. Они арестовали его, поздравляю!",
     "note": "dossier \"The Hospital Stalker\" · Reyes's closing, shot 2/2, said after the last stamp — say",
     "rev": "51af7a552453"
   },
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "3 statements: room, day, hour → `door_log` → the swipe after each victim: Colin Marsh.",
-    "text": "3 показания: комната, день, час → `door_log` → проход сразу после каждой жертвы: Colin Marsh.",
+    "source": "The 3 statements give a room, a day and an hour. In `door_log`, the swipe after each victim is by Colin Marsh.",
+    "text": "В 3 показаниях есть комната, день и час. В `door_log` сразу после каждой жертвы проходит Colin Marsh.",
     "note": "dossier \"The Hospital Stalker\" · the cleared sheet's chain, step 1/2 — text",
-    "rev": "47a16b770af8"
+    "rev": "c1467e46854a"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "Only `Nurse` staff have the code → `door_log`, Colin Marsh on Friday → Owen Clarke.",
-    "text": "Только у сестринского персонала (`Nurse`) есть код → `door_log`, Colin Marsh в пятницу → Owen Clarke.",
+    "source": "Only `Nurse` staff have the code. On Friday, `door_log` shows Colin Marsh following Owen Clarke, a `Nurse`.",
+    "text": "Код есть только у медсестёр (`Nurse`). В пятницу, судя по `door_log`, Colin Marsh ходит следом за Owen Clarke, `Nurse`.",
     "note": "dossier \"The Hospital Stalker\" · the cleared sheet's chain, step 2/2 — text",
-    "rev": "a1f13e7e7452"
+    "rev": "6250bfff8ea6"
   }
 ]

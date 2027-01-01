@@ -27,7 +27,7 @@
     "id": "",
     "field": "pitchMarkdown",
     "source": "Before the shop's sales: 5 houses painted blue, and 1 pot.\n\n1 minute, no typing. Reyes shows 2 of the 5 houses, and the pot.",
-    "text": "До таблицы продаж: 5 домов, покрашенных в синий цвет, и 1 банка.\n\n1 минута, без ввода. Рейес показывает 2 из 5 домов и банку.",
+    "text": "До таблицы продаж: 5 домов, покрашенных в синий цвет, и 1 банка.\n\n1 минута, вводить ничего не нужно. Рейес показывает 2 из 5 домов и банку.",
     "note": "dossier \"Blue on Sunday\" · the dossier's own pitchMarkdown",
     "rev": "6065bada30b7"
   },
@@ -35,7 +35,7 @@
     "id": "newsletter",
     "field": "date",
     "source": "JULY 1, 2026",
-    "text": "1 ИЮЛЯ 2026",
+    "text": "1 ИЮЛЯ 2026 ГОДА",
     "note": "dossier \"Blue on Sunday\" · the gazette's date",
     "rev": "c62e5cae9e61"
   },

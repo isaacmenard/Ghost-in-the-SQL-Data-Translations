@@ -3,7 +3,7 @@
     "id": "",
     "field": "title",
     "source": "The Kit",
-    "text": "Набор",
+    "text": "Снаряжение",
     "note": "dossier \"The Kit\" · the dossier's own title",
     "rev": "b782724af5cd"
   },
@@ -27,7 +27,7 @@
     "id": "",
     "field": "pitchMarkdown",
     "source": "Before the tables: the shop on the crew's map, and the claims of Okonjo Insurance.\n\n1 minute, no typing. Reyes shows where K's kit was ready, and the 2 brothers.",
-    "text": "До таблиц: магазин на карте банды и страховые претензии Okonjo Insurance.\n\n1 минута, без ввода. Рейес покажет, где подготовили комплект K, и 2 братьев.",
+    "text": "До таблиц: магазин на карте банды и страховые случаи Okonjo Insurance.\n\n1 минута, вводить ничего не нужно. Рейес покажет, где ждало снаряжение K, и 2 братьев.",
     "note": "dossier \"The Kit\" · the dossier's own pitchMarkdown",
     "rev": "d96cc8f6271c"
   },
@@ -43,7 +43,7 @@
     "id": "newsletter",
     "field": "headline",
     "source": "The Kit",
-    "text": "Набор",
+    "text": "Снаряжение",
     "note": "dossier \"The Kit\" · the gazette's headline",
     "rev": "b782724af5cd"
   },

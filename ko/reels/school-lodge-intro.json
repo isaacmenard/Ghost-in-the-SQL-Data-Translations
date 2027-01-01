@@ -10,10 +10,10 @@
   {
     "id": "",
     "field": "subject",
-    "source": "WHERE IT CAME FROM",
+    "source": "Where it came from",
     "text": "발신지",
     "note": "reel school-lodge-intro · the line beside the chapter head · chapter: Chapter One",
-    "rev": "f44d6298d938"
+    "rev": "8246c8b3652e"
   },
   {
     "id": "table",
@@ -27,7 +27,7 @@
     "id": "table",
     "field": "more",
     "source": "… 103 more rows, and 2 more columns",
-    "text": "… 외 103개 행, 2개 열",
+    "text": "… 103행, 2열 더 있음",
     "note": "reel school-lodge-intro · what the keycard_log sample leaves out · chapter: Chapter One",
     "rev": "b1474e3da4c8"
   },
@@ -50,10 +50,10 @@
   {
     "id": "K1-room",
     "field": "subject",
-    "source": "WHERE IT CAME FROM",
+    "source": "Where it came from",
     "text": "발신지",
     "note": "reel school-lodge-intro, beat 1/3 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "f44d6298d938"
+    "rev": "8246c8b3652e"
   },
   {
     "id": "K1-doors",
@@ -67,17 +67,17 @@
     "id": "K1-doors",
     "field": "text",
     "source": "There's a badge reader on every door. We will use it to know who made that call from that room.",
-    "text": "문마다 출입증 판독기가 있다. 그걸로 그 방에서 누가 그 신고를 했는지 알아낸다.",
+    "text": "문마다 출입증 리더기가 있다. 그걸로 그 방에서 누가 그 신고를 했는지 알아낸다.",
     "note": "reel school-lodge-intro, beat 2/3 · the line itself · speaker Detective Reyes",
     "rev": "80a7c074276a"
   },
   {
     "id": "K1-doors",
     "field": "subject",
-    "source": "WHERE IT CAME FROM",
+    "source": "Where it came from",
     "text": "발신지",
     "note": "reel school-lodge-intro, beat 2/3 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "f44d6298d938"
+    "rev": "8246c8b3652e"
   },
   {
     "id": "K1-handoff",
@@ -98,9 +98,9 @@
   {
     "id": "K1-handoff",
     "field": "subject",
-    "source": "WHAT TO DO NEXT",
+    "source": "What to do next",
     "text": "다음 단계",
     "note": "reel school-lodge-intro, beat 3/3 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "9cdf97745e26"
+    "rev": "6164ad73de30"
   }
 ]

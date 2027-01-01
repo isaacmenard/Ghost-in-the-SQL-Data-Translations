@@ -19,7 +19,7 @@
     "id": "",
     "field": "pitchMarkdown",
     "source": "An unexpected fire killed Odile Vernet on 21 October, in her Paris greenhouse. She was a famous plant scientist. She worked on a very promising medicine, a prototype named Elixir V, composed of 3 flowers. But nobody knows which.\n\nFind its 3 flowers, based on the remaining documents that were saved.",
-    "text": "Un incendie inattendu a tué Odile Vernet le 21 octobre, dans sa serre à Paris. C’était une botaniste célèbre. Elle travaillait sur un médicament très prometteur, un prototype nommé Elixir V, composé de 3 fleurs. Mais personne ne sait lesquelles.\n\nTrouve ses 3 fleurs à partir des documents restants qui ont été sauvés.",
+    "text": "Un incendie inattendu a tué Odile Vernet le 21 octobre, dans sa serre à Paris. C’était une botaniste célèbre. Elle travaillait sur un médicament très prometteur, un prototype nommé Elixir V, composé de 3 fleurs. Mais personne ne sait lesquelles.\n\nTrouve ses 3 fleurs à partir des documents qui ont été sauvés.",
     "note": "dossier \"Elixir V\" · the dossier's own pitchMarkdown",
     "rev": "2479a2d41ee5"
   },
@@ -27,7 +27,7 @@
     "id": "",
     "field": "rulesMarkdown",
     "source": "1 table.\n\n`flowers` is every flower Odile Vernet tested, 1 row each, with its lab figures. `state` is `'fresh'` or `'dried'`. `moisture` is the share of water in a dried flower, from 0 to 1. It is empty for a fresh one.\n\nOdile Vernet never heated her greenhouses, so a flower bloomed only in its `season`. `spring` is March to May. `summer` is June to August. `autumn` is September to November. `winter` is December to February. A flower marked `ALL` is in bloom all year.\n\nYou can use one table 3 times in one query, as 3 copies: `FROM flowers AS a, flowers AS b, flowers AS c`. That puts every flower beside every flower, itself included. Write `a.common_name`, `b.common_name` and `c.common_name` to tell the copies apart.",
-    "text": "1 table.\n\n`flowers` contient chaque fleur testée par Odile Vernet, 1 ligne par fleur, avec ses mesures de labo. `state` vaut `'fresh'` ou `'dried'`. `moisture` est la part d’eau d’une fleur séchée, de 0 à 1. Elle est vide pour une fleur fraîche.\n\nOdile Vernet ne chauffait jamais ses serres : une fleur n’y fleurissait que pendant sa `season`. `spring` va de mars à mai. `summer` va de juin à août. `autumn` va de septembre à novembre. `winter` va de décembre à février. Une fleur marquée `ALL` fleurit toute l’année.\n\nTu peux utiliser une table 3 fois dans une requête, comme 3 copies : `FROM flowers AS a, flowers AS b, flowers AS c`. Chaque fleur se retrouve alors à côté de chaque fleur, elle-même comprise. Écris `a.common_name`, `b.common_name` et `c.common_name` pour distinguer les copies.",
+    "text": "1 table.\n\n`flowers` contient chaque fleur testée par Odile Vernet, 1 ligne par fleur, avec ses mesures de labo. `state` vaut `'fresh'` ou `'dried'`. `moisture` est la part d’eau d’une fleur séchée, de 0 à 1. Elle est vide pour une fleur fraîche.\n\nOdile Vernet ne chauffait jamais ses serres : une fleur n’y fleurissait que pendant sa `season`. `spring` va de mars à mai. `summer` va de juin à août. `autumn` va de septembre à novembre. `winter` va de décembre à février. Une fleur marquée `ALL` fleurit toute l’année.\n\nTu peux utiliser une table 3 fois dans une requête, en 3 copies : `FROM flowers AS a, flowers AS b, flowers AS c`. Chaque fleur se retrouve alors à côté de chaque fleur, elle-même comprise. Écris `a.common_name`, `b.common_name` et `c.common_name` pour distinguer les copies.",
     "note": "dossier \"Elixir V\" · the dossier's own rulesMarkdown",
     "rev": "0e384219ec87"
   },
@@ -91,7 +91,7 @@
     "id": "newsletter",
     "field": "leadQuote",
     "source": "\"We didn't find any documentation left of how she did it. We have 1 bottle and 2 burnt pages,\" says the director of her foundation.",
-    "text": "« Nous n’avons trouvé aucune documentation restante sur la façon dont elle l’a fait. Nous avons 1 flacon et 2 pages brûlées », dit le directeur de sa fondation.",
+    "text": "« Nous n’avons trouvé aucune documentation sur sa méthode. Nous avons 1 flacon et 2 pages brûlées », dit le directeur de sa fondation.",
     "note": "dossier \"Elixir V\" · the gazette's leadQuote",
     "rev": "ac7ff97c6c9d"
   },
@@ -99,7 +99,7 @@
     "id": "documents[the-bottle]",
     "field": "title",
     "source": "THE BOTTLE",
-    "text": "Le flacon",
+    "text": "LE FLACON",
     "note": "dossier \"Elixir V\" · document `the-bottle` — title",
     "rev": "7187fccad696"
   },
@@ -107,7 +107,7 @@
     "id": "documents[the-mix]",
     "field": "title",
     "source": "ELIXIR V: 3 FLOWERS",
-    "text": "Elixir V : 3 fleurs",
+    "text": "ELIXIR V : 3 FLEURS",
     "note": "dossier \"Elixir V\" · document `the-mix` — title",
     "rev": "819bd7897cab"
   },
@@ -123,7 +123,7 @@
     "id": "documents[odile-notebook]",
     "field": "contentMarkdown",
     "source": "**5 July 2025, 14:00.** Elixir V, the first version of the prototype Elixir V. It's composed of 2 `fresh` flowers and 1 `dried` flower, in equal parts. The first fresh flower is from the mint family, `Lamiaceae`.\n\nThis week I picked all 3 in my greenhouse while they were in bloom. The third one took 2 days to dry.",
-    "text": "**5 juillet 2025, 14:00.** Elixir V, première version du prototype Elixir V. Il est composé de 2 fleurs `fresh` et 1 fleur `dried`, à parts égales. La première fleur fraîche appartient à la famille de la menthe, les `Lamiaceae`.\n\nCette semaine, j’ai cueilli les 3 dans ma serre pendant leur floraison. La troisième a mis 2 jours à sécher.",
+    "text": "**5 juillet 2025, 14:00.** Elixir V, première version du prototype Elixir V. Il est composé de 2 fleurs fraîches (`fresh`) et 1 fleur séchée (`dried`), à parts égales. La première fleur fraîche appartient à la famille de la menthe, les `Lamiaceae`.\n\nCette semaine, je les ai cueillies toutes les 3 dans ma serre pendant leur floraison. La troisième a mis 2 jours à sécher.",
     "note": "dossier \"Elixir V\" · document `odile-notebook` — contentMarkdown",
     "rev": "41f808e1a2e5"
   },
@@ -307,17 +307,17 @@
     "id": "steps[the-elixir]",
     "field": "lead",
     "source": "You can start with the lab report, formulas and limits, then apply each rule until you have only one solution left.",
-    "text": "Tu peux commencer par le rapport de laboratoire, les formules et les limites, puis appliquer chaque règle jusqu’à ce qu’il ne te reste qu’une seule solution.",
+    "text": "Tu peux commencer par le rapport du labo, les formules et les limites, puis appliquer chaque règle jusqu’à ce qu’il ne te reste qu’une seule solution.",
     "note": "dossier \"Elixir V\" · checkpoint 1/1 \"The Elixir\" — lead",
     "rev": "5d9cc459cd4b"
   },
   {
     "id": "closing[the-key]",
     "field": "say",
-    "source": "You found it! Your solution met the limits!",
-    "text": "Tu l’as trouvé ! Ta solution respecte les limites !",
+    "source": "Your solution met the limits!",
+    "text": "Ta solution respecte les limites !",
     "note": "dossier \"Elixir V\" · Reyes's closing, shot 1/3, said after the last stamp — say",
-    "rev": "61d74bf4cb7a"
+    "rev": "63623e0df7d3"
   },
   {
     "id": "closing[july]",
@@ -331,24 +331,24 @@
     "id": "closing[the-three]",
     "field": "say",
     "source": "`Lemon Balm`, `German Chamomile`, `True Lavender`. Thanks to you, the foundation can make Elixir V again. Congrats, Scientific Detective!",
-    "text": "`Lemon Balm`, `German Chamomile`, `True Lavender`. Grâce à toi, la fondation peut de nouveau fabriquer l’Elixir V. Bravo, détective scientifique !",
+    "text": "`Lemon Balm`, `German Chamomile`, `True Lavender`. Grâce à toi, la fondation peut de nouveau fabriquer l’Elixir V. Bravo, inspecteur scientifique !",
     "note": "dossier \"Elixir V\" · Reyes's closing, shot 3/3, said after the last stamp — say",
     "rev": "2bffc799fd99"
   },
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "The rules → `flowers`, 3 at a time → the mixes that meet them.",
-    "text": "Les règles → `flowers`, 3 à la fois → les mélanges qui les respectent.",
+    "source": "The rules are tested on `flowers`, 3 flowers at a time. This gives the mixes that meet them.",
+    "text": "Les règles sont testées sur `flowers`, 3 fleurs à la fois. Il reste les mélanges qui les respectent.",
     "note": "dossier \"Elixir V\" · the cleared sheet's chain, step 1/2 — text",
-    "rev": "39132c3c00f5"
+    "rev": "0ca5c1665c79"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "Made 5 July → `flowers.season` → first fresh flower `Lamiaceae` → 1 mix: `Lemon Balm`, `German Chamomile`, `True Lavender`.",
-    "text": "Préparé le 5 juillet → `flowers.season` → première fleur fraîche `Lamiaceae` → 1 mélange : `Lemon Balm`, `German Chamomile`, `True Lavender`.",
+    "source": "The mix dates from 5 July, so flowers out of season (`flowers.season`) are removed. The first fresh flower is a `Lamiaceae`. 1 mix is left: `Lemon Balm`, `German Chamomile`, `True Lavender`.",
+    "text": "Le mélange date du 5 juillet, donc `flowers.season` écarte les fleurs hors saison. La première fleur fraîche est une `Lamiaceae`. Il reste 1 mélange : `Lemon Balm`, `German Chamomile`, `True Lavender`.",
     "note": "dossier \"Elixir V\" · the cleared sheet's chain, step 2/2 — text",
-    "rev": "ab7b7edffd8d"
+    "rev": "bbb98e258c8a"
   }
 ]

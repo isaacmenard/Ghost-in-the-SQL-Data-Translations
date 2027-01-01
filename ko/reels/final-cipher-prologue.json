@@ -10,10 +10,10 @@
   {
     "id": "",
     "field": "subject",
-    "source": "LA SANTE",
-    "text": "라 상테",
+    "source": "La Sante",
+    "text": "La Sante",
     "note": "reel final-cipher-prologue · the line beside the chapter head · chapter: Standalone",
-    "rev": "6d4fc7829b13"
+    "rev": "1166e675e989"
   },
   {
     "id": "table",
@@ -27,7 +27,7 @@
     "id": "table",
     "field": "more",
     "source": "… 481 more rows",
-    "text": "… 나머지 481개 행",
+    "text": "… 481행 더 있음",
     "note": "reel final-cipher-prologue · what the mutefone_codes sample leaves out · chapter: Standalone",
     "rev": "77b8bc70e671"
   },
@@ -43,17 +43,17 @@
     "id": "F1-prison",
     "field": "text",
     "source": "In \"La Sante\" prison, we got news about the 3 men who robbed the banks. They have been there since 5 December. They won't talk, unfortunately.",
-    "text": "“라 산테” 교도소에서, 우리는 은행을 턴 3명의 남자에 대한 소식을 받았다. 그들은 12월 5일부터 그곳에 있었다. 안타깝게도, 그들은 말하지 않는다.",
+    "text": "“La Sante” 교도소에서 소식이 왔다. 은행을 턴 3명 얘기다. 12월 5일부터 거기 있는데, 아쉽게도 입을 안 연다.",
     "note": "reel final-cipher-prologue, beat 1/7 · the line itself · speaker Detective Reyes",
     "rev": "3ca05c91ac03"
   },
   {
     "id": "F1-prison",
     "field": "subject",
-    "source": "LA SANTE",
-    "text": "라 상테",
+    "source": "La Sante",
+    "text": "La Sante",
     "note": "reel final-cipher-prologue, beat 1/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "6d4fc7829b13"
+    "rev": "1166e675e989"
   },
   {
     "id": "F1-phone",
@@ -67,17 +67,17 @@
     "id": "F1-phone",
     "field": "text",
     "source": "But they had a Mutefone hidden in their cell. A guard found it on 6 December, which changed everything.",
-    "text": "하지만 그들은 감방에 뮤트폰을 숨겨 두고 있었다. 12월 6일에 교도관이 그것을 발견했고, 그것이 모든 것을 바꾸었다.",
+    "text": "그런데 감방에 Mutefone을 숨겨 두고 있었다. 12월 6일에 교도관이 찾아냈지. 그걸로 상황이 완전히 바뀌었다.",
     "note": "reel final-cipher-prologue, beat 2/7 · the line itself · speaker Detective Reyes",
     "rev": "ce51bf1a2ef5"
   },
   {
     "id": "F1-phone",
     "field": "subject",
-    "source": "THE CELL",
+    "source": "The cell",
     "text": "감방",
     "note": "reel final-cipher-prologue, beat 2/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "c2176dcc201d"
+    "rev": "079d5ddc8d8d"
   },
   {
     "id": "F1-left",
@@ -91,17 +91,17 @@
     "id": "F1-left",
     "field": "text",
     "source": "We scanned everything they sent and received, then we put the phone back. Now we read every new message, but it's encrypted.",
-    "text": "우리는 그들이 보내고 받은 모든 것을 스캔했고, 그런 다음 전화기를 제자리에 두었다. 이제 우리는 모든 새 메시지를 읽지만, 그것은 암호화되어 있다.",
+    "text": "주고받은 메시지를 전부 복사하고 전화기는 제자리에 돌려놨다. 새 메시지도 전부 들어오는데, 암호화되어 있다.",
     "note": "reel final-cipher-prologue, beat 3/7 · the line itself · speaker Detective Reyes",
     "rev": "b1e074efddc1"
   },
   {
     "id": "F1-left",
     "field": "subject",
-    "source": "THE CELL",
+    "source": "The cell",
     "text": "감방",
     "note": "reel final-cipher-prologue, beat 3/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "c2176dcc201d"
+    "rev": "079d5ddc8d8d"
   },
   {
     "id": "F1-leak",
@@ -115,17 +115,17 @@
     "id": "F1-leak",
     "field": "text",
     "source": "But this morning, somebody leaked online how those codes work! It's still a bit difficult, but I know that you can manage to decrypt them.",
-    "text": "하지만 오늘 아침, 누군가 그 코드들이 어떻게 작동하는지를 온라인에 유출했다! 그것은 여전히 조금 어렵지만, 나는 네가 그것들을 해독해 낼 수 있다는 것을 안다.",
+    "text": "그런데 오늘 아침 누가 그 암호의 원리를 온라인에 유출했다! 아직 좀 까다롭지만 너라면 해독할 수 있다.",
     "note": "reel final-cipher-prologue, beat 4/7 · the line itself · speaker Detective Reyes",
     "rev": "f787c3f9e6f1"
   },
   {
     "id": "F1-leak",
     "field": "subject",
-    "source": "THE CELL",
+    "source": "The cell",
     "text": "감방",
     "note": "reel final-cipher-prologue, beat 4/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "c2176dcc201d"
+    "rev": "079d5ddc8d8d"
   },
   {
     "id": "F1-k",
@@ -139,17 +139,17 @@
     "id": "F1-k",
     "field": "text",
     "source": "The prison guards have already noticed that they mostly talk to one person.",
-    "text": "교도관들은 그들이 주로 한 사람과 이야기한다는 것을 이미 알아챘다.",
+    "text": "교도관들 말로는 놈들이 주로 한 사람하고만 연락한다.",
     "note": "reel final-cipher-prologue, beat 5/7 · the line itself · speaker Detective Reyes",
     "rev": "4eecf143d359"
   },
   {
     "id": "F1-k",
     "field": "subject",
-    "source": "THE CELL",
+    "source": "The cell",
     "text": "감방",
     "note": "reel final-cipher-prologue, beat 5/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "c2176dcc201d"
+    "rev": "079d5ddc8d8d"
   },
   {
     "id": "F1-map",
@@ -170,10 +170,10 @@
   {
     "id": "F1-map",
     "field": "subject",
-    "source": "THE CELL",
+    "source": "The cell",
     "text": "감방",
     "note": "reel final-cipher-prologue, beat 6/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "c2176dcc201d"
+    "rev": "079d5ddc8d8d"
   },
   {
     "id": "F1-order",
@@ -194,9 +194,9 @@
   {
     "id": "F1-order",
     "field": "subject",
-    "source": "THE CELL",
+    "source": "The cell",
     "text": "감방",
     "note": "reel final-cipher-prologue, beat 7/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "c2176dcc201d"
+    "rev": "079d5ddc8d8d"
   }
 ]

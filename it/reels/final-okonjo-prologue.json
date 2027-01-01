@@ -3,17 +3,17 @@
     "id": "",
     "field": "chapter",
     "source": "Standalone",
-    "text": "Fascicolo autonomo",
+    "text": "Fascicolo singolo",
     "note": "reel final-okonjo-prologue · the chapter head, top left · chapter: Standalone",
     "rev": "c697bed3453e"
   },
   {
     "id": "",
     "field": "subject",
-    "source": "THE KIT",
-    "text": "IL KIT",
+    "source": "The kit",
+    "text": "Il kit",
     "note": "reel final-okonjo-prologue · the line beside the chapter head · chapter: Standalone",
-    "rev": "1e9f23d68b25"
+    "rev": "ecb27977ae8e"
   },
   {
     "id": "table",
@@ -43,17 +43,17 @@
     "id": "O1-two",
     "field": "text",
     "source": "The evening before each robbery, K sent the crew exactly 2 messages: one about the kit and the other about the meeting.",
-    "text": "La sera prima di ogni rapina, K mandava alla banda esattamente 2 messaggi: uno per il materiale e l'altro per l'incontro.",
+    "text": "La sera prima di ogni rapina, K mandava alla banda esattamente 2 messaggi: uno sul kit e l’altro sull’incontro.",
     "note": "reel final-okonjo-prologue, beat 1/6 · the line itself · speaker Detective Reyes",
     "rev": "8234a3c31a81"
   },
   {
     "id": "O1-two",
     "field": "subject",
-    "source": "THE KIT",
-    "text": "IL KIT",
+    "source": "The kit",
+    "text": "Il kit",
     "note": "reel final-okonjo-prologue, beat 1/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "1e9f23d68b25"
+    "rev": "ecb27977ae8e"
   },
   {
     "id": "O1-shop",
@@ -67,17 +67,17 @@
     "id": "O1-shop",
     "field": "text",
     "source": "There's one pin in the kit's square on their map. A Brikoko shop, at Ledru-Rollin metro.",
-    "text": "C’è un solo spillo nel riquadro del kit sulla loro mappa. Un negozio Brikoko, alla metro Ledru Rollin.",
+    "text": "C’è una sola puntina nel quadrante del kit sulla loro mappa. Un negozio Brikoko, alla metro Ledru-Rollin.",
     "note": "reel final-okonjo-prologue, beat 2/6 · the line itself · speaker Detective Reyes",
     "rev": "2b69fe399497"
   },
   {
     "id": "O1-shop",
     "field": "subject",
-    "source": "THE SHOP",
-    "text": "IL NEGOZIO",
+    "source": "The shop",
+    "text": "Il negozio",
     "note": "reel final-okonjo-prologue, beat 2/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "2dfbc3eef4a6"
+    "rev": "5db831d18935"
   },
   {
     "id": "O1-sales",
@@ -90,18 +90,18 @@
   {
     "id": "O1-sales",
     "field": "text",
-    "source": "So I asked Brikoko again for its sales, with the loyalty cards. I also asked for the metro database.",
-    "text": "Così ho chiesto di nuovo a Brikoko le vendite, con le carte fedeltà. Ho chiesto anche la banca dati della metro.",
+    "source": "So I asked Brikoko again for its sales, with the loyalty cards. I also asked for the metro table.",
+    "text": "Così ho chiesto di nuovo a Brikoko le vendite, con le carte fedeltà. Ho chiesto anche la tabella della metro.",
     "note": "reel final-okonjo-prologue, beat 3/6 · the line itself · speaker Detective Reyes",
-    "rev": "ca642bb03ab1"
+    "rev": "d19948f1dbc5"
   },
   {
     "id": "O1-sales",
     "field": "subject",
-    "source": "THE SHOP",
-    "text": "IL NEGOZIO",
+    "source": "The shop",
+    "text": "Il negozio",
     "note": "reel final-okonjo-prologue, beat 3/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "2dfbc3eef4a6"
+    "rev": "5db831d18935"
   },
   {
     "id": "O1-okonjo",
@@ -115,17 +115,17 @@
     "id": "O1-okonjo",
     "field": "text",
     "source": "Each of K's plans was to rob or destroy a company that Okonjo Insurance protected.",
-    "text": "Ciascuno dei piani di K era di rapinare o distruggere una società che Okonjo Insurance proteggeva.",
+    "text": "Ogni piano di K prevedeva di rapinare o distruggere una società protetta da Okonjo Insurance.",
     "note": "reel final-okonjo-prologue, beat 4/6 · the line itself · speaker Detective Reyes",
     "rev": "c0702ba209a1"
   },
   {
     "id": "O1-okonjo",
     "field": "subject",
-    "source": "OKONJO",
-    "text": "OKONJO",
+    "source": "Okonjo",
+    "text": "Okonjo",
     "note": "reel final-okonjo-prologue, beat 4/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "9a5ad87cad0c"
+    "rev": "ccc7344b2e4b"
   },
   {
     "id": "O1-claims",
@@ -146,10 +146,10 @@
   {
     "id": "O1-claims",
     "field": "subject",
-    "source": "OKONJO",
-    "text": "OKONJO",
+    "source": "Okonjo",
+    "text": "Okonjo",
     "note": "reel final-okonjo-prologue, beat 5/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "9a5ad87cad0c"
+    "rev": "ccc7344b2e4b"
   },
   {
     "id": "O1-order",
@@ -163,16 +163,16 @@
     "id": "O1-order",
     "field": "text",
     "source": "Somebody carried that kit and planned those attacks. Find out who.",
-    "text": "Qualcuno ha trasportato quel materiale e preparato quegli attacchi. Scopri chi.",
+    "text": "Qualcuno ha trasportato quel kit e preparato quegli attacchi. Scopri chi.",
     "note": "reel final-okonjo-prologue, beat 6/6 · the line itself · speaker Detective Reyes",
     "rev": "0a2115a8bff3"
   },
   {
     "id": "O1-order",
     "field": "subject",
-    "source": "THE KIT",
-    "text": "IL KIT",
+    "source": "The kit",
+    "text": "Il kit",
     "note": "reel final-okonjo-prologue, beat 6/6 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "1e9f23d68b25"
+    "rev": "ecb27977ae8e"
   }
 ]

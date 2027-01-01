@@ -10,10 +10,10 @@
   {
     "id": "",
     "field": "subject",
-    "source": "LA SANTE",
-    "text": "LA SANTÉ",
+    "source": "La Sante",
+    "text": "La Santé",
     "note": "reel final-cipher-prologue · the line beside the chapter head · chapter: Standalone",
-    "rev": "6d4fc7829b13"
+    "rev": "1166e675e989"
   },
   {
     "id": "table",
@@ -43,17 +43,17 @@
     "id": "F1-prison",
     "field": "text",
     "source": "In \"La Sante\" prison, we got news about the 3 men who robbed the banks. They have been there since 5 December. They won't talk, unfortunately.",
-    "text": "À la prison de « La Santé », nous avons eu des nouvelles des 3 hommes qui ont braqué les banques. Ils sont là-bas depuis le 5 décembre. Ils ne parleront pas, malheureusement.",
+    "text": "À la prison de la Santé, on a eu des nouvelles des 3 hommes qui ont braqué les banques. Ils sont là-bas depuis le 5 décembre. Ils ne parleront pas, malheureusement.",
     "note": "reel final-cipher-prologue, beat 1/7 · the line itself · speaker Detective Reyes",
     "rev": "3ca05c91ac03"
   },
   {
     "id": "F1-prison",
     "field": "subject",
-    "source": "LA SANTE",
-    "text": "LA SANTÉ",
+    "source": "La Sante",
+    "text": "La Santé",
     "note": "reel final-cipher-prologue, beat 1/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "6d4fc7829b13"
+    "rev": "1166e675e989"
   },
   {
     "id": "F1-phone",
@@ -74,10 +74,10 @@
   {
     "id": "F1-phone",
     "field": "subject",
-    "source": "THE CELL",
-    "text": "LA CELLULE",
+    "source": "The cell",
+    "text": "La cellule",
     "note": "reel final-cipher-prologue, beat 2/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "c2176dcc201d"
+    "rev": "079d5ddc8d8d"
   },
   {
     "id": "F1-left",
@@ -98,10 +98,10 @@
   {
     "id": "F1-left",
     "field": "subject",
-    "source": "THE CELL",
-    "text": "LA CELLULE",
+    "source": "The cell",
+    "text": "La cellule",
     "note": "reel final-cipher-prologue, beat 3/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "c2176dcc201d"
+    "rev": "079d5ddc8d8d"
   },
   {
     "id": "F1-leak",
@@ -115,17 +115,17 @@
     "id": "F1-leak",
     "field": "text",
     "source": "But this morning, somebody leaked online how those codes work! It's still a bit difficult, but I know that you can manage to decrypt them.",
-    "text": "Mais ce matin, quelqu’un a fait fuiter en ligne comment fonctionnent ces codes ! C’est encore un peu difficile, mais je sais que tu peux réussir à les déchiffrer.",
+    "text": "Mais ce matin, quelqu’un a fait fuiter en ligne le fonctionnement de ces codes ! C’est encore un peu difficile, mais je sais que tu peux réussir à les déchiffrer.",
     "note": "reel final-cipher-prologue, beat 4/7 · the line itself · speaker Detective Reyes",
     "rev": "f787c3f9e6f1"
   },
   {
     "id": "F1-leak",
     "field": "subject",
-    "source": "THE CELL",
-    "text": "LA CELLULE",
+    "source": "The cell",
+    "text": "La cellule",
     "note": "reel final-cipher-prologue, beat 4/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "c2176dcc201d"
+    "rev": "079d5ddc8d8d"
   },
   {
     "id": "F1-k",
@@ -146,10 +146,10 @@
   {
     "id": "F1-k",
     "field": "subject",
-    "source": "THE CELL",
-    "text": "LA CELLULE",
+    "source": "The cell",
+    "text": "La cellule",
     "note": "reel final-cipher-prologue, beat 5/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "c2176dcc201d"
+    "rev": "079d5ddc8d8d"
   },
   {
     "id": "F1-map",
@@ -163,17 +163,17 @@
     "id": "F1-map",
     "field": "text",
     "source": "Also, another guard found this map in their cell today.",
-    "text": "De plus, un autre surveillant a trouvé cette carte dans leur cellule aujourd’hui.",
+    "text": "Et un autre surveillant a trouvé cette carte dans leur cellule aujourd’hui.",
     "note": "reel final-cipher-prologue, beat 6/7 · the line itself · speaker Detective Reyes",
     "rev": "0311c65bb716"
   },
   {
     "id": "F1-map",
     "field": "subject",
-    "source": "THE CELL",
-    "text": "LA CELLULE",
+    "source": "The cell",
+    "text": "La cellule",
     "note": "reel final-cipher-prologue, beat 6/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "c2176dcc201d"
+    "rev": "079d5ddc8d8d"
   },
   {
     "id": "F1-order",
@@ -194,9 +194,9 @@
   {
     "id": "F1-order",
     "field": "subject",
-    "source": "THE CELL",
-    "text": "LA CELLULE",
+    "source": "The cell",
+    "text": "La cellule",
     "note": "reel final-cipher-prologue, beat 7/7 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "c2176dcc201d"
+    "rev": "079d5ddc8d8d"
   }
 ]

@@ -26,10 +26,10 @@
   {
     "id": "",
     "field": "rulesMarkdown",
-    "source": "2 databases and 1 map.\n\n`banks` is every bank in Paris, 100 rows, one per bank. `bank_id` is the id printed beside each bank on the map. `kind` is `Vault` for a bank with a vault. It is `ATM only` for a bank with cash machines only. `vault_cash` is the cash in the vault. For a robbed bank, it is the cash on the day of the robbery. It is empty for an `ATM only` bank. `status` is `Robbed` for the 6 banks the crew robbed, and `Open` for the 94 others.\n\n`score_requests` is the log of Okonjo Insurance's partner website, from 1 May to 29 November. It has 1 row each time somebody opened a bank's security sheet. Each row gives the day, the hour, the `login`, its `company` and the `bank_id`.",
-    "text": "2 database e 1 mappa.\n\n`banks` elenca ogni banca di Parigi, 100 righe, una per banca. `bank_id` è l’identificativo stampato accanto a ogni banca sulla mappa. `kind` vale `Vault` per una banca con caveau. Vale `ATM only` per una banca con soli sportelli automatici. `vault_cash` è il contante nel caveau. Per una banca rapinata, è il contante il giorno della rapina. È vuoto per una banca `ATM only`. `status` vale `Robbed` per le 6 banche rapinate dalla banda, e `Open` per le altre 94.\n\n`score_requests` è il registro del sito partner di Okonjo Insurance, dal 1º maggio al 29 novembre. Ha 1 riga ogni volta che qualcuno ha aperto la scheda di sicurezza di una banca. Ogni riga indica il giorno, l’ora, il `login`, la sua `company` e il `bank_id`.",
+    "source": "2 tables and 1 map.\n\n`banks` is every bank in Paris, 100 rows, one per bank. `bank_id` is the id printed beside each bank on the map. `kind` is `Vault` for a bank with a vault. It is `ATM only` for a bank with cash machines only. `vault_cash` is the cash in the vault. For a robbed bank, it is the cash on the day of the robbery. It is empty for an `ATM only` bank. `status` is `Robbed` for the 6 banks the crew robbed, and `Open` for the 94 others.\n\n`score_requests` is the log of Okonjo Insurance's partner website, from 1 May to 29 November. It has 1 row each time somebody opened a bank's security sheet. Each row gives the day, the hour, the `login`, its `company` and the `bank_id`.",
+    "text": "2 tabelle e 1 mappa.\n\n`banks` elenca ogni banca di Parigi, 100 righe, una per banca. `bank_id` è l’identificativo stampato accanto a ogni banca sulla mappa. `kind` vale `Vault` per una banca con caveau. Vale `ATM only` per una banca con soli sportelli automatici. `vault_cash` è il contante nel caveau. Per una banca rapinata, è il contante il giorno della rapina. È vuoto per una banca `ATM only`. `status` vale `Robbed` per le 6 banche rapinate dalla banda, e `Open` per le altre 94.\n\n`score_requests` è il registro del sito partner di Okonjo Insurance, dal 1º maggio al 29 novembre. Ha 1 riga ogni volta che qualcuno ha aperto la scheda di sicurezza di una banca. Ogni riga indica il giorno, l’ora, il `login`, la sua `company` e il `bank_id`.",
     "note": "dossier \"The Next Bank\" · the dossier's own rulesMarkdown",
-    "rev": "90069ab6a9e4"
+    "rev": "15b221e87ea6"
   },
   {
     "id": "",
@@ -83,7 +83,7 @@
     "id": "newsletter",
     "field": "editorialArticle",
     "source": "3 men robbed Municipale Ternes on Friday morning. They were inside for 4 minutes and left in a white van. The police say it is the same crew as the 5 robberies before it.\n\nThe crew has taken 713,150 euros since June. Our sources say they rob the banks with the most cash.",
-    "text": "3 uomini hanno rapinato la Municipale Ternes venerdì mattina. Sono rimasti all’interno per 4 minuti e sono fuggiti su un furgone bianco. Secondo la polizia, è la stessa banda delle 5 rapine precedenti.\n\nLa banda ha portato via 713.150 euro da giugno. Secondo le nostre fonti, rapinano le banche con più contante.",
+    "text": "3 uomini hanno rapinato la Municipale Ternes venerdì mattina. Sono rimasti all’interno per 4 minuti e sono fuggiti su un furgone bianco. Secondo la polizia, è la stessa banda delle 5 rapine precedenti.\n\nLa banda ha portato via 713.150 euro da giugno. Secondo le nostre fonti, rapina le banche con più contante.",
     "note": "dossier \"The Next Bank\" · the gazette's editorialArticle",
     "rev": "76e0a1b30c16"
   },
@@ -115,7 +115,7 @@
     "id": "documents[score-sheet]",
     "field": "contentMarkdown",
     "source": "**From the Paris police, every bank in Paris will get a score** from 0 to 100 points at most.\n\n**Guards:** 10 points for each guard on site in opening hours, up to 30 points.\n\n**Police:** 30 points if the police arrived in under 5 minutes at the last alarm test. 1 point less for each minute over 5.\n\n**Cameras:** 2 points for each camera that works, up to 20.\n\n**Time lock:** 20 points if the vault opens only at set hours. A bank with cash machines only has no vault, so no time lock.\n\n**Score Level:** 0 to 34 is `LOW`. 35 to 69 is `MEDIUM`. 70 to 100 is `SAFE`.\n\nThe scores are calculated every year. The sheet goes to the bank and to its insurer, and every insurer can consult it at any time.",
-    "text": "**Dalla polizia di Parigi, ogni banca di Parigi otterrà un punteggio** da 0 a 100 punti al massimo.\n\n**Guardie:** 10 punti per ogni guardia sul posto negli orari di apertura, fino a 30 punti.\n\n**Polizia:** 30 punti se la polizia è arrivata in meno di 5 minuti durante l’ultima prova di allarme. 1 punto in meno per ogni minuto oltre i 5.\n\n**Telecamere:** 2 punti per ogni telecamera funzionante, fino a 20.\n\n**Serratura a tempo:** 20 punti se il caveau si apre solo a orari prestabiliti. Una banca con soli sportelli automatici non ha un caveau, quindi nessuna serratura a tempo.\n\n**Livello del punteggio:** da 0 a 34 è `LOW`. Da 35 a 69 è `MEDIUM`. Da 70 a 100 è `SAFE`.\n\nI punteggi vengono calcolati ogni anno. La scheda va alla banca e al suo assicuratore, e ogni assicuratore può consultarla in qualsiasi momento.",
+    "text": "**La polizia di Parigi assegnerà a ogni banca di Parigi un punteggio** da 0 a 100 punti al massimo.\n\n**Guardie:** 10 punti per ogni guardia sul posto negli orari di apertura, fino a 30 punti.\n\n**Polizia:** 30 punti se la polizia è arrivata in meno di 5 minuti durante l’ultima prova di allarme. 1 punto in meno per ogni minuto oltre i 5.\n\n**Telecamere:** 2 punti per ogni telecamera funzionante, fino a 20.\n\n**Serratura a tempo:** 20 punti se il caveau si apre solo a orari prestabiliti. Una banca con soli sportelli automatici non ha un caveau, quindi nessuna serratura a tempo.\n\n**Livello del punteggio:** da 0 a 34 è `LOW`. Da 35 a 69 è `MEDIUM`. Da 70 a 100 è `SAFE`.\n\nI punteggi vengono calcolati ogni anno. La scheda va alla banca e al suo assicuratore, e ogni assicuratore può consultarla in qualsiasi momento.",
     "note": "dossier \"The Next Bank\" · document `score-sheet` — contentMarkdown",
     "rev": "158cac1a72d4"
   },
@@ -147,7 +147,7 @@
     "id": "documents[one-insurer]",
     "field": "contentMarkdown",
     "source": "From the arrest file, Friday 4 December.\n\n**09:12, Civique Mozart.** A white van stops outside and indeed, 3 masked men walk into the bank. Officers are already inside: the crew is arrested.\n\n**The website.** Before each robbery, the sheets were opened at night. Here, the last night was 9 days before. Each time, a different login opened them. We can see that it was from Okonjo Insurance, or from Vigie Assurances, which shares some policies. We suspect some stolen identification, and they will fix their security problems ASAP.\n\n**Interview.** But when we asked about Okonjo Insurance, all 3 men stopped talking. We are pretty sure that Okonjo Insurance has something to do with those robberies.\n\n| bank | status | insurer |\n| --- | --- | --- |\n| `Rivage Passy` | `Robbed` | `Okonjo Insurance` |\n| `Municipale Vaugirard` | `Robbed` | `Okonjo Insurance` |\n| `Vernier Batignolles` | `Robbed` | `Okonjo Insurance` |\n| `Orme Lecourbe` | `Robbed` | `Okonjo Insurance` |\n| `Civique Auteuil` | `Robbed` | `Okonjo Insurance` |\n| `Municipale Ternes` | `Robbed` | `Okonjo Insurance` |\n| `Civique Mozart` | `Open` | `Okonjo Insurance` |",
-    "text": "Dal verbale di arresto, venerdì 4 dicembre.\n\n**09:12, Civique Mozart.** Un furgone bianco si ferma davanti e, in effetti, 3 uomini mascherati entrano nella banca. Gli agenti sono già all’interno: la banda viene arrestata.\n\n**Il sito web.** Prima di ogni rapina, le schede venivano aperte di notte. Qui, l’ultima notte risaliva a 9 giorni prima. Ogni volta le ha aperte un login diverso. Si vede che proveniva da Okonjo Insurance, o da Vigie Assurances, che condivide alcune polizze. Sospettiamo credenziali rubate, e risolveranno le loro falle di sicurezza al più presto.\n\n**Interrogatorio.** Ma quando abbiamo fatto domande su Okonjo Insurance, tutti e 3 gli uomini hanno smesso di parlare. Siamo abbastanza sicuri che Okonjo Insurance c’entri qualcosa con queste rapine.\n\n| bank | status | insurer |\n| --- | --- | --- |\n| `Rivage Passy` | `Robbed` | `Okonjo Insurance` |\n| `Municipale Vaugirard` | `Robbed` | `Okonjo Insurance` |\n| `Vernier Batignolles` | `Robbed` | `Okonjo Insurance` |\n| `Orme Lecourbe` | `Robbed` | `Okonjo Insurance` |\n| `Civique Auteuil` | `Robbed` | `Okonjo Insurance` |\n| `Municipale Ternes` | `Robbed` | `Okonjo Insurance` |\n| `Civique Mozart` | `Open` | `Okonjo Insurance` |",
+    "text": "Dal verbale di arresto, venerdì 4 dicembre.\n\n**09:12, Civique Mozart.** Un furgone bianco si ferma davanti e, come previsto, 3 uomini mascherati entrano nella banca. Gli agenti sono già all’interno: la banda viene arrestata.\n\n**Il sito web.** Prima di ogni rapina, le schede venivano aperte di notte. Qui, l’ultima notte risaliva a 9 giorni prima. Ogni volta le ha aperte un login diverso. Si vede che proveniva da Okonjo Insurance, o da Vigie Assurances, che condivide alcune polizze. Sospettiamo credenziali rubate, e correggeranno le loro falle di sicurezza al più presto.\n\n**Interrogatorio.** Ma quando abbiamo fatto domande su Okonjo Insurance, tutti e 3 gli uomini hanno smesso di parlare. Siamo abbastanza sicuri che Okonjo Insurance c’entri qualcosa con queste rapine.\n\n| bank | status | insurer |\n| --- | --- | --- |\n| `Rivage Passy` | `Robbed` | `Okonjo Insurance` |\n| `Municipale Vaugirard` | `Robbed` | `Okonjo Insurance` |\n| `Vernier Batignolles` | `Robbed` | `Okonjo Insurance` |\n| `Orme Lecourbe` | `Robbed` | `Okonjo Insurance` |\n| `Civique Auteuil` | `Robbed` | `Okonjo Insurance` |\n| `Municipale Ternes` | `Robbed` | `Okonjo Insurance` |\n| `Civique Mozart` | `Open` | `Okonjo Insurance` |",
     "note": "dossier \"The Next Bank\" · document `one-insurer` — contentMarkdown",
     "rev": "c08c40267708"
   },
@@ -163,7 +163,7 @@
     "id": "documents[how-to-answer]",
     "field": "contentMarkdown",
     "source": "Once you have the bank, return 1 row: its `bank`, `bank_id`, `insurer`, `security_level` and `vault_cash`.\n\n`security_level` is not a column of `banks`. You can make it from `security_score`, with the levels on the police sheet document. Use `CASE` to proceed: the SQL card shows how to do it.",
-    "text": "Una volta che hai la banca, restituisci 1 riga: il suo `bank`, `bank_id`, `insurer`, `security_level` e `vault_cash`.\n\n`security_level` non è una colonna di `banks`. Puoi ricavarla da `security_score`, con i livelli sul documento della scheda della polizia. Usa `CASE` per procedere: la scheda SQL mostra come fare.",
+    "text": "Quando hai la banca, restituisci 1 riga: il suo `bank`, `bank_id`, `insurer`, `security_level` e `vault_cash`.\n\n`security_level` non è una colonna di `banks`. Puoi ricavarla da `security_score`, con i livelli indicati nella scheda della polizia. Usa `CASE`: la Guida SQL mostra come fare.",
     "note": "dossier \"The Next Bank\" · document `how-to-answer` — contentMarkdown",
     "rev": "c14b5fe906b3"
   },
@@ -179,7 +179,7 @@
     "id": "csvFiles[score_requests]",
     "field": "description",
     "source": "Okonjo Insurance's partner website, 1 May to 29 November. One row each time a bank's security sheet was opened: when, by which `login`, for which `company`, and which `bank_id`.",
-    "text": "Sito partner di Okonjo Insurance, dal 1 maggio al 29 novembre. Una riga ogni volta che è stata aperta la scheda di sicurezza di una banca: quando, da quale `login`, per quale `company` e quale `bank_id`.",
+    "text": "Sito partner di Okonjo Insurance, dal 1º maggio al 29 novembre. Una riga ogni volta che è stata aperta la scheda di sicurezza di una banca: quando, da quale `login`, per quale `company` e quale `bank_id`.",
     "note": "dossier \"The Next Bank\" · the `score_requests` table — description",
     "rev": "389affc29b4a"
   },
@@ -203,7 +203,7 @@
     "id": "steps[the-next-bank]",
     "field": "expectedResult",
     "source": "Find the bank they will rob next and return it.",
-    "text": "Trova la banca che rapineranno dopo e restituiscila.",
+    "text": "Trova la prossima banca che rapineranno e restituiscila.",
     "note": "dossier \"The Next Bank\" · checkpoint 1/1 \"The Next Bank\" — expectedResult",
     "rev": "8b77be3d5622"
   },
@@ -219,7 +219,7 @@
     "id": "steps[the-next-bank]",
     "field": "lead",
     "source": "Count the sheets opened in `score_requests` each day, and visualise it as a line: something is weird.",
-    "text": "Conta le schede aperte in `score_requests` ogni giorno, e visualizzalo come una linea: qualcosa è strano.",
+    "text": "Conta le schede aperte ogni giorno in `score_requests`, e visualizzale con un grafico a linee: c’è qualcosa di strano.",
     "note": "dossier \"The Next Bank\" · checkpoint 1/1 \"The Next Bank\" — lead",
     "rev": "96ab261467dd"
   },
@@ -227,7 +227,7 @@
     "id": "closing[the-van]",
     "field": "say",
     "source": "Friday 4 December: indeed, the white van stopped outside Civique Mozart. All 3 masked men walked in, but this time, our officers were already there.",
-    "text": "Venerdì 4 dicembre: davvero, il furgone bianco si è fermato fuori da Civique Mozart. Tutti e 3 gli uomini mascherati sono entrati, ma questa volta, i nostri agenti erano già lì.",
+    "text": "Venerdì 4 dicembre: come previsto, il furgone bianco si è fermato davanti alla Civique Mozart. Tutti e 3 gli uomini mascherati sono entrati, ma questa volta i nostri agenti erano già lì.",
     "note": "dossier \"The Next Bank\" · Reyes's closing, shot 1/3, said after the last stamp — say",
     "rev": "ebc1c124df0f"
   },
@@ -235,7 +235,7 @@
     "id": "closing[the-insurer]",
     "field": "say",
     "source": "All 7 banks have the same insurer: Okonjo Insurance. Before each robbery, a login from Okonjo Insurance or from Vigie Assurances checked these banks multiple times. That is very suspicious.",
-    "text": "Tutte e 7 le banche hanno lo stesso assicuratore: Okonjo Insurance. Prima di ogni rapina, un accesso da Okonjo Insurance o da Vigie Assurances ha controllato queste banche più volte. È molto sospetto.",
+    "text": "Tutte e 7 le banche hanno lo stesso assicuratore: Okonjo Insurance. Prima di ogni rapina, un account di Okonjo Insurance o di Vigie Assurances ha controllato queste banche più volte. È molto sospetto.",
     "note": "dossier \"The Next Bank\" · Reyes's closing, shot 2/3, said after the last stamp — say",
     "rev": "bab51da45605"
   },
@@ -250,25 +250,25 @@
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "The 6 `Robbed` banks → `GROUP BY` → all `Vault`, all `Okonjo Insurance`, all `LOW`, all 110,000 or more.",
-    "text": "Le 6 banche `Robbed` → `GROUP BY` → tutte `Vault`, tutte `Okonjo Insurance`, tutte `LOW`, tutte a 110.000 o più.",
+    "source": "A `GROUP BY` on the 6 `Robbed` banks shows what they share. All are `Vault`, `LOW` and insured by `Okonjo Insurance`. All hold 110,000 or more.",
+    "text": "Un `GROUP BY` sulle 6 banche `Robbed` mostra che cosa hanno in comune. Sono tutte `Vault`, `LOW` e assicurate da `Okonjo Insurance`. Hanno tutte 110.000 o più.",
     "note": "dossier \"The Next Bank\" · the cleared sheet's chain, step 1/3 — text",
-    "rev": "c6cc7d4b2c30"
+    "rev": "afc3b47229f1"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "`score_requests` → sheets per day, as a line → 7 bursts at night. Each one ends 9 days before a robbery. The 7th: 23 to 25 November.",
-    "text": "`score_requests` → schede al giorno, come linea → 7 ondate notturne. Ognuna finisce 9 giorni prima di una rapina. La 7ª: dal 23 al 25 novembre.",
+    "source": "In `score_requests`, the sheets opened per day show 7 bursts at night. Each one ends 9 days before a robbery. The 7th goes from 23 to 25 November.",
+    "text": "In `score_requests`, le schede aperte ogni giorno mostrano 7 ondate notturne. Ognuna finisce 9 giorni prima di una rapina. La 7ª va dal 23 al 25 novembre.",
     "note": "dossier \"The Next Bank\" · the cleared sheet's chain, step 2/3 — text",
-    "rev": "3e2cf387b5ff"
+    "rev": "bc374107a204"
   },
   {
     "id": "explanation[step-3]",
     "field": "text",
-    "source": "The 4 banks opened in that last burst → the only one like the 6 with a low security score → `Civique Mozart`.",
-    "text": "Le 4 banche aperte in quell’ultima ondata → la sola simile alle 6 con un punteggio di sicurezza basso → `Civique Mozart`.",
+    "source": "The last burst covers the sheets of 4 banks. Only `Civique Mozart` has a low security score, like the 6 robbed banks.",
+    "text": "L’ultima ondata riguarda le schede di 4 banche. Solo `Civique Mozart` ha un punteggio di sicurezza basso, come le 6 banche rapinate.",
     "note": "dossier \"The Next Bank\" · the cleared sheet's chain, step 3/3 — text",
-    "rev": "c30b29eacb72"
+    "rev": "ffb3564a29ff"
   }
 ]

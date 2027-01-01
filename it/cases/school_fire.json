@@ -43,7 +43,7 @@
     "id": "newsletter",
     "field": "author",
     "source": "Chief Forensics Reporter",
-    "text": "Capocronista della scientifica",
+    "text": "Capo della cronaca nera",
     "note": "dossier \"Intro\" · the gazette's author",
     "rev": "a499e29ad81a"
   },
@@ -75,7 +75,7 @@
     "id": "newsletter",
     "field": "leadQuote",
     "source": "\"One call reached us 14 minutes before anyone on the street saw a flame.\"",
-    "text": "«Una chiamata ci è arrivata 14 minuti prima che chiunque in strada vedesse una fiamma.»",
+    "text": "«Una chiamata ci è arrivata 14 minuti prima che qualcuno in strada vedesse una fiamma.»",
     "note": "dossier \"Intro\" · the gazette's leadQuote",
     "rev": "2a67c4aa556e"
   },
@@ -115,7 +115,7 @@
     "id": "steps[open-the-archive]",
     "field": "expectedShapeNote",
     "source": "Every row of the year, with all 8 columns.",
-    "text": "Tutte le righe dell’anno, con tutte le 8 colonne.",
+    "text": "Tutte le righe dell’anno, con tutte e 8 le colonne.",
     "note": "dossier \"Intro\" · checkpoint 1/3 \"Open the *Archive*\" — expectedShapeNote",
     "rev": "96eec5578a93"
   },
@@ -187,7 +187,7 @@
     "id": "steps[too-early]",
     "field": "expectedShapeNote",
     "source": "One row: the early call.",
-    "text": "Una sola riga: la chiamata in anticipo.",
+    "text": "Una sola riga: la chiamata fatta troppo presto.",
     "note": "dossier \"Intro\" · checkpoint 3/3 \"Too *Early*\" — expectedShapeNote",
     "rev": "f47b0870a81b"
   },
@@ -202,9 +202,9 @@
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "Flames at 21:12 → `dispatch_log` → the row at 20:58, `LINE 4417`.",
-    "text": "Fiamme alle 21:12 → `dispatch_log` → la riga delle 20:58, `LINE 4417`.",
+    "source": "The witness reported the flames at 21:12. In `dispatch_log`, 1 call about this fire came earlier: at 20:58, from `LINE 4417`.",
+    "text": "Il testimone ha segnalato le fiamme alle 21:12. In `dispatch_log`, 1 chiamata per questo incendio è arrivata prima: alle 20:58, da `LINE 4417`.",
     "note": "dossier \"Intro\" · the cleared sheet's chain, step 1/1 — text",
-    "rev": "39537ad7fdfc"
+    "rev": "17a222c08a6c"
   }
 ]

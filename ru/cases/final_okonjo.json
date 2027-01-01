@@ -3,7 +3,7 @@
     "id": "",
     "field": "title",
     "source": "Who Is K?",
-    "text": "Кто такой К?",
+    "text": "Кто такой K?",
     "note": "dossier \"Who Is K?\" · the dossier's own title",
     "rev": "4198822814de"
   },
@@ -19,7 +19,7 @@
     "id": "",
     "field": "pitchMarkdown",
     "source": "Wednesday 16 December. Paris.\n\nThe van reached the Tribunal yesterday. K's false alarms went off, and the police were already inside the banks. The evening before each robbery, K had the crew's kit ready at a shop. Find who carried the kit. Then find who K is and why he is doing that.",
-    "text": "Среда, 16 декабря. Париж.\n\nФургон доехал до Трибунала вчера. Ложные тревоги K сработали, и полиция уже была в банках. Накануне каждого ограбления, вечером, K готовил снаряжение банды в магазине. Найди, кто забирал снаряжение. Потом найди, кто такой K и зачем он это делает.",
+    "text": "Среда, 16 декабря. Париж.\n\nФургон доехал до здания суда вчера. Ложные тревоги K сработали, и полиция уже была в банках. Накануне каждого ограбления, вечером, K готовил снаряжение банды в магазине. Найди, кто забирал снаряжение. Потом найди, кто такой K и зачем он это делает.",
     "note": "dossier \"Who Is K?\" · the dossier's own pitchMarkdown",
     "rev": "e8fa8fce6f5d"
   },
@@ -27,7 +27,7 @@
     "id": "",
     "field": "rulesMarkdown",
     "source": "8 tables, 1 map and 1 telephone.\n\n`crew_messages` holds the crew's messages with K, already in plain text. `brikoko_sales` and `brikoko_cards` are the shop's sales and its loyalty cards.\n\n`metro_validations` holds the Navigo exits at 14 stations: the shop's, each claim's, and 4 more. `navigo_cards` says whose Navigo it is.\n\n`dele_phone_v4`, `leaked_key` and `fair_badges` are for later in the file. `fair_badges` is the badge log of the June fair.",
-    "text": "8 таблиц, 1 карта и 1 телефон.\n\n`crew_messages` хранит переписку банды с K, уже расшифрованную. `brikoko_sales` и `brikoko_cards` — продажи магазина и его карты лояльности.\n\n`metro_validations` хранит выходы по картам Navigo на 14 станциях: у магазина, у каждого страхового случая и ещё на 4. `navigo_cards` говорит, чья это карта Navigo.\n\n`dele_phone_v4`, `leaked_key` и `fair_badges` понадобятся позже. `fair_badges` — журнал бейджей июньской выставки.",
+    "text": "8 таблиц, 1 карта и 1 телефон.\n\n`crew_messages` хранит переписку банды с K, уже расшифрованную. `brikoko_sales` и `brikoko_cards` — продажи магазина и его карты постоянных клиентов.\n\n`metro_validations` хранит выходы по картам Navigo на 14 станциях: у магазина, у каждого страхового случая и ещё на 4. `navigo_cards` говорит, чья это карта Navigo.\n\n`dele_phone_v4`, `leaked_key` и `fair_badges` понадобятся позже. `fair_badges` — журнал бейджей июньской выставки.",
     "note": "dossier \"Who Is K?\" · the dossier's own rulesMarkdown",
     "rev": "5230cb04779b"
   },
@@ -83,7 +83,7 @@
     "id": "newsletter",
     "field": "editorialArticle",
     "source": "On Tuesday from 06:35, 3 banks raised an alarm. Police officers were already inside each of them. It was an impressive operation. The van reached the Tribunal at 06:50. Fortunately, nothing was damaged.\n\nThe man who planned it signs his messages with one letter: K.",
-    "text": "Во вторник с 06:35 3 банка подняли тревогу. Полицейские уже были внутри каждого из них. Это была впечатляющая операция. Фургон доехал до Трибунала в 06:50. К счастью, ничего не пострадало.\n\nЧеловек, который это подготовил, подписывает сообщения одной буквой: K.",
+    "text": "Во вторник с 06:35 в 3 банках сработала сигнализация. Полицейские уже были внутри каждого из них. Это была впечатляющая операция. Фургон доехал до здания суда в 06:50. К счастью, ничего не пострадало.\n\nЧеловек, который это подготовил, подписывает сообщения одной буквой: K.",
     "note": "dossier \"Who Is K?\" · the gazette's editorialArticle",
     "rev": "9b5a4936ca30"
   },
@@ -91,7 +91,7 @@
     "id": "newsletter",
     "field": "leadQuote",
     "source": "\"We already knew K's plans, but we need to arrest him as fast as possible; he's a dangerous man.\"",
-    "text": "«Мы уже знали о планах K, но нужно задержать его как можно быстрее: это опасный человек.»",
+    "text": "«Мы уже знали о планах K, но нужно задержать его как можно быстрее: это опасный человек».",
     "note": "dossier \"Who Is K?\" · the gazette's leadQuote",
     "rev": "8423c95f4554"
   },
@@ -115,7 +115,7 @@
     "id": "documents[metro-1216-city]",
     "field": "contentMarkdown",
     "source": "In January, the City of Paris picks the insurer for all its buildings. Vigie Assurances is currently the favourite; indeed, Okonjo Insurance, hit by a year of claims, could go bankrupt!",
-    "text": "В январе городские власти Парижа выбирают страховщика для всех своих зданий. Vigie Assurances сейчас фаворит; действительно, Okonjo Insurance, пострадавшая от целого года страховых случаев, может обанкротиться!",
+    "text": "В январе мэрия Парижа выбирает страховщика для всех своих зданий. Vigie Assurances сейчас фаворит. А вот Okonjo Insurance, пострадавшая от целого года страховых случаев, может обанкротиться!",
     "note": "dossier \"Who Is K?\" · document `metro-1216-city` — contentMarkdown",
     "rev": "bcdecf638981"
   },
@@ -123,7 +123,7 @@
     "id": "documents[metro-1216-samuel]",
     "field": "title",
     "source": "Samuel Okonjo: \"Somebody Wants Our Company to Fail\"",
-    "text": "Самюэль Оконджо: «Нашу компанию хотят разорить»",
+    "text": "Samuel Okonjo: «Нашу компанию хотят разорить»",
     "note": "dossier \"Who Is K?\" · document `metro-1216-samuel` — title",
     "rev": "683dfeba22e2"
   },
@@ -131,7 +131,7 @@
     "id": "documents[metro-1216-samuel]",
     "field": "contentMarkdown",
     "source": "Samuel Okonjo, head of Okonjo Insurance, spoke about it for the first time yesterday. \"7 banks, 2 fires, and a lot more this year. Somebody wants our company to fail.\"",
-    "text": "Samuel Okonjo, глава Okonjo Insurance, вчера впервые заговорил об этом. «7 банков, 2 пожара и много чего ещё в этом году. Кто-то хочет, чтобы наша компания рухнула.»",
+    "text": "Samuel Okonjo, глава Okonjo Insurance, вчера впервые заговорил об этом. «7 банков, 2 пожара и много чего ещё в этом году. Кто-то хочет, чтобы наша компания рухнула».",
     "note": "dossier \"Who Is K?\" · document `metro-1216-samuel` — contentMarkdown",
     "rev": "7ba01acf6006"
   },
@@ -147,7 +147,7 @@
     "id": "documents[metro-1216-fair]",
     "field": "contentMarkdown",
     "source": "On 22 and 23 December, the City's buyers meet the insurance companies at Porte de Versailles. Vigie Assurances comes with its 2 directors, Helene Marsac and Bertrand Lacombe.",
-    "text": "22 и 23 декабря закупщики мэрии встречаются со страховыми компаниями у Porte de Versailles. Vigie Assurances приезжает с 2 директорами, Helene Marsac и Bertrand Lacombe.",
+    "text": "22 и 23 декабря закупщики мэрии встречаются со страховыми компаниями на Porte de Versailles. От Vigie Assurances приедут 2 директора: Helene Marsac и Bertrand Lacombe.",
     "note": "dossier \"Who Is K?\" · document `metro-1216-fair` — contentMarkdown",
     "rev": "305bf0e607bc"
   },
@@ -163,7 +163,7 @@
     "id": "documents[metro-1216-mutefone]",
     "field": "contentMarkdown",
     "source": "Your own number, inside every code. Powered by AI.",
-    "text": "Твой собственный номер внутри каждого кода. На базе ИИ.",
+    "text": "Ваш собственный номер внутри каждого кода. На базе ИИ.",
     "note": "dossier \"Who Is K?\" · document `metro-1216-mutefone` — contentMarkdown",
     "rev": "efbe3548160c"
   },
@@ -171,7 +171,7 @@
     "id": "documents[paris-map]",
     "field": "title",
     "source": "THE CREW'S MAP",
-    "text": "Карта банды",
+    "text": "КАРТА БАНДЫ",
     "note": "dossier \"Who Is K?\" · document `paris-map` — title",
     "rev": "3543463c381b"
   },
@@ -187,7 +187,7 @@
     "id": "documents[okonjo-claims]",
     "field": "title",
     "source": "OKONJO INSURANCE: THE CLAIMS",
-    "text": "СТРАХОВАЯ КОМПАНИЯ ОКОНДЖО: СТРАХОВЫЕ СЛУЧАИ",
+    "text": "OKONJO INSURANCE: СТРАХОВЫЕ СЛУЧАИ",
     "note": "dossier \"Who Is K?\" · document `okonjo-claims` — title",
     "rev": "20759bff5c3b"
   },
@@ -195,7 +195,7 @@
     "id": "documents[okonjo-claims]",
     "field": "contentMarkdown",
     "source": "**Every closed file where Okonjo Insurance is the insurer.** Beside each, the nearest metro station.\n\n| day | what | metro |\n| --- | --- | --- |\n| 14 October 2025 | College Jean Moulin, the fire | `Crimee` |\n| 5 June | Rivage Passy, robbed | `Passy` |\n| 10 July | Municipale Vaugirard, robbed | `Vaugirard` |\n| 7 August | Vernier Batignolles, robbed | `Rome` |\n| 11 September | Orme Lecourbe, robbed | `Sevres-Lecourbe` |\n| 9 October | Civique Auteuil, robbed | `Michel-Ange-Auteuil` |\n| 21 October | The Auteuil greenhouses, the fire | `Michel-Ange-Molitor` |\n| 6 November | Municipale Ternes, robbed | `Ternes` |\n| 28 November | The Grands Sapins forest, Fontainebleau, the fire | none |\n| 4 December | Civique Mozart, the attempt | `Jasmin` |",
-    "text": "**Все закрытые дела, где страховщик — Okonjo Insurance.** Рядом с каждым — ближайшая станция метро.\n\n| день | что | метро |\n| --- | --- | --- |\n| 14 октября 2025 | College Jean Moulin, пожар | `Crimee` |\n| 5 июня | Rivage Passy, ограбление | `Passy` |\n| 10 июля | Municipale Vaugirard, ограбление | `Vaugirard` |\n| 7 августа | Vernier Batignolles, ограбление | `Rome` |\n| 11 сентября | Orme Lecourbe, ограбление | `Sevres-Lecourbe` |\n| 9 октября | Civique Auteuil, ограбление | `Michel-Ange-Auteuil` |\n| 21 октября | Оранжереи Auteuil, пожар | `Michel-Ange-Molitor` |\n| 6 ноября | Municipale Ternes, ограбление | `Ternes` |\n| 28 ноября | Лес Grands Sapins, Fontainebleau, пожар | нет |\n| 4 декабря | Civique Mozart, попытка | `Jasmin` |",
+    "text": "**Все закрытые дела, где страховщик — Okonjo Insurance.** Рядом с каждым — ближайшая станция метро.\n\n| день | что | метро |\n| --- | --- | --- |\n| 14 октября 2025 | College Jean Moulin, пожар | `Crimee` |\n| 5 июня | Rivage Passy, ограбление | `Passy` |\n| 10 июля | Municipale Vaugirard, ограбление | `Vaugirard` |\n| 7 августа | Vernier Batignolles, ограбление | `Rome` |\n| 11 сентября | Orme Lecourbe, ограбление | `Sevres-Lecourbe` |\n| 9 октября | Civique Auteuil, ограбление | `Michel-Ange-Auteuil` |\n| 21 октября | Теплицы в Auteuil, пожар | `Michel-Ange-Molitor` |\n| 6 ноября | Municipale Ternes, ограбление | `Ternes` |\n| 28 ноября | Лес Grands Sapins, Фонтенбло, пожар | нет |\n| 4 декабря | Civique Mozart, попытка | `Jasmin` |",
     "note": "dossier \"Who Is K?\" · document `okonjo-claims` — contentMarkdown",
     "rev": "626b731e2475"
   },
@@ -211,7 +211,7 @@
     "id": "documents[fair-cutting]",
     "field": "contentMarkdown",
     "source": "**Paris Insurance Fair: 3 Days, 40 Insurers.** The fair closes today at Porte de Versailles. It opened on 29 June.\n\n*Dele Okonjo, for the City of Paris, with his brother Samuel Okonjo, head of Okonjo Insurance.*",
-    "text": "**Страховая выставка Парижа: 3 дня, 40 страховщиков.** Выставка сегодня закрывается у Porte de Versailles. Она открылась 29 июня.\n\n*Деле Оконджо от мэрии Парижа с братом Самюэлем Оконджо, главой Okonjo Insurance.*",
+    "text": "**Парижская страховая выставка: 3 дня, 40 страховщиков.** Выставка сегодня закрывается на Porte de Versailles. Она открылась 29 июня.\n\n*Dele Okonjo от мэрии Парижа с братом Samuel Okonjo, главой Okonjo Insurance.*",
     "note": "dossier \"Who Is K?\" · document `fair-cutting` — contentMarkdown",
     "rev": "c647c2a95192"
   },
@@ -219,7 +219,7 @@
     "id": "documents[the-search]",
     "field": "title",
     "source": "SEARCH OF DELE OKONJO'S FLAT",
-    "text": "ОБЫСК В КВАРТИРЕ ДЕЛЕ ОКОНДЖО",
+    "text": "ОБЫСК В КВАРТИРЕ DELE OKONJO",
     "note": "dossier \"Who Is K?\" · document `the-search` — title",
     "rev": "f7bfaed17a81"
   },
@@ -227,7 +227,7 @@
     "id": "documents[the-search]",
     "field": "contentMarkdown",
     "source": "**12 Rue de Reuilly, 4th floor. Wednesday 16 December 2026, 18:40.**\n\nDele Okonjo was arrested at home, once his name was known. In his flat:\n\n| what | how many |\n| --- | --- |\n| `Crowbar`, Brikoko label | 3 |\n| `Rope`, Brikoko label | 4 |\n| `Tape`, Brikoko label | 5 |\n| `Gloves`, Brikoko label | 4 pairs |\n| cash, in 50-euro notes, in a sports bag | 60,000 euros |\n| a Mutefone V4 | 1 |\n| a badge for the Paris Public Insurance Day: `Dele Okonjo`, `City of Paris` | 1 |\n| a badge for the same day: `Kevin Germon`, `Vigie Assurances` | 1 |\n| a badge kept from the June fair: `F-101`, `Dele Okonjo`, `City of Paris` | 1 |\n| a badge kept from the June fair: `F-131`, `Kevin Germon`, `Vigie Assurances` | 1 |",
-    "text": "**12 Rue de Reuilly, 4-й этаж. Среда, 16 декабря 2026, 18:40.**\n\nDele Okonjo арестовали дома, как только узнали его имя. В квартире:\n\n| что | сколько |\n| --- | --- |\n| `Crowbar`, этикетка Brikoko | 3 |\n| `Rope`, этикетка Brikoko | 4 |\n| `Tape`, этикетка Brikoko | 5 |\n| `Gloves`, этикетка Brikoko | 4 пары |\n| наличные, купюрами по 50 евро, в спортивной сумке | 60 000 евро |\n| Mutefone V4 | 1 |\n| бейдж на Paris Public Insurance Day: `Dele Okonjo`, `City of Paris` | 1 |\n| бейдж на тот же день: `Kevin Germon`, `Vigie Assurances` | 1 |\n| бейдж, оставшийся с июньской выставки: `F-101`, `Dele Okonjo`, `City of Paris` | 1 |\n| бейдж, оставшийся с июньской выставки: `F-131`, `Kevin Germon`, `Vigie Assurances` | 1 |",
+    "text": "**12 Rue de Reuilly, 4-й этаж. Среда, 16 декабря 2026 года, 18:40.**\n\nDele Okonjo арестовали дома, как только узнали его имя. В квартире:\n\n| что | сколько |\n| --- | --- |\n| лом (`Crowbar`), этикетка Brikoko | 3 |\n| верёвка (`Rope`), этикетка Brikoko | 4 |\n| клейкая лента (`Tape`), этикетка Brikoko | 5 |\n| перчатки (`Gloves`), этикетка Brikoko | 4 пары |\n| наличные, купюрами по 50 евро, в спортивной сумке | 60 000 евро |\n| Mutefone V4 | 1 |\n| бейдж на День государственного страхования в Париже: `Dele Okonjo`, `City of Paris` | 1 |\n| бейдж на тот же день: `Kevin Germon`, `Vigie Assurances` | 1 |\n| бейдж, оставшийся с июньской выставки: `F-101`, `Dele Okonjo`, `City of Paris` | 1 |\n| бейдж, оставшийся с июньской выставки: `F-131`, `Kevin Germon`, `Vigie Assurances` | 1 |",
     "note": "dossier \"Who Is K?\" · document `the-search` — contentMarkdown",
     "rev": "ce010c0baffb"
   },
@@ -235,7 +235,7 @@
     "id": "documents[fair-plan]",
     "field": "title",
     "source": "PARIS INSURANCE FAIR: THE FLOOR",
-    "text": "ПАРИЖСКАЯ СТРАХОВАЯ ВЫСТАВКА: ПЛАН ЭТАЖА",
+    "text": "ПАРИЖСКАЯ СТРАХОВАЯ ВЫСТАВКА: ПЛАН ЗАЛА",
     "note": "dossier \"Who Is K?\" · document `fair-plan` — title",
     "rev": "9da853490ab9"
   },
@@ -251,7 +251,7 @@
     "id": "documents[the-leak-v4]",
     "field": "title",
     "source": "POSTED ONLINE, MONDAY 14 DECEMBER",
-    "text": "Опубликовано в сети, понедельник, 14 декабря",
+    "text": "ОПУБЛИКОВАНО В СЕТИ, ПОНЕДЕЛЬНИК, 14 ДЕКАБРЯ",
     "note": "dossier \"Who Is K?\" · document `the-leak-v4` — title",
     "rev": "afe6f77a30f2"
   },
@@ -259,7 +259,7 @@
     "id": "documents[the-leak-v4]",
     "field": "contentMarkdown",
     "source": "**How to decrypt v4.**\n\nv4 uses the v2 key from `leaked_key`, with 2 changes:\n\n1. it adds 5 to every code. So a v4 code can go past 99.\n2. it sends the message backwards. The last letter is `pos` 1.\n\n(and they called that a security update lol)",
-    "text": "**Как расшифровать v4.**\n\nv4 берёт ключ v2 из `leaked_key`, с 2 изменениями:\n\n1. она прибавляет 5 к каждому коду. Так что код v4 может быть больше 99.\n2. она отправляет сообщение задом наперёд. Последняя буква — это `pos` 1.\n\n(и они назвали это обновлением безопасности лол)",
+    "text": "**Как расшифровать v4.**\n\nv4 берёт ключ v2 из `leaked_key` с 2 изменениями:\n\n1. прибавляет 5 к каждому коду. Так что код v4 может быть больше 99.\n2. отправляет сообщение задом наперёд. Последняя буква — это `pos` 1.\n\n(и они назвали это обновлением безопасности лол)",
     "note": "dossier \"Who Is K?\" · document `the-leak-v4` — contentMarkdown",
     "rev": "b2de2a065704"
   },
@@ -275,7 +275,7 @@
     "id": "csvFiles[brikoko_sales]",
     "field": "description",
     "source": "The sales of the Brikoko shop on the crew's map, June to December 2026: the day, the time, the item, how many, the price, and the loyalty `card` if one was used.",
-    "text": "Продажи магазина Brikoko с карты банды с июня по декабрь 2026 года: день, время, товар, количество, цена и карта лояльности `card`, если её использовали.",
+    "text": "Продажи магазина Brikoko с карты банды с июня по декабрь 2026 года: день, время, товар, количество, цена и карта постоянного клиента `card`, если её использовали.",
     "note": "dossier \"Who Is K?\" · the `brikoko_sales` table — description",
     "rev": "48082b3499d5"
   },
@@ -283,7 +283,7 @@
     "id": "csvFiles[brikoko_cards]",
     "field": "description",
     "source": "Brikoko's loyalty cards: the `card`, its `holder` and an `address`.",
-    "text": "Карты лояльности Brikoko: номер `card`, владелец `holder` и адрес `address`.",
+    "text": "Карты постоянных клиентов Brikoko: номер `card`, владелец `holder` и адрес `address`.",
     "note": "dossier \"Who Is K?\" · the `brikoko_cards` table — description",
     "rev": "139853b354de"
   },
@@ -307,7 +307,7 @@
     "id": "csvFiles[dele_phone_v4]",
     "field": "description",
     "source": "Dele Okonjo's Mutefone V4, coded, one row per code: the message, the day, the contact, the direction, the place of the code, and the code, `num`.",
-    "text": "Зашифрованный телефон Mutefone V4 Деле Оконджо, по одной строке на код: сообщение, день, контакт, направление, позиция кода и сам код, `num`.",
+    "text": "Зашифрованный телефон Mutefone V4 Dele Okonjo, по одной строке на код: сообщение, день, контакт, направление, позиция кода и сам код, `num`.",
     "note": "dossier \"Who Is K?\" · the `dele_phone_v4` table — description",
     "rev": "a80c422dac5b"
   },
@@ -315,7 +315,7 @@
     "id": "csvFiles[leaked_key]",
     "field": "description",
     "source": "The Mutefone V2 key, leaked online on 14 December: each code, `num`, and the `symbol` it stands for.",
-    "text": "Ключ к Mutefone V2, утекший в сеть 14 декабря: каждый код, `num`, и символ, который он обозначает, `symbol`.",
+    "text": "Ключ к Mutefone V2, утёкший в сеть 14 декабря: каждый код, `num`, и символ, который он обозначает, `symbol`.",
     "note": "dossier \"Who Is K?\" · the `leaked_key` table — description",
     "rev": "a9e60b12469a"
   },
@@ -323,7 +323,7 @@
     "id": "csvFiles[fair_badges]",
     "field": "description",
     "source": "The badge log of the Paris Insurance Fair, 29 June to 1 July 2026: the badge, its holder, the company, the door, the day and the time.",
-    "text": "Журнал пропусков Парижской страховой выставки с 29 июня по 1 июля 2026 года: пропуск, его владелец, компания, дверь, день и время.",
+    "text": "Журнал бейджей Парижской страховой выставки с 29 июня по 1 июля 2026 года: бейдж, его владелец, компания, дверь, день и время.",
     "note": "dossier \"Who Is K?\" · the `fair_badges` table — description",
     "rev": "42919343146b"
   },
@@ -347,7 +347,7 @@
     "id": "steps[the-kit]",
     "field": "expectedResult",
     "source": "Find the man who carried the kit. Then follow his trips in the metro and return his row of `navigo_cards`.",
-    "text": "Найди человека, который забирал снаряжение. Затем проследи его поездки в метро и верни его строку из `navigo_cards`.",
+    "text": "Найди человека, который забирал снаряжение. Затем проследи его поездки в метро и выведи его строку из `navigo_cards`.",
     "note": "dossier \"Who Is K?\" · checkpoint 1/2 \"18:00, the Shop\" — expectedResult",
     "rev": "ca634e63d8b2"
   },
@@ -363,7 +363,7 @@
     "id": "steps[the-kit]",
     "field": "afterText",
     "source": "Dele Okonjo, Samuel Okonjo's brother. We successfully arrested him at home this evening.",
-    "text": "Dele Okonjo, брат Samuel Okonjo. Мы успешно арестовали его дома сегодня вечером.",
+    "text": "Dele Okonjo, брат Samuel Okonjo. Сегодня вечером мы арестовали его дома.",
     "note": "dossier \"Who Is K?\" · checkpoint 1/2 \"18:00, the Shop\" — afterText",
     "rev": "9898bad659ff"
   },
@@ -379,7 +379,7 @@
     "id": "steps[the-kit]",
     "field": "afterTextThen",
     "source": "2 of those badges are for next week; the 2 others are from the June fair. Now find out who paid him to do that, and why.",
-    "text": "2 из этих бейджей — на следующую неделю; 2 других — с июньской выставки. Теперь выясни, кто заплатил ему, чтобы сделать это, и зачем.",
+    "text": "2 из этих бейджей — на следующую неделю; 2 других — с июньской выставки. Теперь выясни, кто заплатил ему за это и зачем.",
     "note": "dossier \"Who Is K?\" · checkpoint 1/2 \"18:00, the Shop\" — afterTextThen",
     "rev": "594d5a7cb42c"
   },
@@ -387,7 +387,7 @@
     "id": "steps[the-kit]",
     "field": "lead",
     "source": "Check the Brikoko sales first. They have to match K's plans. Then look in the metro for the one person who was there at every incident.",
-    "text": "Сначала проверь продажи Brikoko. Они должны совпадать с планами K. Затем найди в метро того единственного человека, который был на каждом происшествии.",
+    "text": "Сначала проверь продажи Brikoko. Они должны совпадать с планами K. Затем найди в метро того единственного человека, который был рядом с местом каждого происшествия.",
     "note": "dossier \"Who Is K?\" · checkpoint 1/2 \"18:00, the Shop\" — lead",
     "rev": "1b6858aad778"
   },
@@ -395,7 +395,7 @@
     "id": "steps[the-handler]",
     "field": "title",
     "source": "Who Runs Kevin Germon?",
-    "text": "Кто руководит Kevin Germon?",
+    "text": "На кого работает Kevin Germon?",
     "note": "dossier \"Who Is K?\" · checkpoint 2/2 \"Who Runs Kevin Germon?\" — title",
     "rev": "91d76933c93f"
   },
@@ -442,25 +442,25 @@
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "`brikoko_sales`: the company card buys the kit on the 7 evenings. `metro_validations`: 2 Navigo at `Ledru-Rollin` before each purchase. Only 1 also left the metro near every claim. `navigo_cards`: Dele Okonjo.",
-    "text": "`brikoko_sales`: корпоративная карта покупает снаряжение в 7 вечеров. `metro_validations`: 2 карты Navigo на `Ledru-Rollin` перед каждой покупкой. Только 1 выходила из метро и рядом с каждым страховым случаем. `navigo_cards`: Деле Оконджо.",
+    "source": "In `brikoko_sales`, the kit is bought with the company card on the 7 evenings. In `metro_validations`, 2 Navigo cards come out at `Ledru-Rollin` before each purchase. Only 1 also left the metro near every claim, and `navigo_cards` gives its holder: Dele Okonjo.",
+    "text": "В `brikoko_sales` снаряжение все 7 вечеров покупают по корпоративной карте. В `metro_validations` 2 карты Navigo выходят на `Ledru-Rollin` перед каждой покупкой. Только 1 выходила из метро и рядом с каждым страховым случаем, а её владелец по `navigo_cards`: Dele Okonjo.",
     "note": "dossier \"Who Is K?\" · the cleared sheet's chain, step 1/3 — text",
-    "rev": "eea69191c440"
+    "rev": "a5ee58f09f90"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "`dele_phone_v4`, read backwards with `leaked_key`, each code minus 5. It names Kevin Germon and 3 meetings in `Room B` at 11:00. `fair_badges`: Bertrand Lacombe, Vigie Assurances.",
-    "text": "`dele_phone_v4`, прочитанный задом наперёд с `leaked_key`, каждый код минус 5. В нём есть Kevin Germon и 3 встречи в переговорной (`Room B`) в 11:00. `fair_badges`: Bertrand Lacombe, Vigie Assurances.",
+    "source": "`dele_phone_v4` is read backwards with `leaked_key`, each code minus 5. It gives the name Kevin Germon and 3 meetings in `Room B` at 11:00. In `fair_badges`, the man he met there is Bertrand Lacombe, of Vigie Assurances.",
+    "text": "`dele_phone_v4` читается задом наперёд с `leaked_key`, каждый код минус 5. Там есть имя Kevin Germon и 3 встречи в переговорной (`Room B`) в 11:00. Судя по `fair_badges`, там он встречался с Bertrand Lacombe из Vigie Assurances.",
     "note": "dossier \"Who Is K?\" · the cleared sheet's chain, step 2/3 — text",
-    "rev": "e1ba61904d34"
+    "rev": "484f1e86acdb"
   },
   {
     "id": "explanation[step-3]",
     "field": "text",
-    "source": "`fair_badges`: Helene Marsac is Vigie's other director. She met Dele Okonjo under his own name, in `Room A` at 14:00, at a City meeting.",
-    "text": "`fair_badges`: Helene Marsac — второй директор Vigie. Она встретилась с Деле Оконджо под его настоящим именем в переговорной (`Room A`) в 14:00, на встрече мэрии.",
+    "source": "Helene Marsac is Vigie's other director. In `fair_badges`, she met Dele Okonjo in `Room A` at 14:00. It was a City meeting, and he used his own name.",
+    "text": "Helene Marsac — второй директор Vigie. Судя по `fair_badges`, она встретилась с Dele Okonjo в переговорной (`Room A`) в 14:00. Это была встреча мэрии, и он пришёл под своим настоящим именем.",
     "note": "dossier \"Who Is K?\" · the cleared sheet's chain, step 3/3 — text",
-    "rev": "3405d18c7d9f"
+    "rev": "367ce8ded7e0"
   }
 ]

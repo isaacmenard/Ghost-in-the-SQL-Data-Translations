@@ -27,7 +27,7 @@
     "id": "",
     "field": "rulesMarkdown",
     "source": "2 tables.\n\n`shop_sales` is every sale at the neighbourhood hardware shop, April to June. It is the only shop near the street that sells `Brikoko`. One row per sale. `card` is the loyalty card the customer paid with, and is empty when they had none.\n\n`loyalty_cards` is the list of cards. One row per `card`: who holds it, and the part of town they live in.",
-    "text": "2 таблицы.\n\n`shop_sales` хранит каждую продажу в хозяйственном магазине по соседству с апреля по июнь. Это единственный магазин возле этой улицы, где продают `Brikoko`. Одна строка на каждую продажу. Карта (`card`) — это карта постоянного покупателя, которой расплачивался покупатель, и там пусто, если карты у него не было.\n\n`loyalty_cards` — это список карт. Одна строка на каждую `card`: владелец карты и район, где он живёт.",
+    "text": "2 таблицы.\n\n`shop_sales` хранит каждую продажу в хозяйственном магазине по соседству с апреля по июнь. Это единственный магазин возле этой улицы, где продают `Brikoko`. Одна строка на каждую продажу. Карта (`card`) — это карта постоянного клиента, которой расплачивался покупатель. Ячейка пуста, если карты у него не было.\n\n`loyalty_cards` — это список карт. Одна строка на каждую `card`: владелец карты и район, где он живёт.",
     "note": "dossier \"The Blue Houses\" · the dossier's own rulesMarkdown",
     "rev": "4306baec1d9d"
   },
@@ -51,7 +51,7 @@
     "id": "newsletter",
     "field": "date",
     "source": "JULY 1, 2026",
-    "text": "1 ИЮЛЯ 2026",
+    "text": "1 ИЮЛЯ 2026 ГОДА",
     "note": "dossier \"The Blue Houses\" · the gazette's date",
     "rev": "c62e5cae9e61"
   },
@@ -83,7 +83,7 @@
     "id": "newsletter",
     "field": "editorialArticle",
     "source": "Jess Harlow woke up on Sunday to find his house painted blue, at 12 Villa Godin. 2 weeks earlier, the same happened to Tom Fairley's house. Since April, 3 other houses on the same street have been painted like this. There is a serial painter in this city.\n\nEach owner had a party on the Saturday night. The police have been investigating since this morning.",
-    "text": "В воскресенье Jess Harlow проснулся и увидел, что его дом по адресу Villa Godin, 12 покрашен в синий цвет. За 2 недели до этого то же случилось с домом Tom Fairley. С апреля на этой улице так же покрасили ещё 3 дома. В городе орудует серийный маляр.\n\nКаждый хозяин устраивал вечеринку в субботу вечером. Полиция ведёт расследование с сегодняшнего утра.",
+    "text": "В воскресенье Jess Harlow проснулся и увидел, что его дом по адресу Villa Godin, 12, покрашен в синий цвет. За 2 недели до этого то же случилось с домом Tom Fairley. С апреля на этой улице так же покрасили ещё 3 дома. В городе орудует серийный маляр.\n\nКаждый хозяин устраивал вечеринку в субботу вечером. Полиция ведёт расследование с сегодняшнего утра.",
     "note": "dossier \"The Blue Houses\" · the gazette's editorialArticle",
     "rev": "1904cd659ad7"
   },
@@ -115,7 +115,7 @@
     "id": "documents[evidence-tag]",
     "field": "contentMarkdown",
     "source": "**Found:** Sunday 28 June, 06:10, in the hedge of 12 `Villa Godin`.\n\n**Object:** 1 pot of `Blue Paint`.\n\n**Brand on the label:** `Brikoko`.\n\n**Price sticker on the lid:** the Brikoko shop's, dated June 2026.",
-    "text": "**Найдено:** воскресенье, 28 июня, 06:10, в живой изгороди у дома 12 `Villa Godin`.\n\n**Предмет:** 1 банка синей краски (`Blue Paint`).\n\n**Марка на этикетке:** `Brikoko`.\n\n**Ценник на крышке:** магазина Brikoko, датирован июнем 2026 года.",
+    "text": "**Найдено:** воскресенье, 28 июня, 06:10, в живой изгороди у дома 12 на `Villa Godin`.\n\n**Предмет:** 1 банка синей краски (`Blue Paint`).\n\n**Марка на этикетке:** `Brikoko`.\n\n**Ценник на крышке:** магазина Brikoko, датирован июнем 2026 года.",
     "note": "dossier \"The Blue Houses\" · document `evidence-tag` — contentMarkdown",
     "rev": "947b533d4a6a"
   },
@@ -163,7 +163,7 @@
     "id": "documents[how-to-answer]",
     "field": "contentMarkdown",
     "source": "Once you have found the loyalty card of our criminal, return its row.\n\nFor example, if you think the answer is card `LC-0001`, type this:\n\n```sql\nSELECT *\nFROM loyalty_cards\nWHERE card = 'LC-0001'\n```",
-    "text": "Когда найдёшь карту лояльности нашего преступника, выведи её строку.\n\nНапример, если думаешь, что ответ — карта `LC-0001`, введи это:\n\n```sql\nSELECT *\nFROM loyalty_cards\nWHERE card = 'LC-0001'\n```",
+    "text": "Когда найдёшь, какая карта постоянного клиента у нашего преступника, выведи её строку.\n\nНапример, если думаешь, что ответ — карта `LC-0001`, введи это:\n\n```sql\nSELECT *\nFROM loyalty_cards\nWHERE card = 'LC-0001'\n```",
     "note": "dossier \"The Blue Houses\" · document `how-to-answer` — contentMarkdown",
     "rev": "92c754e7b52a"
   },
@@ -179,7 +179,7 @@
     "id": "documents[metro-0701-fair]",
     "field": "title",
     "source": "Paris Insurance Fair: 3 Days, 40 Insurers",
-    "text": "Парижская ярмарка страхования: 3 дня, 40 страховщиков",
+    "text": "Парижская страховая выставка: 3 дня, 40 страховщиков",
     "note": "dossier \"The Blue Houses\" · document `metro-0701-fair` — title",
     "rev": "a66e37de2fd3"
   },
@@ -187,7 +187,7 @@
     "id": "documents[metro-0701-fair]",
     "field": "contentMarkdown",
     "source": "The fair closes today at Porte de Versailles, after 3 days. The City of Paris will choose the insurer of its schools in the autumn, but we already know that Okonjo Insurance will take the deal!\n\n*Dele Okonjo, elected official of the City of Paris, with his brother Samuel Okonjo, head of Okonjo Insurance.*",
-    "text": "Ярмарка в Porte de Versailles закрывается сегодня после 3 дней работы. Осенью мэрия Парижа выберет страховщика для своих школ, но мы уже знаем, что контракт достанется Okonjo Insurance!\n\n*Dele Okonjo, депутат Совета Парижа, с братом Samuel Okonjo, главой Okonjo Insurance.*",
+    "text": "Выставка на Porte de Versailles закрывается сегодня после 3 дней работы. Осенью мэрия Парижа выберет страховщика для своих школ, но мы уже знаем, что контракт достанется Okonjo Insurance!\n\n*Dele Okonjo, депутат Совета Парижа, с братом Samuel Okonjo, главой Okonjo Insurance.*",
     "note": "dossier \"The Blue Houses\" · document `metro-0701-fair` — contentMarkdown",
     "rev": "df93a2ae1748"
   },
@@ -251,7 +251,7 @@
     "id": "csvFiles[loyalty_cards]",
     "field": "description",
     "source": "The 260 loyalty cards of the shop. One row per card: the `card`, its `holder`, the `house` number and the `neighbourhood` they live in.",
-    "text": "260 карт постоянного покупателя этого магазина. Одна строка на карту: карта (`card`), владелец (`holder`), а также дом (`house`) и район (`neighbourhood`), где он живёт.",
+    "text": "260 карт постоянных клиентов этого магазина. Одна строка на карту: карта (`card`), владелец (`holder`), а также номер дома (`house`) и район (`neighbourhood`), где он живёт.",
     "note": "dossier \"The Blue Houses\" · the `loyalty_cards` table — description",
     "rev": "3cb246d2311b"
   },
@@ -298,10 +298,10 @@
   {
     "id": "closing[his-quarter]",
     "field": "say",
-    "source": "You found it! Miles Greaves lives in `Saint Fargeau`, like the 5 houses.",
-    "text": "Есть! Miles Greaves живёт в `Saint Fargeau`, там же, где 5 домов.",
+    "source": "Miles Greaves lives in `Saint Fargeau`, like the 5 houses.",
+    "text": "Miles Greaves живёт в `Saint Fargeau`, там же, где 5 домов.",
     "note": "dossier \"The Blue Houses\" · Reyes's closing, shot 1/2, said after the last stamp — say",
-    "rev": "e9b278391137"
+    "rev": "6b90a4e85244"
   },
   {
     "id": "closing[the-walk]",
@@ -314,25 +314,25 @@
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "`Brikoko`, sold in June → `shop_sales` → 2 cards.",
-    "text": "Краска `Brikoko`, проданная в июне → `shop_sales` → 2 карты.",
+    "source": "In `shop_sales`, 2 cards bought `Brikoko` paint in June.",
+    "text": "В `shop_sales` краску `Brikoko` в июне покупали по 2 картам.",
     "note": "dossier \"The Blue Houses\" · the cleared sheet's chain, step 1/3 — text",
-    "rev": "026c3b41d092"
+    "rev": "74a9cdde3b66"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "Someone who lives near `Saint Fargeau` → `loyalty_cards` → 1 of the 2 in `Saint Fargeau`.",
-    "text": "Тот, кто живёт рядом с `Saint Fargeau` → `loyalty_cards` → 1 из этих 2 карт в `Saint Fargeau`.",
+    "source": "In `loyalty_cards`, 1 of the 2 holders lives in `Saint Fargeau`.",
+    "text": "Судя по `loyalty_cards`, 1 из 2 владельцев живёт в `Saint Fargeau`.",
     "note": "dossier \"The Blue Houses\" · the cleared sheet's chain, step 2/3 — text",
-    "rev": "6efa53beea3a"
+    "rev": "542c8358ab16"
   },
   {
     "id": "explanation[step-3]",
     "field": "text",
-    "source": "`LC-0147` → Miles Greaves.",
-    "text": "`LC-0147` → Miles Greaves.",
+    "source": "`LC-0147` is the card of Miles Greaves.",
+    "text": "`LC-0147` принадлежит Miles Greaves.",
     "note": "dossier \"The Blue Houses\" · the cleared sheet's chain, step 3/3 — text",
-    "rev": "dd7131b4b05d"
+    "rev": "3b2fd9461eff"
   }
 ]

@@ -67,7 +67,7 @@
     "id": "newsletter",
     "field": "editorialArticle",
     "source": "The science wing of College Jean Moulin burned last night. Nobody was hurt. A passer-by saw flames at 21:12, and the firefighters were there a minute later. By the next morning the district said somebody started it on purpose. There was a chemistry store, and no system to put out a fire.\n\nThe police have no suspects and one file. It holds a year of calls from the Paris Emergency Switchboard. Detectives have to find one night in a year of calls. Then they have to find the time of that call.",
-    "text": "El ala de ciencias (`Science Wing`) del College Jean Moulin ardió anoche. Nadie resultó herido. Un transeúnte vio llamas a las 21:12, y los bomberos llegaron un minuto después. A la mañana siguiente, el distrito decía que alguien había provocado el incendio. Había un almacén de productos químicos y ningún sistema contra incendios.\n\nLa policía no tiene sospechosos, solo un archivo. Contiene un año de llamadas de la Centralita de Emergencias de París. Los investigadores tienen que encontrar una noche en un año de llamadas. Luego tienen que averiguar la hora de esa llamada.",
+    "text": "El ala de ciencias (`Science Wing`) del College Jean Moulin ardió anoche. Nadie resultó herido. Un transeúnte vio llamas a las 21:12, y los bomberos llegaron un minuto después. A la mañana siguiente, el distrito decía que alguien había provocado el incendio. Había un almacén de productos químicos y ningún sistema contra incendios.\n\nLa policía no tiene sospechosos, solo un archivo. Contiene un año de llamadas de la Centralita de Emergencias de París. Los inspectores tienen que encontrar una noche en un año de llamadas. Luego tienen que averiguar la hora de esa llamada.",
     "note": "dossier \"Intro\" · the gazette's editorialArticle",
     "rev": "373db2f3dbdb"
   },
@@ -75,7 +75,7 @@
     "id": "newsletter",
     "field": "leadQuote",
     "source": "\"One call reached us 14 minutes before anyone on the street saw a flame.\"",
-    "text": "«Nos llegó una llamada 14 minutos antes de que nadie en la calle viera una llama.»",
+    "text": "«Nos llegó una llamada 14 minutos antes de que nadie en la calle viera una llama».",
     "note": "dossier \"Intro\" · the gazette's leadQuote",
     "rev": "2a67c4aa556e"
   },
@@ -171,7 +171,7 @@
     "id": "steps[too-early]",
     "field": "instructions",
     "source": "A witness saw the fire explode and start for no reason, like a chemical reaction made on purpose. The witness reported it at 21:12. One call about the fire was made before that witness.",
-    "text": "Un testigo vio cómo el fuego estallaba y prendía sin motivo, como una reacción química intencionada. El testigo dio el aviso a las 21:12. Una llamada sobre el incendio se hizo antes que la de ese testigo.",
+    "text": "Un testigo vio cómo el fuego estallaba y prendía sin motivo, como una reacción química intencionada. El testigo dio el aviso a las 21:12. Una llamada sobre el incendio se hizo antes del aviso de ese testigo.",
     "note": "dossier \"Intro\" · checkpoint 3/3 \"Too *Early*\" — instructions",
     "rev": "1d8c8801c7c3"
   },
@@ -202,9 +202,9 @@
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "Flames at 21:12 → `dispatch_log` → the row at 20:58, `LINE 4417`.",
-    "text": "Llamas a las 21:12 → `dispatch_log` → la fila de las 20:58, `LINE 4417`.",
+    "source": "The witness reported the flames at 21:12. In `dispatch_log`, 1 call about this fire came earlier: at 20:58, from `LINE 4417`.",
+    "text": "El testigo avisó de las llamas a las 21:12. En `dispatch_log`, 1 llamada por este incendio llegó antes: a las 20:58, desde `LINE 4417`.",
     "note": "dossier \"Intro\" · the cleared sheet's chain, step 1/1 — text",
-    "rev": "39537ad7fdfc"
+    "rev": "17a222c08a6c"
   }
 ]

@@ -10,10 +10,10 @@
   {
     "id": "",
     "field": "subject",
-    "source": "WHAT WE HAVE",
-    "text": "O QUE TEMOS",
+    "source": "What we have",
+    "text": "O que temos",
     "note": "reel school-line-intro · the line beside the chapter head · chapter: Chapter One",
-    "rev": "1e4db91a6818"
+    "rev": "aa53d9029495"
   },
   {
     "id": "table",
@@ -50,10 +50,10 @@
   {
     "id": "L1-call",
     "field": "subject",
-    "source": "WHAT WE HAVE",
-    "text": "O QUE TEMOS",
+    "source": "What we have",
+    "text": "O que temos",
     "note": "reel school-line-intro, beat 1/3 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "1e4db91a6818"
+    "rev": "aa53d9029495"
   },
   {
     "id": "L1-register",
@@ -67,17 +67,17 @@
     "id": "L1-register",
     "field": "text",
     "source": "The telephone company sent us its table. We should be able to match the line number with its subscriber.",
-    "text": "A companhia telefônica mandou a tabela para a gente. A gente deve conseguir cruzar o número da linha com o assinante.",
+    "text": "A companhia telefônica mandou a tabela dela. A gente deve conseguir cruzar o número da linha com o assinante.",
     "note": "reel school-line-intro, beat 2/3 · the line itself · speaker Detective Reyes",
     "rev": "86654de7e8ed"
   },
   {
     "id": "L1-register",
     "field": "subject",
-    "source": "WHAT WE HAVE",
-    "text": "O QUE TEMOS",
+    "source": "What we have",
+    "text": "O que temos",
     "note": "reel school-line-intro, beat 2/3 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "1e4db91a6818"
+    "rev": "aa53d9029495"
   },
   {
     "id": "L1-handoff",
@@ -98,9 +98,9 @@
   {
     "id": "L1-handoff",
     "field": "subject",
-    "source": "WHAT TO DO NEXT",
-    "text": "O PRÓXIMO PASSO",
+    "source": "What to do next",
+    "text": "O próximo passo",
     "note": "reel school-line-intro, beat 3/3 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "9cdf97745e26"
+    "rev": "6164ad73de30"
   }
 ]

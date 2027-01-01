@@ -19,7 +19,7 @@
     "id": "",
     "field": "pitchMarkdown",
     "source": "Wednesday 16 December. Paris.\n\nThe van reached the Tribunal yesterday. K's false alarms went off, and the police were already inside the banks. The evening before each robbery, K had the crew's kit ready at a shop. Find who carried the kit. Then find who K is and why he is doing that.",
-    "text": "12월 16일 수요일. 파리.\n\n호송차는 어제 법원에 도착했다. K의 허위 경보가 울렸고, 경찰은 이미 은행 안에 있었다. 강도가 있기 전날 저녁마다 K는 상점에 일당의 장비를 준비해 두었다. 장비를 운반한 자를 찾아라. 그런 다음 K가 누구이며 왜 그런 짓을 하는지 찾아라.",
+    "text": "12월 16일 수요일. 파리.\n\n호송차는 어제 법원에 도착했다. K의 허위 경보가 울렸고, 경찰은 이미 은행 안에 있었다. 은행을 털기 전날 저녁마다 K는 가게에 일당의 장비를 준비해 두었다. 장비를 운반한 자를 찾아라. 그런 다음 K가 누구이며 왜 그런 짓을 하는지 찾아라.",
     "note": "dossier \"Who Is K?\" · the dossier's own pitchMarkdown",
     "rev": "e8fa8fce6f5d"
   },
@@ -27,7 +27,7 @@
     "id": "",
     "field": "rulesMarkdown",
     "source": "8 tables, 1 map and 1 telephone.\n\n`crew_messages` holds the crew's messages with K, already in plain text. `brikoko_sales` and `brikoko_cards` are the shop's sales and its loyalty cards.\n\n`metro_validations` holds the Navigo exits at 14 stations: the shop's, each claim's, and 4 more. `navigo_cards` says whose Navigo it is.\n\n`dele_phone_v4`, `leaked_key` and `fair_badges` are for later in the file. `fair_badges` is the badge log of the June fair.",
-    "text": "표 8개, 지도 1장, 전화기 1대.\n\n`crew_messages`에는 일당이 K와 주고받은 메시지가 이미 평문으로 담겨 있다. `brikoko_sales`와 `brikoko_cards`는 상점의 판매 내역과 포인트 카드다.\n\n`metro_validations`에는 14개 역의 승차권 하차 기록이 담겨 있다. 상점 인근 역, 각 청구 건의 발생지 인근 역, 그리고 다른 역 4곳이다. `navigo_cards`는 누구의 승차권인지 보여준다.\n\n`dele_phone_v4`, `leaked_key`, `fair_badges`는 사건 파일 후반에 확인한다. `fair_badges`는 6월 박람회의 출입증 태그 기록이다.",
+    "text": "테이블 8개, 지도 1장, 전화기 1대.\n\n`crew_messages`에는 일당이 K와 주고받은 메시지가 이미 평문으로 담겨 있다. `brikoko_sales`와 `brikoko_cards`는 가게의 판매 내역과 회원 카드다.\n\n`metro_validations`에는 14개 역의 Navigo 카드 하차 기록이 담겨 있다. 가게 인근 역, 보험금 청구가 발생한 곳 인근 역, 그리고 다른 역 4곳이다. `navigo_cards`는 누구의 Navigo 카드인지 보여준다.\n\n`dele_phone_v4`, `leaked_key`, `fair_badges`는 사건 파일 후반에 확인한다. `fair_badges`는 6월 박람회의 출입증 태그 기록이다.",
     "note": "dossier \"Who Is K?\" · the dossier's own rulesMarkdown",
     "rev": "5230cb04779b"
   },
@@ -43,7 +43,7 @@
     "id": "",
     "field": "verdictText",
     "source": "K is Dele Okonjo, and Bertrand Lacombe of Vigie pays him. Dele Okonjo also wants his brother's company to fail.",
-    "text": "K는 Dele Okonjo이며, Vigie의 Bertrand Lacombe이 그에게 돈을 댄다. Dele Okonjo는 형의 회사가 무너지기를 바라기도 한다.",
+    "text": "K는 Dele Okonjo이며, Vigie의 Bertrand Lacombe가 그에게 돈을 댄다. Dele Okonjo는 형의 회사가 무너지기를 바라기도 한다.",
     "note": "dossier \"Who Is K?\" · the dossier's own verdictText",
     "rev": "5431252a20bc"
   },
@@ -67,7 +67,7 @@
     "id": "newsletter",
     "field": "headline",
     "source": "The Prison Van Reaches the Court",
-    "text": "호송 차량, 법원 도착",
+    "text": "호송차, 법원 도착",
     "note": "dossier \"Who Is K?\" · the gazette's headline",
     "rev": "b34a2d3be04b"
   },
@@ -91,7 +91,7 @@
     "id": "newsletter",
     "field": "leadQuote",
     "source": "\"We already knew K's plans, but we need to arrest him as fast as possible; he's a dangerous man.\"",
-    "text": "“우리는 이미 K의 계획을 알고 있었지만, 최대한 빨리 그를 체포해야 한다. 위험한 인물이다.”",
+    "text": "“K의 계획은 이미 알고 있었습니다. 하지만 최대한 빨리 체포해야 합니다. 위험한 인물입니다.”",
     "note": "dossier \"Who Is K?\" · the gazette's leadQuote",
     "rev": "8423c95f4554"
   },
@@ -115,7 +115,7 @@
     "id": "documents[metro-1216-city]",
     "field": "contentMarkdown",
     "source": "In January, the City of Paris picks the insurer for all its buildings. Vigie Assurances is currently the favourite; indeed, Okonjo Insurance, hit by a year of claims, could go bankrupt!",
-    "text": "1월, 파리시는 시의 모든 건물을 위한 보험사를 선정한다. Vigie Assurances가 현재 유력 후보다; 참으로, 1년간의 보험 청구로 타격을 입은 Okonjo Insurance는 파산할 수도 있다!",
+    "text": "1월, 파리시는 시의 모든 건물을 위한 보험사를 선정한다. Vigie Assurances가 현재 유력 후보다. 실제로 1년간의 보험 청구로 타격을 입은 Okonjo Insurance는 파산할 수도 있다!",
     "note": "dossier \"Who Is K?\" · document `metro-1216-city` — contentMarkdown",
     "rev": "bcdecf638981"
   },
@@ -147,7 +147,7 @@
     "id": "documents[metro-1216-fair]",
     "field": "contentMarkdown",
     "source": "On 22 and 23 December, the City's buyers meet the insurance companies at Porte de Versailles. Vigie Assurances comes with its 2 directors, Helene Marsac and Bertrand Lacombe.",
-    "text": "12월 22일과 23일, 시청 구매 담당자들은 포르트 드 베르사유에서 보험사들을 만난다. Vigie Assurances에서는 이사 2명인 Helene Marsac과 Bertrand Lacombe이 참석한다.",
+    "text": "12월 22일과 23일, 시청 구매 담당자들은 Porte de Versailles에서 보험사들을 만난다. Vigie Assurances에서는 이사 2명인 Helene Marsac과 Bertrand Lacombe가 참석한다.",
     "note": "dossier \"Who Is K?\" · document `metro-1216-fair` — contentMarkdown",
     "rev": "305bf0e607bc"
   },
@@ -155,7 +155,7 @@
     "id": "documents[metro-1216-mutefone]",
     "field": "title",
     "source": "MUTEFONE 6",
-    "text": "뮤트폰 6",
+    "text": "MUTEFONE 6",
     "note": "dossier \"Who Is K?\" · document `metro-1216-mutefone` — title",
     "rev": "1468fc7a5782"
   },
@@ -163,7 +163,7 @@
     "id": "documents[metro-1216-mutefone]",
     "field": "contentMarkdown",
     "source": "Your own number, inside every code. Powered by AI.",
-    "text": "당신만의 번호, 모든 코드 안에. AI 기반.",
+    "text": "모든 코드 안에 나만의 번호가 들어 있습니다. AI 기반.",
     "note": "dossier \"Who Is K?\" · document `metro-1216-mutefone` — contentMarkdown",
     "rev": "efbe3548160c"
   },
@@ -195,7 +195,7 @@
     "id": "documents[okonjo-claims]",
     "field": "contentMarkdown",
     "source": "**Every closed file where Okonjo Insurance is the insurer.** Beside each, the nearest metro station.\n\n| day | what | metro |\n| --- | --- | --- |\n| 14 October 2025 | College Jean Moulin, the fire | `Crimee` |\n| 5 June | Rivage Passy, robbed | `Passy` |\n| 10 July | Municipale Vaugirard, robbed | `Vaugirard` |\n| 7 August | Vernier Batignolles, robbed | `Rome` |\n| 11 September | Orme Lecourbe, robbed | `Sevres-Lecourbe` |\n| 9 October | Civique Auteuil, robbed | `Michel-Ange-Auteuil` |\n| 21 October | The Auteuil greenhouses, the fire | `Michel-Ange-Molitor` |\n| 6 November | Municipale Ternes, robbed | `Ternes` |\n| 28 November | The Grands Sapins forest, Fontainebleau, the fire | none |\n| 4 December | Civique Mozart, the attempt | `Jasmin` |",
-    "text": "**Okonjo Insurance이 담당한 모든 종결 사건 파일.** 각 사건 옆에는 가장 가까운 지하철역이 적혀 있다.\n\n| 일자 | 내용 | 지하철역 |\n| --- | --- | --- |\n| 2025년 10월 14일 | College Jean Moulin, 화재 | `Crimee` |\n| 6월 5일 | Rivage Passy, 강도 사건 | `Passy` |\n| 7월 10일 | Municipale Vaugirard, 강도 사건 | `Vaugirard` |\n| 8월 7일 | Vernier Batignolles, 강도 사건 | `Rome` |\n| 9월 11일 | Orme Lecourbe, 강도 사건 | `Sevres-Lecourbe` |\n| 10월 9일 | Civique Auteuil, 강도 사건 | `Michel-Ange-Auteuil` |\n| 10월 21일 | 오퇴유 온실, 화재 | `Michel-Ange-Molitor` |\n| 11월 6일 | Municipale Ternes, 강도 사건 | `Ternes` |\n| 11월 28일 | 퐁텐블로 그랑사팽 숲, 화재 | 없음 |\n| 12월 4일 | Civique Mozart, 미수 사건 | `Jasmin` |",
+    "text": "**Okonjo Insurance가 담당한 모든 종결 사건 파일.** 각 사건 옆에는 가장 가까운 지하철역이 적혀 있다.\n\n| 일자 | 내용 | 지하철역 |\n| --- | --- | --- |\n| 2025년 10월 14일 | College Jean Moulin, 화재 | `Crimee` |\n| 6월 5일 | Rivage Passy, 강도 사건 | `Passy` |\n| 7월 10일 | Municipale Vaugirard, 강도 사건 | `Vaugirard` |\n| 8월 7일 | Vernier Batignolles, 강도 사건 | `Rome` |\n| 9월 11일 | Orme Lecourbe, 강도 사건 | `Sevres-Lecourbe` |\n| 10월 9일 | Civique Auteuil, 강도 사건 | `Michel-Ange-Auteuil` |\n| 10월 21일 | Auteuil 온실, 화재 | `Michel-Ange-Molitor` |\n| 11월 6일 | Municipale Ternes, 강도 사건 | `Ternes` |\n| 11월 28일 | 퐁텐블로 Grands Sapins 숲, 화재 | 없음 |\n| 12월 4일 | Civique Mozart, 미수 사건 | `Jasmin` |",
     "note": "dossier \"Who Is K?\" · document `okonjo-claims` — contentMarkdown",
     "rev": "626b731e2475"
   },
@@ -211,7 +211,7 @@
     "id": "documents[fair-cutting]",
     "field": "contentMarkdown",
     "source": "**Paris Insurance Fair: 3 Days, 40 Insurers.** The fair closes today at Porte de Versailles. It opened on 29 June.\n\n*Dele Okonjo, for the City of Paris, with his brother Samuel Okonjo, head of Okonjo Insurance.*",
-    "text": "**파리 보험 박람회: 3일간, 40개 보험사 참가.** 박람회가 오늘 포르트 드 베르사유에서 막을 내린다. 개막일은 6월 29일이었다.\n\n*파리시 소속 Dele Okonjo와 그의 형제이자 Okonjo Insurance 대표인 Samuel Okonjo.*",
+    "text": "**파리 보험 박람회: 3일간, 40개 보험사 참가.** 박람회가 오늘 Porte de Versailles에서 막을 내린다. 개막일은 6월 29일이었다.\n\n*파리시 소속 Dele Okonjo와 형인 Okonjo Insurance 대표 Samuel Okonjo.*",
     "note": "dossier \"Who Is K?\" · document `fair-cutting` — contentMarkdown",
     "rev": "c647c2a95192"
   },
@@ -227,7 +227,7 @@
     "id": "documents[the-search]",
     "field": "contentMarkdown",
     "source": "**12 Rue de Reuilly, 4th floor. Wednesday 16 December 2026, 18:40.**\n\nDele Okonjo was arrested at home, once his name was known. In his flat:\n\n| what | how many |\n| --- | --- |\n| `Crowbar`, Brikoko label | 3 |\n| `Rope`, Brikoko label | 4 |\n| `Tape`, Brikoko label | 5 |\n| `Gloves`, Brikoko label | 4 pairs |\n| cash, in 50-euro notes, in a sports bag | 60,000 euros |\n| a Mutefone V4 | 1 |\n| a badge for the Paris Public Insurance Day: `Dele Okonjo`, `City of Paris` | 1 |\n| a badge for the same day: `Kevin Germon`, `Vigie Assurances` | 1 |\n| a badge kept from the June fair: `F-101`, `Dele Okonjo`, `City of Paris` | 1 |\n| a badge kept from the June fair: `F-131`, `Kevin Germon`, `Vigie Assurances` | 1 |",
-    "text": "**뤼 드 뢰이 12번지 4층. 2026년 12월 16일 수요일 18:40.**\n\nDele Okonjo는 그의 이름이 알려진 후 집에서 체포되었다. 그의 아파트 안에서:\n\n| 품목 | 수량 |\n| --- | --- |\n| `Crowbar`, Brikoko 라벨 | 3 |\n| `Rope`, Brikoko 라벨 | 4 |\n| `Tape`, Brikoko 라벨 | 5 |\n| `Gloves`, Brikoko 라벨 | 4켤레 |\n| 스포츠 가방에 든 50유로 지폐 현금 | 60,000유로 |\n| 뮤트폰 V4 | 1 |\n| 파리 공공 보험의 날 출입증: `Dele Okonjo`, `City of Paris` | 1 |\n| 같은 날짜의 출입증: `Kevin Germon`, `Vigie Assurances` | 1 |\n| 6월 박람회 출입증 보관분: `F-101`, `Dele Okonjo`, `City of Paris` | 1 |\n| 6월 박람회 출입증 보관분: `F-131`, `Kevin Germon`, `Vigie Assurances` | 1 |",
+    "text": "**rue de Reuilly 12번지 4층. 2026년 12월 16일 수요일 18:40.**\n\n신원이 밝혀진 뒤 Dele Okonjo는 자택에서 체포되었다. 아파트에서 나온 물건:\n\n| 품목 | 수량 |\n| --- | --- |\n| `Crowbar`, Brikoko 라벨 | 3 |\n| `Rope`, Brikoko 라벨 | 4 |\n| `Tape`, Brikoko 라벨 | 5 |\n| `Gloves`, Brikoko 라벨 | 4켤레 |\n| 스포츠 가방에 든 50유로 지폐 현금 | 60,000유로 |\n| Mutefone V4 | 1 |\n| 파리 공공보험의 날 출입증: `Dele Okonjo`, `City of Paris` | 1 |\n| 같은 날짜의 출입증: `Kevin Germon`, `Vigie Assurances` | 1 |\n| 6월 박람회 출입증 보관분: `F-101`, `Dele Okonjo`, `City of Paris` | 1 |\n| 6월 박람회 출입증 보관분: `F-131`, `Kevin Germon`, `Vigie Assurances` | 1 |",
     "note": "dossier \"Who Is K?\" · document `the-search` — contentMarkdown",
     "rev": "ce010c0baffb"
   },
@@ -243,7 +243,7 @@
     "id": "documents[fair-plan]",
     "field": "contentMarkdown",
     "source": "**The floor of the June fair.**\n\nEvery door has a badge reader. The names are those of `fair_badges`.\n`Room A`, `Room B` and `Room C` are closed meeting rooms.",
-    "text": "**6월 박람회장의 층.**\n\n모든 문에는 출입증 인식기가 있다. 이름들은 `fair_badges`의 이름들이다.\n`Room A`, `Room B`, `Room C`는 닫힌 회의실이다.",
+    "text": "**6월 박람회장 배치도.**\n\n모든 문에는 출입증 리더기가 있다. 이름은 `fair_badges`에 나오는 그대로다.\n`Room A`, `Room B`, `Room C`는 비공개 회의실이다.",
     "note": "dossier \"Who Is K?\" · document `fair-plan` — contentMarkdown",
     "rev": "efdb791b76b0"
   },
@@ -275,7 +275,7 @@
     "id": "csvFiles[brikoko_sales]",
     "field": "description",
     "source": "The sales of the Brikoko shop on the crew's map, June to December 2026: the day, the time, the item, how many, the price, and the loyalty `card` if one was used.",
-    "text": "일당의 지도에 표시된 Brikoko 상점의 2026년 6월부터 12월까지 판매 내역: 날짜, 시간, 품목, 수량, 가격, 그리고 사용된 경우 멤버십 `card`.",
+    "text": "일당의 지도에 표시된 Brikoko 가게의 2026년 6월부터 12월까지 판매 내역: 날짜, 시간, 품목, 수량, 가격, 그리고 사용한 경우 회원 카드 번호(`card`).",
     "note": "dossier \"Who Is K?\" · the `brikoko_sales` table — description",
     "rev": "48082b3499d5"
   },
@@ -283,7 +283,7 @@
     "id": "csvFiles[brikoko_cards]",
     "field": "description",
     "source": "Brikoko's loyalty cards: the `card`, its `holder` and an `address`.",
-    "text": "Brikoko의 멤버십 카드: `card`, 소지자 `holder`, 그리고 `address`.",
+    "text": "Brikoko의 회원 카드: `card`, 소지자 `holder`, 그리고 `address`.",
     "note": "dossier \"Who Is K?\" · the `brikoko_cards` table — description",
     "rev": "139853b354de"
   },
@@ -291,7 +291,7 @@
     "id": "csvFiles[metro_validations]",
     "field": "description",
     "source": "Every Navigo exit from June to December 2026, at 14 stations. They are the shop's, each claim's, and 4 more.",
-    "text": "2026년 6월부터 12월까지 14개 역에서의 모든 나비고 승차권 하차 기록. 상점 소재 역, 각 청구지의 역, 그리고 추가 4개 역이다.",
+    "text": "2026년 6월부터 12월까지 14개 역에서의 모든 Navigo 카드 하차 기록. 가게 인근 역, 보험금 청구가 발생한 곳 인근 역, 그리고 다른 역 4곳이다.",
     "note": "dossier \"Who Is K?\" · the `metro_validations` table — description",
     "rev": "ce446c533fc8"
   },
@@ -299,7 +299,7 @@
     "id": "csvFiles[navigo_cards]",
     "field": "description",
     "source": "Who holds each Navigo: `card_id`, `holder_last`, `holder_first`.",
-    "text": "각 나비고 승차권의 소지자: `card_id`, `holder_last`, `holder_first`.",
+    "text": "각 Navigo 카드의 소지자: `card_id`, `holder_last`, `holder_first`.",
     "note": "dossier \"Who Is K?\" · the `navigo_cards` table — description",
     "rev": "e940e693b738"
   },
@@ -307,7 +307,7 @@
     "id": "csvFiles[dele_phone_v4]",
     "field": "description",
     "source": "Dele Okonjo's Mutefone V4, coded, one row per code: the message, the day, the contact, the direction, the place of the code, and the code, `num`.",
-    "text": "암호화된 Dele Okonjo의 뮤트폰 V4 내역, 코드 하나당 한 행: 메시지, 날짜, 연락처, 방향, 코드 위치, 그리고 코드 `num`.",
+    "text": "암호화된 Dele Okonjo의 Mutefone V4 내역, 코드 하나당 한 행: 메시지, 날짜, 연락처, 방향, 코드 위치, 그리고 코드 `num`.",
     "note": "dossier \"Who Is K?\" · the `dele_phone_v4` table — description",
     "rev": "a80c422dac5b"
   },
@@ -315,7 +315,7 @@
     "id": "csvFiles[leaked_key]",
     "field": "description",
     "source": "The Mutefone V2 key, leaked online on 14 December: each code, `num`, and the `symbol` it stands for.",
-    "text": "12월 14일 온라인에 유출된 뮤트폰 V2 암호 키: 각 코드 `num`, 그리고 해당 코드가 나타내는 `symbol`.",
+    "text": "12월 14일 온라인에 유출된 Mutefone V2 키: 각 코드 `num`, 그리고 해당 코드가 나타내는 `symbol`.",
     "note": "dossier \"Who Is K?\" · the `leaked_key` table — description",
     "rev": "a9e60b12469a"
   },
@@ -331,7 +331,7 @@
     "id": "steps[the-kit]",
     "field": "title",
     "source": "18:00, the Shop",
-    "text": "18:00, 상점",
+    "text": "18:00, 가게",
     "note": "dossier \"Who Is K?\" · checkpoint 1/2 \"18:00, the Shop\" — title",
     "rev": "b8e1878e539a"
   },
@@ -339,7 +339,7 @@
     "id": "steps[the-kit]",
     "field": "instructions",
     "source": "The evening before each robbery, K had the kit ready at the shop by 18:00. A company card paid each time.",
-    "text": "강도 사건 전날 저녁마다 K는 18:00까지 상점에 장비를 준비해 두었다. 결제는 매번 법인 카드로 이루어졌다.",
+    "text": "은행을 털기 전날 저녁마다 K는 18:00까지 가게에 장비를 준비해 두었다. 결제는 매번 법인 카드로 이루어졌다.",
     "note": "dossier \"Who Is K?\" · checkpoint 1/2 \"18:00, the Shop\" — instructions",
     "rev": "feffb1f4f994"
   },
@@ -347,7 +347,7 @@
     "id": "steps[the-kit]",
     "field": "expectedResult",
     "source": "Find the man who carried the kit. Then follow his trips in the metro and return his row of `navigo_cards`.",
-    "text": "장비를 운반한 자를 찾아라. 그런 다음 지하철 이동 경로를 추적해 `navigo_cards`에서 그의 행을 반환해라.",
+    "text": "장비를 운반한 자를 찾아라. 그런 다음 지하철 이동 경로를 추적해 `navigo_cards`에서 그자의 행을 반환해라.",
     "note": "dossier \"Who Is K?\" · checkpoint 1/2 \"18:00, the Shop\" — expectedResult",
     "rev": "ca634e63d8b2"
   },
@@ -355,7 +355,7 @@
     "id": "steps[the-kit]",
     "field": "expectedShapeNote",
     "source": "1 row: his Navigo and his name.",
-    "text": "1개 행: 그의 승차권과 이름.",
+    "text": "1개 행: Navigo 카드와 이름.",
     "note": "dossier \"Who Is K?\" · checkpoint 1/2 \"18:00, the Shop\" — expectedShapeNote",
     "rev": "2f2ef1105e84"
   },
@@ -363,7 +363,7 @@
     "id": "steps[the-kit]",
     "field": "afterText",
     "source": "Dele Okonjo, Samuel Okonjo's brother. We successfully arrested him at home this evening.",
-    "text": "Dele Okonjo, Samuel Okonjo의 형제. 우리는 오늘 저녁 집에서 그를 성공적으로 체포했다.",
+    "text": "Dele Okonjo, Samuel Okonjo의 동생이다. 오늘 저녁 집에서 체포했다.",
     "note": "dossier \"Who Is K?\" · checkpoint 1/2 \"18:00, the Shop\" — afterText",
     "rev": "9898bad659ff"
   },
@@ -371,7 +371,7 @@
     "id": "steps[the-kit]",
     "field": "afterTextNext",
     "source": "Also, we found the shop's tools at his home, and 60,000 euros in cash. There was also a Mutefone V4 and 4 fair badges.",
-    "text": "우리는 그의 집에서 그 상점의 공구들과 현금 60,000유로를 발견했다. 뮤트폰 V4와 박람회 출입증 4장도 있었다.",
+    "text": "집에서 그 가게 공구와 현금 60,000유로를 발견했다. Mutefone V4와 박람회 출입증 4장도 있었다.",
     "note": "dossier \"Who Is K?\" · checkpoint 1/2 \"18:00, the Shop\" — afterTextNext",
     "rev": "a1a63d89d2e0"
   },
@@ -379,7 +379,7 @@
     "id": "steps[the-kit]",
     "field": "afterTextThen",
     "source": "2 of those badges are for next week; the 2 others are from the June fair. Now find out who paid him to do that, and why.",
-    "text": "그 출입증들 중 2장은 다음 주용이고; 다른 2장은 6월 박람회의 것이다. 이제 누가 그에게 그렇게 하도록 돈을 지불했는지, 그리고 왜인지 찾아내라.",
+    "text": "그중 2장은 다음 주 것이고 2장은 6월 박람회 것이다. 이제 누가 왜 돈을 주고 시켰는지 찾아내라.",
     "note": "dossier \"Who Is K?\" · checkpoint 1/2 \"18:00, the Shop\" — afterTextThen",
     "rev": "594d5a7cb42c"
   },
@@ -403,7 +403,7 @@
     "id": "steps[the-handler]",
     "field": "instructions",
     "source": "Dele Okonjo says nothing about the 60,000 euros. The 4 fair badges were in his flat. His telephone is in `dele_phone_v4`.",
-    "text": "Dele Okonjo는 60,000유로에 대해 아무 말도 하지 않는다. 그 4장의 박람회 출입증은 그의 아파트에 있었다. 그의 전화기는 `dele_phone_v4`에 있다.",
+    "text": "Dele Okonjo는 60,000유로에 대해 입을 열지 않는다. 박람회 출입증 4장은 아파트에 있었다. 전화기 기록은 `dele_phone_v4`에 있다.",
     "note": "dossier \"Who Is K?\" · checkpoint 2/2 \"Who Runs Kevin Germon?\" — instructions",
     "rev": "746890e02743"
   },
@@ -442,25 +442,25 @@
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "`brikoko_sales`: the company card buys the kit on the 7 evenings. `metro_validations`: 2 Navigo at `Ledru-Rollin` before each purchase. Only 1 also left the metro near every claim. `navigo_cards`: Dele Okonjo.",
-    "text": "`brikoko_sales`: 법인 카드가 7번의 저녁에 장비를 샀다. `metro_validations`: 매번 구매 직전 `Ledru-Rollin`에서 Navigo 2장. 모든 청구 현장 근처에서도 지하철을 나온 것은 1장뿐이다. `navigo_cards`: Dele Okonjo.",
+    "source": "In `brikoko_sales`, the kit is bought with the company card on the 7 evenings. In `metro_validations`, 2 Navigo cards come out at `Ledru-Rollin` before each purchase. Only 1 also left the metro near every claim, and `navigo_cards` gives its holder: Dele Okonjo.",
+    "text": "`brikoko_sales`를 보면 저녁 7번 모두 법인 카드로 장비를 샀다. `metro_validations`에서는 매번 구매 직전에 Navigo 카드 2장이 `Ledru-Rollin`에서 나온다. 모든 청구 현장 근처에서도 지하철역을 나온 것은 1장뿐이고, `navigo_cards`에 따르면 주인은 Dele Okonjo다.",
     "note": "dossier \"Who Is K?\" · the cleared sheet's chain, step 1/3 — text",
-    "rev": "eea69191c440"
+    "rev": "a5ee58f09f90"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "`dele_phone_v4`, read backwards with `leaked_key`, each code minus 5. It names Kevin Germon and 3 meetings in `Room B` at 11:00. `fair_badges`: Bertrand Lacombe, Vigie Assurances.",
-    "text": "`dele_phone_v4`를 `leaked_key`로 각 코드에서 5를 빼고 역순으로 해독했다. Kevin Germon의 이름과 11:00에 회의실(`Room B`)에서 가진 3번의 만남이 적혀 있다. `fair_badges`: Bertrand Lacombe, Vigie Assurances.",
+    "source": "`dele_phone_v4` is read backwards with `leaked_key`, each code minus 5. It gives the name Kevin Germon and 3 meetings in `Room B` at 11:00. In `fair_badges`, the man he met there is Bertrand Lacombe, of Vigie Assurances.",
+    "text": "`dele_phone_v4`는 `leaked_key`로 각 코드에서 5를 빼고 거꾸로 읽는다. Kevin Germon이라는 이름과 11:00에 회의실(`Room B`)에서 가진 만남 3번이 나온다. `fair_badges`에 따르면 그곳에서 만난 사람은 Vigie Assurances의 Bertrand Lacombe다.",
     "note": "dossier \"Who Is K?\" · the cleared sheet's chain, step 2/3 — text",
-    "rev": "e1ba61904d34"
+    "rev": "484f1e86acdb"
   },
   {
     "id": "explanation[step-3]",
     "field": "text",
-    "source": "`fair_badges`: Helene Marsac is Vigie's other director. She met Dele Okonjo under his own name, in `Room A` at 14:00, at a City meeting.",
-    "text": "`fair_badges`: Helene Marsac은 Vigie의 다른 이사다. 14:00에 회의실(`Room A`)에서 본명을 쓴 Dele Okonjo를 파리시 회의에서 만났다.",
+    "source": "Helene Marsac is Vigie's other director. In `fair_badges`, she met Dele Okonjo in `Room A` at 14:00. It was a City meeting, and he used his own name.",
+    "text": "Helene Marsac은 Vigie의 다른 이사다. `fair_badges`에 따르면 14:00에 회의실(`Room A`)에서 Dele Okonjo를 만났다. 파리시 회의였고, 그는 본명을 썼다.",
     "note": "dossier \"Who Is K?\" · the cleared sheet's chain, step 3/3 — text",
-    "rev": "3405d18c7d9f"
+    "rev": "367ce8ded7e0"
   }
 ]

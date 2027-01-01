@@ -59,7 +59,7 @@
     "id": "newsletter",
     "field": "headline",
     "source": "Pensioner Robbed In Her Own Hall",
-    "text": "Pensionata rapinata nel proprio atrio",
+    "text": "Pensionata rapinata nell’atrio del suo palazzo",
     "note": "dossier \"The Ticket With No Name\" · the gazette's headline",
     "rev": "f5e016bf75cf"
   },
@@ -75,7 +75,7 @@
     "id": "newsletter",
     "field": "editorialArticle",
     "source": "The ticket found in the rue Ramponeau is a paper ticket for 10 trips. Despite the rumours, the police cannot find the attacker's name with it.",
-    "text": "Il biglietto trovato in rue Ramponeau è un biglietto cartaceo da 10 corse. Nonostante le voci, la polizia non può risalire al nome dell’aggressore con questo.",
+    "text": "Il biglietto trovato in rue Ramponeau è un biglietto cartaceo da 10 corse. Nonostante le voci, la polizia non può risalire da lì al nome dell’aggressore.",
     "note": "dossier \"The Ticket With No Name\" · the gazette's editorialArticle",
     "rev": "0b5469b20696"
   },
@@ -83,7 +83,7 @@
     "id": "newsletter",
     "field": "leadQuote",
     "source": "The police: \"We will see what we can do with it.\"",
-    "text": "La polizia: « Vedremo cosa possiamo farne. »",
+    "text": "La polizia: «Vedremo cosa possiamo farne.»",
     "note": "dossier \"The Ticket With No Name\" · the gazette's leadQuote",
     "rev": "46e9b609c4ae"
   },
@@ -107,7 +107,7 @@
     "id": "documents[the-empty-cell]",
     "field": "contentMarkdown",
     "source": "A `navigo_annual` pass has its holder's name in `holder_last` and `holder_first`. For a `book_of_10` or a `single_ticket`, both are empty, because these tickets carry no name.\n\nBut the register keeps the payment. All the tickets one person buys at once share the same `payment_id`.",
-    "text": "Un abbonamento `navigo_annual` riporta il nome del titolare in `holder_last` e `holder_first`. Per un `book_of_10` o un `single_ticket`, entrambi sono vuoti, perché questi biglietti non riportano alcun nome.\n\nMa il registro conserva il pagamento. Tutti i biglietti che una persona acquista in una volta condividono lo stesso `payment_id`.",
+    "text": "Un abbonamento `navigo_annual` riporta il nome del titolare in `holder_last` e `holder_first`. Per un `book_of_10` o un `single_ticket`, entrambi sono vuoti, perché questi biglietti non riportano alcun nome.\n\nMa il registro conserva il pagamento. Tutti i biglietti che una persona acquista in una sola volta condividono lo stesso `payment_id`.",
     "note": "dossier \"The Ticket With No Name\" · document `the-empty-cell` — contentMarkdown",
     "rev": "0a0228264499"
   },
@@ -131,7 +131,7 @@
     "id": "documents[the-machine]",
     "field": "title",
     "source": "TICKET MACHINES, GARE DU NORD, 28 SEPTEMBER",
-    "text": "DISTRIBUTORI, GARE DU NORD, 28 SETTEMBRE",
+    "text": "DISTRIBUTORI DI BIGLIETTI, GARE DU NORD, 28 SETTEMBRE",
     "note": "dossier \"The Ticket With No Name\"",
     "rev": "56c2540e2664"
   },
@@ -139,7 +139,7 @@
     "id": "documents[the-machine]",
     "field": "contentMarkdown",
     "source": "**07:12.** One customer bought 10 paper tickets for 10 trips at once, paid in cash. The payment id is `V-88410`.",
-    "text": "**07:12.** Un cliente ha acquistato 10 biglietti cartacei da 10 corse in una volta, pagati in contanti. L’identificativo di pagamento è `V-88410`.",
+    "text": "**07:12.** Un cliente ha acquistato 10 biglietti cartacei da 10 corse in una sola volta, pagati in contanti. L’identificativo di pagamento è `V-88410`.",
     "note": "dossier \"The Ticket With No Name\"",
     "rev": "1e02444c07fb"
   },
@@ -155,7 +155,7 @@
     "id": "documents[the-gazette]",
     "field": "contentMarkdown",
     "source": "*To be printed in tomorrow's paper, 4 November.*\n\n**DO YOU KNOW THIS MAN?**\n\nFilmed at a ticket machine at Gare du Nord, 07:12, Monday 28 September. The police ask anyone who saw or knows him to call 01 45 00 17 17.",
-    "text": "*Da stampare sul giornale di domani, 4 novembre.*\n\n**CONOSCETE QUEST’UOMO?**\n\nFilmato a una biglietteria automatica alla Gare du Nord, 07:12, lunedì 28 settembre. La polizia chiede a chiunque l’abbia visto o lo conosca di chiamare lo 01 45 00 17 17.",
+    "text": "*Da stampare sul giornale di domani, 4 novembre.*\n\n**CONOSCETE QUEST’UOMO?**\n\nFilmato a un distributore di biglietti alla Gare du Nord, 07:12, lunedì 28 settembre. La polizia chiede a chiunque l’abbia visto o lo conosca di chiamare lo 01 45 00 17 17.",
     "note": "dossier \"The Ticket With No Name\" · document `the-gazette` — contentMarkdown",
     "rev": "928990723d9d"
   },
@@ -171,7 +171,7 @@
     "id": "documents[the-hotline]",
     "field": "contentMarkdown",
     "source": "3 NOVEMBER · 18:02 · BUSINESS LINE · NOT TRACED\n\n**OPERATOR:** Police. Take your time. I'm listening.\n\n**CALLER:** *(a woman, very low)* The man in tomorrow morning's paper. I know him.\n\n**OPERATOR:** All right. Tell me more. How do you know him?\n\n**CALLER:** We sell papers in a kiosk, in the metro. It is in the corridor between two lines. People who change lines walk past us. But people who come in or go out never pass us, because the gates are further on.\n\n**OPERATOR:** And you see him there?\n\n**CALLER:** Yes, every morning around 07:15. He always pays in coins.\n\n**CALLER:** And the way he looks at me. Too long. I always feel like I'm not in the right place. I always look away first.\n\n**OPERATOR:** All right. Can you tell me where you are now, madame?\n\n**CALLER:** Next to the kiosk. It's at...\n\n**A MAN:** *(behind her, shouting)* Hang up. Hang up now. That man is dangerous. He can find us.\n\n*LINE DEAD · 18:03*",
-    "text": "3 NOVEMBRE · 18:02 · LINEA AZIENDALE · NON LOCALIZZATA\n\n**OPERATORE:** Polizia. Faccia con calma. L’ascolto.\n\n**CHIAMANTE:** *(una donna, molto sommessa)* L’uomo sul giornale di domani mattina. Lo conosco.\n\n**OPERATORE:** D’accordo. Mi dica di più. Come lo conosce?\n\n**CHIAMANTE:** Vendiamo giornali in un chiosco, nella metropolitana. È nel corridoio tra due linee. Le persone che cambiano linea ci passano davanti. Ma le persone che entrano o escono non ci passano mai, perché i tornelli sono più avanti.\n\n**OPERATORE:** E lo vede lì?\n\n**CHIAMANTE:** Sì, tutte le mattine verso le 07:15. Paga sempre in monete.\n\n**CHIAMANTE:** E il suo modo di guardarmi. Troppo a lungo. Ho sempre la sensazione di non essere nel posto giusto. Distolgo sempre lo sguardo per prima.\n\n**OPERATORE:** D’accordo. Può dirmi dove si trova adesso, madame?\n\n**CHIAMANTE:** Vicino al chiosco. È a...\n\n**UN UOMO:** *(dietro di lei, gridando)* Riattacca. Riattacca subito. Quell’uomo è pericoloso. Può trovarci.\n\n*LINEA CADUTA · 18:03*",
+    "text": "3 NOVEMBRE · 18:02 · LINEA AZIENDALE · NON LOCALIZZATA\n\n**OPERATORE:** Polizia. Faccia con calma. L’ascolto.\n\n**CHIAMANTE:** *(una donna, a voce molto bassa)* L’uomo sul giornale di domani mattina. Lo conosco.\n\n**OPERATORE:** D’accordo. Mi dica di più. Come lo conosce?\n\n**CHIAMANTE:** Vendiamo giornali in un chiosco, nella metropolitana. È nel corridoio tra due linee. Le persone che cambiano linea ci passano davanti. Ma le persone che entrano o escono non ci passano mai, perché i tornelli sono più avanti.\n\n**OPERATORE:** E lo vede lì?\n\n**CHIAMANTE:** Sì, tutte le mattine verso le 07:15. Paga sempre in monete.\n\n**CHIAMANTE:** E il suo modo di guardarmi. Troppo a lungo. Ho sempre la sensazione di non essere nel posto giusto. Distolgo sempre lo sguardo per prima.\n\n**OPERATORE:** D’accordo. Può dirmi dove si trova adesso, madame?\n\n**CHIAMANTE:** Vicino al chiosco. È a...\n\n**UN UOMO:** *(dietro di lei, gridando)* Riattacca. Riattacca subito. Quell’uomo è pericoloso. Può trovarci.\n\n*LINEA CADUTA · 18:03*",
     "note": "dossier \"The Ticket With No Name\" · document `the-hotline` — contentMarkdown",
     "rev": "617cc9a9152f"
   },
@@ -187,7 +187,7 @@
     "id": "documents[her-statement]",
     "field": "contentMarkdown",
     "source": "\"Yes, that's the man in your photo. The long coat, the white hair, exactly him.\"",
-    "text": "« Sì, è l’uomo della vostra foto. Il cappotto lungo, i capelli bianchi, esattamente lui. »",
+    "text": "«Sì, è l’uomo della vostra foto. Il cappotto lungo, i capelli bianchi, esattamente lui.»",
     "note": "dossier \"The Ticket With No Name\" · document `her-statement` — contentMarkdown",
     "rev": "b50392e7e5de"
   },
@@ -243,7 +243,7 @@
     "id": "documents[metro-1104-wanted]",
     "field": "title",
     "source": "DO YOU KNOW THIS MAN?",
-    "text": "RICONOSCETE QUEST’UOMO?",
+    "text": "CONOSCETE QUEST’UOMO?",
     "note": "dossier \"The Ticket With No Name\" · document `metro-1104-wanted` — title",
     "rev": "9f41dc9348de"
   },
@@ -251,7 +251,7 @@
     "id": "documents[metro-1104-wanted]",
     "field": "contentMarkdown",
     "source": "Filmed at a ticket machine at Gare du Nord, 07:12 on Monday 28 September.\n\nPolice ask anyone who knows him to call 01 45 00 17 17.",
-    "text": "Filmato a una biglietteria automatica alla Gare du Nord, 07:12 di lunedì 28 settembre.\n\nLa polizia chiede a chiunque lo conosca di chiamare lo 01 45 00 17 17.",
+    "text": "Filmato a un distributore di biglietti alla Gare du Nord, alle 07:12 di lunedì 28 settembre.\n\nLa polizia chiede a chiunque lo conosca di chiamare lo 01 45 00 17 17.",
     "note": "dossier \"The Ticket With No Name\" · document `metro-1104-wanted` — contentMarkdown",
     "rev": "895f2ab11b0e"
   },
@@ -267,7 +267,7 @@
     "id": "documents[metro-1104-godin]",
     "field": "contentMarkdown",
     "source": "No house on Villa Godin has been painted blue since June. A huge party is planned next week to celebrate that!",
-    "text": "Nessuna casa di Villa Godin è stata dipinta di blu da giugno. È prevista una grande festa la prossima settimana per festeggiare questo!",
+    "text": "Nessuna casa di Villa Godin è stata dipinta di blu da giugno. È prevista una grande festa la prossima settimana per celebrare l’evento!",
     "note": "dossier \"The Ticket With No Name\" · document `metro-1104-godin` — contentMarkdown",
     "rev": "ae06d8db8819"
   },
@@ -275,7 +275,7 @@
     "id": "documents[metro-1104-m13]",
     "field": "title",
     "source": "M13: Later Trains on Saturdays",
-    "text": "M13: treni più tardi il sabato",
+    "text": "M13: treni fino a tardi il sabato",
     "note": "dossier \"The Ticket With No Name\" · document `metro-1104-m13` — title",
     "rev": "5ee7e0b1010e"
   },
@@ -307,7 +307,7 @@
     "id": "csvFiles[supports]",
     "field": "description",
     "source": "The operator's register of cards. What each one is, the name on it if there is one, where and when it was sold, how it was paid for, and the payment it was bought in. `trips_left` is counted on 30 October.",
-    "text": "Il registro delle tessere del gestore. Il tipo di ciascuna tessera, il nome riportato se ce n’è uno, dove e quando è stata venduta, come è stata pagata e il pagamento in cui è stata acquistata. `trips_left` è conteggiato al 30 ottobre.",
+    "text": "Il registro delle tessere, tenuto dal gestore. Il tipo di ciascuna tessera, il nome riportato se ce n’è uno, dove e quando è stata venduta, come è stata pagata e il pagamento con cui è stata acquistata. `trips_left` è conteggiato al 30 ottobre.",
     "note": "dossier \"The Ticket With No Name\" · the `supports` table — description",
     "rev": "db9fc63c923d"
   },
@@ -331,7 +331,7 @@
     "id": "steps[the-ten-bought-together]",
     "field": "instructions",
     "source": "The ticket found on the floor of her building's hall carries no name. First, check how this ticket was acquired.",
-    "text": "Il biglietto trovato a terra nell’atrio del suo palazzo non riporta alcun nome. Verifica prima come questo biglietto è stato ottenuto.",
+    "text": "Il biglietto trovato a terra nell’atrio del suo palazzo non riporta alcun nome. Verifica prima come è stato acquistato questo biglietto.",
     "note": "dossier \"The Ticket With No Name\" · checkpoint 1/2 \"The Same Payment\" — instructions",
     "rev": "c87f4fc5de34"
   },
@@ -339,7 +339,7 @@
     "id": "steps[the-ten-bought-together]",
     "field": "expectedResult",
     "source": "Show every ticket in `supports` that the attacker owns, and when it was bought. We should be able to get a picture of him from the cameras, depending on where it was bought.",
-    "text": "Mostra ogni biglietto in `supports` che appartiene all’aggressore, e quando è stato acquistato. Dovremmo poter ottenere una foto di lui dalle telecamere, a seconda di dove è stato acquistato.",
+    "text": "Mostra ogni biglietto in `supports` che appartiene all’aggressore, e quando è stato acquistato. Dovremmo poter ottenere una sua foto dalle telecamere, a seconda di dove è stato acquistato.",
     "note": "dossier \"The Ticket With No Name\" · checkpoint 1/2 \"The Same Payment\" — expectedResult",
     "rev": "ced9aee9589e"
   },
@@ -363,7 +363,7 @@
     "id": "steps[the-ten-bought-together]",
     "field": "afterTextNext",
     "source": "Unfortunately, my director found the photo before me. He chose to publish his face in tomorrow's Paris Crime Newsletter, to look for evidence. Fortunately, we already got a call from a kiosk. But we didn't manage to trace where it came from.",
-    "text": "Purtroppo il mio direttore ha trovato la foto prima di me. Ha scelto di pubblicare il suo volto nella Paris Crime Newsletter di domani, per cercare prove. Per fortuna abbiamo già ricevuto una chiamata da un chiosco. Ma non siamo riusciti a rintracciare da dove provenisse.",
+    "text": "Purtroppo il mio direttore ha trovato la foto prima di me. Ha scelto di pubblicare il suo volto nella Paris Crime Newsletter di domani, per cercare prove. Per fortuna abbiamo già ricevuto una chiamata da un chiosco. Ma non siamo riusciti a rintracciarne la provenienza.",
     "note": "dossier \"The Ticket With No Name\" · checkpoint 1/2 \"The Same Payment\" — afterTextNext",
     "rev": "e2eab8f9f2c9"
   },
@@ -411,7 +411,7 @@
     "id": "steps[her-kiosk]",
     "field": "lead",
     "source": "The stations are on the map. You won't be able to find any log, because he doesn't enter or exit at the kiosk's station. But look at the line connections.",
-    "text": "Le stazioni sono sulla mappa. Non sarai in grado di trovare alcuna registrazione, perché non entra né esce alla stazione del chiosco. Ma guarda i collegamenti tra le linee.",
+    "text": "Le stazioni sono sulla mappa. Non troverai nessun passaggio registrato, perché non entra né esce alla stazione del chiosco. Ma guarda i collegamenti tra le linee.",
     "note": "dossier \"The Ticket With No Name\" · checkpoint 2/2 \"The Kiosk\" — lead",
     "rev": "82db55dee0ac"
   },
@@ -435,7 +435,7 @@
     "id": "closing[the-arrest]",
     "field": "say",
     "source": "2 officers waited by the kiosk, and he did walk past at 07:14. They arrested him.",
-    "text": "2 agenti aspettavano vicino al chiosco, ed è proprio passato davanti alle 07:14. L’hanno arrestato.",
+    "text": "2 agenti aspettavano vicino al chiosco, e alle 07:14 è passato davvero. L’hanno arrestato.",
     "note": "dossier \"The Ticket With No Name\" · Reyes's closing, shot 3/6, said after the last stamp — say",
     "rev": "e1da858f8e5f"
   },
@@ -466,25 +466,25 @@
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "The dropped ticket `C-88291` → `supports.payment_id` → 10 `book_of_10` bought with one payment.",
-    "text": "Il biglietto caduto `C-88291` → `supports.payment_id` → 10 `book_of_10` acquistati in un unico pagamento.",
+    "source": "In `supports`, the dropped ticket `C-88291` has a `payment_id`. With that one payment, 10 `book_of_10` were bought.",
+    "text": "In `supports`, il biglietto caduto `C-88291` ha un `payment_id`. Con quello stesso pagamento sono stati comprati 10 `book_of_10`.",
     "note": "dossier \"The Ticket With No Name\" · the cleared sheet's chain, step 1/3 — text",
-    "rev": "c3cb7f19a158"
+    "rev": "98ee7c94bddb"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "His mornings: `M2` in, `M13` out → `validations` → the map → both lines: `Place de Clichy`.",
-    "text": "Le sue mattine: entrata sulla `M2`, uscita sulla `M13` → `validations` → la mappa → entrambe le linee: `Place de Clichy`.",
+    "source": "In `validations`, he goes in on the `M2` and out on the `M13` in the morning. On the map, both lines meet at `Place de Clichy`.",
+    "text": "In `validations`, la mattina entra sulla `M2` ed esce sulla `M13`. Sulla mappa, le due linee si incontrano a `Place de Clichy`.",
     "note": "dossier \"The Ticket With No Name\" · the cleared sheet's chain, step 2/3 — text",
-    "rev": "0dfc61248419"
+    "rev": "c57799eb5998"
   },
   {
     "id": "explanation[step-3]",
     "field": "text",
-    "source": "Kiosk at `Place de Clichy` → arrest at 07:14.",
-    "text": "Chiosco a `Place de Clichy` → arresto alle 07:14.",
+    "source": "The kiosk is at `Place de Clichy`. He was arrested there at 07:14.",
+    "text": "Il chiosco è a `Place de Clichy`. È stato arrestato lì alle 07:14.",
     "note": "dossier \"The Ticket With No Name\" · the cleared sheet's chain, step 3/3 — text",
-    "rev": "ef5a49b8cd91"
+    "rev": "4b1adf6481ba"
   }
 ]

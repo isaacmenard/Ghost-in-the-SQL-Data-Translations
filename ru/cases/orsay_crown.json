@@ -19,7 +19,7 @@
     "id": "",
     "field": "pitchMarkdown",
     "source": "Thursday 19 November, 19:00, at the Musee d'Orsay.\n\nA historic crown has been stolen from the `Reserve` on the evening of its own exhibition opening. Fortunately for us, every door of the museum has a scanner that records everyone who passes.\n\nThe ceremony was planned for 20:00.",
-    "text": "Четверг, 19 ноября, 19:00, в Musee d'Orsay.\n\nИсторическая корона была украдена из запасника (`Reserve`) в вечер открытия ее собственной выставки. К счастью для нас, на каждой двери музея есть сканер, который записывает каждого, кто проходит.\n\nЦеремония была запланирована на 20:00.",
+    "text": "Четверг, 19 ноября, 19:00, в Musee d'Orsay.\n\nИсторическую корону украли из запасника (`Reserve`) вечером, перед самым открытием посвящённой ей выставки. К счастью для нас, на каждой двери музея есть сканер, который записывает каждого, кто проходит.\n\nЦеремония была назначена на 20:00.",
     "note": "dossier \"The Orsay Crown\" · the dossier's own pitchMarkdown",
     "rev": "903048bfd605"
   },
@@ -27,7 +27,7 @@
     "id": "",
     "field": "rulesMarkdown",
     "source": "3 tables.\n\n`badge_passages` is every swipe of the day, `'in'` and `'out'`, until 19:00. The `room` is the name on the plan.\n\n`badge_holders` says whose badge is whose.\n\n`museum_rooms` says who may open each room.",
-    "text": "3 таблицы.\n\n`badge_passages` фиксирует каждый проход за день, вход (`'in'`) и выход (`'out'`), до 19:00. `room` — это название, написанное на плане.\n\n`badge_holders` указывает, чей бейдж кому принадлежит.\n\n`museum_rooms` указывает, кто может открыть каждое помещение.",
+    "text": "3 таблицы.\n\n`badge_passages` фиксирует каждый проход за день, вход (`'in'`) и выход (`'out'`), до 19:00. `room` — это название, написанное на плане.\n\n`badge_holders` указывает, кому принадлежит каждый пропуск.\n\n`museum_rooms` указывает, кто может открыть каждое помещение.",
     "note": "dossier \"The Orsay Crown\" · the dossier's own rulesMarkdown",
     "rev": "197365fc6d92"
   },
@@ -75,7 +75,7 @@
     "id": "newsletter",
     "field": "editorialArticle",
     "source": "The crown was to open the exhibition at 20:00. At 18:40 a guard went to fetch it from the reserve and found its case empty. Only a staff badge opens the reserve. The museum logged 3,329 badge swipes that day.",
-    "text": "Корона должна была открыть выставку в 20:00. В 18:40 охранник (`Security Guard`) пошёл за ней в запасник (`Reserve`) и обнаружил витрину пустой. Запасник открывается только бейджем сотрудника. За тот день музей зафиксировал 3 329 считываний бейджей.",
+    "text": "Корона должна была открыть выставку в 20:00. В 18:40 охранник (`Security Guard`) пошёл за ней в запасник (`Reserve`) и обнаружил витрину пустой. Запасник открывается только пропуском сотрудника. За тот день музей зафиксировал 3 329 считываний пропусков.",
     "note": "dossier \"The Orsay Crown\" · the gazette's editorialArticle",
     "rev": "00b1f74ebaca"
   },
@@ -83,7 +83,7 @@
     "id": "newsletter",
     "field": "leadQuote",
     "source": "Nobody forced that door. It was opened with a badge.",
-    "text": "Эту дверь никто не взламывал. Её открыли бейджем.",
+    "text": "Эту дверь никто не взламывал. Её открыли пропуском.",
     "note": "dossier \"The Orsay Crown\" · the gazette's leadQuote",
     "rev": "a802c13e27de"
   },
@@ -147,7 +147,7 @@
     "id": "csvFiles[badge_passages]",
     "field": "description",
     "source": "Every badge swipe on Thursday, from 07:25 until the log was pulled at 19:00. One row per swipe, `'in'` or `'out'` of one room.",
-    "text": "Каждый проход по бейджу в четверг, с 07:25 до выгрузки журнала в 19:00. Одна строка на каждый проход, вход (`'in'`) или выход (`'out'`) для одного зала.",
+    "text": "Каждый проход по пропуску в четверг, с 07:25 до выгрузки журнала в 19:00. Одна строка на каждый проход, вход (`'in'`) или выход (`'out'`) для одного зала.",
     "note": "dossier \"The Orsay Crown\" · the `badge_passages` table — description",
     "rev": "740cae7f0c61"
   },
@@ -155,7 +155,7 @@
     "id": "csvFiles[badge_holders]",
     "field": "description",
     "source": "Every badge issued that day. The staff with their job, the public as `'Visitor'`.",
-    "text": "Каждый бейдж, выданный в тот день. Персонал с должностью, посетители (`'Visitor'`).",
+    "text": "Каждый пропуск, выданный в тот день. Сотрудники с должностью, публика как посетители (`'Visitor'`).",
     "note": "dossier \"The Orsay Crown\" · the `badge_holders` table — description",
     "rev": "2b1af0abc663"
   },
@@ -163,7 +163,7 @@
     "id": "csvFiles[museum_rooms]",
     "field": "description",
     "source": "The 10 rooms on the plan. `access` says whether any badge opens the door, or only a staff badge.",
-    "text": "10 помещений на плане. `access` указывает, открывает ли дверь любой бейдж или только бейдж сотрудника.",
+    "text": "10 помещений на плане. `access` указывает, открывает ли дверь любой пропуск или только пропуск сотрудника.",
     "note": "dossier \"The Orsay Crown\" · the `museum_rooms` table — description",
     "rev": "5376ca900664"
   },
@@ -187,7 +187,7 @@
     "id": "steps[the-reserve-door]",
     "field": "expectedResult",
     "source": "Find the badge that could have been used to steal the crown.",
-    "text": "Найди бейдж, которым могли воспользоваться, чтобы украсть корону.",
+    "text": "Найди пропуск, которым могли воспользоваться, чтобы украсть корону.",
     "note": "dossier \"The Orsay Crown\" · checkpoint 1/2 \"The Reserve Door\" — expectedResult",
     "rev": "0b9946f21db1"
   },
@@ -195,7 +195,7 @@
     "id": "steps[the-reserve-door]",
     "field": "expectedShapeNote",
     "source": "1 row. The badge that opened the `Reserve`.",
-    "text": "1 строка. Бейдж, который открыл запасник (`Reserve`).",
+    "text": "1 строка. Пропуск, которым открыли запасник (`Reserve`).",
     "note": "dossier \"The Orsay Crown\" · checkpoint 1/2 \"The Reserve Door\" — expectedShapeNote",
     "rev": "b58cd4e3efd7"
   },
@@ -203,7 +203,7 @@
     "id": "steps[the-reserve-door]",
     "field": "afterText",
     "source": "Indeed, Etienne Vasseur's badge opened the door. But when I sent police officers to find him, he was very sick in the `Restrooms`. A colleague of his said he had been inside since 17:30, just after his meal. Somebody must have taken his badge. Find out who.",
-    "text": "Действительно, бейдж Etienne Vasseur открыл дверь. Но когда я отправил полицейских найти его, ему было очень плохо в уборной (`Restrooms`). Его коллега сказал, что он был внутри с 17:30, сразу после еды. Должно быть, кто-то забрал его бейдж. Выясни, кто.",
+    "text": "Действительно, дверь открыл пропуск Etienne Vasseur. Но когда я отправил полицейских найти его, ему было очень плохо в туалете (`Restrooms`). Его коллега сказал, что он был внутри с 17:30, сразу после еды. Должно быть, кто-то забрал его пропуск. Выясни, кто.",
     "note": "dossier \"The Orsay Crown\" · checkpoint 1/2 \"The Reserve Door\" — afterText",
     "rev": "27465982ea31"
   },
@@ -211,7 +211,7 @@
     "id": "steps[the-reserve-door]",
     "field": "lead",
     "source": "You need to find the badge that entered the reserve from 17:30 to 18:40.",
-    "text": "Тебе нужно найти бейдж, по которому вошли в запасник (`Reserve`) с 17:30 до 18:40.",
+    "text": "Тебе нужно найти пропуск, по которому вошли в запасник (`Reserve`) с 17:30 до 18:40.",
     "note": "dossier \"The Orsay Crown\" · checkpoint 1/2 \"The Reserve Door\" — lead",
     "rev": "97df3ce01f22"
   },
@@ -235,7 +235,7 @@
     "id": "steps[the-thief]",
     "field": "expectedResult",
     "source": "When he came out to talk to us, he noticed that his badge was gone. Who took the badge, and the crown?",
-    "text": "Когда он вышел поговорить с нами, он заметил, что бейдж пропал. Кто взял бейдж и корону?",
+    "text": "Когда он вышел поговорить с нами, он заметил, что пропуска нет. Кто взял пропуск и корону?",
     "note": "dossier \"The Orsay Crown\" · checkpoint 2/2 \"The Thief\" — expectedResult",
     "rev": "b4f7c30e7efa"
   },
@@ -243,7 +243,7 @@
     "id": "steps[the-thief]",
     "field": "expectedShapeNote",
     "source": "1 row. The badge of the person who took it.",
-    "text": "1 строка. Бейдж того, кто его взял.",
+    "text": "1 строка. Пропуск того, кто его взял.",
     "note": "dossier \"The Orsay Crown\" · checkpoint 2/2 \"The Thief\" — expectedShapeNote",
     "rev": "98d2257ac964"
   },
@@ -251,7 +251,7 @@
     "id": "steps[the-thief]",
     "field": "lead",
     "source": "Understand why he got sick, and who could have stolen his badge inside the Restrooms. This man probably went to the Kitchen.",
-    "text": "Пойми, почему ему стало плохо, и кто мог украсть его бейдж в туалете (`Restrooms`). Этот человек, скорее всего, заходил в кухню (`Kitchen`).",
+    "text": "Пойми, почему ему стало плохо, и кто мог украсть его пропуск в туалете (`Restrooms`). Этот человек, скорее всего, заходил на кухню (`Kitchen`).",
     "note": "dossier \"The Orsay Crown\" · checkpoint 2/2 \"The Thief\" — lead",
     "rev": "0571d77d1dcb"
   },
@@ -259,7 +259,7 @@
     "id": "closing[his-statement]",
     "field": "say",
     "source": "Etienne Vasseur was sick from 17:30, in the `Restrooms`. His badge was on his jacket, but when he came out to us, it was already gone.",
-    "text": "Etienne Vasseur было плохо с 17:30, в уборной (`Restrooms`). Его бейдж был на его пиджаке, но когда он вышел к нам, его уже не было.",
+    "text": "Etienne Vasseur было плохо с 17:30, в туалете (`Restrooms`). Пропуск висел у него на пиджаке, но когда он вышел к нам, пропуска уже не было.",
     "note": "dossier \"The Orsay Crown\" · Reyes's closing, shot 1/3, said after the last stamp — say",
     "rev": "563784eacb93"
   },
@@ -267,7 +267,7 @@
     "id": "closing[the-restrooms]",
     "field": "say",
     "source": "Hugo Delorme went into the `Restrooms` after Etienne Vasseur. After that, he never badged out of that door with his own badge. Etienne Vasseur's badge went out at 17:38, while Etienne Vasseur was still inside.",
-    "text": "Hugo Delorme зашёл в уборную (`Restrooms`) после Etienne Vasseur. После этого он ни разу не отметился на выходе через эту дверь своим бейджем. Бейдж Etienne Vasseur вышел в 17:38, в то время как Etienne Vasseur всё ещё был внутри.",
+    "text": "Hugo Delorme зашёл в туалет (`Restrooms`) после Etienne Vasseur. После этого он ни разу не отметился на выходе через эту дверь своим пропуском. По пропуску Etienne Vasseur вышли в 17:38, хотя сам Etienne Vasseur всё ещё был внутри.",
     "note": "dossier \"The Orsay Crown\" · Reyes's closing, shot 2/3, said after the last stamp — say",
     "rev": "706513906c36"
   },
@@ -275,32 +275,32 @@
     "id": "closing[the-reserve]",
     "field": "say",
     "source": "Etienne Vasseur's badge went into the `Reserve` at 17:55 and out at 18:01. So it must have been Hugo Delorme. I'm issuing a criminal wanted notice. We have to find him. Congrats, Detective!",
-    "text": "Бейдж Etienne Vasseur вошёл в запасник (`Reserve`) в 17:55 и вышел в 18:01. Так что это, должно быть, был Hugo Delorme. Я выписываю ориентировку на розыск. Мы должны его найти. Поздравляю, детектив!",
+    "text": "По пропуску Etienne Vasseur вошли в запасник (`Reserve`) в 17:55 и вышли в 18:01. Так что это, должно быть, был Hugo Delorme. Я объявляю его в розыск. Мы должны его найти. Поздравляю, детектив!",
     "note": "dossier \"The Orsay Crown\" · Reyes's closing, shot 3/3, said after the last stamp — say",
     "rev": "0fd3dca63b32"
   },
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "One badge opened the `Reserve` between 17:30 and 18:40 → `badge_passages` → `B-0218`, Etienne Vasseur's.",
-    "text": "Один бейдж открыл запасник (`Reserve`) между 17:30 и 18:40 → `badge_passages` → `B-0218`, бейдж Etienne Vasseur.",
+    "source": "In `badge_passages`, 1 badge opened the `Reserve` between 17:30 and 18:40. It is `B-0218`, the badge of Etienne Vasseur.",
+    "text": "Судя по `badge_passages`, между 17:30 и 18:40 запасник (`Reserve`) открыл 1 пропуск. Это `B-0218`, пропуск Etienne Vasseur.",
     "note": "dossier \"The Orsay Crown\" · the cleared sheet's chain, step 1/3 — text",
-    "rev": "06039397e9d4"
+    "rev": "58ad2f414ede"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "`Restrooms` after Etienne Vasseur → `badge_passages` → one badge never came out → `B-0109`.",
-    "text": "Туалет (`Restrooms`) после Etienne Vasseur → `badge_passages` → по одному из бейджей так и не было выхода → `B-0109`.",
+    "source": "In `badge_passages`, other badges went into the `Restrooms` after Etienne Vasseur. 1 of them never came out: `B-0109`.",
+    "text": "Судя по `badge_passages`, после Etienne Vasseur в туалет (`Restrooms`) вошли и другие пропуска. По 1 из них выхода так и не было: `B-0109`.",
     "note": "dossier \"The Orsay Crown\" · the cleared sheet's chain, step 2/3 — text",
-    "rev": "8d6120b3a0f3"
+    "rev": "7daa4fb8fc9f"
   },
   {
     "id": "explanation[step-3]",
     "field": "text",
-    "source": "`B-0109` → `badge_holders` → Hugo Delorme, `Visitor`.",
-    "text": "`B-0109` → `badge_holders` → Hugo Delorme, посетитель (`Visitor`).",
+    "source": "In `badge_holders`, `B-0109` is the badge of Hugo Delorme, a `Visitor`.",
+    "text": "Судя по `badge_holders`, `B-0109` принадлежит посетителю (`Visitor`) Hugo Delorme.",
     "note": "dossier \"The Orsay Crown\" · the cleared sheet's chain, step 3/3 — text",
-    "rev": "535b7d667bf0"
+    "rev": "5c8ccf5761b0"
   }
 ]

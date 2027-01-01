@@ -10,10 +10,10 @@
   {
     "id": "",
     "field": "subject",
-    "source": "RUE RAMPONEAU",
-    "text": "RUE RAMPONEAU",
+    "source": "Rue Ramponeau",
+    "text": "Rue Ramponeau",
     "note": "reel ramponeau-prologue · the line beside the chapter head · chapter: Standalone",
-    "rev": "832ad82ec09a"
+    "rev": "78edc567b1ae"
   },
   {
     "id": "table",
@@ -43,7 +43,7 @@
     "id": "R1-hallway",
     "field": "text",
     "source": "Friday night, rue Ramponeau in Paris. A man pushes a woman aged 71 to the floor in her entrance hall to steal her handbag.",
-    "text": "Viernes por la noche, rue Ramponeau en París. Un hombre empuja a una mujer de 71 años al suelo en su portal para robar su bolso de mano.",
+    "text": "Viernes por la noche, rue Ramponeau en París. Un hombre empuja al suelo a una mujer de 71 años en su portal para robarle el bolso.",
     "note": "reel ramponeau-prologue, beat 1/5 · the line itself · speaker Detective Reyes",
     "rev": "fb639ac0ab15"
   },
@@ -51,7 +51,7 @@
     "id": "R1-hallway",
     "field": "subject",
     "source": "WHAT HAPPENED",
-    "text": "¿QUÉ OCURRIÓ?",
+    "text": "¿Qué ocurrió?",
     "note": "reel ramponeau-prologue, beat 1/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "1e3455c3f4b8"
   },
@@ -75,7 +75,7 @@
     "id": "R2-ticket",
     "field": "subject",
     "source": "WHAT HAPPENED",
-    "text": "¿QUÉ OCURRIÓ?",
+    "text": "¿Qué ocurrió?",
     "note": "reel ramponeau-prologue, beat 2/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "1e3455c3f4b8"
   },
@@ -91,7 +91,7 @@
     "id": "R3-network",
     "field": "text",
     "source": "I managed to get you the records of the metro tickets on all 7 lines.",
-    "text": "He conseguido para ti los registros de los billetes de metro en las 7 líneas.",
+    "text": "Te he conseguido los registros de los billetes de metro de las 7 líneas.",
     "note": "reel ramponeau-prologue, beat 3/5 · the line itself · speaker Detective Reyes",
     "rev": "73d91bb1f633"
   },
@@ -99,7 +99,7 @@
     "id": "R3-network",
     "field": "subject",
     "source": "WHAT THE NETWORK WROTE DOWN",
-    "text": "LO QUE REGISTRÓ LA RED",
+    "text": "Lo que registró la red",
     "note": "reel ramponeau-prologue, beat 3/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "cf071dce8c91"
   },
@@ -123,7 +123,7 @@
     "id": "R4-book",
     "field": "subject",
     "source": "WHAT THE NETWORK WROTE DOWN",
-    "text": "LO QUE REGISTRÓ LA RED",
+    "text": "Lo que registró la red",
     "note": "reel ramponeau-prologue, beat 4/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "cf071dce8c91"
   },
@@ -147,7 +147,7 @@
     "id": "R6-handoff",
     "field": "subject",
     "source": "WHO YOU ARE LOOKING AT",
-    "text": "A QUIÉN TIENES DELANTE",
+    "text": "A quién tienes delante",
     "note": "reel ramponeau-prologue, beat 5/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
     "rev": "ffd11392eaf6"
   }

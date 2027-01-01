@@ -10,10 +10,10 @@
   {
     "id": "",
     "field": "subject",
-    "source": "FONTAINEBLEAU",
-    "text": "FONTAINEBLEAU",
+    "source": "Fontainebleau",
+    "text": "Fontainebleau",
     "note": "reel forest-prologue · the line beside the chapter head · chapter: Standalone",
-    "rev": "e89f9f6e6709"
+    "rev": "f26d0e90a3bd"
   },
   {
     "id": "table",
@@ -59,17 +59,17 @@
     "id": "F1-burn",
     "field": "text",
     "source": "Last night, a fire burnt 5 km of a private forest of Christmas trees. It was insured by Okonjo Insurance again.",
-    "text": "Gestern Nacht hat ein Feuer 5 km eines privaten Waldes mit Weihnachtsbäumen verbrannt. Er war wieder bei Okonjo Insurance versichert.",
+    "text": "Gestern Nacht ist ein privater Wald mit Weihnachtsbäumen auf 5 km niedergebrannt. Er war wieder bei Okonjo Insurance versichert.",
     "note": "reel forest-prologue, beat 1/5 · the line itself · speaker Detective Reyes",
     "rev": "29826bbc93a8"
   },
   {
     "id": "F1-burn",
     "field": "subject",
-    "source": "FONTAINEBLEAU",
-    "text": "FONTAINEBLEAU",
+    "source": "Fontainebleau",
+    "text": "Fontainebleau",
     "note": "reel forest-prologue, beat 1/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "e89f9f6e6709"
+    "rev": "f26d0e90a3bd"
   },
   {
     "id": "F1-series",
@@ -83,17 +83,17 @@
     "id": "F1-series",
     "field": "text",
     "source": "But it's not the first one. Since May, the forest office has found fire after fire. A lot of them are criminal.",
-    "text": "Aber es ist nicht das erste. Seit Mai hat das Forstamt Brand um Brand gefunden. Viele davon sind kriminell.",
+    "text": "Aber es ist nicht das erste. Seit Mai hat das Forstamt einen Brand nach dem anderen entdeckt. Viele davon waren Brandstiftung.",
     "note": "reel forest-prologue, beat 2/5 · the line itself · speaker Detective Reyes",
     "rev": "2821d2d814a1"
   },
   {
     "id": "F1-series",
     "field": "subject",
-    "source": "FONTAINEBLEAU",
-    "text": "FONTAINEBLEAU",
+    "source": "Fontainebleau",
+    "text": "Fontainebleau",
     "note": "reel forest-prologue, beat 2/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "e89f9f6e6709"
+    "rev": "f26d0e90a3bd"
   },
   {
     "id": "F1-cells",
@@ -107,17 +107,17 @@
     "id": "F1-cells",
     "field": "text",
     "source": "On this map, you can see which squares of the forest burnt.",
-    "text": "Auf dieser Karte siehst du, welche Felder des Waldes brannten.",
+    "text": "Auf dieser Karte siehst du, welche Planquadrate des Waldes brannten.",
     "note": "reel forest-prologue, beat 3/5 · the line itself · speaker Detective Reyes",
     "rev": "32f26f3c3067"
   },
   {
     "id": "F1-cells",
     "field": "subject",
-    "source": "FONTAINEBLEAU",
-    "text": "FONTAINEBLEAU",
+    "source": "Fontainebleau",
+    "text": "Fontainebleau",
     "note": "reel forest-prologue, beat 3/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "e89f9f6e6709"
+    "rev": "f26d0e90a3bd"
   },
   {
     "id": "F1-plates",
@@ -138,10 +138,10 @@
   {
     "id": "F1-plates",
     "field": "subject",
-    "source": "THE CAR PARKS",
-    "text": "DIE PARKPLÄTZE",
+    "source": "The car parks",
+    "text": "Die Parkplätze",
     "note": "reel forest-prologue, beat 4/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "971af6aa8a3b"
+    "rev": "3954f3d85872"
   },
   {
     "id": "F1-end",
@@ -155,16 +155,16 @@
     "id": "F1-end",
     "field": "text",
     "source": "Find who could have set these criminal fires.",
-    "text": "Finde heraus, wer diese kriminellen Brände gelegt haben könnte.",
+    "text": "Finde heraus, wer diese Brände gelegt haben könnte.",
     "note": "reel forest-prologue, beat 5/5 · the line itself · speaker Detective Reyes",
     "rev": "0d152268d589"
   },
   {
     "id": "F1-end",
     "field": "subject",
-    "source": "THE CAR PARKS",
-    "text": "DIE PARKPLÄTZE",
+    "source": "The car parks",
+    "text": "Die Parkplätze",
     "note": "reel forest-prologue, beat 5/5 · overrides the reel's subject on this beat · speaker Detective Reyes",
-    "rev": "971af6aa8a3b"
+    "rev": "3954f3d85872"
   }
 ]

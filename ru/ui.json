@@ -34,10 +34,10 @@
   {
     "id": "casefile.open",
     "field": "",
-    "source": "Still open:",
-    "text": "Не раскрыто:",
+    "source": "Still open",
+    "text": "Не раскрыто",
     "note": "Before the question this dossier exists to answer.",
-    "rev": "18bf9be03475"
+    "rev": "ccde2b49c256"
   },
   {
     "id": "casefile.more",
@@ -248,30 +248,6 @@
     "rev": "6eb00b4b2614"
   },
   {
-    "id": "credits.translations",
-    "field": "",
-    "source": "Translations",
-    "text": "Переводы",
-    "note": "The translators, one row per language, under the name the language gives itself. `byAi` stands where nobody has claimed a language yet; and `improvable` follows the English translator's name in brackets.",
-    "rev": "266a41b90d4f"
-  },
-  {
-    "id": "credits.byAi",
-    "field": "",
-    "source": "AI",
-    "text": "ИИ",
-    "note": "group credits: The colophon: who made it, who is thanked, and what the tools were. A page of the same paper as the rest, so it is written the way a masthead colophon is written — flat statements of fact, no thank-you speech.",
-    "rev": "11fb682be0a0"
-  },
-  {
-    "id": "credits.improvable",
-    "field": "",
-    "source": "can be improved",
-    "text": "можно улучшить",
-    "note": "group credits: The colophon: who made it, who is thanked, and what the tools were. A page of the same paper as the rest, so it is written the way a masthead colophon is written — flat statements of fact, no thank-you speech.",
-    "rev": "0a773da4898a"
-  },
-  {
     "id": "credits.aiLabel",
     "field": "",
     "source": "Use of AI",
@@ -358,14 +334,6 @@
     "text": "Дело {n}: секретно",
     "note": "group levelSelect: The newsstand: the run of gazettes, one per case, and the rack they sit in. Two things to know before translating a word of it.",
     "rev": "ec3c9eb43eae"
-  },
-  {
-    "id": "levelSelect.solvedTitle",
-    "field": "",
-    "source": "{solved} of {total} checkpoints cleared",
-    "text": "Проверено {solved} из {total} контрольных точек",
-    "note": "group levelSelect: The newsstand: the run of gazettes, one per case, and the rack they sit in. Two things to know before translating a word of it.",
-    "rev": "088c858cef2b"
   },
   {
     "id": "levelSelect.found",
@@ -522,16 +490,16 @@
   {
     "id": "levelSelect.coldDispatchBody",
     "field": "",
-    "source": "Thank you for playing, and the game goes on! The cold cases are still being written and need more feedback from players. They will be ready by the end of 2026, or early 2027 at the latest.",
-    "text": "Спасибо за игру, и игра продолжается! Нераскрытые дела ещё в разработке, и нам нужно больше отзывов игроков. Они появятся к концу 2026 года, самое позднее в начале 2027-го.",
+    "source": "Thank you for playing, and the game goes on! The cold cases are still being written and need more feedback from players. They will be ready between January and February 2027.",
+    "text": "Спасибо за игру, и игра продолжается! Нераскрытые дела ещё в разработке, и нам нужно больше отзывов игроков. Они будут готовы в январе или феврале 2027 года.",
     "note": "group levelSelect: The newsstand: the run of gazettes, one per case, and the rack they sit in. Two things to know before translating a word of it.",
-    "rev": "599a5f12ac13"
+    "rev": "091b4da71b33"
   },
   {
     "id": "levelSelect.locked",
     "field": "",
     "source": "Locked",
-    "text": "Закрыто",
+    "text": "Заблокировано",
     "note": "group levelSelect: The newsstand: the run of gazettes, one per case, and the rack they sit in. Two things to know before translating a word of it.",
     "rev": "a424e33d9093"
   },
@@ -603,9 +571,41 @@
     "id": "levelSelect.lessonBack",
     "field": "",
     "source": "Otherwise, let's continue.",
-    "text": "Иначе продолжаем.",
+    "text": "А если нет, продолжаем.",
     "note": "group levelSelect: The newsstand: the run of gazettes, one per case, and the rack they sit in. Two things to know before translating a word of it.",
     "rev": "7d577f6ca32f"
+  },
+  {
+    "id": "levelSelect.coldReyes",
+    "field": "",
+    "source": "This is the cold cases office. You've got some really tough cases in here that nobody's ever solved. That's above my pay grade.",
+    "text": "Вот отдел нераскрытых дел. Здесь очень сложные дела, их так и не раскрыли. Мне такие не по званию.",
+    "note": "The scene the first press on Cold cases plays (ColdCasesScene), SPOKEN: Reyes, Camille twice, Reyes. She runs the cold cases, she is his equal and says `du`/`tu` to him; he answers under his breath. The rookie they talk about is the player, who is standing there.",
+    "rev": "143bf5c5706f"
+  },
+  {
+    "id": "levelSelect.coldCamille",
+    "field": "",
+    "source": "Whoa, whoa, whoa, Reyes! Two weeks in Seville at your mother's, and you're already giving up?",
+    "text": "Так-так-так, Рейес! Две недели в Севилье у мамы, и ты уже сдаёшься?",
+    "note": "group levelSelect: The newsstand: the run of gazettes, one per case, and the rack they sit in. Two things to know before translating a word of it.",
+    "rev": "1424acc337e1"
+  },
+  {
+    "id": "levelSelect.coldCamilleAsks",
+    "field": "",
+    "source": "Your rookie, though, has real promise. If they can help me, send them over! And you? You'll have to work harder if you want to get promoted!",
+    "text": "А вот твой новичок подаёт большие надежды. Если может помочь, присылай ко мне! А тебе придётся поднажать, если хочешь повышения!",
+    "note": "group levelSelect: The newsstand: the run of gazettes, one per case, and the rack they sit in. Two things to know before translating a word of it.",
+    "rev": "042ab570d7e3"
+  },
+  {
+    "id": "levelSelect.coldReyesEnds",
+    "field": "",
+    "source": "Tch, Camille, leave my mother out of this... I'll send them over once they've settled in a bit better.",
+    "text": "Эх, Камилла, не приплетай мою маму... Пришлю, когда получше разберётся, что к чему.",
+    "note": "group levelSelect: The newsstand: the run of gazettes, one per case, and the rack they sit in. Two things to know before translating a word of it.",
+    "rev": "0fa7215de313"
   },
   {
     "id": "jacket.pick",
@@ -634,26 +634,18 @@
   {
     "id": "jacket.resume",
     "field": "",
-    "source": "Resume ▸",
-    "text": "Продолжить ▸",
+    "source": "Resume",
+    "text": "Продолжить",
     "note": "group jacket: The case jacket: the card a player picks a save file off, in the notebook. Short labels on a paper folder — a case number, a tab, a count.",
-    "rev": "9478036fb452"
+    "rev": "d640c7421da0"
   },
   {
     "id": "jacket.open",
     "field": "",
-    "source": "Open ▸",
-    "text": "Открыть ▸",
+    "source": "Open",
+    "text": "Открыть",
     "note": "group jacket: The case jacket: the card a player picks a save file off, in the notebook. Short labels on a paper folder — a case number, a tab, a count.",
-    "rev": "f4921e0adde5"
-  },
-  {
-    "id": "jacket.checkpointsOf",
-    "field": "",
-    "source": "{done} of {total} checkpoints",
-    "text": "{done} из {total} контрольных точек",
-    "note": "group jacket: The case jacket: the card a player picks a save file off, in the notebook. Short labels on a paper folder — a case number, a tab, a count.",
-    "rev": "20a66abbbd5b"
+    "rev": "ed077f3d8125"
   },
   {
     "id": "desk.title",
@@ -710,14 +702,6 @@
     "text": "Выполненные запросы",
     "note": "The run-history panel's own words. They were English string literals in the JSX until the checkpoint log gave the panel a second tab and made the gap obvious — a French player opened a translated desk onto \"What you've run\".",
     "rev": "9acbc4be68b6"
-  },
-  {
-    "id": "desk.ranScope",
-    "field": "",
-    "source": "This checkpoint · {n}",
-    "text": "Эта контрольная точка · {n}",
-    "note": "group desk: The query desk and the whiteboard around it — the screen a player spends every hour of the game on.",
-    "rev": "76a0986532d0"
   },
   {
     "id": "desk.ranEmpty",
@@ -883,7 +867,7 @@
     "id": "desk.showMe",
     "field": "",
     "source": "Show me how",
-    "text": "Показать, как",
+    "text": "Показать как",
     "note": "Opens the walkthrough of a clause: the clause working on an example table, step by step. At the foot of a checkpoint's brief, on the clause it asks for, and on every entry of the SQL help that has one. It answers the half of being stuck the hint does not: how to write it, not what to look for. `{clause}` is the SQL keyword and is never translated.",
     "rev": "5a519f3587fc"
   },
@@ -930,10 +914,10 @@
   {
     "id": "desk.databases",
     "field": "",
-    "source": "Databases:",
-    "text": "Базы данных:",
+    "source": "Tables:",
+    "text": "Таблицы:",
     "note": "The label beside the chips in the checkpoint panel, on one line with them, read as the first word of a sentence the chips finish. The colon is inside the string so a language can put its own space in front of it.",
-    "rev": "30ae66d3645b"
+    "rev": "0aef4f2bc409"
   },
   {
     "id": "desk.caseNotes",
@@ -970,10 +954,10 @@
   {
     "id": "desk.tableUnlocked",
     "field": "",
-    "source": "You unlocked a new database to explore!",
-    "text": "Открыта новая база данных. Изучи её!",
+    "source": "You unlocked a new table to explore!",
+    "text": "Открыта новая таблица. Изучите её!",
     "note": "The note beside a table the moment it is unlocked, under the pencil ring (TableUnlockMoment). No name: the ring is round the chip that has it. The one exclamation mark in the interface, asked for by the project owner.",
-    "rev": "b3a5cffe5e77"
+    "rev": "1255aba18d49"
   },
   {
     "id": "desk.copyName",
@@ -995,7 +979,7 @@
     "id": "desk.copyNameTitled",
     "field": "",
     "source": "{title}. Press to copy the name",
-    "text": "{title}. Нажми, чтобы скопировать имя",
+    "text": "{title}. Нажмите, чтобы скопировать имя",
     "note": "group desk: The query desk and the whiteboard around it — the screen a player spends every hour of the game on.",
     "rev": "8065db5b8cbd"
   },
@@ -1136,10 +1120,26 @@
     "rev": "46c541363b02"
   },
   {
+    "id": "desk.stillRunning",
+    "field": "",
+    "source": "Still running",
+    "text": "Ещё выполняется",
+    "note": "A query that has been running for over a second, on a strip under the editor, beside the button that stops it (`stopQuery`).",
+    "rev": "89acce558ffc"
+  },
+  {
+    "id": "desk.stopQuery",
+    "field": "",
+    "source": "Stop",
+    "text": "Остановить",
+    "note": "group desk: The query desk and the whiteboard around it — the screen a player spends every hour of the game on.",
+    "rev": "cae7d57bc067"
+  },
+  {
     "id": "desk.runWithKeys",
     "field": "",
     "source": "Run ({keys})",
-    "text": "Выполни ({keys})",
+    "text": "Выполнить ({keys})",
     "note": "The tooltip on Run. `{keys}` is the key cap, ⌘↵ or Ctrl+↵, and is never translated; the word is the one on the button, `run` above.",
     "rev": "540b6fde72c1"
   },
@@ -1187,7 +1187,7 @@
     "id": "desk.trace",
     "field": "",
     "source": "Trace the query",
-    "text": "Отследить запрос",
+    "text": "Введите запрос по образцу",
     "note": "group desk: The query desk and the whiteboard around it — the screen a player spends every hour of the game on.",
     "rev": "6da7f58afb4d"
   },
@@ -1267,7 +1267,7 @@
     "id": "desk.writeAQuery",
     "field": "",
     "source": "Write a query and press Run",
-    "text": "Напиши запрос и нажми «Выполнить»",
+    "text": "Напишите запрос и нажмите «Выполнить»",
     "note": "group desk: The query desk and the whiteboard around it — the screen a player spends every hour of the game on.",
     "rev": "50793f418789"
   },
@@ -1275,7 +1275,7 @@
     "id": "desk.rowsShort",
     "field": "",
     "source": "{count} rows short of the expected shape",
-    "text": "До ожидаемого вида не хватает {count} строк",
+    "text": "До ожидаемого вида не хватает строк: {count}",
     "note": "group desk: The query desk and the whiteboard around it — the screen a player spends every hour of the game on.",
     "rev": "01755a4f56a9"
   },
@@ -1283,7 +1283,7 @@
     "id": "desk.rowsDrawn",
     "field": "",
     "source": "{count} rows, drawn",
-    "text": "Выведено {count} строк",
+    "text": "Выведено строк: {count}",
     "note": "group desk: The query desk and the whiteboard around it — the screen a player spends every hour of the game on.",
     "rev": "ac19740134b0"
   },
@@ -1298,24 +1298,24 @@
   {
     "id": "desk.endMatches",
     "field": "",
-    "source": "End of result · matches expected shape",
-    "text": "Конец результата · соответствует ожидаемому виду",
+    "source": "End of result. It matches the expected shape.",
+    "text": "Конец результата. Он соответствует ожидаемому виду.",
     "note": "group desk: The query desk and the whiteboard around it — the screen a player spends every hour of the game on.",
-    "rev": "2c795519de3e"
+    "rev": "afc16511fc81"
   },
   {
     "id": "desk.endRows",
     "field": "",
-    "source": "End of result · {count} rows",
-    "text": "Конец результата · {count} строк",
+    "source": "End of result",
+    "text": "Конец результата",
     "note": "group desk: The query desk and the whiteboard around it — the screen a player spends every hour of the game on.",
-    "rev": "d4c4ebecffb1"
+    "rev": "8fc609837e58"
   },
   {
     "id": "desk.rows",
     "field": "",
     "source": "{count} rows",
-    "text": "{count} строк",
+    "text": "Строк: {count}",
     "note": "group desk: The query desk and the whiteboard around it — the screen a player spends every hour of the game on.",
     "rev": "13b67d9a2937"
   },
@@ -1326,30 +1326,6 @@
     "text": "Ошибка",
     "note": "group desk: The query desk and the whiteboard around it — the screen a player spends every hour of the game on.",
     "rev": "54a0e8c17ebb"
-  },
-  {
-    "id": "desk.notRun",
-    "field": "",
-    "source": "Not run",
-    "text": "Не запускался",
-    "note": "group desk: The query desk and the whiteboard around it — the screen a player spends every hour of the game on.",
-    "rev": "25f0c23a0878"
-  },
-  {
-    "id": "desk.resultOf",
-    "field": "",
-    "source": "Result of {name}",
-    "text": "Результат: {name}",
-    "note": "The header of the result panel, naming the tab it shows: `Result of Query 1`. `{name}` is the tab's own name, which the player may have typed. It was written into ResultFocus in English and read as English in every language.",
-    "rev": "e8d8ebf5f959"
-  },
-  {
-    "id": "desk.resultOfNone",
-    "field": "",
-    "source": "Result of the query",
-    "text": "Результат запроса",
-    "note": "What `resultOf` names when no tab is open.",
-    "rev": "2ee607356ffa"
   },
   {
     "id": "desk.expectedShape",
@@ -1379,7 +1355,7 @@
     "id": "desk.rowsShortLine",
     "field": "",
     "source": "{count} rows short of the expected shape.",
-    "text": "До ожидаемого вида не хватает {count} строк.",
+    "text": "До ожидаемого вида не хватает строк: {count}.",
     "note": "group desk: The query desk and the whiteboard around it — the screen a player spends every hour of the game on.",
     "rev": "a4d7ec7e71c3"
   },
@@ -1451,17 +1427,9 @@
     "id": "desk.recordReadOnly",
     "field": "",
     "source": "The query that cleared checkpoint {n}. Read only.",
-    "text": "Запрос, прошедший контрольную точку {n}. Только для чтения.",
+    "text": "Запрос, которым пройдена контрольная точка {n}. Только для чтения.",
     "note": "A cleared checkpoint's record: the tab on the desk strip and the card on the board, both read only. The banner sits over the locked query.",
     "rev": "ccfda9b66d57"
-  },
-  {
-    "id": "desk.checkpointOf",
-    "field": "",
-    "source": "Checkpoint {n} of {total}",
-    "text": "Контрольная точка {n} из {total}",
-    "note": "group desk: The query desk and the whiteboard around it — the screen a player spends every hour of the game on.",
-    "rev": "bfaca5cb5d03"
   },
   {
     "id": "desk.checkpointN",
@@ -1499,7 +1467,7 @@
     "id": "board.padZoom",
     "field": "",
     "source": "Press the triggers to zoom in and out.",
-    "text": "Жми на триггеры, чтобы приблизить или отдалить.",
+    "text": "Нажимай на триггеры, чтобы приблизить или отдалить.",
     "note": "group board: The corkboard and the HUD along its edge. Almost all of it is a TOOLTIP on an icon — a hand, a pen, an eraser, a magnifier — so the string is the only thing naming the tool, and the shortcut in parentheses is part of it.",
     "rev": "8a1237160aac"
   },
@@ -1630,14 +1598,6 @@
     "text": "Вскрыть досье и улики",
     "note": "The button on the sealed case-mail letter, which is the first thing a player presses on a new board.",
     "rev": "2b7b85e06086"
-  },
-  {
-    "id": "board.evidenceTable",
-    "field": "",
-    "source": "{table} · evidence table",
-    "text": "{table} · таблица улик",
-    "note": "The evidence post-it the game deals for each table it opens. Its title carries the table's own name, so it is written into the card rather than read back through a key at render; the card's words are rebuilt from the dossier every time the board is opened. See utils/dealtCards.ts.",
-    "rev": "459a0ecbbc20"
   },
   {
     "id": "board.evidenceEmpty",
@@ -1963,7 +1923,7 @@
     "id": "board.finishEditFirst",
     "field": "",
     "source": "Update the card or cancel first.",
-    "text": "Сначала сохраните карточку или отмените изменения.",
+    "text": "Сначала обновите карточку или отмените изменения.",
     "note": "Said when a way out is refused because the edit has not been written: a click on the board, another card, Escape, the desk.",
     "rev": "0dc5ad7b3841"
   },
@@ -2027,7 +1987,7 @@
     "id": "find.placeholderDesk",
     "field": "",
     "source": "Find on the desk",
-    "text": "Поиск на столе запросов",
+    "text": "Поиск в консоли запросов",
     "note": "The empty field on the desk.",
     "rev": "290d39ad168d"
   },
@@ -2083,7 +2043,7 @@
     "id": "find.scope.all",
     "field": "",
     "source": "All",
-    "text": "Все",
+    "text": "Везде",
     "note": "group find: The find bar, Ctrl/⌘+F, in the top right corner of the board and of the desk. Interface register: it labels and states, nobody speaks.",
     "rev": "a52ace420f21"
   },
@@ -2203,7 +2163,7 @@
     "id": "evidence.cctvAlt",
     "field": "",
     "source": "A camera frame from a station corridor. A man with white hair, in a long coat, stands at a ticket machine. His body is half turned, one hand at the slot.",
-    "text": "Кадр с камеры в коридоре станции. Мужчина с седыми волосами в длинном пальто стоит у билетного автомата. Он полуобернулся, одна рука у прорези.",
+    "text": "Кадр с камеры в коридоре станции. Мужчина с седыми волосами, в длинном пальто, стоит вполоборота у билетного автомата, одна рука у прорези.",
     "note": "ramponeau-ten, on the checkpoint that finds the payment.",
     "rev": "c6b3dca49dd7"
   },
@@ -2243,7 +2203,7 @@
     "id": "evidence.auteuilGreenhouseAlt",
     "field": "",
     "source": "A press photograph: the inside of a large glass greenhouse, its iron frame and rows of benches, with nobody in it.",
-    "text": "Фото из газеты: внутри большой стеклянной оранжереи, железный каркас и ряды столов, никого нет.",
+    "text": "Фото из газеты: внутри большой стеклянной теплицы, железный каркас и ряды столов, никого нет.",
     "note": "group evidence: The photographed exhibits, described for a player who cannot see them.",
     "rev": "f733096ffb24"
   },
@@ -2283,7 +2243,7 @@
     "id": "evidence.fairPlanAlt",
     "field": "",
     "source": "Plan of the fair: one large hall entered through the Main Hall turnstiles, with 5 stands (Stand 1, Stand 4, Stand 7, Stand 9, Stand 12), and below it 3 closed rooms with a table each: Room A, Room B, Room C.",
-    "text": "План выставки: один большой зал со входом через турникеты Main Hall, с 5 стендами (стенд 1, стенд 4, стенд 7, стенд 9, стенд 12), а под ним 3 закрытые переговорные, в каждой по столу: переговорная A, переговорная B, переговорная C.",
+    "text": "План выставки: один большой зал со входом через турникеты главного зала (Main Hall), с 5 стендами (стенд 1, стенд 4, стенд 7, стенд 9, стенд 12), а под ним 3 закрытые переговорные, в каждой по столу: переговорная A, переговорная B, переговорная C.",
     "note": "final_okonjo. The names are the data's, English in every language.",
     "rev": "7fd4e3f678f1"
   },
@@ -2299,7 +2259,7 @@
     "id": "evidence.forestPlanAlt",
     "field": "",
     "source": "Road map of the Fontainebleau forest with a grid over it: columns A to J, rows 1 to 8. A black P marks each of the 13 car parks, with its name: Bas-Breau, Canon, Mont Ussy, Fouteau, Chene Brule, Grand Duc, Franchard, Gabrielle, Long Rocher, Croix de Toulouse, Marlotte, Recloses, Pignons. A blue square marks each of the 7 road cameras. The Grands Sapins estate is outlined in G7 and G8.",
-    "text": "Дорожная карта леса Фонтенбло с сеткой: столбцы от A до J, строки от 1 до 8. Черная буква P отмечает каждую из 13 парковок с ее названием: Bas-Breau, Canon, Mont Ussy, Fouteau, Chene Brule, Grand Duc, Franchard, Gabrielle, Long Rocher, Croix de Toulouse, Marlotte, Recloses, Pignons. Синий квадрат отмечает каждую из 7 дорожных камер. Поместье Grands Sapins очерчено в G7 и G8.",
+    "text": "Дорожная карта леса Фонтенбло с сеткой: столбцы от A до J, строки от 1 до 8. Чёрная буква P отмечает каждую из 13 парковок с её названием: Bas-Breau, Canon, Mont Ussy, Fouteau, Chene Brule, Grand Duc, Franchard, Gabrielle, Long Rocher, Croix de Toulouse, Marlotte, Recloses, Pignons. Синий квадрат отмечает каждую из 7 дорожных камер. Поместье Grands Sapins очерчено в G7 и G8.",
     "note": "forest-fires, the plan. The names are the `cameras` cells, English in every language.",
     "rev": "421565019bf3"
   },
@@ -2315,7 +2275,7 @@
     "id": "evidence.finalCipherMapAlt",
     "field": "",
     "source": "Map of Paris and its 20 arrondissements, with a grid drawn over it in pencil: columns A to F, rows 1 to 5. Each place is named in capitals and drawn as an icon: a columned building for each bank, a barred window for LA SANTE, scales for TRIBUNAL, a tree for BOIS DE BOULOGNE, a hammer for BRIKOKO LEDRU-ROLLIN.",
-    "text": "Карта Парижа и 20 округов с нарисованной карандашом сеткой: столбцы от A до F, строки от 1 до 5. Каждое место подписано заглавными буквами и нарисовано в виде значка: здание с колоннами для каждого банка, окно с решёткой для LA SANTE, весы для TRIBUNAL, дерево для BOIS DE BOULOGNE, молоток для BRIKOKO LEDRU-ROLLIN.",
+    "text": "Карта Парижа и его 20 округов с нарисованной карандашом сеткой: столбцы от A до F, строки от 1 до 5. Каждое место подписано заглавными буквами и нарисовано в виде значка: здание с колоннами для каждого банка, окно с решёткой для LA SANTE, весы для TRIBUNAL, дерево для BOIS DE BOULOGNE, молоток для BRIKOKO LEDRU-ROLLIN.",
     "note": "final-cipher, the finale's Paris. The names are the data's, English in every language.",
     "rev": "9c67218e1639"
   },
@@ -2331,7 +2291,7 @@
     "id": "evidence.hospitalPlanAlt",
     "field": "",
     "source": "A hospital floor plan. Rooms on both sides of one corridor, and 3 rooms at the end of a service corridor. The Loading Bay has a shutter to the street. Each room is labelled with its name, and each door is drawn with its badge reader. The Drug Reserve door also has a keypad.",
-    "text": "План этажа больницы. Помещения по обе стороны коридора и 3 комнаты в конце служебного коридора. У зоны разгрузки есть роллета на улицу. На каждом помещении написано его название, у каждой двери нарисован считыватель пропусков. У двери хранилища лекарств есть ещё и кодовая панель.",
+    "text": "План этажа больницы. Помещения по обе стороны коридора и 3 комнаты в конце служебного коридора. Из зоны разгрузки на улицу выходят рольставни. На каждом помещении написано его название, у каждой двери нарисован считыватель пропусков. У двери хранилища лекарств есть ещё и кодовая панель.",
     "note": "hospital-attacks, the one floor. The names on it are the `door` cells of `door_log`.",
     "rev": "a256d3f1aeda"
   },
@@ -2363,7 +2323,7 @@
     "id": "evidence.elixirFormulasAlt",
     "field": "",
     "source": "3 formulas, typeset. A = 300 × (1/D₁ + 1/D₂ + (1 − h₃)/D₃). K = 270 × (1/N₁ + 1/N₂ + (1 − h₃)/N₃). F = (P₁ + P₂ + (1 − h₃) × P₃) ÷ (K + 1).",
-    "text": "3 формулы, набранные в типографии. A = 300 × (1/D₁ + 1/D₂ + (1 − h₃)/D₃). K = 270 × (1/N₁ + 1/N₂ + (1 − h₃)/N₃). F = (P₁ + P₂ + (1 − h₃) × P₃) ÷ (K + 1).",
+    "text": "3 формулы, набранные печатным шрифтом. A = 300 × (1/D₁ + 1/D₂ + (1 − h₃)/D₃). K = 270 × (1/N₁ + 1/N₂ + (1 − h₃)/N₃). F = (P₁ + P₂ + (1 − h₃) × P₃) ÷ (K + 1).",
     "note": "elixir-v, the lab report. The image holds the 3 formulas and nothing else.",
     "rev": "43b4be9670d2"
   },
@@ -2371,7 +2331,7 @@
     "id": "evidence.elixirKeyAlt",
     "field": "",
     "source": "A lab sheet with 3 limits, typeset. A > 22. K = 29. 17 ≤ F ≤ 21.",
-    "text": "Лабораторный бланк с 3 пределами, набранными в типографии. A > 22. K = 29. 17 ≤ F ≤ 21.",
+    "text": "Лабораторный бланк с 3 пределами, набранными печатным шрифтом. A > 22. K = 29. 17 ≤ F ≤ 21.",
     "note": "elixir-v, the key on its own lab sheet.",
     "rev": "b83c0a9c4206"
   },
@@ -2379,7 +2339,7 @@
     "id": "evidence.elixirMixAlt",
     "field": "",
     "source": "3 old brown photographs of flowers, each with a question mark under it: 2 different fresh flowers and 1 dried flower. A plus sign between them, then an equals sign, then the polaroid of the bottle.",
-    "text": "3 старых побуревших снимка цветов, под каждым вопросительный знак: 2 разных свежих цветка и 1 сушёный. Между ними знак плюс, затем знак равенства, затем полароид флакона.",
+    "text": "3 старых побуревших снимка цветов, под каждым вопросительный знак: 2 разных свежих цветка и 1 сушёный. Между ними знак плюс, затем знак равенства, затем полароидный снимок флакона.",
     "note": "elixir-v, the reel: what Elixir V is. 2 fresh flowers and 1 dried one, added up to the bottle.",
     "rev": "b0b2777af6b5"
   },
@@ -2390,6 +2350,38 @@
     "text": "Детектив Рейес",
     "note": "group wire: The dispatch a checkpoint's `afterText` arrives on. One key, because one man answers the desk.",
     "rev": "43c2841a616c"
+  },
+  {
+    "id": "wire.camille",
+    "field": "",
+    "source": "Camille",
+    "text": "Камилла",
+    "note": "First name only: she has no other in the game.",
+    "rev": "d64757106605"
+  },
+  {
+    "id": "wire.praise",
+    "field": "",
+    "source": "Good job!",
+    "text": "Отличная работа!",
+    "note": "What Reyes says the moment a case is solved, big and smiling, before his line about the case (casePraise.ts picks one). SPOKEN. The first is for any case, the second for a person or an answer found, the third for the room the call was made from.",
+    "rev": "50bc133e0543"
+  },
+  {
+    "id": "wire.praiseFound",
+    "field": "",
+    "source": "You found it!",
+    "text": "Есть!",
+    "note": "group wire: The dispatch a checkpoint's `afterText` arrives on. One key, because one man answers the desk.",
+    "rev": "42aa22bdbd5b"
+  },
+  {
+    "id": "wire.praiseRoom",
+    "field": "",
+    "source": "Congrats, you found it!",
+    "text": "Поздравляю, есть!",
+    "note": "group wire: The dispatch a checkpoint's `afterText` arrives on. One key, because one man answers the desk.",
+    "rev": "5a8c82767261"
   },
   {
     "id": "wire.next",
@@ -2440,26 +2432,10 @@
     "rev": "b789b31e1159"
   },
   {
-    "id": "tutorial.goal",
-    "field": "",
-    "source": "Goal",
-    "text": "Цель",
-    "note": "group tutorial: The tutorial's own chrome — the rail, the coach mark, the verdict card. Not the lessons: those are authored prose and live in a per-language script overlay, keyed by beat id (see i18n/scriptText).",
-    "rev": "cdbf6975e8a3"
-  },
-  {
-    "id": "tutorial.caseClosed",
-    "field": "",
-    "source": "Case closed",
-    "text": "Дело закрыто",
-    "note": "group tutorial: The tutorial's own chrome — the rail, the coach mark, the verdict card. Not the lessons: those are authored prose and live in a per-language script overlay, keyed by beat id (see i18n/scriptText).",
-    "rev": "aa56ad4b2d16"
-  },
-  {
     "id": "tutorial.ready",
     "field": "",
     "source": "▸ Ready",
-    "text": "▸ Готово",
+    "text": "▸ Начать",
     "note": "group tutorial: The tutorial's own chrome — the rail, the coach mark, the verdict card. Not the lessons: those are authored prose and live in a per-language script overlay, keyed by beat id (see i18n/scriptText).",
     "rev": "4d25655bcee3"
   },
@@ -2475,7 +2451,7 @@
     "id": "tutorial.tabRecall",
     "field": "",
     "source": "Your own query is still open, in the tab behind this one.",
-    "text": "Ваш запрос всё ещё открыт на вкладке позади этой.",
+    "text": "Ваш запрос всё ещё открыт на соседней вкладке.",
     "note": "Shown a few seconds after Try it or Reuse opens a tab, ringed around the tab the player came from. Not a warning and not an instruction: the work was never at risk, and the only thing the player needs is to be told where it is. Say the thing, name the place, stop.",
     "rev": "01f12a1a43f0"
   },
@@ -2491,7 +2467,7 @@
     "id": "tutorial.skipTutorial",
     "field": "",
     "source": "Skip tutorial",
-    "text": "Пропустить инструктаж",
+    "text": "Пропустить обучение",
     "note": "group tutorial: The tutorial's own chrome — the rail, the coach mark, the verdict card. Not the lessons: those are authored prose and live in a per-language script overlay, keyed by beat id (see i18n/scriptText).",
     "rev": "df9e4ee6a59f"
   },
@@ -2523,7 +2499,7 @@
     "id": "tutorial.kicker",
     "field": "",
     "source": "Tutorial",
-    "text": "Инструктаж",
+    "text": "Обучение",
     "note": "Over the masthead of the tutorial's own gazette. The word for a lesson, not the software sense of a walkthrough.",
     "rev": "c26982b1425d"
   },
@@ -2608,14 +2584,6 @@
     "rev": "1a473897aace"
   },
   {
-    "id": "log.scope",
-    "field": "",
-    "source": "{done} of {total} cleared",
-    "text": "Проверено {done} из {total}",
-    "note": "group log: The cleared checkpoints, at the foot of More: what you asked, and what you wrote to ask it. Also read by the run history's \"Checkpoints\" tab.",
-    "rev": "1f96c3f614c8"
-  },
-  {
     "id": "log.whatYouWrote",
     "field": "",
     "source": "What you wrote",
@@ -2627,7 +2595,7 @@
     "id": "log.empty",
     "field": "",
     "source": "Nothing cleared yet. When you clear checkpoint 1, the query that did it is written here.",
-    "text": "Пока ничего не проверено. Проверьте контрольную точку 1, и выполнивший её запрос запишется здесь.",
+    "text": "Пока ничего не проверено. Пройдите контрольную точку 1, и здесь появится запрос, которым вы её прошли.",
     "note": "group log: The cleared checkpoints, at the foot of More: what you asked, and what you wrote to ask it. Also read by the run history's \"Checkpoints\" tab.",
     "rev": "2a1329773505"
   },
@@ -2808,12 +2776,12 @@
     "rev": "ca794f28fbd1"
   },
   {
-    "id": "sheet.thisOne",
+    "id": "sheet.forThis",
     "field": "",
-    "source": "this one",
-    "text": "вот эта",
+    "source": "For this checkpoint",
+    "text": "Для этой контрольной точки",
     "note": "Pinned to the corner of the clause the current checkpoint needs. Four words at most: the card is the explanation, this only has to point.",
-    "rev": "5be1b402d626"
+    "rev": "b074fb20b8f3"
   },
   {
     "id": "walk.editHint",
@@ -2928,14 +2896,6 @@
     "rev": "90b34fb197c5"
   },
   {
-    "id": "walk.tableMeta",
-    "field": "",
-    "source": "{rows} ROWS · {cols} COLUMNS",
-    "text": "СТРОК: {rows} · СТОЛБЦОВ: {cols}",
-    "note": "The bar over an example table, in capitals like a reel's.",
-    "rev": "23e2ecca6345"
-  },
-  {
     "id": "walk.select.allTitle",
     "field": "",
     "source": "Every column",
@@ -2971,7 +2931,7 @@
     "id": "walk.select.task",
     "field": "",
     "source": "Bring back only `column_1` and `day`.",
-    "text": "Верните только `column_1` и `day`.",
+    "text": "Выведите только `column_1` и `day`.",
     "note": "group walk: The walkthrough \"Show me how\" opens. A full-screen sheet: the example tables on the left, the result on the right, an editor the player can type in, and one caption per step.",
     "rev": "da50e07d25bc"
   },
@@ -3299,7 +3259,7 @@
     "id": "walk.subquery.task",
     "field": "",
     "source": "Keep all the rows of every `column_1` seen on `2026-03-14`. Find those values with a query in brackets.",
-    "text": "Оставьте все строки каждого `column_1`, который встречается в день `2026-03-14`. Найдите эти значения с помощью запроса в скобках.",
+    "text": "Оставьте все строки каждого `column_1`, у которого есть строка за `2026-03-14`. Найдите эти значения с помощью запроса в скобках.",
     "note": "group walk: The walkthrough \"Show me how\" opens. A full-screen sheet: the example tables on the left, the result on the right, an editor the player can type in, and one caption per step.",
     "rev": "28427fac0129"
   },
@@ -3739,7 +3699,7 @@
     "id": "walk.limit.task",
     "field": "",
     "source": "Return the 2 rows with the smallest `column_2`.",
-    "text": "Верните 2 строки с наименьшим `column_2`.",
+    "text": "Выведите 2 строки с наименьшим `column_2`.",
     "note": "group walk: The walkthrough \"Show me how\" opens. A full-screen sheet: the example tables on the left, the result on the right, an editor the player can type in, and one caption per step.",
     "rev": "03564cabc110"
   },
@@ -3755,7 +3715,7 @@
     "id": "walk.caseWhen.two",
     "field": "",
     "source": "`CASE` makes a new column, `size`. A row under 15 is `small`. Every other row is `big`.",
-    "text": "`CASE` создаёт новый столбец, `size`. Строка меньше 15 — `small`. Все остальные — `big`.",
+    "text": "`CASE` создаёт новый столбец `size`. Строка меньше 15 — `small`. Все остальные — `big`.",
     "note": "group walk: The walkthrough \"Show me how\" opens. A full-screen sheet: the example tables on the left, the result on the right, an editor the player can type in, and one caption per step.",
     "rev": "f3869b89169d"
   },
@@ -3787,7 +3747,7 @@
     "id": "drawer.offOutline",
     "field": "",
     "source": "This is not what the outline says. Compare the result from here.",
-    "text": "В ориентировке сказано другое. Сверяйте результат с этого места.",
+    "text": "В образце указано другое. Сверяйте результат с этого места.",
     "note": "group drawer: The console's dispatches. Only a refusal is written: a pass is the stamp.",
     "rev": "ec67b69e02d5"
   },
@@ -3976,28 +3936,28 @@
     "rev": "2f422afa2340"
   },
   {
-    "id": "modal.cleared.checkpoints",
-    "field": "",
-    "source": "Checkpoints",
-    "text": "Контрольные точки",
-    "note": "group modal: The dispatches, the cleared front page, the create dialog, the curtain.",
-    "rev": "d76c241e62e3"
-  },
-  {
     "id": "modal.cleared.queriesRun",
     "field": "",
-    "source": "Queries run",
-    "text": "Выполнено запросов",
+    "source": "Queries run: {n}.",
+    "text": "Выполнено запросов: {n}.",
     "note": "group modal: The dispatches, the cleared front page, the create dialog, the curtain.",
-    "rev": "85b392a0eb08"
+    "rev": "0160af1f27f7"
   },
   {
     "id": "modal.cleared.hintsUsed",
     "field": "",
-    "source": "Hints used",
-    "text": "Использовано подсказок",
+    "source": "Hints used: {n}.",
+    "text": "Использовано подсказок: {n}.",
     "note": "The third counter, and the one that costs something. It counts reveals, not helped checkpoints: three hints on one checkpoint is three.",
-    "rev": "b18da462a474"
+    "rev": "99944979deab"
+  },
+  {
+    "id": "modal.cleared.noHint",
+    "field": "",
+    "source": "No hint used.",
+    "text": "Без подсказок.",
+    "note": "group modal: The dispatches, the cleared front page, the create dialog, the curtain.",
+    "rev": "3e747b123fa1"
   },
   {
     "id": "modal.cleared.nextCase",
@@ -4088,14 +4048,6 @@
     "rev": "02fcf01edaf6"
   },
   {
-    "id": "modal.news.kicker",
-    "field": "",
-    "source": "From the Steam page",
-    "text": "Со страницы в Steam",
-    "note": "group modal.news: The Steam announcements, over the menu at launch when one is new. See NewsNotice.",
-    "rev": "757ba0ac3388"
-  },
-  {
     "id": "modal.news.title",
     "field": "",
     "source": "Latest announcements",
@@ -4120,22 +4072,6 @@
     "rev": "1b9f384c1436"
   },
   {
-    "id": "modal.news.kindMajor",
-    "field": "",
-    "source": "Announcement",
-    "text": "Объявление",
-    "note": "group modal.news: The Steam announcements, over the menu at launch when one is new. See NewsNotice.",
-    "rev": "028cd1c88345"
-  },
-  {
-    "id": "modal.news.kindMinor",
-    "field": "",
-    "source": "Update",
-    "text": "Обновление",
-    "note": "group modal.news: The Steam announcements, over the menu at launch when one is new. See NewsNotice.",
-    "rev": "c1c1009d3f37"
-  },
-  {
     "id": "modal.news.read",
     "field": "",
     "source": "Read on Steam",
@@ -4152,18 +4088,10 @@
     "rev": "31fbef162594"
   },
   {
-    "id": "modal.demo.kicker",
-    "field": "",
-    "source": "Notice to readers",
-    "text": "Сообщение для читателей",
-    "note": "group modal.demo: The demo's front matter, read once on first launch — see DemoNotice. Two runs in the title: `demo` sits inside the marker block.",
-    "rev": "9a2f4a72970e"
-  },
-  {
     "id": "modal.demo.titleLead",
     "field": "",
     "source": "Thanks for playing the",
-    "text": "Спасибо за игру. Это была",
+    "text": "Спасибо за игру. Перед вами",
     "note": "group modal.demo: The demo's front matter, read once on first launch — see DemoNotice. Two runs in the title: `demo` sits inside the marker block.",
     "rev": "a2579736110f"
   },
@@ -4187,7 +4115,7 @@
     "id": "modal.demo.unlock",
     "field": "",
     "source": "The course is written for someone writing their first query and for a detective who already writes SQL.",
-    "text": "Курс рассчитан и на того, кто пишет свой первый запрос, и на сыщика, который уже пишет на SQL.",
+    "text": "Курс рассчитан и на того, кто пишет свой первый запрос, и на детектива, который уже пишет на SQL.",
     "note": "group modal.demo: The demo's front matter, read once on first launch — see DemoNotice. Two runs in the title: `demo` sits inside the marker block.",
     "rev": "d1132573eff8"
   },
@@ -4200,20 +4128,12 @@
     "rev": "fb814856966d"
   },
   {
-    "id": "modal.demoEnd.kicker",
-    "field": "",
-    "source": "Last edition",
-    "text": "Последний выпуск",
-    "note": "group modal.demoEnd: The sheet that closes the demo, printed once when the last reel ends and never again. See DemoEndNotice.",
-    "rev": "5eb68498c627"
-  },
-  {
     "id": "modal.demoEnd.titleLead",
     "field": "",
-    "source": "That is the end of the demo",
-    "text": "На этом демоверсия заканчивается",
+    "source": "That is the end of the",
+    "text": "На этом заканчивается",
     "note": "group modal.demoEnd: The sheet that closes the demo, printed once when the last reel ends and never again. See DemoEndNotice.",
-    "rev": "ce11873e8aee"
+    "rev": "50e9c54e490f"
   },
   {
     "id": "modal.demoEnd.titleAccent",
@@ -4234,10 +4154,10 @@
   {
     "id": "modal.demoEnd.review",
     "field": "",
-    "source": "Add the game to your wishlist so you do not miss its release on 29 October 2026. Until then, a review on the demo's Steam page is what supports us most. Thank you.",
-    "text": "Добавьте игру в список желаемого, чтобы не пропустить её выход 29 октября 2026 года. До тех пор отзыв на странице демоверсии в Steam послужит лучшей поддержкой. Спасибо.",
+    "source": "The full game is available now on Steam, with new cases to solve. If you enjoyed the demo, a review on the demo's Steam page is what helps us most. Thank you.",
+    "text": "Полная версия игры уже доступна в Steam, и в ней вас ждут новые дела. Если демоверсия вам понравилась, больше всего нам поможет отзыв на её странице в Steam. Спасибо.",
     "note": "group modal.demoEnd: The sheet that closes the demo, printed once when the last reel ends and never again. See DemoEndNotice.",
-    "rev": "f2842923df93"
+    "rev": "87409201a878"
   },
   {
     "id": "modal.demoEnd.linkReview",
@@ -4250,10 +4170,10 @@
   {
     "id": "modal.demoEnd.linkWishlist",
     "field": "",
-    "source": "Wishlist",
-    "text": "В список желаемого",
+    "source": "Get the full game",
+    "text": "Купить полную версию",
     "note": "group modal.demoEnd: The sheet that closes the demo, printed once when the last reel ends and never again. See DemoEndNotice.",
-    "rev": "edc279c643e5"
+    "rev": "31231bfa503b"
   },
   {
     "id": "modal.fullGame.body",
@@ -4395,7 +4315,7 @@
     "id": "modal.create.openTitleAccent",
     "field": "",
     "source": "Save",
-    "text": "Сохранение",
+    "text": "сохранение",
     "note": "group modal: The dispatches, the cleared front page, the create dialog, the curtain.",
     "rev": "1509f561f241"
   },
@@ -4418,18 +4338,18 @@
   {
     "id": "modal.create.fileName",
     "field": "",
-    "source": "Save name:",
-    "text": "Название сохранения:",
+    "source": "Save name",
+    "text": "Название сохранения",
     "note": "group modal: The dispatches, the cleared front page, the create dialog, the curtain.",
-    "rev": "2685ac13dca8"
+    "rev": "b7297226fd1f"
   },
   {
     "id": "modal.create.boardName",
     "field": "",
-    "source": "Board name:",
-    "text": "Название доски:",
+    "source": "Board name",
+    "text": "Название доски",
     "note": "group modal: The dispatches, the cleared front page, the create dialog, the curtain.",
-    "rev": "fd879a534f83"
+    "rev": "6fec762b2016"
   },
   {
     "id": "modal.create.open",
@@ -4483,7 +4403,7 @@
     "id": "app.destroyBoard.body",
     "field": "",
     "source": "Everything on \"{name}\" is lost: the sketches, the notes and every result pinned to it. Solved checkpoints stay solved.",
-    "text": "Всё на доске «{name}» пропадёт: наброски, заметки и все закреплённые результаты. Решённые контрольные точки останутся решёнными.",
+    "text": "Всё на доске «{name}» пропадёт: наброски, заметки и все закреплённые результаты. Проверенные контрольные точки останутся проверенными.",
     "note": "group app: App's own copy: the dispatches it raises, and the names it gives a board and the two cards it deals onto one.",
     "rev": "d34630a73940"
   },
@@ -4560,14 +4480,6 @@
     "rev": "2037fa761fa6"
   },
   {
-    "id": "setup.kicker",
-    "field": "",
-    "source": "Before the first case",
-    "text": "Перед первым делом",
-    "note": "group setup: The options panel, which is a page torn out of the detective's own manual. Every row is now a `label` and its control, and nothing else.",
-    "rev": "35ced3bfd17f"
-  },
-  {
     "id": "setup.title",
     "field": "",
     "source": "Set up the game",
@@ -4620,7 +4532,7 @@
     "field": "",
     "source": "Listen",
     "text": "Прослушать",
-    "note": "Plays 3 seconds of the menu music at the chosen volume.",
+    "note": "Plays 5 seconds of the menu music at the chosen volume.",
     "rev": "225d29f6201e"
   },
   {
@@ -4840,6 +4752,30 @@
     "rev": "6eb00b4b2614"
   },
   {
+    "id": "options.musicStyle.label",
+    "field": "",
+    "source": "Music style",
+    "text": "Стиль музыки",
+    "note": "group options.musicStyle: Which of the two scores plays, under the music volume. `label` names the setting; the other two are the names of the styles, as a record shop would write them on a shelf.",
+    "rev": "f89d28d8c13f"
+  },
+  {
+    "id": "options.musicStyle.funkJazz",
+    "field": "",
+    "source": "Funk jazz",
+    "text": "Фанк-джаз",
+    "note": "group options.musicStyle: Which of the two scores plays, under the music volume. `label` names the setting; the other two are the names of the styles, as a record shop would write them on a shelf.",
+    "rev": "555e52606459"
+  },
+  {
+    "id": "options.musicStyle.lofi",
+    "field": "",
+    "source": "Lofi",
+    "text": "Лоу-фай",
+    "note": "group options.musicStyle: Which of the two scores plays, under the music volume. `label` names the setting; the other two are the names of the styles, as a record shop would write them on a shelf.",
+    "rev": "575b665e5a16"
+  },
+  {
     "id": "options.streamer.label",
     "field": "",
     "source": "Streamer mode",
@@ -4850,10 +4786,10 @@
   {
     "id": "options.streamer.note",
     "field": "",
-    "source": "(no music)",
-    "text": "(без музыки)",
+    "source": "No music.",
+    "text": "Без музыки.",
     "note": "group options.streamer: Holds the score silent for a broadcast, and leaves the effects alone. Translators: `label` names the person, not the act.",
-    "rev": "7df596e165a3"
+    "rev": "e05ec9b0ef74"
   },
   {
     "id": "options.coaching.label",
@@ -4870,6 +4806,22 @@
     "text": "Подсказка имён таблиц и столбцов",
     "note": "group options.suggestions: The list of table and column names that opens under the query box as the player types. A label naming what the switch turns off.",
     "rev": "e3d5b4639b2b"
+  },
+  {
+    "id": "options.closeQuotes.label",
+    "field": "",
+    "source": "Close quotes automatically",
+    "text": "Закрывать кавычки автоматически",
+    "note": "group options.closeQuotes: The second quote the query box adds when the player types one. A label, and one line under it saying what the setting does.",
+    "rev": "93c54c35a99b"
+  },
+  {
+    "id": "options.closeQuotes.note",
+    "field": "",
+    "source": "Type one quote and the game adds the second. Enter moves past it.",
+    "text": "Введите одну кавычку, и игра добавит вторую. Enter переводит курсор за неё.",
+    "note": "group options.closeQuotes: The second quote the query box adds when the player types one. A label, and one line under it saying what the setting does.",
+    "rev": "9490ba7e6244"
   },
   {
     "id": "options.parallax.label",
@@ -5003,7 +4955,7 @@
     "id": "options.controls.actions.find",
     "field": "",
     "source": "Find on the board or the desk",
-    "text": "Искать на доске или на столе",
+    "text": "Искать на доске или в консоли запросов",
     "note": "group options.controls: The controls page: a row in the options that opens it, then two tabs, the keyboard and mouse, and the controller. Labels, nobody speaks.",
     "rev": "2d58efd53a10"
   },
@@ -5179,7 +5131,7 @@
     "id": "options.controls.fixed.editNote",
     "field": "",
     "source": "Write on a note",
-    "text": "Написать на заметке",
+    "text": "Написать в записке",
     "note": "group options.controls.fixed: What the mouse does, which cannot be changed: an action, then how.",
     "rev": "fbb3406756ca"
   },
@@ -5363,7 +5315,7 @@
     "id": "diagnosis.incomplete",
     "field": "",
     "source": "The query stops before it finishes. The last clause is still waiting for something: a column, a value, or a closing bracket.",
-    "text": "Запрос остановился раньше времени. Последняя конструкция ждёт продолжения: столбца, значения или закрывающей скобки.",
+    "text": "Запрос обрывается на полуслове. Последняя конструкция ждёт продолжения: столбца, значения или закрывающей скобки.",
     "note": "group diagnosis: What SQLite said, in the player's terms.",
     "rev": "741fbbef16fb"
   },
@@ -5378,10 +5330,10 @@
   {
     "id": "diagnosis.didYouMean",
     "field": "",
-    "source": " Did you mean {near}?",
+    "source": "Did you mean {near}?",
     "text": "Вы имели в виду {near}?",
-    "note": "Appended to the sentence above it, so it opens with a space and every language's version has to as well.",
-    "rev": "3594beb055dc"
+    "note": "Said after the sentence above it. `afterSentence` puts the space between the two, in the languages that want one, so write none here.",
+    "rev": "a606032e25cd"
   },
   {
     "id": "diagnosis.emptyValue",
@@ -5416,10 +5368,26 @@
     "rev": "808819cc0bd4"
   },
   {
+    "id": "diagnosis.tooManyCombinations",
+    "field": "",
+    "source": "This query makes too many combinations. Add a condition between your tables, or use fewer of them.",
+    "text": "Этот запрос даёт слишком много комбинаций. Добавьте условие, которое связывает таблицы, или возьмите меньше таблиц.",
+    "note": "The game stopped a query after 15 seconds, or it ran out of memory. Nearly always several tables listed after FROM with nothing linking them, so every row of one is paired with every row of the others.",
+    "rev": "1365c554fff0"
+  },
+  {
+    "id": "diagnosis.queryStopped",
+    "field": "",
+    "source": "Query stopped.",
+    "text": "Запрос остановлен.",
+    "note": "The player pressed Stop on a slow query. A plain fact, not a fault.",
+    "rev": "780cbbac3752"
+  },
+  {
     "id": "diagnosis.tableSealed",
     "field": "",
     "source": "{table} is sealed. Clear checkpoint {number}, {title}, and it is yours.",
-    "text": "Таблица {table} опечатана. Закройте контрольную точку {number}, {title}, и доступ откроется.",
+    "text": "Таблица {table} опечатана. Пройдите контрольную точку {number}, {title}, и доступ откроется.",
     "note": "A table the case holds but the player has not earned. SQLite calls it \"no such table\", which is indistinguishable from a typo, and the schema panel is listing the name by which the player found it. `{number}` is the checkpoint that opens it and `{title}` is that checkpoint's own title.",
     "rev": "7ea645197047"
   },
@@ -5515,7 +5483,7 @@
     "id": "lint.emptyLiteral",
     "field": "",
     "source": "There is nothing between those quotes, so nothing can match. Put the value inside them.",
-    "text": "Между этими кавычками пусто, поэтому совпадений не будет. Впиши значение внутрь.",
+    "text": "Между этими кавычками пусто, поэтому совпадений не будет. Впишите значение внутрь.",
     "note": "Two quotes with nothing between them. It compiles, it runs and it returns nothing, so the desk said \"no rows matched\" and the player read that as an answer about the data. Fourteen Russian sessions submitted one on the same checkpoint: the identifiers are typed in Latin and the values are Cyrillic, so a filter costs a keyboard layout switch in the middle of the line, and a switch that does not ta…",
     "rev": "79acd5e13191"
   },
@@ -5523,7 +5491,7 @@
     "id": "lint.equalsNull",
     "field": "",
     "source": "Nothing is ever equal to NULL, not even NULL. The test is always false. Say IS NULL instead.",
-    "text": "Ничто не равно NULL, даже сам NULL. Такая проверка всегда ложна. Пиши вместо этого IS NULL.",
+    "text": "Ничто не равно NULL, даже сам NULL. Такая проверка всегда ложна. Пишите вместо этого IS NULL.",
     "note": "",
     "rev": "e57df4edcb41"
   },
@@ -5539,7 +5507,7 @@
     "id": "lint.unquotedValueNear",
     "field": "",
     "source": "There is no column called {token}. Did you mean {near}? If {token} is a value, it needs quotes: '{token}'.",
-    "text": "Столбца с именем {token} нет. Вы имели в виду {near}? Если {token} служит значением, ему нужны кавычки: '{token}'.",
+    "text": "Столбца с именем {token} нет. Вы имели в виду {near}? Если {token} — это значение, ему нужны кавычки: '{token}'.",
     "note": "Two forms of the same fault: with a column close enough to suggest, and without. The suggestion is only offered when it can be proved.",
     "rev": "60445c638f53"
   },
@@ -5579,7 +5547,7 @@
     "id": "lint.likeWithoutWildcard",
     "field": "",
     "source": "LIKE with no % has to match the whole value. Put % where the rest of the text may be: '%fire%'.",
-    "text": "Оператор LIKE без знака % должен совпасть со значением целиком. Поставь % там, где может стоять остальной текст: '%fire%'.",
+    "text": "Оператор LIKE без знака % должен совпасть со значением целиком. Поставьте % там, где может стоять остальной текст: '%fire%'.",
     "note": "",
     "rev": "abf58e52989e"
   },
@@ -5587,7 +5555,7 @@
     "id": "lint.stringAsCondition",
     "field": "",
     "source": "{token} on its own is not a test. Name the column again: {clause} column = {token}.",
-    "text": "Сам по себе {token} не задаёт условие. Укажи имя столбца заново: {clause} column = {token}.",
+    "text": "Сам по себе {token} не задаёт условие. Укажите имя столбца заново: {clause} column = {token}.",
     "note": "`{clause}` is WHERE or HAVING, and `column` in the example is the word the player should replace — a placeholder, not a column of any table.",
     "rev": "0ca860481767"
   },
@@ -5627,7 +5595,7 @@
     "id": "lint.aggregateInWhere",
     "field": "",
     "source": "WHERE chooses the rows, and {fn} counts the rows WHERE chose, so there is nothing there yet. Filter a total in HAVING, after the GROUP BY.",
-    "text": "WHERE отбирает строки, а {fn} считает те строки, что отобрал WHERE, поэтому данных там ещё нет. Отсекай итог в HAVING, после GROUP BY.",
+    "text": "WHERE отбирает строки, а {fn} считает те строки, что отобрал WHERE, поэтому данных там ещё нет. Отфильтруйте итог в HAVING, после GROUP BY.",
     "note": "WHERE and HAVING are keywords and stay as they are. `{fn}` arrives upper-cased, the way the player has to type it.",
     "rev": "9bb74b1fa6d8"
   },
@@ -5635,7 +5603,7 @@
     "id": "lint.selectAliasInWhere",
     "field": "",
     "source": "{alias} is the name given in the SELECT, and WHERE is read first, so the name does not exist yet. Write the column out again here, or filter it in HAVING.",
-    "text": "Имя {alias} задано в секции SELECT, а условие WHERE выполняется первым, поэтому такого имени пока нет. Напиши столбец заново или отсекай его в HAVING.",
+    "text": "Имя {alias} задано в секции SELECT, а условие WHERE выполняется первым, поэтому такого имени пока нет. Напишите столбец заново или отфильтруйте его в HAVING.",
     "note": "",
     "rev": "b2f9459d318f"
   },
@@ -5643,7 +5611,7 @@
     "id": "lint.columnOtherTable",
     "field": "",
     "source": "{token} is a column of {other}, and this query only reads {table}. Requisition {other} and join it, or read the column from there.",
-    "text": "Столбец {token} принадлежит таблице {other}, а этот запрос читает только {table}. Затребуй {other} и присоедини её, либо читай столбец оттуда.",
+    "text": "Столбец {token} принадлежит таблице {other}, а этот запрос читает только {table}. Затребуйте {other} и присоедините её либо читайте столбец оттуда.",
     "note": "`{table}` is what the FROM reads, `{other}` the table that has the column. Both are identifiers the player types.",
     "rev": "123be7931d72"
   },
@@ -5659,7 +5627,7 @@
     "id": "lint.bareAggregate",
     "field": "",
     "source": "Counting collapses every row into one, so only one {column} can come back, and SQL picks it at random. Add GROUP BY {column} to count per {column}.",
-    "text": "Подсчёт сводит все строки в одну, поэтому возвращается только один {column}, и SQL выбирает его наугад. Добавь GROUP BY {column}, чтобы вести подсчёт по {column}.",
+    "text": "Подсчёт сводит все строки в одну, поэтому возвращается только один {column}, и SQL выбирает его наугад. Добавьте GROUP BY {column}, чтобы вести подсчёт по {column}.",
     "note": "",
     "rev": "a753601ad224"
   },
@@ -5667,7 +5635,7 @@
     "id": "lint.selectNotGrouped",
     "field": "",
     "source": "{column} is not in the GROUP BY, so each group shows whichever {column} SQL happened to read last. Group by it too, or leave it out.",
-    "text": "Столбец {column} не указан в GROUP BY, поэтому каждая группа показывает тот {column}, который SQL прочитал последним. Группируй и по нему тоже либо убери его.",
+    "text": "Столбец {column} не указан в GROUP BY, поэтому каждая группа показывает тот {column}, который SQL прочитал последним. Группируйте и по нему либо уберите его.",
     "note": "",
     "rev": "d2d35d21a15d"
   },
@@ -5675,7 +5643,7 @@
     "id": "lint.havingNoGroup",
     "field": "",
     "source": "HAVING filters groups, and without a GROUP BY there is only one group. To filter rows, use WHERE.",
-    "text": "Конструкция HAVING фильтрует группы, а без GROUP BY группа всего одна. Для отбора строк используй WHERE.",
+    "text": "Конструкция HAVING фильтрует группы, а без GROUP BY группа всего одна. Для отбора строк используйте WHERE.",
     "note": "",
     "rev": "8fc3116568c0"
   },
@@ -5683,7 +5651,7 @@
     "id": "lint.missingFrom",
     "field": "",
     "source": "There is no table to read from here. Add FROM and the table name.",
-    "text": "Здесь не указано, какую таблицу читать. Добавь FROM и имя таблицы.",
+    "text": "Здесь не указано, какую таблицу читать. Добавьте FROM и имя таблицы.",
     "note": "",
     "rev": "0555225c58ef"
   },
@@ -5707,7 +5675,7 @@
     "id": "lint.joinWithoutOn",
     "field": "",
     "source": "This JOIN has no matching columns, so it pairs every row with every row. Add ON table_a.column = table_b.column.",
-    "text": "В этом JOIN не указано условие совпадения столбцов, поэтому каждая строка связывается с каждой. Добавь ON table_a.column = table_b.column.",
+    "text": "В этом JOIN не указано условие совпадения столбцов, поэтому каждая строка связывается с каждой. Добавьте ON table_a.column = table_b.column.",
     "note": "",
     "rev": "881c51c5710b"
   },
@@ -5731,7 +5699,7 @@
     "id": "lint.limitWithoutOrder",
     "field": "",
     "source": "LIMIT takes the first rows, and with no ORDER BY it is SQL's choice which those are. Sort first to take the biggest, or the earliest.",
-    "text": "LIMIT берёт первые строки, а без ORDER BY выбор этих строк остаётся за SQL. Сначала отсортируй строки, чтобы взять наибольшее или самое раннее значение.",
+    "text": "LIMIT берёт первые строки, а без ORDER BY выбор этих строк остаётся за SQL. Сначала отсортируйте строки, чтобы взять наибольшее или самое раннее значение.",
     "note": "",
     "rev": "402e67b43234"
   },
@@ -5739,7 +5707,7 @@
     "id": "verdict.wrongColumnCount",
     "field": "",
     "source": "Expected {want} columns, but got {got}.",
-    "text": "Ожидалось {want} столбцов, получено {got}.",
+    "text": "Ожидалось столбцов: {want}, получено: {got}.",
     "note": "group verdict: The verdict on a Run: why the answer was refused. These are read at the moment a player thought they were finished, so they say what is different and — where there is one — the fix.",
     "rev": "07cbe12c03e8"
   },
@@ -5755,7 +5723,7 @@
     "id": "verdict.wrongRowCount",
     "field": "",
     "source": "Expected {want} rows of results, but got {got}.",
-    "text": "Ожидалось {want} строк результата, получено {got}.",
+    "text": "Ожидалось строк результата: {want}, получено: {got}.",
     "note": "group verdict: The verdict on a Run: why the answer was refused. These are read at the moment a player thought they were finished, so they say what is different and — where there is one — the fix.",
     "rev": "ae595b483c5f"
   },
@@ -5763,7 +5731,7 @@
     "id": "verdict.wrongOrder",
     "field": "",
     "source": "Right rows, wrong order. Add an ORDER BY at the end of the query, and DESC after it to count downwards.",
-    "text": "Строки верные, порядок не тот. Добавь ORDER BY в конец запроса, а следом DESC для сортировки по убыванию.",
+    "text": "Строки верные, порядок не тот. Добавьте ORDER BY в конец запроса, а следом DESC для сортировки по убыванию.",
     "note": "group verdict: The verdict on a Run: why the answer was refused. These are read at the moment a player thought they were finished, so they say what is different and — where there is one — the fix.",
     "rev": "c4d68b4a6d3b"
   },
@@ -5779,7 +5747,7 @@
     "id": "shape.missingBefore",
     "field": "",
     "source": "{name} belongs just before this.",
-    "text": "Элемент {name} должен стоять прямо перед этой позицией.",
+    "text": "{name} требуется прямо перед этим местом.",
     "note": "",
     "rev": "381ed299228b"
   },
@@ -5787,7 +5755,7 @@
     "id": "shape.oneTooMany",
     "field": "",
     "source": "This {name} is one more than the answer needs.",
-    "text": "Здесь на один {name} больше, чем нужно для ответа.",
+    "text": "Здесь лишнее: {name}.",
     "note": "",
     "rev": "93d1764a2312"
   },
@@ -5888,14 +5856,6 @@
     "rev": "6afd1bf313ab"
   },
   {
-    "id": "checkpoint.titleCase",
-    "field": "",
-    "source": "lower",
-    "text": "строчные",
-    "note": "Whether a title runs into the sentence in lower case. `lower` for English and French; leave it as anything else for German, where the nouns in a title are capitalised and lowercasing them is a spelling mistake.",
-    "rev": "8c6fb1e9e37a"
-  },
-  {
     "id": "checkpoint.confirmedTitled",
     "field": "",
     "source": "{title}. Confirmed.",
@@ -5907,7 +5867,7 @@
     "id": "checkpoint.confirmed",
     "field": "",
     "source": "Checkpoint confirmed.",
-    "text": "Контрольный пункт проверен.",
+    "text": "Контрольная точка проверена.",
     "note": "group checkpoint: The line under the checkpoint stamp. Eight sentences rather than four fragments to glue, because the glue only ever worked in English — see `checkpointCopy`.",
     "rev": "eed037df7185"
   },
@@ -5947,7 +5907,7 @@
     "id": "checkpoint.manyRowsTitled",
     "field": "",
     "source": "{rows} rows isolated: {title}.",
-    "text": "Выделено {rows} строк: {title}.",
+    "text": "Выделено строк: {rows} ({title}).",
     "note": "group checkpoint: The line under the checkpoint stamp. Eight sentences rather than four fragments to glue, because the glue only ever worked in English — see `checkpointCopy`.",
     "rev": "e50acdd0a71f"
   },
@@ -5955,7 +5915,7 @@
     "id": "checkpoint.manyRows",
     "field": "",
     "source": "{rows} rows isolated.",
-    "text": "Выделено {rows} строк.",
+    "text": "Выделено строк: {rows}.",
     "note": "group checkpoint: The line under the checkpoint stamp. Eight sentences rather than four fragments to glue, because the glue only ever worked in English — see `checkpointCopy`.",
     "rev": "3ad8443d8479"
   },
@@ -6002,18 +5962,10 @@
   {
     "id": "hint.rail.solvedHelped",
     "field": "",
-    "source": "Cleared. {n} of {total} revealed.",
-    "text": "Проверено. Открыто {n} из {total}.",
+    "source": "Cleared with hints.",
+    "text": "Проверено с подсказками.",
     "note": "group hint.rail: One line under each checkpoint of the left rail.",
-    "rev": "d8d403b4248f"
-  },
-  {
-    "id": "hint.rail.current",
-    "field": "",
-    "source": "Current. {n} of {total} revealed.",
-    "text": "Текущая. Открыто {n} из {total}.",
-    "note": "group hint.rail: One line under each checkpoint of the left rail.",
-    "rev": "71410ec94c2f"
+    "rev": "6af890c8d1f5"
   },
   {
     "id": "hint.rail.locked",
@@ -6024,44 +5976,12 @@
     "rev": "2e93e29eebde"
   },
   {
-    "id": "hint.tier.chip",
-    "field": "",
-    "source": "Hint {n}",
-    "text": "Подсказка {n}",
-    "note": "group hint: The hint panel: the way out of a checkpoint nobody can finish. NONE OF THESE IS A HINT.",
-    "rev": "545e1cbd7fa4"
-  },
-  {
-    "id": "hint.tier.leadChip",
-    "field": "",
-    "source": "Lead",
-    "text": "Зацепка",
-    "note": "The tier before hint 1, on a checkpoint whose answer is a deduction: how to find the value, written by hand in the case file as `lead`.",
-    "rev": "645978287991"
-  },
-  {
-    "id": "hint.tier.answerChip",
-    "field": "",
-    "source": "Answer",
-    "text": "Ответ",
-    "note": "The chip over the answer on a deduction, where it comes straight after the lead and is not \"hint 3\" of anything.",
-    "rev": "b2a3aa602762"
-  },
-  {
     "id": "hint.tier.lead",
     "field": "",
     "source": "Where to look",
     "text": "Где искать",
     "note": "group hint: The hint panel: the way out of a checkpoint nobody can finish. NONE OF THESE IS A HINT.",
     "rev": "2ae4d501a5e4"
-  },
-  {
-    "id": "hint.tier.needsLead",
-    "field": "",
-    "source": "Read the lead first.",
-    "text": "Сначала прочитайте зацепку.",
-    "note": "group hint: The hint panel: the way out of a checkpoint nobody can finish. NONE OF THESE IS A HINT.",
-    "rev": "1e5066602e69"
   },
   {
     "id": "hint.tier.one",
@@ -6088,22 +6008,6 @@
     "rev": "f6c2c97e47a2"
   },
   {
-    "id": "hint.tier.revealed",
-    "field": "",
-    "source": "Revealed",
-    "text": "Открыто",
-    "note": "group hint: The hint panel: the way out of a checkpoint nobody can finish. NONE OF THESE IS A HINT.",
-    "rev": "17376ee4cfe2"
-  },
-  {
-    "id": "hint.tier.locked",
-    "field": "",
-    "source": "Locked",
-    "text": "Закрыто",
-    "note": "group hint: The hint panel: the way out of a checkpoint nobody can finish. NONE OF THESE IS A HINT.",
-    "rev": "a424e33d9093"
-  },
-  {
     "id": "hint.tier.reveal",
     "field": "",
     "source": "Reveal",
@@ -6112,12 +6016,12 @@
     "rev": "36b830bdb447"
   },
   {
-    "id": "hint.tier.needsPrevious",
+    "id": "hint.tier.needsAbove",
     "field": "",
-    "source": "Read hint {n} first.",
-    "text": "Сначала прочитайте подсказку {n}.",
+    "source": "Read the hint above first.",
+    "text": "Сначала прочитайте подсказку выше.",
     "note": "Refused because the tier above it is still sealed.",
-    "rev": "d976284b3fef"
+    "rev": "4f8685c15d55"
   },
   {
     "id": "hint.two.caption",
@@ -6155,7 +6059,7 @@
     "id": "hint.plain.fromTake",
     "field": "",
     "source": "From the table {table}, take {items}.",
-    "text": "Из таблицы {table} выбрать {items}.",
+    "text": "Из таблицы {table} выбрать: {items}.",
     "note": "group hint.plain: One clause of the query, said out loud.",
     "rev": "915934a60d73"
   },
@@ -6163,7 +6067,7 @@
     "id": "hint.plain.fromAliasTake",
     "field": "",
     "source": "From the table {table}, called {alias} here, take {items}.",
-    "text": "Из таблицы {table}, названной здесь {alias}, выбрать {items}.",
+    "text": "Из таблицы {table}, названной здесь {alias}, выбрать: {items}.",
     "note": "group hint.plain: One clause of the query, said out loud.",
     "rev": "04f606c0fbd4"
   },
@@ -6171,7 +6075,7 @@
     "id": "hint.plain.take",
     "field": "",
     "source": "Take {items}.",
-    "text": "Выбрать {items}.",
+    "text": "Выбрать: {items}.",
     "note": "group hint.plain: One clause of the query, said out loud.",
     "rev": "a4d3bc4d3cc2"
   },
@@ -6187,7 +6091,7 @@
     "id": "hint.plain.joinAlias",
     "field": "",
     "source": "Bring in {table}, called {alias} here, matched on {on}.",
-    "text": "Присоединить {table}, названную здесь {alias}, сопоставив по {on}.",
+    "text": "Присоединить таблицу {table}, названную здесь {alias}, сопоставив по {on}.",
     "note": "group hint.plain: One clause of the query, said out loud.",
     "rev": "afe5b29c9363"
   },
@@ -6203,7 +6107,7 @@
     "id": "hint.plain.leftJoinAlias",
     "field": "",
     "source": "Bring in {table}, called {alias} here, matched on {on}. Rows with nothing to match stay, with the new columns empty.",
-    "text": "Присоединить {table}, названную здесь {alias}, сопоставив по {on}. Строки без совпадений остаются, новые столбцы будут пустыми.",
+    "text": "Присоединить таблицу {table}, названную здесь {alias}, сопоставив по {on}. Строки без совпадений остаются, новые столбцы будут пустыми.",
     "note": "group hint.plain: One clause of the query, said out loud.",
     "rev": "8cc30f2f082f"
   },
@@ -6243,7 +6147,7 @@
     "id": "hint.plain.orderBy",
     "field": "",
     "source": "Order by {items}.",
-    "text": "Упорядочить по {items}.",
+    "text": "Порядок: {items}.",
     "note": "group hint.plain: One clause of the query, said out loud.",
     "rev": "7e97c7c9e9d6"
   },
@@ -6267,7 +6171,7 @@
     "id": "hint.plain.skip",
     "field": "",
     "source": "Skip the first {n} rows.",
-    "text": "Пропустить первые {n} строк.",
+    "text": "Пропустить строк в начале: {n}.",
     "note": "group hint.plain: One clause of the query, said out loud.",
     "rev": "66240960d0f0"
   },
@@ -6395,7 +6299,7 @@
     "id": "hint.item.substr",
     "field": "",
     "source": "{length} characters of {column} from position {start}",
-    "text": "{length} знаков {column} с позиции {start}",
+    "text": "фрагмент {column} длиной {length} симв. с позиции {start}",
     "note": "`{start}` and `{length}` are the two numbers the query gives, and SQL counts the first character as 1.",
     "rev": "a09c5273d00a"
   },
@@ -6539,7 +6443,7 @@
     "id": "hint.cond.oneOf",
     "field": "",
     "source": "{left} is one of {values}",
-    "text": "{left} входит в {values}",
+    "text": "{left} входит в список ({values})",
     "note": "group hint.cond: One test of a WHERE or a HAVING. `{left}` is a column or a total.",
     "rev": "10f2657c6354"
   },
@@ -6547,7 +6451,7 @@
     "id": "hint.cond.noneOf",
     "field": "",
     "source": "{left} is none of {values}",
-    "text": "{left} не входит в {values}",
+    "text": "{left} не входит в список ({values})",
     "note": "group hint.cond: One test of a WHERE or a HAVING. `{left}` is a column or a total.",
     "rev": "b2d0f65e1b1e"
   },
@@ -6995,7 +6899,7 @@
     "id": "workshop.list.tabFriends",
     "field": "",
     "source": "Friends",
-    "text": "Только для друзей",
+    "text": "Друзья",
     "note": "group workshop.list: The browse view: the filter rail on the left, the grid on the right.",
     "rev": "bd104d1b98d0"
   },
@@ -7035,7 +6939,7 @@
     "id": "workshop.list.subscribers",
     "field": "",
     "source": "{n} subscribers",
-    "text": "{n} подписчиков",
+    "text": "Подписчиков: {n}",
     "note": "group workshop.list: The browse view: the filter rail on the left, the grid on the right.",
     "rev": "b3965e08879b"
   },
@@ -7051,7 +6955,7 @@
     "id": "workshop.list.noPreview",
     "field": "",
     "source": "No preview",
-    "text": "Без предпросмотра",
+    "text": "Без обложки",
     "note": "group workshop.list: The browse view: the filter rail on the left, the grid on the right.",
     "rev": "4b8bacd8a13f"
   },
@@ -7099,7 +7003,7 @@
     "id": "workshop.list.privateHint",
     "field": "",
     "source": "Private cases do not appear here, not even to their author. Set one to Public to list it.",
-    "text": "Приватные дела не отображаются здесь, даже для автора. Сделайте дело общедоступным (`Public`), чтобы оно появилось в списке.",
+    "text": "Скрытые дела здесь не отображаются, даже для автора. Сделайте дело общедоступным, чтобы оно появилось в списке.",
     "note": "Under an empty list with no filter set: why an author does not see the case they have just published privately.",
     "rev": "830c17102cb8"
   },
@@ -7219,7 +7123,7 @@
     "id": "workshop.tag.cinematic",
     "field": "",
     "source": "With a cinematic",
-    "text": "С видеовставкой",
+    "text": "С вводной сценой",
     "note": "group workshop.tag: A case's tags. The Steam tag is English; this is what the player reads.",
     "rev": "97e05e2fac71"
   },
@@ -7227,7 +7131,7 @@
     "id": "workshop.tag.images",
     "field": "",
     "source": "With pictures",
-    "text": "С фотографиями",
+    "text": "С картинками",
     "note": "group workshop.tag: A case's tags. The Steam tag is English; this is what the player reads.",
     "rev": "7686bb4710e2"
   },
@@ -7256,54 +7160,6 @@
     "rev": "9f088dbebd6c"
   },
   {
-    "id": "workshop.item.kicker",
-    "field": "",
-    "source": "Community case · by {author}",
-    "text": "Дело сообщества · автор: {author}",
-    "note": "group workshop.item: One case's page.",
-    "rev": "66937e803bc0"
-  },
-  {
-    "id": "workshop.item.kickerAnon",
-    "field": "",
-    "source": "Community case",
-    "text": "Дело сообщества",
-    "note": "group workshop.item: One case's page.",
-    "rev": "f9bbf62a7fca"
-  },
-  {
-    "id": "workshop.item.subscribers",
-    "field": "",
-    "source": "Subscribers",
-    "text": "Подписчики",
-    "note": "group workshop.item: One case's page.",
-    "rev": "a344c89d660e"
-  },
-  {
-    "id": "workshop.item.votesFor",
-    "field": "",
-    "source": "For",
-    "text": "За",
-    "note": "group workshop.item: One case's page.",
-    "rev": "ca15ebc05a3c"
-  },
-  {
-    "id": "workshop.item.votesAgainst",
-    "field": "",
-    "source": "Against",
-    "text": "Против",
-    "note": "group workshop.item: One case's page.",
-    "rev": "101a944bd45f"
-  },
-  {
-    "id": "workshop.item.size",
-    "field": "",
-    "source": "File size",
-    "text": "Размер файла",
-    "note": "group workshop.item: One case's page.",
-    "rev": "ff0442941bd8"
-  },
-  {
     "id": "workshop.item.megabytes",
     "field": "",
     "source": "{n} MB",
@@ -7322,10 +7178,10 @@
   {
     "id": "workshop.item.downloading",
     "field": "",
-    "source": "Downloading · {pct}%",
-    "text": "Загрузка · {pct}%",
+    "source": "Downloading: {pct}%",
+    "text": "Загрузка: {pct}%",
     "note": "group workshop.item: One case's page.",
-    "rev": "3afac4c1e110"
+    "rev": "c4c9ca99ad26"
   },
   {
     "id": "workshop.item.subscribing",
@@ -7440,20 +7296,28 @@
     "rev": "4668f9d2808e"
   },
   {
+    "id": "workshop.item.votes",
+    "field": "",
+    "source": "{up} votes for, {down} against",
+    "text": "Голоса: {up} за, {down} против",
+    "note": "group workshop.item: One case's page.",
+    "rev": "77eed2cea6f8"
+  },
+  {
     "id": "workshop.desk.tabPublished",
     "field": "",
-    "source": "Published · {n}",
-    "text": "Опубликованные · {n}",
+    "source": "Published",
+    "text": "Опубликованные",
     "note": "group workshop.desk: The creator's desk: published items and local drafts.",
-    "rev": "db8d554bbb86"
+    "rev": "2ef42ec21d93"
   },
   {
     "id": "workshop.desk.tabDrafts",
     "field": "",
-    "source": "Drafts · {n}",
-    "text": "Черновики · {n}",
+    "source": "Drafts",
+    "text": "Черновики",
     "note": "group workshop.desk: The creator's desk: published items and local drafts.",
-    "rev": "6dc0cb11871c"
+    "rev": "f592e6a4db3c"
   },
   {
     "id": "workshop.desk.newLevel",
@@ -7475,7 +7339,7 @@
     "id": "workshop.desk.agreement",
     "field": "",
     "source": "Steam asks you to accept the Workshop legal agreement before anything is published.",
-    "text": "Steam просит вас принять юридическое соглашение Workshop перед публикацией.",
+    "text": "Steam просит вас принять юридическое соглашение Мастерской перед публикацией.",
     "note": "group workshop.desk: The creator's desk: published items and local drafts.",
     "rev": "385a3aeb4055"
   },
@@ -7506,18 +7370,26 @@
   {
     "id": "workshop.desk.colAudience",
     "field": "",
-    "source": "Subscribers · votes",
-    "text": "Подписчики · голоса",
+    "source": "Subscribers and votes",
+    "text": "Подписчики и голоса",
     "note": "group workshop.desk: The creator's desk: published items and local drafts.",
-    "rev": "e5101ba62c91"
+    "rev": "bf2f22ebf8c3"
   },
   {
     "id": "workshop.desk.publishedMeta",
     "field": "",
-    "source": "Published {created} · updated {updated}",
-    "text": "Опубликовано {created} · обновлено {updated}",
+    "source": "Updated {updated}",
+    "text": "Обновлено {updated}",
     "note": "group workshop.desk: The creator's desk: published items and local drafts.",
-    "rev": "10fa4488e944"
+    "rev": "b0dabd492144"
+  },
+  {
+    "id": "workshop.desk.votes",
+    "field": "",
+    "source": "{up} for, {down} against",
+    "text": "{up} за, {down} против",
+    "note": "group workshop.desk: The creator's desk: published items and local drafts.",
+    "rev": "73a20b0a9a51"
   },
   {
     "id": "workshop.desk.stats",
@@ -7538,10 +7410,10 @@
   {
     "id": "workshop.desk.colDraft",
     "field": "",
-    "source": "Draft · kept on this computer",
-    "text": "Черновик · хранится на этом компьютере",
+    "source": "Draft",
+    "text": "Черновик",
     "note": "group workshop.desk: The creator's desk: published items and local drafts.",
-    "rev": "0c3034487a59"
+    "rev": "ebf12ef47cf5"
   },
   {
     "id": "workshop.desk.colReady",
@@ -7552,12 +7424,28 @@
     "rev": "c056e02b87d5"
   },
   {
-    "id": "workshop.desk.checksOf",
+    "id": "workshop.desk.fixSql",
     "field": "",
-    "source": "{n} checks of {total}",
-    "text": "{n} из {total} проверок",
+    "source": "A solution to correct",
+    "text": "Нужно исправить решение",
     "note": "group workshop.desk: The creator's desk: published items and local drafts.",
-    "rev": "fecd5761e673"
+    "rev": "7da9a0ad69da"
+  },
+  {
+    "id": "workshop.desk.fixCsv",
+    "field": "",
+    "source": "A table to correct",
+    "text": "Нужно исправить таблицу",
+    "note": "group workshop.desk: The creator's desk: published items and local drafts.",
+    "rev": "e592d6689d03"
+  },
+  {
+    "id": "workshop.desk.fixIds",
+    "field": "",
+    "source": "An identifier to correct",
+    "text": "Нужно исправить идентификатор",
+    "note": "group workshop.desk: The creator's desk: published items and local drafts.",
+    "rev": "927722a8b55e"
   },
   {
     "id": "workshop.desk.test",
@@ -7595,7 +7483,7 @@
     "id": "workshop.desk.deleteNote",
     "field": "",
     "source": "To delete a published case, go to its Workshop page.",
-    "text": "Чтобы удалить опубликованное дело, откройте его страницу в Workshop.",
+    "text": "Чтобы удалить опубликованное дело, откройте его страницу в Мастерской.",
     "note": "group workshop.desk: The creator's desk: published items and local drafts.",
     "rev": "0793f6fbab4b"
   },
@@ -7603,7 +7491,7 @@
     "id": "workshop.desk.openPage",
     "field": "",
     "source": "Open the Workshop page",
-    "text": "Открыть страницу Workshop",
+    "text": "Открыть страницу в Мастерской",
     "note": "group workshop.desk: The creator's desk: published items and local drafts.",
     "rev": "f00d412139f8"
   },
@@ -7619,7 +7507,7 @@
     "id": "workshop.desk.noPreview",
     "field": "",
     "source": "No preview",
-    "text": "Нет предпросмотра",
+    "text": "Без обложки",
     "note": "group workshop.desk: The creator's desk: published items and local drafts.",
     "rev": "4b8bacd8a13f"
   },
@@ -7779,7 +7667,7 @@
     "id": "workshop.changes.preview",
     "field": "",
     "source": "New preview image",
-    "text": "Новое изображение предпросмотра",
+    "text": "Новая обложка",
     "note": "group workshop.changes: A new version of a published case: the note in \"Publish the changes\". \"Publish changes\": what this version changes against the last one on file.",
     "rev": "3455e539827e"
   },
@@ -7883,7 +7771,7 @@
     "id": "workshop.changes.sceneAdded",
     "field": "",
     "source": "Opening cinematic added",
-    "text": "Добавлен вступительный ролик",
+    "text": "Добавлена вводная сцена",
     "note": "group workshop.changes: A new version of a published case: the note in \"Publish the changes\". \"Publish changes\": what this version changes against the last one on file.",
     "rev": "569191e596bc"
   },
@@ -7891,7 +7779,7 @@
     "id": "workshop.changes.sceneRemoved",
     "field": "",
     "source": "Opening cinematic removed",
-    "text": "Убран вступительный ролик",
+    "text": "Убрана вводная сцена",
     "note": "group workshop.changes: A new version of a published case: the note in \"Publish the changes\". \"Publish changes\": what this version changes against the last one on file.",
     "rev": "4beab9d09605"
   },
@@ -7899,7 +7787,7 @@
     "id": "workshop.changes.sceneChanged",
     "field": "",
     "source": "Opening cinematic edited",
-    "text": "Изменён вступительный ролик",
+    "text": "Изменена вводная сцена",
     "note": "group workshop.changes: A new version of a published case: the note in \"Publish the changes\". \"Publish changes\": what this version changes against the last one on file.",
     "rev": "a42957a8fa1a"
   },
@@ -7939,7 +7827,7 @@
     "id": "workshop.versions.noNote",
     "field": "",
     "source": "No note",
-    "text": "Без заметки",
+    "text": "Без примечания",
     "note": "",
     "rev": "90e6391f5cb9"
   },
@@ -7954,10 +7842,10 @@
   {
     "id": "workshop.versions.restored",
     "field": "",
-    "source": "Version {n} restored in the draft · {shortcut} to undo",
-    "text": "Версия {n} возвращена в черновик · {shortcut}, чтобы отменить",
+    "source": "Version {n} restored in the draft. {shortcut} to undo",
+    "text": "Версия {n} возвращена в черновик. {shortcut}, чтобы отменить",
     "note": "",
-    "rev": "ae68aee68353"
+    "rev": "2d92ffac7cec"
   },
   {
     "id": "workshop.update.note",
@@ -8008,42 +7896,34 @@
     "rev": "7d9eb7acb13e"
   },
   {
-    "id": "workshop.editor.savedNow",
-    "field": "",
-    "source": "Local draft · saved just now",
-    "text": "Черновик на этом устройстве · только что сохранён",
-    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "f93d89fc4051"
-  },
-  {
-    "id": "workshop.editor.savedAt",
-    "field": "",
-    "source": "Local draft · saved {when}",
-    "text": "Черновик на этом устройстве · сохранён {when}",
-    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "75c411eebde7"
-  },
-  {
     "id": "workshop.editor.saving",
     "field": "",
-    "source": "Local draft · saving",
-    "text": "Черновик на этом устройстве · сохранение",
+    "source": "Saving",
+    "text": "Сохранение",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "8fc97ca19be4"
+    "rev": "096b73624b09"
+  },
+  {
+    "id": "workshop.editor.saved",
+    "field": "",
+    "source": "Saved",
+    "text": "Сохранено",
+    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
+    "rev": "b5c120b316c2"
   },
   {
     "id": "workshop.editor.saveFailed",
     "field": "",
-    "source": "Local draft · not saved",
-    "text": "Черновик на этом устройстве · не сохранён",
+    "source": "Not saved",
+    "text": "Не сохранено",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "b4508aeab52d"
+    "rev": "22b3467c1ba9"
   },
   {
     "id": "workshop.editor.test",
     "field": "",
     "source": "Test the case",
-    "text": "Проверить дело",
+    "text": "Тестировать дело",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
     "rev": "bb10cec9b12d"
   },
@@ -8107,7 +7987,7 @@
     "id": "workshop.editor.tabCinematic",
     "field": "",
     "source": "Cinematic",
-    "text": "Видеовставка",
+    "text": "Вводная сцена",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
     "rev": "912d0988b065"
   },
@@ -8122,10 +8002,10 @@
   {
     "id": "workshop.editor.language",
     "field": "",
-    "source": "Editing",
-    "text": "Редактирование",
+    "source": "Translate",
+    "text": "Перевод",
     "note": "The row of language buttons: which language the fields are showing.",
-    "rev": "fab4539d26e0"
+    "rev": "8fe147696fbf"
   },
   {
     "id": "workshop.editor.source",
@@ -8139,7 +8019,7 @@
     "id": "workshop.editor.translated",
     "field": "",
     "source": "{pct}% translated",
-    "text": "Переведено: {pct} %",
+    "text": "Переведено: {pct}%",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
     "rev": "7ceeef7d793d"
   },
@@ -8147,7 +8027,7 @@
     "id": "workshop.editor.translatingHint",
     "field": "",
     "source": "Dotted grey: {language} text carried over, still to translate.",
-    "text": "Серый пунктир: текст на {language} оставлен как есть, ожидает перевода.",
+    "text": "Серый пунктир: текст ({language}) оставлен как есть, ожидает перевода.",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
     "rev": "a793e2f955fd"
   },
@@ -8211,7 +8091,7 @@
     "id": "workshop.editor.summary",
     "field": "",
     "source": "Summary",
-    "text": "Сводка",
+    "text": "Краткое описание",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
     "rev": "8e76a94ac832"
   },
@@ -8275,23 +8155,23 @@
     "id": "workshop.editor.derivedTagsHint",
     "field": "",
     "source": "With a cinematic and With pictures are added at publish, from what the case has.",
-    "text": "Метки «С видеовставкой» и «С картинками» добавляются при публикации, по содержимому дела.",
+    "text": "Метки «С вводной сценой» и «С картинками» добавляются при публикации, по содержимому дела.",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
     "rev": "d448ecb5bc57"
   },
   {
     "id": "workshop.editor.briefingAlways",
     "field": "",
-    "source": "always first",
-    "text": "всегда первая",
+    "source": "First",
+    "text": "Первая",
     "note": "The case briefing, pinned first in the Documents tab.",
-    "rev": "3a11e5107798"
+    "rev": "a151ceb1711a"
   },
   {
     "id": "workshop.editor.briefingHint",
     "field": "",
     "source": "The first card on the board. It shows the title and the summary from the Steam page, then this pitch.",
-    "text": "Первая карточка на доске. На ней название и сводка со страницы Steam, затем эта завязка.",
+    "text": "Первая карточка на доске. На ней название и краткое описание со страницы Steam, затем эта завязка.",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
     "rev": "edfc9e76685e"
   },
@@ -8302,14 +8182,6 @@
     "text": "История, которую игрок читает до первого запроса: кто, когда, что было сказано.",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
     "rev": "e3d50c977701"
-  },
-  {
-    "id": "workshop.editor.markdown",
-    "field": "",
-    "source": "Markdown",
-    "text": "Разметка Markdown",
-    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "0e52f6b9d025"
   },
   {
     "id": "workshop.editor.markdownHelp",
@@ -8338,10 +8210,10 @@
   {
     "id": "workshop.editor.previewHint",
     "field": "",
-    "source": "16:9 · 1 MB max.",
-    "text": "16:9 · не более 1 МБ",
+    "source": "1 MB at most",
+    "text": "Не более 1 МБ",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "f04faf6ac24c"
+    "rev": "ad8a8f5a4ed4"
   },
   {
     "id": "workshop.editor.tags",
@@ -8403,7 +8275,7 @@
     "id": "workshop.editor.photoNeedsImage",
     "field": "",
     "source": "A photo needs an image. Without one it is left off the board.",
-    "text": "Фото нужно изображение. Без него фото не попадёт на доску.",
+    "text": "К карточке «Фото» нужно добавить изображение. Без него она не попадёт на доску.",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
     "rev": "9fc439351138"
   },
@@ -8458,10 +8330,10 @@
   {
     "id": "workshop.editor.docImage",
     "field": "",
-    "source": "Image · optional",
-    "text": "Изображение · необязательно",
+    "source": "Image",
+    "text": "Изображение",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "392b154175d6"
+    "rev": "1aa4cb0bcca7"
   },
   {
     "id": "workshop.editor.docBackground",
@@ -8523,7 +8395,7 @@
     "id": "workshop.editor.typePhoto",
     "field": "",
     "source": "Photo",
-    "text": "Снимок",
+    "text": "Фото",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
     "rev": "d84eebada93e"
   },
@@ -8568,14 +8440,6 @@
     "rev": "e3fe2a3fe52c"
   },
   {
-    "id": "workshop.editor.rows",
-    "field": "",
-    "source": "{n} rows",
-    "text": "{n} строк",
-    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "e5d1c0250904"
-  },
-  {
     "id": "workshop.editor.importCsv",
     "field": "",
     "source": "Import a CSV",
@@ -8590,14 +8454,6 @@
     "text": "CSV — это таблица, сохранённая как обычный текст: одна строка на запись, запятые между столбцами и первая строка с их названиями. Каждый CSV становится таблицей, к которой игрок пишет запросы.",
     "note": "What a CSV is, for an author who has never saved one.",
     "rev": "c309f6755950"
-  },
-  {
-    "id": "workshop.editor.csvHint",
-    "field": "",
-    "source": "Made in Excel, Numbers or Google Sheets: File, then Save as or Download, then CSV.",
-    "text": "Делается в Excel, Numbers или Google Таблицах: «Файл», затем «Сохранить как» или «Скачать», затем CSV.",
-    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "d05f2d91b6a4"
   },
   {
     "id": "workshop.editor.tableName",
@@ -8618,24 +8474,24 @@
   {
     "id": "workshop.editor.previewRows",
     "field": "",
-    "source": "Preview · first 20 rows of {n}",
-    "text": "Образец · первые 20 строк из {n}",
+    "source": "First {n} rows",
+    "text": "Первые {n} строк",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "d961226dd86d"
+    "rev": "46e96b451fb0"
   },
   {
-    "id": "workshop.editor.typesHint",
+    "id": "workshop.editor.allRows",
     "field": "",
-    "source": "Types are taken from the values. The schema and the values are the same in every language.",
-    "text": "Типы определены по значениям. Структура и значения одинаковы на всех языках.",
+    "source": "All the rows",
+    "text": "Все строки",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "751440cf21d4"
+    "rev": "c32d1fa28847"
   },
   {
     "id": "workshop.editor.badTableName",
     "field": "",
     "source": "A table name takes lowercase letters, digits and _, and cannot start with a digit.",
-    "text": "Имя таблицы может содержать только строчные латинские буквы, цифры и _, и не может начинаться с цифры.",
+    "text": "Имя таблицы может содержать только строчные латинские буквы, цифры и _, но не может начинаться с цифры.",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
     "rev": "ad961fa8f1de"
   },
@@ -8651,17 +8507,17 @@
     "id": "workshop.editor.renameTableHint",
     "field": "",
     "source": "Renaming the table renames it in every query and in the cinematic.",
-    "text": "Переименование таблицы изменит её имя во всех запросах и в видеовставке.",
+    "text": "Переименование таблицы изменит её имя во всех запросах и во вводной сцене.",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
     "rev": "d5a3409e1881"
   },
   {
     "id": "workshop.editor.renamedTable",
     "field": "",
-    "source": "Table renamed to {table} · {shortcut} to undo",
-    "text": "Таблица переименована в {table} · {shortcut}, чтобы отменить",
+    "source": "Table renamed to {table}. {shortcut} to undo",
+    "text": "Таблица переименована в {table}. {shortcut}, чтобы отменить",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "738d2bb59fb8"
+    "rev": "f466bf173718"
   },
   {
     "id": "workshop.editor.noTables",
@@ -8694,14 +8550,6 @@
     "text": "Добавить контрольную точку",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
     "rev": "491e095f80f4"
-  },
-  {
-    "id": "workshop.editor.final",
-    "field": "",
-    "source": "Final",
-    "text": "Итог",
-    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "f4ed8fa656b7"
   },
   {
     "id": "workshop.editor.instructions",
@@ -8794,18 +8642,18 @@
   {
     "id": "workshop.editor.runRow",
     "field": "",
-    "source": "1 row · {ms} ms",
-    "text": "1 строка · {ms} мс",
+    "source": "1 row, {ms} ms",
+    "text": "1 строка, {ms} мс",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "b25117ea545c"
+    "rev": "39d68d22c0cd"
   },
   {
     "id": "workshop.editor.runRows",
     "field": "",
-    "source": "{n} rows · {ms} ms",
-    "text": "Строк: {n} · {ms} мс",
+    "source": "{n} rows, {ms} ms",
+    "text": "Строк: {n}, {ms} мс",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "21bfd8733548"
+    "rev": "ef2dfc334ab7"
   },
   {
     "id": "workshop.editor.expectedShape",
@@ -8814,14 +8662,6 @@
     "text": "Ожидаемый вид",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
     "rev": "f0ed7f6ae032"
-  },
-  {
-    "id": "workshop.editor.derived",
-    "field": "",
-    "source": "derived from the result",
-    "text": "определяется результатом",
-    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "0e07324ba471"
   },
   {
     "id": "workshop.editor.orderFixed",
@@ -8851,7 +8691,7 @@
     "id": "workshop.editor.shapeRows",
     "field": "",
     "source": "{n} rows",
-    "text": "{n} строк",
+    "text": "Строк: {n}",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
     "rev": "e5d1c0250904"
   },
@@ -8922,10 +8762,10 @@
   {
     "id": "workshop.editor.sampleRows",
     "field": "",
-    "source": "{table} · rows {from} to {to}",
-    "text": "{table} · строки с {from} по {to}",
+    "source": "{table}, rows {from} to {to}",
+    "text": "{table}, строки с {from} по {to}",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "e81c14bf426c"
+    "rev": "28fdfe9878c8"
   },
   {
     "id": "workshop.editor.background",
@@ -8962,24 +8802,16 @@
   {
     "id": "workshop.editor.stageHint",
     "field": "",
-    "source": "Click a row to highlight it, fade it or clear it · Beat {n} of {total}",
-    "text": "Нажмите на строку, чтобы выделить, приглушить или сбросить её · Кадр {n} из {total}",
+    "source": "Click a row to highlight it, fade it or clear it",
+    "text": "Нажмите на строку, чтобы выделить, приглушить или сбросить её",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "c0fa9fedfd9f"
-  },
-  {
-    "id": "workshop.editor.beatOf",
-    "field": "",
-    "source": "Beat {n} of {total}",
-    "text": "Кадр {n} из {total}",
-    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "3d3a7a8c077d"
+    "rev": "bfe97f3c6d9a"
   },
   {
     "id": "workshop.editor.stageNoTable",
     "field": "",
     "source": "No table on this beat: the line is said over the backdrop.",
-    "text": "В этом кадре таблицы нет: реплика звучит на фоне.",
+    "text": "В этом кадре таблицы нет: реплика выводится поверх фона.",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
     "rev": "c1d6b11f9737"
   },
@@ -9056,12 +8888,108 @@
     "rev": "f87b04754449"
   },
   {
+    "id": "workshop.editor.size",
+    "field": "",
+    "source": "Size",
+    "text": "Размер",
+    "note": "Where the speaker is on one line of the cinematic: the small framed photo on the text box, or the whole picture standing beside it.",
+    "rev": "1af851907331"
+  },
+  {
+    "id": "workshop.editor.sizeHelp",
+    "field": "",
+    "source": "Small is the framed photo on the text box. Large stands next to it, with no frame.",
+    "text": "Маленький: фото в рамке на поле с текстом. Большой: персонаж стоит рядом, без рамки.",
+    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
+    "rev": "10a98d864516"
+  },
+  {
+    "id": "workshop.editor.sizeSmall",
+    "field": "",
+    "source": "Small",
+    "text": "Маленький",
+    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
+    "rev": "5263293fc202"
+  },
+  {
+    "id": "workshop.editor.sizeBig",
+    "field": "",
+    "source": "Large",
+    "text": "Большой",
+    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
+    "rev": "ab80540d98d2"
+  },
+  {
+    "id": "workshop.editor.side",
+    "field": "",
+    "source": "Side",
+    "text": "Сторона",
+    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
+    "rev": "630ef00b7c4f"
+  },
+  {
+    "id": "workshop.editor.sideHelp",
+    "field": "",
+    "source": "The side of the screen the speaker stands on. The table and the photo move to the other side.",
+    "text": "Сторона экрана, на которой стоит персонаж. Таблица и фото переходят на другую сторону.",
+    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
+    "rev": "3fbd98f624a2"
+  },
+  {
+    "id": "workshop.editor.sideLeft",
+    "field": "",
+    "source": "Left",
+    "text": "Слева",
+    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
+    "rev": "58eb9032e3bb"
+  },
+  {
+    "id": "workshop.editor.sideRight",
+    "field": "",
+    "source": "Right",
+    "text": "Справа",
+    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
+    "rev": "883361d5d682"
+  },
+  {
+    "id": "workshop.editor.face",
+    "field": "",
+    "source": "Expression",
+    "text": "Выражение лица",
+    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
+    "rev": "c67415bcff32"
+  },
+  {
+    "id": "workshop.editor.faceHelp",
+    "field": "",
+    "source": "Add other pictures of the same character, then choose one for each line.",
+    "text": "Добавьте другие изображения того же персонажа и выберите одно для каждой реплики.",
+    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
+    "rev": "0c76d00ff6f1"
+  },
+  {
+    "id": "workshop.editor.faceNormal",
+    "field": "",
+    "source": "Normal",
+    "text": "Обычное",
+    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
+    "rev": "a7248eeb45eb"
+  },
+  {
+    "id": "workshop.editor.faceN",
+    "field": "",
+    "source": "Expression {n}",
+    "text": "Выражение {n}",
+    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
+    "rev": "bad54bef91fc"
+  },
+  {
     "id": "workshop.editor.beatImage",
     "field": "",
-    "source": "Photo · optional",
-    "text": "Фото · необязательно",
+    "source": "Photo",
+    "text": "Фото",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "3866826e5a57"
+    "rev": "d84eebada93e"
   },
   {
     "id": "workshop.editor.beatImageHelp",
@@ -9080,14 +9008,6 @@
     "rev": "b886ee351b9c"
   },
   {
-    "id": "workshop.editor.beatsHelp",
-    "field": "",
-    "source": "A beat is one line on screen. The player presses Space to move to the next one.",
-    "text": "Кадр — это одна реплика на экране. Игрок нажимает пробел, чтобы перейти к следующему.",
-    "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "c2ffae3d355a"
-  },
-  {
     "id": "workshop.editor.showTable",
     "field": "",
     "source": "Show the table",
@@ -9099,7 +9019,7 @@
     "id": "workshop.editor.showTableHelp",
     "field": "",
     "source": "Draw the table on this beat. Off, the line is said over the backdrop alone.",
-    "text": "Показывать таблицу в этом кадре. Если выключено, реплика звучит только на фоне.",
+    "text": "Показывать таблицу в этом кадре. Если выключено, реплика выводится поверх одного фона.",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
     "rev": "6b1667797c7e"
   },
@@ -9155,7 +9075,7 @@
     "id": "workshop.editor.highlightHelp",
     "field": "",
     "source": "Highlighted rows and columns turn yellow while this line is said. Faded rows step back. Click the table in the preview to set them.",
-    "text": "Выделенные строки и столбцы становятся жёлтыми, пока звучит реплика. Приглушённые строки отходят на второй план. Нажмите на таблицу в предпросмотре, чтобы выбрать их.",
+    "text": "Выделенные строки и столбцы становятся жёлтыми, пока реплика на экране. Приглушённые строки отходят на второй план. Нажмите на таблицу в предпросмотре, чтобы выбрать их.",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
     "rev": "6e916b1bf23a"
   },
@@ -9186,58 +9106,58 @@
   {
     "id": "workshop.editor.replaced",
     "field": "",
-    "source": "Table {table} replaced · {shortcut} to undo",
-    "text": "Таблица {table} заменена · {shortcut}, чтобы отменить",
+    "source": "Table {table} replaced. {shortcut} to undo",
+    "text": "Таблица {table} заменена. {shortcut}, чтобы отменить",
     "note": "After a delete or a replaced table. One whole sentence per kind of thing, so a language can agree the participle with its noun. `{shortcut}` is the key cap, ⌘Z or Ctrl+Z, and is never translated.",
-    "rev": "7c1b806dcbf7"
+    "rev": "66a74f8d075c"
   },
   {
     "id": "workshop.editor.deletedTable",
     "field": "",
-    "source": "Table deleted · {shortcut} to undo",
-    "text": "Таблица удалена · {shortcut}, чтобы отменить",
+    "source": "Table deleted. {shortcut} to undo",
+    "text": "Таблица удалена. {shortcut}, чтобы отменить",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "8f073790bb48"
+    "rev": "5f514e831813"
   },
   {
     "id": "workshop.editor.deletedDocument",
     "field": "",
-    "source": "Document deleted · {shortcut} to undo",
-    "text": "Документ удалён · {shortcut}, чтобы отменить",
+    "source": "Document deleted. {shortcut} to undo",
+    "text": "Документ удалён. {shortcut}, чтобы отменить",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "c6ff9e373884"
+    "rev": "db8c6abfc924"
   },
   {
     "id": "workshop.editor.deletedCheckpoint",
     "field": "",
-    "source": "Checkpoint deleted · {shortcut} to undo",
-    "text": "Контрольная точка удалена · {shortcut}, чтобы отменить",
+    "source": "Checkpoint deleted. {shortcut} to undo",
+    "text": "Контрольная точка удалена. {shortcut}, чтобы отменить",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "c1838f83ace0"
+    "rev": "c5061ba5f1d9"
   },
   {
     "id": "workshop.editor.deletedBeat",
     "field": "",
-    "source": "Beat deleted · {shortcut} to undo",
-    "text": "Кадр удалён · {shortcut}, чтобы отменить",
+    "source": "Beat deleted. {shortcut} to undo",
+    "text": "Кадр удалён. {shortcut}, чтобы отменить",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "a21b88f60d6d"
+    "rev": "a5efb23ff84f"
   },
   {
     "id": "workshop.editor.deletedCharacter",
     "field": "",
-    "source": "Character deleted · {shortcut} to undo",
-    "text": "Персонаж удалён · {shortcut}, чтобы отменить",
+    "source": "Character deleted. {shortcut} to undo",
+    "text": "Персонаж удалён. {shortcut}, чтобы отменить",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "fd7bb42122f1"
+    "rev": "764ec4c1f5ce"
   },
   {
     "id": "workshop.editor.deletedImage",
     "field": "",
-    "source": "Image removed · {shortcut} to undo",
-    "text": "Изображение убрано · {shortcut}, чтобы отменить",
+    "source": "Image removed. {shortcut} to undo",
+    "text": "Изображение убрано. {shortcut}, чтобы отменить",
     "note": "group workshop.editor: The editor: header, tabs, the language selector and the five tabs.",
-    "rev": "6b0312f38a16"
+    "rev": "a478aabd323c"
   },
   {
     "id": "workshop.editor.characterName",
@@ -9314,18 +9234,18 @@
   {
     "id": "workshop.validate.csvDetail",
     "field": "",
-    "source": "{tables} tables · {rows} rows",
-    "text": "{tables} таблиц · {rows} строк",
+    "source": "{tables} tables, {rows} rows",
+    "text": "Таблиц: {tables}, строк: {rows}",
     "note": "group workshop.validate: The \"Before publishing\" modal. Every check is one the game's own tests make.",
-    "rev": "f1d94434cb0d"
+    "rev": "4de5e2333f9f"
   },
   {
     "id": "workshop.validate.csvDetailOne",
     "field": "",
-    "source": "1 table · {rows} rows",
-    "text": "1 таблица · {rows} строк",
+    "source": "1 table, {rows} rows",
+    "text": "1 таблица, строк: {rows}",
     "note": "group workshop.validate: The \"Before publishing\" modal. Every check is one the game's own tests make.",
-    "rev": "12508b05920b"
+    "rev": "174cbeb62571"
   },
   {
     "id": "workshop.validate.ids",
@@ -9435,7 +9355,7 @@
     "id": "workshop.validate.previewTooLarge",
     "field": "",
     "source": "The preview image is over 1 MB.",
-    "text": "Изображение для предпросмотра превышает 1 МБ.",
+    "text": "Обложка превышает 1 МБ.",
     "note": "group workshop.validate: The \"Before publishing\" modal. Every check is one the game's own tests make.",
     "rev": "97c65b3dbad8"
   },
@@ -9499,7 +9419,7 @@
     "id": "workshop.rules.ownDetail",
     "field": "",
     "source": "The text, the pictures and the tables are yours, or free to use. Nothing taken from another game, a novel, a film or a brand.",
-    "text": "Текст, изображения и таблицы принадлежат вам или свободны для использования. Ничто не взято из другой игры, романа, фильма или бренда.",
+    "text": "Текст, изображения и таблицы принадлежат вам или свободны для использования. Ничего не взято из другой игры, романа, фильма или бренда.",
     "note": "group workshop.rules: The Workshop rules: the editor's Rules tab, and the list a publish opens beside the line the author ticks. Written by the game, from Steam's own conduct rules and from what a case of this game is.",
     "rev": "6bb85eee3827"
   },
@@ -9616,22 +9536,6 @@
     "rev": "6852e604384c"
   },
   {
-    "id": "workshop.stats.kicker",
-    "field": "",
-    "source": "Steam statistics",
-    "text": "Статистика Steam",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "f0f77686e508"
-  },
-  {
-    "id": "workshop.stats.source",
-    "field": "",
-    "source": "Source: the Workshop item statistics",
-    "text": "Источник: статистика предмета Мастерской",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "7d10c4657c9f"
-  },
-  {
     "id": "workshop.stats.subscribers",
     "field": "",
     "source": "Subscribers",
@@ -9667,33 +9571,9 @@
     "id": "workshop.stats.views",
     "field": "",
     "source": "Web views",
-    "text": "Просмотры в сети",
+    "text": "Просмотры страницы",
     "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
     "rev": "93679dc73a31"
-  },
-  {
-    "id": "workshop.stats.unique",
-    "field": "",
-    "source": "{n} unique",
-    "text": "{n} уникальных",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "721f0b34eeb1"
-  },
-  {
-    "id": "workshop.stats.onPage",
-    "field": "",
-    "source": "on the Workshop page",
-    "text": "на странице Мастерской",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "6d17d0ae38df"
-  },
-  {
-    "id": "workshop.stats.uniqueVisitors",
-    "field": "",
-    "source": "unique visitors",
-    "text": "уникальные посетители",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "39cef0a78497"
   },
   {
     "id": "workshop.stats.votes",
@@ -9704,140 +9584,12 @@
     "rev": "cd8e974be238"
   },
   {
-    "id": "workshop.stats.positive",
-    "field": "",
-    "source": "positive votes",
-    "text": "положительных голосов",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "663e99c56e07"
-  },
-  {
-    "id": "workshop.stats.noVotes",
-    "field": "",
-    "source": "no votes yet",
-    "text": "голосов пока нет",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "55adcbe14c97"
-  },
-  {
-    "id": "workshop.stats.votesFor",
-    "field": "",
-    "source": "{n} for",
-    "text": "{n} за",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "b65ab6218ccf"
-  },
-  {
-    "id": "workshop.stats.votesAgainst",
-    "field": "",
-    "source": "{n} against",
-    "text": "{n} против",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "ebf1512e1a90"
-  },
-  {
-    "id": "workshop.stats.totalUnique",
-    "field": "",
-    "source": "Total and unique",
-    "text": "Общие и уникальные",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "d7a699ffdd3b"
-  },
-  {
-    "id": "workshop.stats.total",
-    "field": "",
-    "source": "Total",
-    "text": "Всего",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "c9b3c38247f7"
-  },
-  {
-    "id": "workshop.stats.uniques",
-    "field": "",
-    "source": "Unique",
-    "text": "Уникальные",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "3a7275307918"
-  },
-  {
-    "id": "workshop.stats.subscriptions",
-    "field": "",
-    "source": "Subscriptions",
-    "text": "Подписки",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "a151f2e912fe"
-  },
-  {
-    "id": "workshop.stats.funnel",
-    "field": "",
-    "source": "From the Workshop page to a subscription",
-    "text": "От страницы Мастерской к подписке",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "d33285e0d51f"
-  },
-  {
-    "id": "workshop.stats.uniqueSubscribers",
-    "field": "",
-    "source": "Unique subscribers",
-    "text": "Уникальные подписчики",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "26083661dc36"
-  },
-  {
-    "id": "workshop.stats.uniqueFavorites",
-    "field": "",
-    "source": "Unique favourites",
-    "text": "Уникальные добавления в избранное",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "b4ef8d2a2aa6"
-  },
-  {
-    "id": "workshop.stats.funnelHint",
-    "field": "",
-    "source": "As a share of unique web views.",
-    "text": "Доля от уникальных просмотров в сети.",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "7da002cb6e47"
-  },
-  {
     "id": "workshop.stats.playtime",
     "field": "",
     "source": "Play time",
     "text": "Время в игре",
     "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
     "rev": "2391dd9e868d"
-  },
-  {
-    "id": "workshop.stats.periodDays",
-    "field": "",
-    "source": "{n} days",
-    "text": "{n} дней",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "901bac8a6572"
-  },
-  {
-    "id": "workshop.stats.lastDays",
-    "field": "",
-    "source": "Last {n} days",
-    "text": "За последние {n} дней",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "e07fe51a0615"
-  },
-  {
-    "id": "workshop.stats.overall",
-    "field": "",
-    "source": "In total",
-    "text": "Всего",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "b23fed688d2a"
-  },
-  {
-    "id": "workshop.stats.sessions",
-    "field": "",
-    "source": "{n} sessions",
-    "text": "{n} сессий",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "665eeb6fe1b6"
   },
   {
     "id": "workshop.stats.hours",
@@ -9848,44 +9600,12 @@
     "rev": "068deca46a36"
   },
   {
-    "id": "workshop.stats.perSession",
-    "field": "",
-    "source": "About {n} min a session",
-    "text": "Около {n} мин за сессию",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "e7f2de17dda5"
-  },
-  {
-    "id": "workshop.stats.notTracked",
-    "field": "",
-    "source": "Not tracked",
-    "text": "Не отслеживается",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "4367a6002fa7"
-  },
-  {
-    "id": "workshop.stats.notTrackedBody",
-    "field": "",
-    "source": "Steam counts play time only when the game asks it to, and this version does not ask yet.",
-    "text": "Steam учитывает время в игре, только когда игра сама об этом просит. Эта версия пока не просит.",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "10b5040e1a29"
-  },
-  {
     "id": "workshop.stats.compare",
     "field": "",
     "source": "Subscribers of my published cases",
     "text": "Подписчики моих опубликованных дел",
     "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
     "rev": "6929fc3ae002"
-  },
-  {
-    "id": "workshop.stats.compareHint",
-    "field": "",
-    "source": "Click a case to show its statistics.",
-    "text": "Откройте дело, чтобы просмотреть статистику.",
-    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
-    "rev": "1cc07d9f5ecd"
   },
   {
     "id": "workshop.stats.empty",
@@ -9896,10 +9616,26 @@
     "rev": "180913bfbdcb"
   },
   {
+    "id": "workshop.stats.thisCase",
+    "field": "",
+    "source": "This case",
+    "text": "Это дело",
+    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
+    "rev": "3fe0d142d983"
+  },
+  {
+    "id": "workshop.stats.otherCases",
+    "field": "",
+    "source": "My other cases",
+    "text": "Мои другие дела",
+    "note": "group workshop.stats: The statistics view. Steam's figures only, nothing from the game's own telemetry.",
+    "rev": "fe7c5e091b9d"
+  },
+  {
     "id": "workshop.scene.meta",
     "field": "",
     "source": "{rows} rows · {columns} columns",
-    "text": "{rows} строк · {columns} столбцов",
+    "text": "Строк: {rows} · столбцов: {columns}",
     "note": "group workshop.scene: A Workshop reel's table, above and below the rows it shows.",
     "rev": "276f4607853a"
   },
@@ -9907,7 +9643,7 @@
     "id": "workshop.scene.more",
     "field": "",
     "source": "{rows} more rows",
-    "text": "Ещё {rows} строк",
+    "text": "Ещё строк: {rows}",
     "note": "group workshop.scene: A Workshop reel's table, above and below the rows it shows.",
     "rev": "0bf737e65195"
   },
@@ -10139,7 +9875,7 @@
     "id": "tableColumns.score_requests.login",
     "field": "",
     "source": "account that opened it",
-    "text": "счет, который ее открыл",
+    "text": "учётная запись, с которой её открыли",
     "note": "group tableColumns: What each column of each table holds, by table then by column, in the order of the CSV header.",
     "rev": "07c49c98edd3"
   },
@@ -10147,7 +9883,7 @@
     "id": "tableColumns.score_requests.company",
     "field": "",
     "source": "company of that account",
-    "text": "компания этого счета",
+    "text": "компания этой учётной записи",
     "note": "group tableColumns: What each column of each table holds, by table then by column, in the order of the CSV header.",
     "rev": "dc8d2e56ddc5"
   },
@@ -10395,7 +10131,7 @@
     "id": "tableColumns.dispatch_log.unit",
     "field": "",
     "source": "the vehicle sent, by its call sign",
-    "text": "отправленный автомобиль по позывному",
+    "text": "позывной отправленного автомобиля",
     "note": "group tableColumns: What each column of each table holds, by table then by column, in the order of the CSV header.",
     "rev": "afc63d807a18"
   },
@@ -10451,7 +10187,7 @@
     "id": "tableColumns.forest_fires.burnt_cells",
     "field": "",
     "source": "every square of the map it burnt, or the one it scorched",
-    "text": "каждый квадрат карты, охваченный огнем, или тот, который он опалил",
+    "text": "каждый квадрат карты, охваченный огнём, или тот, который он опалил",
     "note": "group tableColumns: What each column of each table holds, by table then by column, in the order of the CSV header.",
     "rev": "72773f2df517"
   },
@@ -10475,7 +10211,7 @@
     "id": "tableColumns.forest_fires.spread_m",
     "field": "",
     "source": "how far it ran, in metres",
-    "text": "расстояние, пройденное огнем, в метрах",
+    "text": "расстояние, пройденное огнём, в метрах",
     "note": "group tableColumns: What each column of each table holds, by table then by column, in the order of the CSV header.",
     "rev": "6e1324882ce4"
   },
@@ -10488,12 +10224,12 @@
     "rev": "607a1940fb77"
   },
   {
-    "id": "tableColumns.forest_fires.wind_direction",
+    "id": "tableColumns.forest_fires.wind_blows_to",
     "field": "",
-    "source": "where the wind blew the fire when it was found, e.g. NE",
+    "source": "where the wind pushed the fire when it was found, e.g. NE",
     "text": "куда ветер гнал огонь при обнаружении, например NE",
     "note": "group tableColumns: What each column of each table holds, by table then by column, in the order of the CSV header.",
-    "rev": "ff591aa135d7"
+    "rev": "8674800a7c46"
   },
   {
     "id": "tableColumns.forest_fires.wind_kmh",

@@ -11,7 +11,7 @@
     "id": "",
     "field": "pitchMarkdown",
     "source": "`LINE 4417` reported the school fire 14 minutes before the first witness saw it. The telephone company's register lists the room each line's telephone is in.\n\nA call reached the Paris Emergency Switchboard at 20:58 from `LINE 4417`. The first witness saw the fire at 21:12.\n\n`LINE 4417` is on the telephone company's bills.",
-    "text": "La `LINE 4417` ha segnalato l’incendio della scuola 14 minuti prima che il primo testimone lo vedesse. Il registro della compagnia telefonica elenca la stanza in cui si trova il telefono di ogni linea.\n\nUna chiamata dalla `LINE 4417` ha raggiunto il Centralino d’emergenza di Parigi alle 20:58. Il primo testimone ha visto l’incendio alle 21:12.\n\n`LINE 4417` compare sulle bollette della compagnia telefonica.",
+    "text": "La `LINE 4417` ha segnalato l’incendio della scuola 14 minuti prima che il primo testimone lo vedesse. Il registro della compagnia telefonica indica la stanza in cui si trova il telefono di ogni linea.\n\nUna chiamata dalla `LINE 4417` ha raggiunto il Centralino d’emergenza di Parigi alle 20:58. Il primo testimone ha visto l’incendio alle 21:12.\n\n`LINE 4417` compare sulle bollette della compagnia telefonica.",
     "note": "dossier \"JOIN\" · the dossier's own pitchMarkdown",
     "rev": "ace687cda416"
   },
@@ -43,7 +43,7 @@
     "id": "newsletter",
     "field": "author",
     "source": "Chief Forensics Reporter",
-    "text": "Capocronista della scientifica",
+    "text": "Capo della cronaca nera",
     "note": "dossier \"JOIN\" · the gazette's author",
     "rev": "a499e29ad81a"
   },
@@ -83,7 +83,7 @@
     "id": "csvFiles[line_register]",
     "field": "description",
     "source": "Every telephone line the telephone company bills: the subscriber, the room its telephone is in and at which hours, the street and the district. A `Flat` is where a caretaker lives on site.",
-    "text": "Ogni linea telefonica fatturata dalla compagnia telefonica: l’abbonato, la stanza in cui si trova il telefono e in quali orari, la via e il distretto. Il `Flat` è l’alloggio di un custode (`Caretaker`), sul posto.",
+    "text": "Ogni linea telefonica fatturata dalla compagnia telefonica: l’abbonato, la stanza in cui si trova il telefono e in quali orari, la via e il quartiere. Il `Flat` è l’alloggio di un custode (`Caretaker`), sul posto.",
     "note": "dossier \"JOIN\" · the `line_register` table — description",
     "rev": "d1d43a3365c6"
   },
@@ -131,7 +131,7 @@
     "id": "steps[link-the-two]",
     "field": "title",
     "source": "Join the *Two*",
-    "text": "Unisci le *due*",
+    "text": "Unisci le *due tabelle*",
     "note": "dossier \"JOIN\" · checkpoint 2/3 \"Join the *Two*\" — title",
     "rev": "a0116fba9d00"
   },
@@ -202,10 +202,10 @@
   {
     "id": "steps[which-room]",
     "field": "afterText",
-    "source": "Congrats, you found it! The `Lodge`. Now let's ask the school who went into that room.",
-    "text": "Complimenti, l’hai trovata! La guardiola (`Lodge`). Ora chiediamo alla scuola chi è entrato in quella stanza.",
+    "source": "The `Lodge`. Now let's ask the school who went into that room.",
+    "text": "La guardiola (`Lodge`). Ora chiediamo alla scuola chi è entrato in quella stanza.",
     "note": "dossier \"JOIN\" · checkpoint 3/3 \"Which *Room*\" — afterText",
-    "rev": "fc94f421f313"
+    "rev": "442fad8737fb"
   },
   {
     "id": "steps[which-room]",
@@ -218,17 +218,17 @@
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "Flames at 21:12 → `dispatch_log` → one school fire call before it: 20:58, `LINE 4417`.",
-    "text": "Fiamme alle 21:12 → `dispatch_log` → una sola chiamata antecedente per l’incendio della scuola: 20:58, `LINE 4417`.",
+    "source": "The witness reported the flames at 21:12. In `dispatch_log`, 1 call about this fire came earlier: at 20:58, from `LINE 4417`.",
+    "text": "Il testimone ha segnalato le fiamme alle 21:12. In `dispatch_log`, 1 chiamata per questo incendio è arrivata prima: alle 20:58, da `LINE 4417`.",
     "note": "dossier \"JOIN\" · the cleared sheet's chain, step 1/2 — text",
-    "rev": "d2913b0af757"
+    "rev": "17a222c08a6c"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "20:58 is between 18:00 and 22:00 → `line_register` → `Lodge`.",
-    "text": "Le 20:58 sono tra le 18:00 e le 22:00 → `line_register` → guardiola (`Lodge`).",
+    "source": "20:58 is between 18:00 and 22:00. In `line_register`, `LINE 4417` is in the `Lodge` at those hours.",
+    "text": "Le 20:58 sono tra le 18:00 e le 22:00. In `line_register`, a quell’ora `LINE 4417` è nella guardiola (`Lodge`).",
     "note": "dossier \"JOIN\" · the cleared sheet's chain, step 2/2 — text",
-    "rev": "3372158b8835"
+    "rev": "59d42e12c4bb"
   }
 ]

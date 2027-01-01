@@ -67,7 +67,7 @@
     "id": "newsletter",
     "field": "editorialArticle",
     "source": "The first call about the school fire came from the caretaker's lodge. No witness had seen the fire yet. In the evening, that line is the lodge telephone, not the `Main Office` one.\n\nThe school keeps a record of every badge read at every door. Detectives are checking every badge read on the evening of the 14th.",
-    "text": "学校の火災に関する最初の通報は用務員室（`Lodge`）からだった。まだ誰も火災を目撃していなかった。夕方、その回線は事務室（`Main Office`）のものではなく用務員室の電話だ。\n\n学校は、すべての扉でのバッジ読み取り履歴を記録している。刑事たちは14日夜のすべてのバッジ読み取り記録を確認している。",
+    "text": "学校の火災に関する最初の通報は用務員室（`Lodge`）からだった。まだ誰も火災を目撃していなかった。夜間、その回線は事務室（`Main Office`）のものではなく用務員室の電話だ。\n\n学校は、すべての扉でのバッジ読み取り履歴を記録している。刑事たちは14日夜のすべてのバッジ読み取り記録を確認している。",
     "note": "dossier \"ORDER BY\" · the gazette's editorialArticle",
     "rev": "ab246ab2972a"
   },
@@ -83,7 +83,7 @@
     "id": "csvFiles[keycard_log]",
     "field": "description",
     "source": "College Jean Moulin's own badge log: every badge, every door, on Monday 13 and Tuesday 14 October, up to the night of the fire. Doors: `Main Gate`, `Lodge`, `Science Wing`, `Library`, `Gym`, `Staff Room`, `Boiler Room`.",
-    "text": "College Jean Moulin独自のバッジ記録。10月13日月曜と14日火曜、火災当日の夜までのすべてのバッジ、すべての扉を記録。扉：正門（`Main Gate`）、用務員室（`Lodge`）、理科棟（`Science Wing`）、図書室（`Library`）、体育館（`Gym`）、職員室（`Staff Room`）、ボイラー室（`Boiler Room`）。",
+    "text": "College Jean Moulinのバッジ記録。10月13日月曜と14日火曜、火災当日の夜までのすべてのバッジ、すべての扉を記録。扉：正門（`Main Gate`）、用務員室（`Lodge`）、理科棟（`Science Wing`）、図書室（`Library`）、体育館（`Gym`）、職員室（`Staff Room`）、ボイラー室（`Boiler Room`）。",
     "note": "dossier \"ORDER BY\" · the `keycard_log` table — description",
     "rev": "c86c1e8a3e9e"
   },
@@ -99,7 +99,7 @@
     "id": "steps[last-out]",
     "field": "instructions",
     "source": "We have every employee's badge logs: when someone goes in through a door, a row shows up in `keycard_log`. Everyone must pass through the `Main Gate` to enter and exit.",
-    "text": "職員全員のキーカードの記録がある。誰かが扉から入るたびに、`keycard_log`に1行が加わる。出入りの際は、全員が正門（`Main Gate`）を通らなければならない。",
+    "text": "職員全員のバッジの記録がある。誰かが扉から入るたびに、`keycard_log`に1行が加わる。出入りの際は、全員が正門（`Main Gate`）を通らなければならない。",
     "note": "dossier \"ORDER BY\" · checkpoint 1/3 \"The *Last* Out\" — instructions",
     "rev": "9a679bf4cc51"
   },
@@ -210,10 +210,10 @@
   {
     "id": "steps[the-statement]",
     "field": "afterText",
-    "source": "He said the `Gym` and the `Science Wing`, but he went to the `Boiler Room` at 20:35. We were right, he lied. Let's bring him back to the station. Good job!",
-    "text": "本人は体育館（`Gym`）と理科棟（`Science Wing`）と言ったが、20:35にボイラー室（`Boiler Room`）へ行っている。思ったとおり、嘘だった。署に連れ戻すぞ。よくやった！",
+    "source": "He said the `Gym` and the `Science Wing`, but he went to the `Boiler Room` at 20:35. We were right, he lied. Let's bring him back to the station.",
+    "text": "本人は体育館（`Gym`）と理科棟（`Science Wing`）と言ったが、20:35にボイラー室（`Boiler Room`）へ行っている。思ったとおり、嘘だった。署に連れ戻すぞ。",
     "note": "dossier \"ORDER BY\" · checkpoint 3/3 \"His *Statement*\" — afterText",
-    "rev": "ad0fc8335802"
+    "rev": "5156be490fca"
   },
   {
     "id": "steps[the-statement]",
@@ -226,33 +226,33 @@
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "Flames at 21:12 → `dispatch_log` → 20:58, `LINE 4417`.",
-    "text": "21:12の炎 → `dispatch_log` → 20:58、`LINE 4417`。",
+    "source": "The witness reported the flames at 21:12. In `dispatch_log`, 1 call about this fire came earlier: at 20:58, from `LINE 4417`.",
+    "text": "目撃者が炎を通報したのは21:12。`dispatch_log`には、それより早いこの火災の通報が1件ある：20:58、`LINE 4417`から。",
     "note": "dossier \"ORDER BY\" · the cleared sheet's chain, step 1/4 — text",
-    "rev": "ccece4311896"
+    "rev": "17a222c08a6c"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "20:58 is between 18:00 and 22:00 → `line_register` → then `LINE 4417` is in the `Lodge`.",
-    "text": "20:58は18:00から22:00の間 → `line_register` → その時間、`LINE 4417`は用務員室（`Lodge`）にある。",
+    "source": "20:58 is between 18:00 and 22:00. In `line_register`, `LINE 4417` is in the `Lodge` at those hours.",
+    "text": "20:58は18:00から22:00の間。`line_register`では、その時間、`LINE 4417`は用務員室（`Lodge`）にある。",
     "note": "dossier \"ORDER BY\" · the cleared sheet's chain, step 2/4 — text",
-    "rev": "9aff61b4b51e"
+    "rev": "59d42e12c4bb"
   },
   {
     "id": "explanation[step-3]",
     "field": "text",
-    "source": "The last swipe at the `Lodge` door before 20:58 → `keycard_log` → Victor Pell, 20:44.",
-    "text": "20:58より前の用務員室（`Lodge`）の扉での最後のバッジ読み取り → `keycard_log` → Victor Pell、20:44。",
+    "source": "In `keycard_log`, the last swipe at the `Lodge` door before 20:58 is Victor Pell's, at 20:44.",
+    "text": "`keycard_log`では、20:58より前に用務員室（`Lodge`）の扉で最後にバッジを通したのはVictor Pell、20:44。",
     "note": "dossier \"ORDER BY\" · the cleared sheet's chain, step 3/4 — text",
-    "rev": "79b0e6af473f"
+    "rev": "9065d4236a50"
   },
   {
     "id": "explanation[step-4]",
     "field": "text",
-    "source": "Victor Pell lied: he went to the `Boiler Room`, where the white spirit is kept → `keycard_log` → Victor Pell, `Boiler Room`, 20:35.",
-    "text": "Victor Pellは嘘をついた。ホワイトスピリットのあるボイラー室（`Boiler Room`）に行っていた → `keycard_log` → Victor Pell、`Boiler Room`、20:35。",
+    "source": "Victor Pell lied. The white spirit is kept in the `Boiler Room`. In `keycard_log`, he went in there at 20:35.",
+    "text": "Victor Pellは嘘をついた。ホワイトスピリットはボイラー室（`Boiler Room`）に保管されている。`keycard_log`では、20:35にそこへ入っている。",
     "note": "dossier \"ORDER BY\" · the cleared sheet's chain, step 4/4 — text",
-    "rev": "15d061871080"
+    "rev": "283359dc187b"
   }
 ]

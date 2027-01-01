@@ -19,7 +19,7 @@
     "id": "",
     "field": "pitchMarkdown",
     "source": "An unexpected fire killed Odile Vernet on 21 October, in her Paris greenhouse. She was a famous plant scientist. She worked on a very promising medicine, a prototype named Elixir V, composed of 3 flowers. But nobody knows which.\n\nFind its 3 flowers, based on the remaining documents that were saved.",
-    "text": "Un incendio inesperado mató a Odile Vernet el 21 de octubre, en su invernadero de París. Era una botánica célebre. Trabajaba en un medicamento muy prometedor, un prototipo llamado Elixir V, compuesto por 3 flores. Pero nadie sabe cuáles.\n\nEncuentra sus 3 flores a partir de los documentos restantes que se salvaron.",
+    "text": "Un incendio inesperado mató a Odile Vernet el 21 de octubre, en su invernadero de París. Era una botánica célebre. Trabajaba en un medicamento muy prometedor, un prototipo llamado Elixir V, compuesto por 3 flores. Pero nadie sabe cuáles.\n\nEncuentra sus 3 flores a partir de los documentos que se salvaron.",
     "note": "dossier \"Elixir V\" · the dossier's own pitchMarkdown",
     "rev": "2479a2d41ee5"
   },
@@ -91,7 +91,7 @@
     "id": "newsletter",
     "field": "leadQuote",
     "source": "\"We didn't find any documentation left of how she did it. We have 1 bottle and 2 burnt pages,\" says the director of her foundation.",
-    "text": "«No encontramos ninguna documentación restante sobre cómo lo hizo. Tenemos 1 frasco y 2 páginas quemadas», dice el director de su fundación.",
+    "text": "«No quedó ningún documento que explique cómo lo hizo. Tenemos 1 frasco y 2 páginas quemadas», dice el director de su fundación.",
     "note": "dossier \"Elixir V\" · the gazette's leadQuote",
     "rev": "ac7ff97c6c9d"
   },
@@ -123,7 +123,7 @@
     "id": "documents[odile-notebook]",
     "field": "contentMarkdown",
     "source": "**5 July 2025, 14:00.** Elixir V, the first version of the prototype Elixir V. It's composed of 2 `fresh` flowers and 1 `dried` flower, in equal parts. The first fresh flower is from the mint family, `Lamiaceae`.\n\nThis week I picked all 3 in my greenhouse while they were in bloom. The third one took 2 days to dry.",
-    "text": "**5 de julio de 2025, 14:00.** Elixir V, primera versión del prototipo Elixir V. Está compuesto por 2 flores `fresh` y 1 flor `dried`, a partes iguales. La primera flor fresca pertenece a la familia de la menta, las `Lamiaceae`.\n\nEsta semana recogí las 3 en mi invernadero mientras estaban en flor. La tercera tardó 2 días en secarse.",
+    "text": "**5 de julio de 2025, 14:00.** Elixir V, primera versión del prototipo Elixir V. Está compuesto por 2 flores frescas (`fresh`) y 1 flor seca (`dried`), a partes iguales. La primera flor fresca pertenece a la familia de la menta, las `Lamiaceae`.\n\nEsta semana recogí las 3 en mi invernadero mientras estaban en flor. La tercera tardó 2 días en secarse.",
     "note": "dossier \"Elixir V\" · document `odile-notebook` — contentMarkdown",
     "rev": "41f808e1a2e5"
   },
@@ -187,7 +187,7 @@
     "id": "documents[how-to-answer]",
     "field": "contentMarkdown",
     "source": "Once you have found the 3 flowers, type their names yourself. Put each one in single quotes, and name its column:\n\n```sql\nSELECT 'Flower name' AS flower_a,\n  'Flower name' AS flower_b,\n  'Flower name' AS flower_c\n```",
-    "text": "Una vez que hayas encontrado las 3 flores, escribe tú mismo sus nombres. Pon cada uno entre comillas simples y nombra su columna:\n\n```sql\nSELECT 'Flower name' AS flower_a,\n  'Flower name' AS flower_b,\n  'Flower name' AS flower_c\n```",
+    "text": "Una vez que hayas encontrado las 3 flores, escribe directamente sus nombres. Pon cada uno entre comillas simples y nombra su columna:\n\n```sql\nSELECT 'Flower name' AS flower_a,\n  'Flower name' AS flower_b,\n  'Flower name' AS flower_c\n```",
     "note": "dossier \"Elixir V\" · document `how-to-answer` — contentMarkdown",
     "rev": "3b737796a635"
   },
@@ -235,7 +235,7 @@
     "id": "documents[metro-1123-orsay]",
     "field": "title",
     "source": "Orsay: A Man Charged Over the Crown",
-    "text": "Orsay: un hombre acusado por la corona",
+    "text": "Orsay: un hombre imputado por el robo de la corona",
     "note": "dossier \"Elixir V\" · document `metro-1123-orsay` — title",
     "rev": "9bdf28f4e421"
   },
@@ -314,10 +314,10 @@
   {
     "id": "closing[the-key]",
     "field": "say",
-    "source": "You found it! Your solution met the limits!",
-    "text": "¡Lo has encontrado! ¡Tu solución cumplió los límites!",
+    "source": "Your solution met the limits!",
+    "text": "¡Tu solución cumplió los límites!",
     "note": "dossier \"Elixir V\" · Reyes's closing, shot 1/3, said after the last stamp — say",
-    "rev": "61d74bf4cb7a"
+    "rev": "63623e0df7d3"
   },
   {
     "id": "closing[july]",
@@ -331,24 +331,24 @@
     "id": "closing[the-three]",
     "field": "say",
     "source": "`Lemon Balm`, `German Chamomile`, `True Lavender`. Thanks to you, the foundation can make Elixir V again. Congrats, Scientific Detective!",
-    "text": "`Lemon Balm`, `German Chamomile`, `True Lavender`. Gracias a ti, la fundación puede volver a fabricar Elixir V. ¡Enhorabuena, detective científico!",
+    "text": "`Lemon Balm`, `German Chamomile`, `True Lavender`. Gracias a ti, la fundación puede volver a fabricar Elixir V. ¡Enhorabuena, detective de la ciencia!",
     "note": "dossier \"Elixir V\" · Reyes's closing, shot 3/3, said after the last stamp — say",
     "rev": "2bffc799fd99"
   },
   {
     "id": "explanation[step-1]",
     "field": "text",
-    "source": "The rules → `flowers`, 3 at a time → the mixes that meet them.",
-    "text": "Las reglas → `flowers`, 3 a la vez → las mezclas que las cumplen.",
+    "source": "The rules are tested on `flowers`, 3 flowers at a time. This gives the mixes that meet them.",
+    "text": "Las reglas se prueban en `flowers`, 3 flores a la vez. Quedan las mezclas que las cumplen.",
     "note": "dossier \"Elixir V\" · the cleared sheet's chain, step 1/2 — text",
-    "rev": "39132c3c00f5"
+    "rev": "0ca5c1665c79"
   },
   {
     "id": "explanation[step-2]",
     "field": "text",
-    "source": "Made 5 July → `flowers.season` → first fresh flower `Lamiaceae` → 1 mix: `Lemon Balm`, `German Chamomile`, `True Lavender`.",
-    "text": "Preparado el 5 de julio → `flowers.season` → primera flor fresca `Lamiaceae` → 1 mezcla: `Lemon Balm`, `German Chamomile`, `True Lavender`.",
+    "source": "The mix dates from 5 July, so flowers out of season (`flowers.season`) are removed. The first fresh flower is a `Lamiaceae`. 1 mix is left: `Lemon Balm`, `German Chamomile`, `True Lavender`.",
+    "text": "La mezcla se preparó el 5 de julio, así que `flowers.season` descarta las flores fuera de temporada. La primera flor fresca es una `Lamiaceae`. Queda 1 mezcla: `Lemon Balm`, `German Chamomile`, `True Lavender`.",
     "note": "dossier \"Elixir V\" · the cleared sheet's chain, step 2/2 — text",
-    "rev": "ab7b7edffd8d"
+    "rev": "bbb98e258c8a"
   }
 ]

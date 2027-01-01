@@ -10,10 +10,10 @@
   {
     "id": "SELECT … FROM",
     "field": "note",
-    "source": "5 rows: the whole table.",
-    "text": "5 linhas: a tabela inteira.",
+    "source": "The whole table.",
+    "text": "A tabela inteira.",
     "note": "the SQL reference card, entry `SELECT … FROM` · the caveat under it · its example: SELECT column_1, column_2 FROM demo",
-    "rev": "2fcc9982d940"
+    "rev": "9faf3623c1c3"
   },
   {
     "id": "WHERE",
@@ -42,10 +42,10 @@
   {
     "id": "LIKE",
     "field": "note",
-    "source": "2 rows. LIKE ignores upper and lower case, so `'%LPH%'` returns the same 2. That is the tool for a value somebody has typed 2 ways. `_` is the other pattern symbol. It matches exactly 1 character, so `'Al___'` is a 5-letter value beginning Al.",
-    "text": "2 linhas. LIKE ignora maiúsculas e minúsculas, então `'%LPH%'` retorna as mesmas 2. É o recurso ideal para um valor digitado de 2 formas. `_` é o outro caractere curinga. Ele equivale a exatamente 1 caractere, então `'Al___'` busca um valor de 5 letras que começa com Al.",
+    "source": "LIKE ignores upper and lower case, so `'%LPH%'` returns the same 2. That is the tool for a value somebody has typed 2 ways. `_` is the other pattern symbol. It matches exactly 1 character, so `'Al___'` is a 5-letter value beginning Al.",
+    "text": "LIKE ignora maiúsculas e minúsculas, então `'%LPH%'` retorna as mesmas 2. É o recurso ideal para um valor digitado de 2 formas. `_` é o outro caractere curinga. Ele equivale a exatamente 1 caractere, então `'Al___'` busca um valor de 5 letras que começa com Al.",
     "note": "the SQL reference card, entry `LIKE` · the caveat under it · its example: SELECT column_1, column_2 FROM demo WHERE column_1 LIKE '%lph%'",
-    "rev": "6d6cf7401bbb"
+    "rev": "277582b2f010"
   },
   {
     "id": "AND / OR",
@@ -58,10 +58,10 @@
   {
     "id": "AND / OR",
     "field": "note",
-    "source": "1 row. Mixing both in one filter needs brackets. That has its own entry on this card: `AND (A OR B)`.",
-    "text": "1 linha. Misturar as duas em um filtro exige parênteses. Há uma entrada específica nesta ficha: `AND (A OR B)`.",
+    "source": "Mixing both in one filter needs brackets. That has its own entry on this card: `AND (A OR B)`.",
+    "text": "Misturar as duas em um filtro exige parênteses. Há uma entrada específica nesta ficha: `AND (A OR B)`.",
     "note": "the SQL reference card, entry `AND / OR` · the caveat under it · its example: SELECT column_1, at_time FROM demo WHERE column_1 = 'Alpha' AND at_time < '12:00'",
-    "rev": "47f8c60ad75e"
+    "rev": "0092dc1f7ca2"
   },
   {
     "id": "AND (A OR B)",
@@ -74,10 +74,10 @@
   {
     "id": "AND (A OR B)",
     "field": "note",
-    "source": "2 rows: the 14th, and either name. **The brackets are the whole entry.** Without them `AND` runs before `OR`, so `A AND B OR C` reads as `(A AND B) OR C`. The `OR` then splits the filter in 2 instead of offering a choice inside it. Take the brackets off the example above and it returns 3 rows instead of 2.",
-    "text": "2 linhas: o dia 14 e qualquer um dos nomes. **Toda a regra está nos parênteses.** Sem eles, `AND` é avaliado antes de `OR`, então `A AND B OR C` é lido como `(A AND B) OR C`. O `OR` então divide o filtro em 2 em vez de oferecer uma escolha interna. Remova os parênteses do exemplo acima e a consulta retornará 3 linhas em vez de 2.",
+    "source": "The 14th, and either name. **The brackets are the whole entry.** Without them `AND` runs before `OR`, so `A AND B OR C` reads as `(A AND B) OR C`. The `OR` then splits the filter in 2 instead of offering a choice inside it. Take the brackets off the example above and it returns 3 rows instead of 2.",
+    "text": "O dia 14 e qualquer um dos nomes. **Toda a regra está nos parênteses.** Sem eles, `AND` é avaliado antes de `OR`, então `A AND B OR C` é lido como `(A AND B) OR C`. O `OR` então divide o filtro em 2 em vez de oferecer uma escolha interna. Remova os parênteses do exemplo acima e a consulta retornará 3 linhas em vez de 2.",
     "note": "the SQL reference card, entry `AND (A OR B)` · the caveat under it · its example: SELECT column_1, day FROM demo WHERE day = '2026-03-14' AND (column_1 = 'Alpha' OR column…",
-    "rev": "661c7768f0fa"
+    "rev": "17697185ed5d"
   },
   {
     "id": "IN (…)",
@@ -90,10 +90,10 @@
   {
     "id": "IN (…)",
     "field": "note",
-    "source": "4 rows: every row whose name is one of the 2 asked for. Commas between the values, brackets around the list. Each value is quoted, because the column is text.",
-    "text": "4 linhas: cada linha cujo nome seja um dos 2 pedidos. Vírgulas entre os valores, parênteses ao redor da lista. Cada valor fica entre aspas simples, pois a coluna é de texto.",
+    "source": "Every row whose name is one of the 2 asked for. Commas between the values, brackets around the list. Each value is quoted, because the column is text.",
+    "text": "Cada linha cujo nome seja um dos 2 pedidos. Vírgulas entre os valores, parênteses ao redor da lista. Cada valor fica entre aspas simples, pois a coluna é de texto.",
     "note": "the SQL reference card, entry `IN (…)` · the caveat under it · its example: SELECT column_1, day FROM demo WHERE column_1 IN ('Alpha', 'Beta')",
-    "rev": "c69bee4c97c6"
+    "rev": "278f979ee71e"
   },
   {
     "id": "IN (SELECT …)",
@@ -106,10 +106,26 @@
   {
     "id": "IN (SELECT …)",
     "field": "note",
-    "source": "3 rows: the 2 names with a row after 22:00, and every row with those names. The inner query runs first, on its own. Swap `IN` for `NOT IN` and the answer is the other 2 rows.",
-    "text": "3 linhas: os 2 nomes com uma linha após 22:00, e todas as linhas com esses nomes. A consulta interna executa primeiro, sozinha. Troque `IN` por `NOT IN` e o resultado são as outras 2 linhas.",
+    "source": "The 2 names with a row after 22:00, and every row with those names. The inner query runs first, on its own. Swap `IN` for `NOT IN` and the answer is the other 2 rows.",
+    "text": "Os 2 nomes com uma linha após 22:00, e todas as linhas com esses nomes. A consulta interna é executada primeiro, sozinha. Troque `IN` por `NOT IN` e o resultado são as outras 2 linhas.",
     "note": "the SQL reference card, entry `IN (SELECT …)` · the caveat under it · its example: SELECT column_1, column_2 FROM demo WHERE column_1 IN ( SELECT column_1 FROM demo W…",
-    "rev": "3ab8add9c70d"
+    "rev": "a91080bb309b"
+  },
+  {
+    "id": "= (SELECT …)",
+    "field": "what",
+    "source": "Compares with the result of another query. The inner query must return 1 value.",
+    "text": "Compara com o resultado de outra consulta. A consulta interna deve retornar 1 valor.",
+    "note": "the SQL reference card, entry `= (SELECT …)` · what the clause does, in the player's terms · its example: SELECT column_1, column_2 FROM demo WHERE column_2 = (SELECT MAX(column_2) FROM demo)",
+    "rev": "1a949ef1645b"
+  },
+  {
+    "id": "= (SELECT …)",
+    "field": "note",
+    "source": "The biggest `column_2` is 30. The inner query runs first, on its own. `>` and `<` work the same way. If it returns more than 1 value, only the first is used: write `IN (SELECT …)` instead.",
+    "text": "O maior `column_2` é 30. A consulta interna executa primeiro, sozinha. `>` e `<` funcionam do mesmo jeito. Se ela retornar mais de 1 valor, só o primeiro é usado: nesse caso, escreva `IN (SELECT …)`.",
+    "note": "the SQL reference card, entry `= (SELECT …)` · the caveat under it · its example: SELECT column_1, column_2 FROM demo WHERE column_2 = (SELECT MAX(column_2) FROM demo)",
+    "rev": "4f7e4813bfa8"
   },
   {
     "id": "-- a comment",
@@ -122,26 +138,26 @@
   {
     "id": "-- a comment",
     "field": "note",
-    "source": "2 rows, the same 2 the query returns without the notes. Ignore a filter for now with `--`, or say what a query is for.",
-    "text": "2 linhas, as mesmas 2 que a consulta retorna sem as anotações. Ignore um filtro por enquanto com `--`, ou anote a finalidade de uma consulta.",
+    "source": "The same 2 rows the query returns without the notes. Ignore a filter for now with `--`, or say what a query is for.",
+    "text": "As mesmas 2 linhas que a consulta retorna sem as anotações. Ignore um filtro por enquanto com `--`, ou anote a finalidade de uma consulta.",
     "note": "the SQL reference card, entry `-- a comment` · the caveat under it · its example: -- everything Alpha did SELECT column_1, day FROM demo WHERE column_1 = 'Alpha' -- in q…",
-    "rev": "e509c57f2b93"
+    "rev": "d95be5b34a16"
   },
   {
     "id": "Dates and hours",
     "field": "what",
     "source": "Stored as text, `'YYYY-MM-DD'` and `'HH:MM'`, so they compare like text. The bigger value is the later one. `BETWEEN` takes a range, ends included.",
-    "text": "Armazenados como texto, `'YYYY-MM-DD'` e `'HH:MM'`, portanto a comparação é feita como texto. O valor maior é o mais recente. `BETWEEN` aceita um intervalo, com limites inclusos.",
+    "text": "Armazenados como texto, `'YYYY-MM-DD'` e `'HH:MM'`, portanto a comparação é feita como texto. O valor maior é o que vem depois. `BETWEEN` aceita um intervalo, com limites inclusos.",
     "note": "the SQL reference card, entry `Dates and hours` · what the clause does, in the player's terms · its example: SELECT day, at_time FROM demo WHERE day BETWEEN '2026-03-14' AND '2026-03-15'",
     "rev": "7156dd88bf66"
   },
   {
     "id": "Dates and hours",
     "field": "note",
-    "source": "3 rows.\n\n**One day.** `WHERE day = '2026-03-14'`\n\n**A range of days.** `WHERE day BETWEEN '2026-03-14' AND '2026-03-15'`, ends included\n\n**From an hour on.** `WHERE at_time >= '23:00'`\n\n**Before an hour.** `WHERE at_time < '04:00'`\n\nBoth columns are text, so `>` and `<` read as later and earlier.",
-    "text": "3 linhas.\n\n**Um dia.** `WHERE day = '2026-03-14'`\n\n**Um intervalo de dias.** `WHERE day BETWEEN '2026-03-14' AND '2026-03-15'`, limites inclusos\n\n**A partir de um horário.** `WHERE at_time >= '23:00'`\n\n**Antes de um horário.** `WHERE at_time < '04:00'`\n\nComo as duas colunas são de texto, `>` e `<` significam mais tarde e mais cedo.",
+    "source": "**One day.** `WHERE day = '2026-03-14'`\n\n**A range of days.** `WHERE day BETWEEN '2026-03-14' AND '2026-03-15'`, ends included\n\n**From an hour on.** `WHERE at_time >= '23:00'`\n\n**Before an hour.** `WHERE at_time < '04:00'`\n\nBoth columns are text, so `>` and `<` read as later and earlier.",
+    "text": "**Um dia.** `WHERE day = '2026-03-14'`\n\n**Um intervalo de dias.** `WHERE day BETWEEN '2026-03-14' AND '2026-03-15'`, limites inclusos\n\n**A partir de um horário.** `WHERE at_time >= '23:00'`\n\n**Antes de um horário.** `WHERE at_time < '04:00'`\n\nComo as duas colunas são de texto, `>` e `<` significam mais tarde e mais cedo.",
     "note": "the SQL reference card, entry `Dates and hours` · the caveat under it · its example: SELECT day, at_time FROM demo WHERE day BETWEEN '2026-03-14' AND '2026-03-15'",
-    "rev": "aa423a31f683"
+    "rev": "993fd8d15eaa"
   },
   {
     "id": "BETWEEN … AND …",
@@ -154,42 +170,58 @@
   {
     "id": "BETWEEN … AND …",
     "field": "note",
-    "source": "3 rows: the 14th and the 15th, both ends in. No brackets and no comma around the ends: `BETWEEN ('09:00', '15:00')` is refused. Hours and numbers work the same way.",
-    "text": "3 linhas: o dia 14 e o dia 15, com os 2 limites inclusos. Sem parênteses e sem vírgula entre os limites: `BETWEEN ('09:00', '15:00')` não é aceito. Horários e números funcionam do mesmo jeito.",
+    "source": "The 14th and the 15th, both ends in. No brackets and no comma around the ends: `BETWEEN ('09:00', '15:00')` is refused. Hours and numbers work the same way.",
+    "text": "O dia 14 e o dia 15, com os 2 limites inclusos. Sem parênteses e sem vírgula entre os limites: `BETWEEN ('09:00', '15:00')` não é aceito. Horários e números funcionam do mesmo jeito.",
     "note": "the SQL reference card, entry `BETWEEN … AND …` · the caveat under it · its example: SELECT day, at_time FROM demo WHERE day BETWEEN '2026-03-14' AND '2026-03-15'",
-    "rev": "13e9e4fe0970"
+    "rev": "4fb2d64ca86c"
+  },
+  {
+    "id": "Add minutes",
+    "field": "what",
+    "source": "Moves an hour forward or back. `'%H:%M'` keeps the result as hours and minutes.",
+    "text": "Adianta ou atrasa um horário. `'%H:%M'` mantém o resultado em horas e minutos.",
+    "note": "the SQL reference card, entry `Add minutes` · what the clause does, in the player's terms · its example: SELECT column_1, at_time, strftime('%H:%M', at_time, '+5 minutes') AS later FROM demo",
+    "rev": "11b3250c7292"
+  },
+  {
+    "id": "Add minutes",
+    "field": "note",
+    "source": "`'-5 minutes'` goes back.\n\n**Minutes from a column.** Join the text with `||`: `'-' || column_2 || ' minutes'`.",
+    "text": "`'-5 minutes'` volta no tempo.\n\n**Minutos de uma coluna.** Junte o texto com `||`: `'-' || column_2 || ' minutes'`.",
+    "note": "the SQL reference card, entry `Add minutes` · the caveat under it · its example: SELECT column_1, at_time, strftime('%H:%M', at_time, '+5 minutes') AS later FROM demo",
+    "rev": "6634b46b64de"
   },
   {
     "id": "DISTINCT",
     "field": "what",
     "source": "One row per distinct value, however many times it occurs. Answers \"which values are in this column at all\".",
-    "text": "Uma linha por valor distinto, não importa quantas vezes apareça. Responde à pergunta: “quais valores existem nesta coluna”.",
+    "text": "Uma linha por valor distinto, não importa quantas vezes apareça. Responde à pergunta: “quais valores existem nesta coluna?”.",
     "note": "the SQL reference card, entry `DISTINCT` · what the clause does, in the player's terms · its example: SELECT DISTINCT column_1 FROM demo",
     "rev": "1b5dcd19e256"
   },
   {
     "id": "DISTINCT",
     "field": "note",
-    "source": "3 rows out of 5. The quickest way to see which values a column holds before you filter on it.",
-    "text": "3 linhas de 5. O jeito mais rápido de ver os valores presentes em uma coluna antes de filtrar por ela.",
+    "source": "The quickest way to see which values a column holds before you filter on it.",
+    "text": "O jeito mais rápido de ver os valores presentes em uma coluna antes de filtrar por ela.",
     "note": "the SQL reference card, entry `DISTINCT` · the caveat under it · its example: SELECT DISTINCT column_1 FROM demo",
-    "rev": "c902720d2524"
+    "rev": "48ead37f0b1b"
   },
   {
     "id": "IS NULL",
     "field": "what",
     "source": "An empty cell holds no value at all, and nothing equals no value. Not even another empty cell. So `= NULL` never matches anything. Use `IS NULL` instead, or `IS NOT NULL`.",
-    "text": "Uma célula vazia não contém valor nenhum, e nada é igual a nenhum valor. Nem mesmo outra célula vazia. Por isso, `= NULL` nunca encontra nada. Use `IS NULL`, ou `IS NOT NULL`.",
+    "text": "Uma célula vazia não contém valor nenhum, e nada é igual a uma célula sem valor. Nem mesmo outra célula vazia. Por isso, `= NULL` nunca encontra nada. Use `IS NULL`, ou `IS NOT NULL`.",
     "note": "the SQL reference card, entry `IS NULL` · what the clause does, in the player's terms · its example: SELECT column_1, column_2 FROM demo WHERE column_2 IS NOT NULL",
     "rev": "f5a6e58bd67d"
   },
   {
     "id": "IS NULL",
     "field": "note",
-    "source": "5 rows: every cell in the example table is filled, and that is the point. The test is about whether there is a value, never about what it is.\n\n**Empty.** `WHERE column_2 IS NULL`\n\n**Filled.** `WHERE column_2 IS NOT NULL`\n\n`!= NULL` is wrong the same way `= NULL` is, and neither is an error. They just return nothing.",
-    "text": "5 linhas: todas as células da tabela de exemplo estão preenchidas, e esse é o ponto. O teste verifica a existência de um valor, nunca o conteúdo dele.\n\n**Vazia.** `WHERE column_2 IS NULL`\n\n**Preenchida.** `WHERE column_2 IS NOT NULL`\n\n`!= NULL` está errado do mesmo jeito que `= NULL`, e nenhum dos dois gera erro. Eles apenas não retornam nada.",
+    "source": "Every cell in the example table is filled, and that is the point. The test is about whether there is a value, never about what it is.\n\n**Empty.** `WHERE column_2 IS NULL`\n\n**Filled.** `WHERE column_2 IS NOT NULL`\n\n`!= NULL` is wrong the same way `= NULL` is, and neither is an error. They just return nothing.",
+    "text": "Todas as células da tabela de exemplo estão preenchidas, e esse é o ponto. O teste verifica a existência de um valor, nunca o conteúdo dele.\n\n**Vazia.** `WHERE column_2 IS NULL`\n\n**Preenchida.** `WHERE column_2 IS NOT NULL`\n\n`!= NULL` está errado do mesmo jeito que `= NULL`, e nenhum dos dois gera erro. Eles apenas não retornam nada.",
     "note": "the SQL reference card, entry `IS NULL` · the caveat under it · its example: SELECT column_1, column_2 FROM demo WHERE column_2 IS NOT NULL",
-    "rev": "0d5a51ab84f5"
+    "rev": "474d1c20d1ed"
   },
   {
     "id": "JOIN",
@@ -202,10 +234,10 @@
   {
     "id": "JOIN",
     "field": "note",
-    "source": "4 rows out of 5. `Gamma` has no code in `demo_codes`, so it is dropped, like any row with no match.",
-    "text": "4 linhas de 5. `Gamma` não tem código em `demo_codes`, portanto é descartado, como qualquer linha sem correspondência.",
+    "source": "`Gamma` has no code in `demo_codes`, so it is dropped, like any row with no match.",
+    "text": "`Gamma` não tem código em `demo_codes`, portanto é descartado, como qualquer linha sem correspondência.",
     "note": "the SQL reference card, entry `JOIN` · the caveat under it · its example: SELECT column_1, code, at_time FROM demo JOIN demo_codes ON column_1 = label",
-    "rev": "80d75fc7ed01"
+    "rev": "4cc333c230e0"
   },
   {
     "id": "GROUP_CONCAT(…)",
@@ -218,10 +250,26 @@
   {
     "id": "GROUP_CONCAT(…)",
     "field": "note",
-    "source": "4 rows, one per day. On the 14th, Beta comes first because its `at_time` is earlier. With `''` as the second value, nothing goes between them. One letter per row then makes a word.",
-    "text": "4 linhas, uma por dia. No dia 14, Beta vem primeiro porque o `at_time` dele é anterior. Com `''` como segundo valor, nada entra entre eles. Uma letra por linha forma então uma palavra.",
+    "source": "One row per day. On the 14th, Beta comes first because its `at_time` is earlier. With `''` as the second value, nothing goes between them. One letter per row then makes a word.",
+    "text": "Uma linha por dia. No dia 14, Beta vem primeiro porque o `at_time` dele é anterior. Com `''` como segundo valor, nada entra entre eles. Uma letra por linha forma então uma palavra.",
     "note": "the SQL reference card, entry `GROUP_CONCAT(…)` · the caveat under it · its example: SELECT day, GROUP_CONCAT(column_1, '+' ORDER BY at_time) AS names FROM demo GROUP BY day",
-    "rev": "48b95431edd0"
+    "rev": "404d2866dce3"
+  },
+  {
+    "id": "Text: ||, REPLACE, UPPER",
+    "field": "what",
+    "source": "`||` joins 2 texts. `REPLACE` changes every match in a text. `UPPER` writes it in capitals.",
+    "text": "`||` junta 2 textos. `REPLACE` troca todas as ocorrências em um texto. `UPPER` coloca o texto em maiúsculas.",
+    "note": "the SQL reference card, entry `Text: ||, REPLACE, UPPER` · what the clause does, in the player's terms · its example: SELECT REPLACE(day, '-', '') || '/' || UPPER(column_1) AS code FROM demo",
+    "rev": "c0c4f833b0de"
+  },
+  {
+    "id": "Text: ||, REPLACE, UPPER",
+    "field": "note",
+    "source": "`REPLACE` takes the text, what to find, and what to put there. With `''` last, what it finds is removed.",
+    "text": "`REPLACE` recebe o texto, o que buscar e o que colocar no lugar. Com `''` no final, o que foi encontrado é removido.",
+    "note": "the SQL reference card, entry `Text: ||, REPLACE, UPPER` · the caveat under it · its example: SELECT REPLACE(day, '-', '') || '/' || UPPER(column_1) AS code FROM demo",
+    "rev": "e8d655043dcf"
   },
   {
     "id": "Calculation AS name",
@@ -234,10 +282,10 @@
   {
     "id": "Calculation AS name",
     "field": "note",
-    "source": "5 rows, 1 new column. `score` exists only in this result: the table does not change. A whole number divided by a whole number drops the decimals: `1/2` is `0`, `1.0/2` is `0.5`.",
-    "text": "5 linhas, 1 nova coluna. `score` existe apenas neste resultado: a tabela não muda. Um número inteiro dividido por outro número inteiro perde as casas decimais: `1/2` vira `0`, `1.0/2` vira `0.5`.",
+    "source": "`score` exists only in this result: the table does not change. A whole number divided by a whole number drops the decimals: `1/2` is `0`, `1.0/2` is `0.5`.",
+    "text": "`score` existe apenas neste resultado: a tabela não muda. Um número inteiro dividido por outro número inteiro perde as casas decimais: `1/2` vira `0`, `1.0/2` vira `0.5`.",
     "note": "the SQL reference card, entry `Calculation AS name` · the caveat under it · its example: SELECT column_1, column_2, column_2 * 2 + 1 AS score FROM demo",
-    "rev": "f79793d9716c"
+    "rev": "1ddd9e108280"
   },
   {
     "id": "CASE WHEN … THEN … END",
@@ -250,10 +298,10 @@
   {
     "id": "CASE WHEN … THEN … END",
     "field": "note",
-    "source": "5 rows, 1 new column. `CASE` stops at the first `WHEN` that holds, so write the narrow condition first. With no `ELSE`, a row that matches nothing gets an empty cell.",
-    "text": "5 linhas, 1 nova coluna. `CASE` para no primeiro `WHEN` atendido, portanto escreva a condição mais restrita primeiro. Sem `ELSE`, uma linha sem correspondência recebe uma célula vazia.",
+    "source": "`CASE` stops at the first `WHEN` that holds, so write the narrow condition first. With no `ELSE`, a row that matches nothing gets an empty cell.",
+    "text": "`CASE` para no primeiro `WHEN` atendido, portanto escreva a condição mais restrita primeiro. Sem `ELSE`, uma linha sem correspondência recebe uma célula vazia.",
     "note": "the SQL reference card, entry `CASE WHEN … THEN … END` · the caveat under it · its example: SELECT column_1, column_2, CASE WHEN column_2 < 15 THEN 'small' ELSE 'big' END A…",
-    "rev": "30a4d247c127"
+    "rev": "b2ee8701691a"
   },
   {
     "id": "FROM, twice",
@@ -266,10 +314,10 @@
   {
     "id": "FROM, twice",
     "field": "note",
-    "source": "1 row: Alpha and Gamma, 2 + 8 = 10. `a.label < b.label` drops a box paired with itself, and keeps each pair once. Add `, demo_boxes AS c` to use the table 3 times.",
-    "text": "1 linha: Alpha e Gamma, 2 + 8 = 10. `a.label < b.label` descarta uma caixa combinada com ela mesma e mantém cada par uma única vez. Adicione `, demo_boxes AS c` para usar a tabela 3 vezes.",
+    "source": "Alpha and Gamma, 2 + 8 = 10. `a.label < b.label` drops a box paired with itself, and keeps each pair once. Add `, demo_boxes AS c` to use the table 3 times.",
+    "text": "Alpha e Gamma, 2 + 8 = 10. `a.label < b.label` descarta uma caixa combinada com ela mesma e mantém cada par uma única vez. Adicione `, demo_boxes AS c` para usar a tabela 3 vezes.",
     "note": "the SQL reference card, entry `FROM, twice` · the caveat under it · its example: SELECT a.label AS first, b.label AS second FROM demo_boxes AS a, demo_boxes AS b WHERE a.…",
-    "rev": "277243dc493a"
+    "rev": "3fbeaf207d4a"
   },
   {
     "id": "COUNT(*)",
@@ -291,7 +339,7 @@
     "id": "GROUP BY",
     "field": "note",
     "source": "Note the order: grouped, not ranked. The biggest number is not necessarily first. That is what ORDER BY is for.",
-    "text": "Observe a ordem: agrupado, não ordenado. O maior número não vem necessariamente primeiro. É para isso que serve ORDER BY.",
+    "text": "Observe a ordem: linhas agrupadas, não ordenadas. O maior número não vem necessariamente primeiro. É para isso que serve ORDER BY.",
     "note": "the SQL reference card, entry `GROUP BY` · the caveat under it · its example: SELECT column_1, COUNT(*) AS rows_in_group FROM demo GROUP BY column_1",
     "rev": "8d4a05a94caa"
   },
@@ -306,10 +354,10 @@
   {
     "id": "SUM(…) and arithmetic",
     "field": "note",
-    "source": "3 rows: one per group, each the total of its own. `COUNT` says how many lines a group has. `SUM` gives their total.",
-    "text": "3 linhas: uma por grupo, cada uma com o seu total. `COUNT` diz quantas linhas um grupo tem. `SUM` fornece o total delas.",
+    "source": "One per group, each the total of its own. `COUNT` says how many lines a group has. `SUM` gives their total. `SUM(column_1 = 'Alpha')` counts the rows where it is true.",
+    "text": "Uma por grupo, cada uma com o total do próprio grupo. `COUNT` diz quantas linhas um grupo tem. `SUM` dá o total delas. `SUM(column_1 = 'Alpha')` conta as linhas em que isso é verdadeiro.",
     "note": "the SQL reference card, entry `SUM(…) and arithmetic` · the caveat under it · its example: SELECT column_1, SUM(column_2) AS total FROM demo GROUP BY column_1",
-    "rev": "cc4e00386a52"
+    "rev": "ca9c3455cc7d"
   },
   {
     "id": "AVG(…)",
@@ -322,10 +370,10 @@
   {
     "id": "AVG(…)",
     "field": "note",
-    "source": "3 rows. Alpha has 10 and 20, so 15. Put 2 groups side by side to see which one is higher.",
-    "text": "3 linhas. Alpha tem 10 e 20, portanto 15. Coloque 2 grupos lado a lado para ver qual é maior.",
+    "source": "Alpha has 10 and 20, so 15. Put 2 groups side by side to see which one is higher.",
+    "text": "Alpha tem 10 e 20, portanto 15. Coloque 2 grupos lado a lado para ver qual é maior.",
     "note": "the SQL reference card, entry `AVG(…)` · the caveat under it · its example: SELECT column_1, AVG(column_2) AS average FROM demo GROUP BY column_1",
-    "rev": "2ea9877e9eec"
+    "rev": "8f0c053c7bb1"
   },
   {
     "id": "COUNT(DISTINCT …)",
@@ -338,10 +386,10 @@
   {
     "id": "COUNT(DISTINCT …)",
     "field": "note",
-    "source": "3 rows: one per group. Compare it with `COUNT(*)`: Alpha's 2 lines fall on 2 different days, so both counts say 2. Add a second line on one of those days, and the 2 counts differ.",
-    "text": "3 linhas: uma por grupo. Compare com `COUNT(*)`: as 2 linhas de Alpha caem em 2 dias diferentes, então as duas contagens mostram 2. Adicione uma segunda linha em um desses dias e as duas contagens divergem.",
+    "source": "One per group. Compare it with `COUNT(*)`: Alpha's 2 lines fall on 2 different days, so both counts say 2. Add a second line on one of those days, and the 2 counts differ.",
+    "text": "Uma por grupo. Compare com `COUNT(*)`: as 2 linhas de Alpha caem em 2 dias diferentes, então as duas contagens mostram 2. Adicione uma segunda linha em um desses dias e as duas contagens divergem.",
     "note": "the SQL reference card, entry `COUNT(DISTINCT …)` · the caveat under it · its example: SELECT column_1, COUNT(DISTINCT day) AS days FROM demo GROUP BY column_1",
-    "rev": "76c660a3ec64"
+    "rev": "a29e1c8b66fe"
   },
   {
     "id": "HAVING",
@@ -354,10 +402,10 @@
   {
     "id": "HAVING",
     "field": "note",
-    "source": "2 rows: Gamma appears once and is dropped. Use it to keep only the values that occur more often than a number you choose.",
-    "text": "2 linhas: Gamma aparece uma vez e é descartado. Use a cláusula para manter apenas os valores que ocorrem com mais frequência do que o número escolhido.",
+    "source": "Gamma appears once and is dropped. Use it to keep only the values that occur more often than a number you choose.",
+    "text": "Gamma aparece uma vez e é descartado. Use a cláusula para manter apenas os valores que ocorrem com mais frequência do que o número escolhido.",
     "note": "the SQL reference card, entry `HAVING` · the caveat under it · its example: SELECT column_1, COUNT(*) AS rows_in_group FROM demo GROUP BY column_1 HAVING COUNT(*) > 1",
-    "rev": "1e85d3a715a6"
+    "rev": "3f500a08e65c"
   },
   {
     "id": "MIN(…) and MAX(…)",
@@ -370,10 +418,10 @@
   {
     "id": "MIN(…) and MAX(…)",
     "field": "note",
-    "source": "3 rows. A group of 1 gives the same answer twice. That is correct: it happened once. Side by side, the 2 columns give each row a beginning and an end.",
-    "text": "3 linhas. Um grupo de 1 dá a mesma resposta duas vezes. Está certo: o fato ocorreu uma única vez. Lado a lado, as 2 colunas dão a cada linha um início e um fim.",
+    "source": "A group of 1 gives the same answer twice. That is correct: it happened once. Side by side, the 2 columns give each row a beginning and an end.",
+    "text": "Um grupo de 1 dá a mesma resposta duas vezes. Está certo: o fato ocorreu uma única vez. Lado a lado, as 2 colunas dão a cada linha um início e um fim.",
     "note": "the SQL reference card, entry `MIN(…) and MAX(…)` · the caveat under it · its example: SELECT column_1, MIN(at_time) AS first_seen, MAX(at_time) AS last_seen FROM demo GROUP BY…",
-    "rev": "1cdc71ea8307"
+    "rev": "b479bd141c93"
   },
   {
     "id": "ORDER BY … ASC / DESC",
@@ -398,5 +446,21 @@
     "text": "Mantém apenas as primeiras N linhas. Fica por último: ordene primeiro, pegue o topo depois.",
     "note": "the SQL reference card, entry `LIMIT` · what the clause does, in the player's terms · its example: SELECT column_1, column_2 FROM demo ORDER BY column_2 DESC LIMIT 1",
     "rev": "a89fe47141e5"
+  },
+  {
+    "id": "WITH … AS",
+    "field": "what",
+    "source": "Gives a name to a query, so the next one can read it like a table. With `VALUES`, you type the rows yourself.",
+    "text": "Dá um nome a uma consulta, e a próxima pode lê-la como uma tabela. Com `VALUES`, as linhas são digitadas à mão.",
+    "note": "the SQL reference card, entry `WITH … AS` · what the clause does, in the player's terms · its example: WITH totals AS ( SELECT column_1, COUNT(*) AS n FROM demo GROUP BY column_1 ) SELEC…",
+    "rev": "8a6bc02310a8"
+  },
+  {
+    "id": "WITH … AS",
+    "field": "note",
+    "source": "`totals` exists only in this query. Put a comma after the bracket to add a second one.\n\n**Your own rows.** `WITH names (label, day) AS (VALUES ('Alpha', '2026-03-12'), ('Beta', '2026-03-14'))` makes a table of 2 rows and 2 columns.",
+    "text": "`totals` existe apenas nesta consulta. Coloque uma vírgula depois do parêntese para adicionar uma segunda.\n\n**Linhas digitadas à mão.** `WITH names (label, day) AS (VALUES ('Alpha', '2026-03-12'), ('Beta', '2026-03-14'))` cria uma tabela de 2 linhas e 2 colunas.",
+    "note": "the SQL reference card, entry `WITH … AS` · the caveat under it · its example: WITH totals AS ( SELECT column_1, COUNT(*) AS n FROM demo GROUP BY column_1 ) SELEC…",
+    "rev": "c57806c41ac2"
   }
 ]
